@@ -1,0 +1,160 @@
+---
+title: "Per Diem and PRN Nurse Jobs in Kentucky (2027)"
+description: "153 open per diem and PRN jobs in Kentucky, at Baptist Health (Kentucky), LifePoint Health, Deaconess Health System and others, with the pay each posting states. Updated every day."
+---
+
+# Per Diem and PRN Nurse Jobs in Kentucky (2027)
+
+Jobs whose page takes you straight to the application come first, then the newest.
+
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[New per diem and PRN jobs in Kentucky by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=KY&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Louisville](../cities/louisville-ky.md) (16), [Paducah](../cities/paducah-ky.md) (12), [Lexington](../cities/lexington-ky.md) (8), [Hopkinsville](../cities/hopkinsville-ky.md) (7), [La Grange](../cities/la-grange-ky.md) (6), [Somerset](../cities/somerset-ky.md) (6), [Bowling Green](../cities/bowling-green-ky.md) (5), [Danville](../cities/danville-ky.md) (5)
+
+## RNs and LPNs
+
+**109 open in Kentucky. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.03 and $50.20, with $40.81 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/kentucky?utm_source=github&utm_medium=per-diem-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| UnitedHealth Group | [RN - Full time and PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-full-time-and-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lexington, KY | $32.65-$48.97/hr | Dec 17 |
+| LifePoint Health | [Registered Nurse (RN) PACU PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pacu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Versailles, KY and 2 more |  | Dec 28 |
+| LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Somerset, KY and 40 more |  | Dec 28 |
+| LifePoint Health | [Registered Nurse (RN) Float Pool](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Somerset, KY and 16 more |  | Dec 28 |
+| LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Somerset, KY and 28 more |  | Dec 28 |
+| LifePoint Health | [Registered Nurse - RN - Medical-Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Maysville, KY and 36 more |  | Dec 28 |
+| LifePoint Health | [Registered Nurse (RN) - Wound Care](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-wound-care?utm_source=github&utm_medium=per-diem-jobs-list) | Winchester, KY and 5 more |  | Dec 28 |
+| Deaconess Health System | [PRN Registered Nurse - Endoscopy (RN)](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-endoscopy-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Henderson, KY and 1 more |  | Dec 28 |
+| Innovative Renal Care | [Registered Nurse](https://nursingjobs.now/jobs/innovative-renal-care/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY and 33 more | $30-$55/hr | Dec 28 |
+| Cedarhurst | [PRN Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cedarhurst/prn-licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Lexington, KY and 1 more | $25-$34/hr | Dec 28 |
+| LifePoint Health | [Registered Nurse (RN) - (ICU)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Winchester, KY and 33 more |  | Dec 28 |
+| LifePoint Health | [Registered Nurse (RN) - Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Winchester, KY and 11 more |  | Dec 28 |
+| Baptist Health (Kentucky) | [Inpatient Behavioral Health Unit RN PRN Nights](https://nursingjobs.now/jobs/baptist-health-kentucky/inpatient-behavioral-health-unit-rn-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | La Grange, KY |  | Dec 28 |
+| Baptist Health (Kentucky) | [Registered Nurse Mother Baby PRN Nights](https://nursingjobs.now/jobs/baptist-health-kentucky/registered-nurse-mother-baby-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 28 |
+| Baptist Health (Kentucky) | [RN PRN](https://nursingjobs.now/jobs/baptist-health-kentucky/rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lexington, KY |  | Dec 28 |
+| Deaconess Health System | [PRN Registered Nurse - Med/Surg](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Henderson, KY |  | Dec 25 |
+| LifePoint Health | [Registered Nurse (RN) - PreOp/PACU/Infusion (PRN)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-preop-pacu-infusion-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Versailles, KY |  | Dec 24 |
+| LifePoint Health | [Registered Nurse (RN) – Behavioral Health (PRN)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Paris, KY and 1 more |  | Dec 24 |
+| Ephraim McDowell Health | [LPN Charge Nurse - McDowell Place of Danville - Flex - Varied Shifts](https://nursingjobs.now/jobs/ephraim-mcdowell-health/lpn-charge-nurse-mcdowell-place-of-danville-flex-varied-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Danville, KY |  | Dec 23 |
+| Ephraim McDowell Health | [LPN/RN - Behavioral Health - PRN - 7a-7p Shift](https://nursingjobs.now/jobs/ephraim-mcdowell-health/lpn-rn-behavioral-health-prn-7a-7p-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Danville, KY |  | Dec 23 |
+| Ephraim McDowell Health | [RN - BMU - Flex - Varied Shifts](https://nursingjobs.now/jobs/ephraim-mcdowell-health/rn-bmu-flex-varied-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Danville, KY |  | Dec 23 |
+| Ephraim McDowell Health | [RN - FLH Med Surg - PRN - Varied Shifts](https://nursingjobs.now/jobs/ephraim-mcdowell-health/rn-flh-med-surg-prn-varied-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Stanford, KY |  | Dec 23 |
+| Ephraim McDowell Health | [RN - JBH Med/Surg - Flex - 7p-7a](https://nursingjobs.now/jobs/ephraim-mcdowell-health/rn-jbh-med-surg-flex-7p-7a?utm_source=github&utm_medium=per-diem-jobs-list) | Harrodsburg, KY |  | Dec 23 |
+| Baptist Health (Kentucky) | [RN PRN ED](https://nursingjobs.now/jobs/baptist-health-kentucky/rn-prn-ed?utm_source=github&utm_medium=per-diem-jobs-list) | Corbin, KY |  | Dec 23 |
+| Mercy Health (Ohio and Kentucky) | [Registered Nurse (RN) - Cardiac Cath Lab - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/registered-nurse-rn-cardiac-cath-lab-lourdes-hospital-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Paducah, KY |  | Dec 23 |
+| Baptist Health (Kentucky) | [Main PACU Registered Nurse PRN](https://nursingjobs.now/jobs/baptist-health-kentucky/main-pacu-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 22 |
+| Baptist Health (Kentucky) | [PRN Registered Nurse Freestanding Emergency Department](https://nursingjobs.now/jobs/baptist-health-kentucky/prn-registered-nurse-freestanding-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Radcliff, KY |  | Dec 22 |
+| Mercy Health (Ohio and Kentucky) | [Registered Nurse (RN) - Outpatient Wound Care - Paducah Medical Pavilion - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/registered-nurse-rn-outpatient-wound-care-paducah-medical-pavilion-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Paducah, KY |  | Dec 22 |
+| St. Elizabeth Healthcare | [RN Coumadin Clinic - Medication Management](https://nursingjobs.now/jobs/st-elizabeth-healthcare/rn-coumadin-clinic-medication-management?utm_source=github&utm_medium=per-diem-jobs-list) | Edgewood, Kentucky and 1 more |  | Dec 22 |
+| Deaconess Health System | [PRN Registered Nurse - Surgery (RN)](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-surgery-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Hopkinsville, KY and 1 more |  | Dec 21 |
+| Humana | [Home Health Licensed Practical Nurse PRN](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Owensboro, KY and 17 more | $47,700-$87,600/yr | Dec 21 |
+| Deaconess Health System | [PRN Registered Nurse - Case Management (RN)](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-case-management-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Hopkinsville, KY |  | Dec 20 |
+| Deaconess Health System | [PRN Registered Nurse - Emergency Department (RN)](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-emergency-department-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Morganfield, KY and 2 more |  | Dec 20 |
+| Deaconess Health System | [PRN Registered Nurse - Medical Surgical (RN)](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-medical-surgical-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Hopkinsville, KY |  | Dec 19 |
+| Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): ER](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-er?utm_source=github&utm_medium=per-diem-jobs-list) | Somerset, KY and 10 more | $1,816-$2,964/wk | Dec 18 |
+| Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): Rehab](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-rehab?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY and 9 more | $1,986-$2,582/wk | Dec 18 |
+| Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): ICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Somerset, KY and 12 more | $1,960-$2,860/wk | Dec 18 |
+| Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): MS](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-ms?utm_source=github&utm_medium=per-diem-jobs-list) | Versailles, KY and 6 more | $1,677-$2,735/wk | Dec 18 |
+| Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): PCU/IMC/Stepdown](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-pcu-imc-stepdown?utm_source=github&utm_medium=per-diem-jobs-list) | Somerset, KY and 3 more | $1,803-$2,339/wk | Dec 18 |
+| Park Grove Nursing & Rehabilitation Center | [RN/LPN, PRN](https://nursingjobs.now/jobs/park-grove-nursing-and-rehabilitation-center/rn-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Madisonville, KY |  | Dec 17 |
+| Baptist Health (Kentucky) | [PRN Registered Nurse Tele](https://nursingjobs.now/jobs/baptist-health-kentucky/prn-registered-nurse-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Elizabethtown, KY |  | Dec 17 |
+| Baptist Health (Kentucky) | [Registered Nurse Cardiac ICU PRN Days](https://nursingjobs.now/jobs/baptist-health-kentucky/registered-nurse-cardiac-icu-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 17 |
+| Humana | [Home Health Registered Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Lebanon, KY and 31 more | $69,500-$116,800/yr | Dec 17 |
+| UofL Health | [RN Navigator Heart Failure, Jewish Hospital, PRN - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/rn-navigator-heart-failure-jewish-hospital-prn-louisville-ky?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 17 |
+| CommonSpirit Health | [LPN Home Health](https://nursingjobs.now/jobs/commonspirit-health/lpn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, KY and 6 more | $24.27-$38/hr | Dec 16 |
+| Med Center Health | [RN, Clinical Staff Nurse](https://nursingjobs.now/jobs/med-center-health/rn-clinical-staff-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Bowling Green, KY and 3 more |  | Dec 16 |
+| Baptist Health (Kentucky) | [Telemetry Registered Nurse PRN](https://nursingjobs.now/jobs/baptist-health-kentucky/telemetry-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 15 |
+| CommonSpirit Health | [RN Home Health](https://nursingjobs.now/jobs/commonspirit-health/rn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Madisonville, KY and 17 more | $35.01-$74.67/hr | Dec 15 |
+| Compassus | [Registered Nurse Home Health - PRN](https://nursingjobs.now/jobs/compassus/registered-nurse-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Paducah, KY and 3 more |  | Dec 14 |
+| Village Caregiving | [PRN Registered Nurse (RN)](https://nursingjobs.now/jobs/village-caregiving/prn-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Lexington, KY and 6 more | $60/hr | Dec 14 |
+| Easterseals West Kentucy | [PRN RN Nurse Lilypad](https://nursingjobs.now/jobs/easterseals-west-kentucy/prn-rn-nurse-lilypad?utm_source=github&utm_medium=per-diem-jobs-list) | Paducah, KY | $30.39/hr | Dec 14 |
+| Easterseals West Kentucy | [PRN LPN Nurse Lilypad](https://nursingjobs.now/jobs/easterseals-west-kentucy/prn-lpn-nurse-lilypad?utm_source=github&utm_medium=per-diem-jobs-list) | Paducah, KY | $21.79/hr | Dec 14 |
+| Baptist Health (Kentucky) | [Circulating RN PRN](https://nursingjobs.now/jobs/baptist-health-kentucky/circulating-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | La Grange, KY |  | Dec 14 |
+| Humana | [Home Health Licensed Practical Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Owensboro, KY and 7 more | $53,000-$73,000/yr | Dec 14 |
+| Med Center Health | [RN, Cath Lab (Saturday Team; $50/hr)](https://nursingjobs.now/jobs/med-center-health/rn-cath-lab-saturday-team-50-hr?utm_source=github&utm_medium=per-diem-jobs-list) | Bowling Green, KY | $22.84-$34.26/hr | Dec 14 |
+| UK King's Daughters | [Registered Nurse - Internal Medicine (PRN)](https://nursingjobs.now/jobs/uk-kings-daughters/registered-nurse-internal-medicine-prn?utm_source=github&utm_medium=per-diem-jobs-list) | UKKD, KY |  | Dec 14 |
+| UK King's Daughters | [Registered Nurse - Oncology Unit (PRN)](https://nursingjobs.now/jobs/uk-kings-daughters/registered-nurse-oncology-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | UKKD, KY |  | Dec 14 |
+| UofL Health | [RN Clinician, Brown Cancer Center all locations, PRN - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/rn-clinician-brown-cancer-center-all-locations-prn-louisville-ky?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 13 |
+| Universal Health Services | [Registered Nurse - Behavioral Health](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Hopkinsville, KY and 4 more |  | Dec 11 |
+| UnitedHealth Group | [RN (PRN)](https://nursingjobs.now/jobs/unitedhealth-group/rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Franklin, KY and 2 more | $32.65-$51.69/hr | Dec 11 |
+| UofL Health | [RN Merit Sepsis Response, UofL Hospital, Advanced Practice Nursing, PRN - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/rn-merit-sepsis-response-uofl-hospital-advanced-practice-nursing-prn-louisville-ky?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 10 |
+| Option Care Health | [Infusion RN - Per Diem - Lexington](https://nursingjobs.now/jobs/option-care-health/infusion-rn-per-diem-lexington?utm_source=github&utm_medium=per-diem-jobs-list) | Lexington, KY | $36.89-$61.49/hr | Dec 10 |
+| St. Elizabeth Healthcare | [Registered Nurse (RN) Hospice Care Coordinator](https://nursingjobs.now/jobs/st-elizabeth-healthcare/registered-nurse-rn-hospice-care-coordinator?utm_source=github&utm_medium=per-diem-jobs-list) | Edgewood, Kentucky |  | Dec 10 |
+| UK King's Daughters | [Registered Nurse - Behavioral Health (PRN)](https://nursingjobs.now/jobs/uk-kings-daughters/registered-nurse-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Morehead, KY |  | Dec 10 |
+| Village Caregiving | [PRN Registered Nurse](https://nursingjobs.now/jobs/village-caregiving/prn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Winchester, KY and 7 more | $60/hr | Dec 9 |
+| Universal Health Services | [Registered Nurse (RN)- Behavioral Health PRN](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Murray, KY |  | Dec 9 |
+| St. Elizabeth Healthcare | [Registered Nurse (RN) Post Anesthesia Care Unit](https://nursingjobs.now/jobs/st-elizabeth-healthcare/registered-nurse-rn-post-anesthesia-care-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, Kentucky |  | Dec 9 |
+| St. Elizabeth Healthcare | [Registered Nurse (RN) - NICU](https://nursingjobs.now/jobs/st-elizabeth-healthcare/registered-nurse-rn-nicu?utm_source=github&utm_medium=per-diem-jobs-list) | Edgewood, Kentucky |  | Dec 8 |
+| Deaconess Health System | [PRN Assistant Director of Campus Operations - House Supervisor (RN)](https://nursingjobs.now/jobs/deaconess-health-system/prn-assistant-director-of-campus-operations-house-supervisor-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Hopkinsville, KY and 3 more |  | Dec 5 |
+| AdventHealth | [PRN House Supervisor](https://nursingjobs.now/jobs/adventhealth/prn-house-supervisor?utm_source=github&utm_medium=per-diem-jobs-list) | Manchester, KY | $35.81-$66.61/hr | Dec 2 |
+| Glenview Health and Rehab | [PRN Registered Nurse (RN)](https://nursingjobs.now/jobs/glenview-health-and-rehab/prn-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Glasgow, KY |  | Dec 2 |
+| Signature HealthCARE | [MDS LPN / RN (PRN)](https://nursingjobs.now/jobs/signature-healthcare-snf/mds-lpn-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Glasgow, KY |  | Dec 1 |
+| Active Day | [PRN Nursing - RN](https://nursingjobs.now/jobs/active-day/prn-nursing-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Lexington, KY |  | Dec 1 |
+| PACS Group | [RN- Part Time/PRN](https://nursingjobs.now/jobs/pacs-group/rn-part-time-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lexington, KY and 1 more |  | Nov 29 |
+| UofL Health | [RN, UofL Hospital, NICU, PRN, 7a-7p - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/rn-uofl-hospital-nicu-prn-7a-7p-louisville-ky?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Nov 24 |
+| Allegro Senior Living | [PRN Wellness Nurse](https://nursingjobs.now/jobs/allegro-senior-living/prn-wellness-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Richmond, KY | $28.00/hr | Nov 20 |
+| Vibra Healthcare | [Licensed Practical Nurse LPN PRN Gateway Rehab](https://nursingjobs.now/jobs/vibra-healthcare/licensed-practical-nurse-lpn-prn-gateway-rehab?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, KY |  | Nov 19 |
+| Med Center Health | [RN, Home Health](https://nursingjobs.now/jobs/med-center-health/rn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Bowling Green, KY | $22.84-$34.26/hr | Nov 18 |
+| Mercy Health (Ohio and Kentucky) | [Registered Nurse (RN) - Float Pool - Lourdes Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/registered-nurse-rn-float-pool-lourdes-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Paducah, KY |  | Nov 18 |
+| Colonial Nursing and Rehabilitation Center | [LPN (Licensed Practical Nurse) or RN (Registered Nurse), PRN](https://nursingjobs.now/jobs/colonial-nursing-and-rehabilitation-center/lpn-licensed-practical-nurse-or-rn-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bowling Green, KY |  | Nov 15 |
+
+## Nursing assistants and technicians
+
+**35 open in Kentucky. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $16.65 and $20.94, with $18.87 in the middle. The 35 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/kentucky?utm_source=github&utm_medium=per-diem-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| Innovative Renal Care | [Certified Clinical Hemodialysis Technician](https://nursingjobs.now/jobs/innovative-renal-care/certified-clinical-hemodialysis-technician?utm_source=github&utm_medium=per-diem-jobs-list) | London, KY and 4 more | $19-$30/hr | Dec 28 |
+| PACS Group | [CNA / SRNA Part-Time / PRN](https://nursingjobs.now/jobs/pacs-group/cna-srna-part-time-prn?utm_source=github&utm_medium=per-diem-jobs-list) | La Grange, KY |  | Dec 28 |
+| Ephraim McDowell Health | [PCT - 5T - Flex - 7a-7p](https://nursingjobs.now/jobs/ephraim-mcdowell-health/pct-5t-flex-7a-7p?utm_source=github&utm_medium=per-diem-jobs-list) | Danville, KY |  | Dec 23 |
+| Ephraim McDowell Health | [PCT - FLH Med/Surg - Flex - Varied Shifts](https://nursingjobs.now/jobs/ephraim-mcdowell-health/pct-flh-med-surg-flex-varied-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Stanford, KY |  | Dec 23 |
+| Baptist Health (Kentucky) | [Patient Transporter PRN Days](https://nursingjobs.now/jobs/baptist-health-kentucky/patient-transporter-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 23 |
+| Med Center Health | [Patient Care Assistant](https://nursingjobs.now/jobs/med-center-health/patient-care-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Horse Cave, KY | $10.10-$15.15/hr | Dec 23 |
+| Life Care Centers of America | [Certified Medication Aide (CMA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-medication-aide-cma?utm_source=github&utm_medium=per-diem-jobs-list) | Paducah, KY and 8 more |  | Dec 22 |
+| Baptist Health (Kentucky) | [Nursing Assistant Med Surg PRN Days](https://nursingjobs.now/jobs/baptist-health-kentucky/nursing-assistant-med-surg-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | La Grange, KY |  | Dec 22 |
+| Baptist Health (Kentucky) | [Nursing Assistant Med Surg PRN Nights](https://nursingjobs.now/jobs/baptist-health-kentucky/nursing-assistant-med-surg-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | La Grange, KY |  | Dec 22 |
+| Deaconess Health System | [PRN Patient Care Technician - Med/Surg](https://nursingjobs.now/jobs/deaconess-health-system/prn-patient-care-technician-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Hopkinsville, KY |  | Dec 20 |
+| Deaconess Health System | [PRN Patient Care Technician - Med/Surg (PCT)](https://nursingjobs.now/jobs/deaconess-health-system/prn-patient-care-technician-med-surg-pct?utm_source=github&utm_medium=per-diem-jobs-list) | Hopkinsville, KY |  | Dec 18 |
+| St. Elizabeth Healthcare | [Certified Nurse Assistant (CNA) Systemwide Float Pool](https://nursingjobs.now/jobs/st-elizabeth-healthcare/certified-nurse-assistant-cna-systemwide-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, Kentucky |  | Dec 18 |
+| LifePoint Health | [Patient Care Assistant (PCA), PRN - Med Surg](https://nursingjobs.now/jobs/lifepoint-health/patient-care-assistant-pca-prn-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Mayfield, KY |  | Dec 17 |
+| Baptist Health (Kentucky) | [Georgetown FSED ED Tech PRN](https://nursingjobs.now/jobs/baptist-health-kentucky/georgetown-fsed-ed-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Georgetown, KY |  | Dec 16 |
+| Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Progressive Care - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-progressive-care-lourdes-hospital-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Paducah, KY |  | Dec 16 |
+| Park Grove Nursing & Rehabilitation Center | [State Registered Nurse Aide (SRNA/CNA) PRN](https://nursingjobs.now/jobs/park-grove-nursing-and-rehabilitation-center/state-registered-nurse-aide-srna-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Madisonville, KY |  | Dec 16 |
+| UofL Health | [ED Tech-Unit Coord, Medical Center East, PRN - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/ed-tech-unit-coord-medical-center-east-prn-louisville-ky?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 16 |
+| Easterseals West Kentucy | [Certified Nursing Assistant (PRN)- Lilypad](https://nursingjobs.now/jobs/easterseals-west-kentucy/certified-nursing-assistant-prn-lilypad?utm_source=github&utm_medium=per-diem-jobs-list) | Paducah, KY | $17.99/hr | Dec 14 |
+| Fast Pace Health | [PRN - Clinical Tech. (Medical Assistant)](https://nursingjobs.now/jobs/fast-pace-health/prn-clinical-tech-medical-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Danville, KY and 10 more |  | Dec 11 |
+| Colonial Nursing and Rehabilitation Center | [State Registered Nurse Aide (SRNA/CNA) PRN](https://nursingjobs.now/jobs/colonial-nursing-and-rehabilitation-center/state-registered-nurse-aide-srna-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bowling Green, KY |  | Dec 11 |
+| Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - 3rd Floor Renal/Vascular - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-3rd-floor-renal-vascular-lourdes-hospital-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Paducah, KY |  | Dec 10 |
+| Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Progressive Care - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-progressive-care-lourdes-hospital-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Paducah, KY |  | Dec 10 |
+| Baptist Health (Kentucky) | [Blankenbaker Free Standing ER/UC ER Tech PRN](https://nursingjobs.now/jobs/baptist-health-kentucky/blankenbaker-free-standing-er-uc-er-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 7 |
+| Wendell Foster | [Certified Medication Aide - PRN](https://nursingjobs.now/jobs/wendell-foster/certified-medication-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Owensboro, KY |  | Dec 7 |
+| Maple Health and Rehabilitation | [PRN Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/maple-health-and-rehabilitation/prn-certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, KY |  | Dec 6 |
+| Atrium Centers | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/atrium-centers/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Salem, KY | $19.50-$20/hr | Dec 2 |
+| PACS Group | [CNA - Part-time & PRN](https://nursingjobs.now/jobs/pacs-group/cna-part-time-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lexington, KY and 2 more |  | Nov 25 |
+| LifePoint Health | [Nurse Aide, State Registered (SRNA), PRN - BH Adult](https://nursingjobs.now/jobs/lifepoint-health/nurse-aide-state-registered-srna-prn-bh-adult?utm_source=github&utm_medium=per-diem-jobs-list) | Lebanon, KY |  | Nov 23 |
+| St. Elizabeth Healthcare | [Student Nurse Achievement Program - Student Nurses Apply Here!](https://nursingjobs.now/jobs/st-elizabeth-healthcare/student-nurse-achievement-program-student-nurses-apply-here?utm_source=github&utm_medium=per-diem-jobs-list) | Erlanger, Kentucky |  | Nov 20 |
+| Baptist Health (Kentucky) | [Transporter PRN Days](https://nursingjobs.now/jobs/baptist-health-kentucky/transporter-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | La Grange, KY |  | Nov 19 |
+| Signature HealthCARE | [Virtual Sitter / CNA - PRN - Nights](https://nursingjobs.now/jobs/signature-healthcare-snf/virtual-sitter-cna-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Nov 18 |
+| Signature HealthCARE | [Virtual Sitter / CNA - PRN - Days](https://nursingjobs.now/jobs/signature-healthcare-snf/virtual-sitter-cna-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Nov 18 |
+| Glenview Health and Rehab | [PRN Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/glenview-health-and-rehab/prn-certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Glasgow, KY |  | Nov 18 |
+| Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Orthopedics Neurology - 5th Floor - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-orthopedics-neurology-5th-floor-lourdes-hospital-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Paducah, KY |  | Nov 18 |
+| LifePoint Health | [Nurse Extern](https://nursingjobs.now/jobs/lifepoint-health/nurse-extern?utm_source=github&utm_medium=per-diem-jobs-list) | Lebanon, KY and 1 more |  | Nov 17 |
+
+## Nurse practitioners, PAs and CRNAs
+
+**9 open in Kentucky. Updated Dec 29, 2026.** The 9 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/kentucky?utm_source=github&utm_medium=per-diem-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| St. Elizabeth Healthcare | [APRN Business Health](https://nursingjobs.now/jobs/st-elizabeth-healthcare/aprn-business-health?utm_source=github&utm_medium=per-diem-jobs-list) | Erlanger, Kentucky |  | Dec 22 |
+| UK King's Daughters | [APP I, Behavioral - Inpatient (PRN)](https://nursingjobs.now/jobs/uk-kings-daughters/app-i-behavioral-inpatient-prn?utm_source=github&utm_medium=per-diem-jobs-list) | UKKD, KY |  | Dec 22 |
+| CareMed | [PRN Primary Nurse Practitioner - Florence, KY](https://nursingjobs.now/jobs/caremed/prn-primary-nurse-practitioner-florence-ky?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, KY |  | Dec 20 |
+| CareMed | [Per Diem Primary Care Nurse Practitioner - Florence, KY](https://nursingjobs.now/jobs/caremed/per-diem-primary-care-nurse-practitioner-florence-ky?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, KY |  | Dec 17 |
+| Fast Pace Health | [PRN - Family Nurse Practitioner](https://nursingjobs.now/jobs/fast-pace-health/prn-family-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Mayfield, KY and 13 more |  | Dec 16 |
+| Seven Counties Services | [Family Psychiatric and Mental Health Nurse Practitioner - Addictions Eval (PRN)](https://nursingjobs.now/jobs/seven-counties-services/family-psychiatric-and-mental-health-nurse-practitioner-addictions-eval-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, Kentucky |  | Dec 15 |
+| TwelveStone Health Partners | [Nurse Practitioner / Physician Assistant – Infusion Float (PRN)](https://nursingjobs.now/jobs/twelvestone-health-partners/nurse-practitioner-physician-assistant-infusion-float-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 14 |
+| Marathon Health | [PRN Nurse Practitioner](https://nursingjobs.now/jobs/marathon-health/prn-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Owensboro, KY and 31 more | $52-$77/hr | Dec 11 |
+| Seven Counties Services | [Family Nurse Practitioner - Eval (PRN)](https://nursingjobs.now/jobs/seven-counties-services/family-nurse-practitioner-eval-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, Kentucky |  | Dec 4 |
+

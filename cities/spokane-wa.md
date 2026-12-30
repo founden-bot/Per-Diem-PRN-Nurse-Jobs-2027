@@ -1,0 +1,21 @@
+---
+title: "Per Diem and PRN Nurse Jobs in Spokane, WA (2027)"
+description: "6 open per diem and PRN jobs in Spokane, Washington, with the pay each posting states. Updated every day."
+---
+
+# Per Diem and PRN Nurse Jobs in Spokane, WA (2027)
+
+**6 open per diem and PRN jobs in Spokane, WA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Washington, with filters](https://nursingjobs.now/prn-jobs/washington?utm_source=github&utm_medium=per-diem-jobs-list).
+
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in Washington](../states/washington.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=WA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| PACS Group | [PRN CNA](https://nursingjobs.now/jobs/pacs-group/prn-cna?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
+| Caldera Care (Spokane, WA) | [PRN Certified Nursing Assistant (CNA/NAC)](https://nursingjobs.now/jobs/caldera-care-spokane-wa/prn-certified-nursing-assistant-cna-nac?utm_source=github&utm_medium=per-diem-jobs-list) | $24-$26.50/hr | Dec 23 |
+| Shriners Children's | [Advanced Practice Provider - Nurse Practitioner or Physician Assistant](https://nursingjobs.now/jobs/shriners-childrens/advanced-practice-provider-nurse-practitioner-or-physician-assistant?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 18 |
+| PACS Group | [PRN RN](https://nursingjobs.now/jobs/pacs-group/prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 14 |
+| CareMed | [PRN Wound Care Nurse Practitioner - Spokane, WA](https://nursingjobs.now/jobs/caremed/prn-wound-care-nurse-practitioner-spokane-wa?utm_source=github&utm_medium=per-diem-jobs-list) | $26,000-$52,000/yr | Dec 12 |
+| Uropartners | [ASC Registered Nurse OR Circulator PRN](https://nursingjobs.now/jobs/uropartners/asc-registered-nurse-or-circulator-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $45-$58/hr | Dec 3 |

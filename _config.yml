@@ -1,0 +1,11 @@
+title: "Per Diem and PRN Nurse Jobs by State, 2027"
+description: "Per diem and PRN nurse jobs in every US state, 2027: RN, LPN, CNA and nurse practitioner shifts by state, specialty and employer, with the hourly pay each posting states. Updated every day."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /Per-Diem-PRN-Nurse-Jobs-2027
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py

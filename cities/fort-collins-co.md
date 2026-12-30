@@ -1,0 +1,20 @@
+---
+title: "Per Diem and PRN Nurse Jobs in Fort Collins, CO (2027)"
+description: "5 open per diem and PRN jobs in Fort Collins, Colorado, with the pay each posting states. Updated every day."
+---
+
+# Per Diem and PRN Nurse Jobs in Fort Collins, CO (2027)
+
+**5 open per diem and PRN jobs in Fort Collins, CO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Colorado, with filters](https://nursingjobs.now/prn-jobs/colorado?utm_source=github&utm_medium=per-diem-jobs-list).
+
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in Colorado](../states/colorado.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=CO&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| Panorama Eye Care | [PRN Registered Nurse Pre-op and Recovery (PACU)](https://nursingjobs.now/jobs/panorama-eye-care/prn-registered-nurse-pre-op-and-recovery-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | $40-$45/hr | Dec 17 |
+| American Family Care | [Advanced Practice Provider PRN](https://nursingjobs.now/jobs/american-family-care/advanced-practice-provider-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 16 |
+| Storybrook Care and Rehab | [Medication Technician](https://nursingjobs.now/jobs/storybrook-care-and-rehab/medication-technician?utm_source=github&utm_medium=per-diem-jobs-list) | $20-$26/hr | Dec 15 |
+| CorrHealth | [Licensed Practical Nurse - PRN - Fort Collins, CO](https://nursingjobs.now/jobs/corrhealth/licensed-practical-nurse-prn-fort-collins-co?utm_source=github&utm_medium=per-diem-jobs-list) | $30-$35/hr | Dec 13 |
+| Sanford Health | [Lead Medication Assistant, Certified, Long Term Care, PRN, Days](https://nursingjobs.now/jobs/sanford-health/lead-medication-assistant-certified-long-term-care-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | $22.75-$33.00/hr | Dec 2 |
