@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Florence, SC (2027)"
-description: "11 open per diem and PRN jobs in Florence, South Carolina, with the pay each posting states. Updated every day."
+description: "9 open per diem and PRN jobs in Florence, South Carolina, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Florence, SC (2027)
 
-**11 open per diem and PRN jobs in Florence, SC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in South Carolina, with filters](https://nursingjobs.now/prn-jobs/south-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
+**9 open per diem and PRN jobs in Florence, SC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in South Carolina, with filters](https://nursingjobs.now/prn-jobs/south-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in South Carolina](../states/south-carolina.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=SC&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -21,6 +21,4 @@ description: "11 open per diem and PRN jobs in Florence, South Carolina, with th
 | MUSC Health | [Emergency Department Technician MUSC Florence Emergency Room PRN](https://nursingjobs.now/jobs/musc-health/emergency-department-technician-musc-florence-emergency-room-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 16 |
 | MUSC Health | [Nurse Assistant MUSC Florence Orthopedics/Neurology Unit - PRN](https://nursingjobs.now/jobs/musc-health/nurse-assistant-musc-florence-orthopedics-neurology-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 16 |
 | MUSC Health | [RN Extern MUSC Florence Inpatient Oncology PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-musc-florence-inpatient-oncology-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 16 |
-| MUSC Health | [CAA / CRNA (General) / PRN / MUSC Health Pee Dee Division - Florence, Black River, and Marion SC](https://nursingjobs.now/jobs/musc-health/caa-crna-general-prn-musc-health-pee-dee-division-florence-black-river-and-marion-sc?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 15 |
 | MUSC Health | [Nurse Assistant (MICU) - PRN](https://nursingjobs.now/jobs/musc-health/nurse-assistant-micu-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 15 |
-| MUSC Health | [Nurse Assistant- PRN SICU](https://nursingjobs.now/jobs/musc-health/nurse-assistant-prn-sicu?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 15 |

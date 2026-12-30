@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Baxter Health, with the pay each pos
 
 # Baxter Health: per diem and PRN jobs (2027)
 
-**11 open per diem and PRN jobs at Baxter Health, from its own job site. Updated Dec 29, 2026.** [Baxter Health on NursingJobs.Now](https://nursingjobs.now/employers/baxter-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**11 open per diem and PRN jobs at Baxter Health, from its own job site. Updated Dec 30, 2026.** [Baxter Health on NursingJobs.Now](https://nursingjobs.now/employers/baxter-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 

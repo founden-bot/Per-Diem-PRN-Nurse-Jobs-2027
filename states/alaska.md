@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Alaska (2027)"
-description: "19 open per diem and PRN jobs in Alaska, at Providence, Alaska Native Tribal Health Consortium, Nursa and others, with the pay each posting states. Updated every day."
+description: "19 open per diem and PRN jobs in Alaska, at Providence, Alaska Native Tribal Health Consortium, Central Peninsula Hospital and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Alaska (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New per diem and PRN jobs in Alaska by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=AK&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ By city: [Anchorage](../cities/anchorage-ak.md) (10)
 
 ## RNs and LPNs
 
-**13 open in Alaska. Updated Dec 29, 2026.** The 13 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alaska?utm_source=github&utm_medium=per-diem-jobs-list).
+**13 open in Alaska. Updated Dec 30, 2026.** The 13 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alaska?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ By city: [Anchorage](../cities/anchorage-ak.md) (10)
 
 ## Nursing assistants and technicians
 
-**5 open in Alaska. Updated Dec 29, 2026.** The 5 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alaska?utm_source=github&utm_medium=per-diem-jobs-list).
+**5 open in Alaska. Updated Dec 30, 2026.** The 5 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alaska?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -47,7 +47,7 @@ By city: [Anchorage](../cities/anchorage-ak.md) (10)
 
 ## Nurse practitioners, PAs and CRNAs
 
-**1 open in Alaska. Updated Dec 29, 2026.** The 1 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alaska?utm_source=github&utm_medium=per-diem-jobs-list).
+**1 open in Alaska. Updated Dec 30, 2026.** The 1 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alaska?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

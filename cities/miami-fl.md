@@ -1,18 +1,20 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Miami, FL (2027)"
-description: "27 open per diem and PRN jobs in Miami, Florida, with the pay each posting states. Updated every day."
+description: "25 open per diem and PRN jobs in Miami, Florida, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Miami, FL (2027)
 
-**27 open per diem and PRN jobs in Miami, FL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Florida, with filters](https://nursingjobs.now/prn-jobs/florida?utm_source=github&utm_medium=per-diem-jobs-list).
+**25 open per diem and PRN jobs in Miami, FL, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Florida, with filters](https://nursingjobs.now/prn-jobs/florida?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Florida](../states/florida.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=FL&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Jackson Health System | [Licensed Practical Nurse, Per Diem, Corrections, Metro West Detention Center](https://nursingjobs.now/jobs/jackson-health-system/licensed-practical-nurse-per-diem-corrections-metro-west-detention-center?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
+| Jackson Health System | [Registered Nurse, Medical Surgical, Per Diem, Nights](https://nursingjobs.now/jobs/jackson-health-system/registered-nurse-medical-surgical-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | University of Miami | [Registered Nurse, Bronchoscopy, Per-diem](https://nursingjobs.now/jobs/university-of-miami/registered-nurse-bronchoscopy-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | Baptist Health South Florida | [Nurse Intern, Observation, Per Diem, 07A-7:30P](https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-observation-per-diem-07a-7-30p?utm_source=github&utm_medium=per-diem-jobs-list) | $23.50/hr | Dec 24 |
 | Baptist Health South Florida | [Pool Transporter, Patient Transportation, Per Diem, 11A-7:30P](https://nursingjobs.now/jobs/baptist-health-south-florida/pool-transporter-patient-transportation-per-diem-11a-7-30p?utm_source=github&utm_medium=per-diem-jobs-list) | $16.50/hr | Dec 24 |
@@ -24,10 +26,6 @@ description: "27 open per diem and PRN jobs in Miami, Florida, with the pay each
 | Baptist Health South Florida | [Registered Nurse, Pre-Planning Intake Services, Per Diem, 8A-4:30P, Pool RN-SpecNonProc/Sub-SpecPr](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-pre-planning-intake-services-per-diem-8a-4-30p-pool-rn-specnonproc-sub?utm_source=github&utm_medium=per-diem-jobs-list) | $47.00/hr | Dec 23 |
 | Marquis Health Consulting Services | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/marquis-health-consulting-services/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | $16-$28.50/hr | Dec 23 |
 | Marquis Health Consulting Services | [Registered Nurse (RN)](https://nursingjobs.now/jobs/marquis-health-consulting-services/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | $33-$55/hr | Dec 23 |
-| University of Miami | [Intake Nurse Navigator - Per Diem](https://nursingjobs.now/jobs/university-of-miami/intake-nurse-navigator-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
-| University of Miami | [Registered Nurse, Intermediate Care Unit, Per Diem](https://nursingjobs.now/jobs/university-of-miami/registered-nurse-intermediate-care-unit-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
-| Jackson Health System | [Experienced Registered Nurse, Antepartum (7B), Holtz Women's Hospital, Per Diem, Days](https://nursingjobs.now/jobs/jackson-health-system/experienced-registered-nurse-antepartum-7b-holtz-women-s-hospital-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
-| Jackson Health System | [Per Diem Registered Nurse- 4th floor, Night shift- Jackson West M.C](https://nursingjobs.now/jobs/jackson-health-system/per-diem-registered-nurse-4th-floor-night-shift-jackson-west-m-c?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
 | Baptist Health South Florida | [Pool Transporter, Patient Transportation, Per Diem, 03P-11:30P](https://nursingjobs.now/jobs/baptist-health-south-florida/pool-transporter-patient-transportation-per-diem-03p-11-30p?utm_source=github&utm_medium=per-diem-jobs-list) | $16.50/hr | Dec 17 |
 | Catholic Health Services | [Certified Nursing Assistant ALF PRN](https://nursingjobs.now/jobs/catholic-health-services/certified-nursing-assistant-alf-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |
 | University of Miami | [Certified Nursing Assistant, Medical / Surgical, Per Diem (PD)](https://nursingjobs.now/jobs/university-of-miami/certified-nursing-assistant-medical-surgical-per-diem-pd?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |

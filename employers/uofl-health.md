@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at UofL Health, with the pay each posti
 
 # UofL Health: per diem and PRN jobs (2027)
 
-**5 open per diem and PRN jobs at UofL Health, from its own job site. Updated Dec 29, 2026.** [UofL Health on NursingJobs.Now](https://nursingjobs.now/employers/uofl-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**6 open per diem and PRN jobs at UofL Health, from its own job site. Updated Dec 30, 2026.** [UofL Health on NursingJobs.Now](https://nursingjobs.now/employers/uofl-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [RN, Peace Hospital, Psych Outpatient, PRN - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/rn-peace-hospital-psych-outpatient-prn-louisville-ky?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 29 |
 | [RN Navigator Heart Failure, Jewish Hospital, PRN - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/rn-navigator-heart-failure-jewish-hospital-prn-louisville-ky?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 17 |
 | [ED Tech-Unit Coord, Medical Center East, PRN - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/ed-tech-unit-coord-medical-center-east-prn-louisville-ky?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 16 |
 | [RN Clinician, Brown Cancer Center all locations, PRN - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/rn-clinician-brown-cancer-center-all-locations-prn-louisville-ky?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 13 |

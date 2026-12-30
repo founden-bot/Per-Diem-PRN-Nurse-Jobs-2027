@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Emory Healthcare, with the pay each 
 
 # Emory Healthcare: per diem and PRN jobs (2027)
 
-**12 open per diem and PRN jobs at Emory Healthcare, from its own job site. Updated Dec 29, 2026.** [Emory Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/emory-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**12 open per diem and PRN jobs at Emory Healthcare, from its own job site. Updated Dec 30, 2026.** [Emory Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/emory-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 

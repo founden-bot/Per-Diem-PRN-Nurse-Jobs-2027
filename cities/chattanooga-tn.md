@@ -1,18 +1,21 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Chattanooga, TN (2027)"
-description: "21 open per diem and PRN jobs in Chattanooga, Tennessee, with the pay each posting states. Updated every day."
+description: "24 open per diem and PRN jobs in Chattanooga, Tennessee, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Chattanooga, TN (2027)
 
-**21 open per diem and PRN jobs in Chattanooga, TN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Tennessee, with filters](https://nursingjobs.now/prn-jobs/tennessee?utm_source=github&utm_medium=per-diem-jobs-list).
+**24 open per diem and PRN jobs in Chattanooga, TN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Tennessee, with filters](https://nursingjobs.now/prn-jobs/tennessee?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Tennessee](../states/tennessee.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=TN&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Humana | [Home Health Registered Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $69,500-$116,800/yr | Dec 29 |
+| Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
+| Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | Erlanger Health | [Nurse Tech 1 Estar/Surgical Admit Unit \* Nursing Student in last year of Nursing School\* PRN](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-estar-surgical-admit-unit-nursing-student-in-last-year-of-nursing-school-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 24 |
 | Erlanger Health | [Clinical Call Center RN- PRN](https://nursingjobs.now/jobs/erlanger-health/clinical-call-center-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
 | Erlanger Health | [LPN - Wound Care - PRN](https://nursingjobs.now/jobs/erlanger-health/lpn-wound-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |

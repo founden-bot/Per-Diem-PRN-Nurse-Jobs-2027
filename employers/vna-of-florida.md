@@ -5,17 +5,17 @@ description: "Open per diem and PRN jobs at VNA of Florida, with the pay each po
 
 # VNA of Florida: per diem and PRN jobs (2027)
 
-**18 open per diem and PRN jobs at VNA of Florida, from its own job site. Updated Dec 29, 2026.** [VNA of Florida on NursingJobs.Now](https://nursingjobs.now/employers/vna-of-florida?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**18 open per diem and PRN jobs at VNA of Florida, from its own job site. Updated Dec 30, 2026.** [VNA of Florida on NursingJobs.Now](https://nursingjobs.now/employers/vna-of-florida?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Certified Nursing Assistant or Home Health Aide Multiple Hires Needed for Immediate Shifts](https://nursingjobs.now/jobs/vna-of-florida/certified-nursing-assistant-or-home-health-aide-multiple-hires-needed-for-immediate-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Brooksville, FL and 1 more | $17/hr | Dec 28 |
-| [HHA CNA - All Shifts Available in Fort Pierce and Port St. Lucie](https://nursingjobs.now/jobs/vna-of-florida/hha-cna-all-shifts-available-in-fort-pierce-and-port-st-lucie?utm_source=github&utm_medium=per-diem-jobs-list) | Port St. Lucie, FL | $17/hr | Dec 28 |
-| [HHA/CNA - Multiple Hires Needed for Southern Palm Beach](https://nursingjobs.now/jobs/vna-of-florida/hha-cna-multiple-hires-needed-for-southern-palm-beach?utm_source=github&utm_medium=per-diem-jobs-list) | Boca Raton, FL | $17/hr | Dec 28 |
+| [Certified Nursing Assistant or Home Health Aide Multiple Hires Needed for Immediate Shifts](https://nursingjobs.now/jobs/vna-of-florida/certified-nursing-assistant-or-home-health-aide-multiple-hires-needed-for-immediate-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Crystal River, FL and 3 more | $17/hr | Dec 29 |
+| [HHA / CNA - Short Shifts Available in Port St Lucie (Traditions area)](https://nursingjobs.now/jobs/vna-of-florida/hha-cna-short-shifts-available-in-port-st-lucie-traditions-area?utm_source=github&utm_medium=per-diem-jobs-list) | Port St. Lucie, FL | $17/hr | Dec 28 |
+| [HHA/CNA - Multiple Hires Needed for Northern Palm Beach](https://nursingjobs.now/jobs/vna-of-florida/hha-cna-multiple-hires-needed-for-northern-palm-beach?utm_source=github&utm_medium=per-diem-jobs-list) | Boca Raton, FL | $17/hr | Dec 28 |
 | [HHA/CNA - Multiple Hires Needed- Palm Beach County - Immediate Shifts Available](https://nursingjobs.now/jobs/vna-of-florida/hha-cna-multiple-hires-needed-palm-beach-county-immediate-shifts-available?utm_source=github&utm_medium=per-diem-jobs-list) | North Palm Beach, FL | $17/hr | Dec 28 |
 | [HHA/CNA - Multiple Hires Needed-24hr Case Wellington](https://nursingjobs.now/jobs/vna-of-florida/hha-cna-multiple-hires-needed-24hr-case-wellington?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Worth Corridor, FL | $17/hr | Dec 28 |
 | [HHA/CNA NEEDED - All Shifts/Flexible Hours in Hobe Sound and Tequesta](https://nursingjobs.now/jobs/vna-of-florida/hha-cna-needed-all-shifts-flexible-hours-in-hobe-sound-and-tequesta?utm_source=github&utm_medium=per-diem-jobs-list) | Hobe Sound, FL | $17/hr | Dec 28 |

@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Utah (2027)"
-description: "177 open per diem and PRN jobs in Utah, at Nursa, Intermountain Health, CVS Health and others, with the pay each posting states. Updated every day."
+description: "176 open per diem and PRN jobs in Utah, at Nursa, Intermountain Health, CVS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Utah (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New per diem and PRN jobs in Utah by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=UT&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,10 +15,11 @@ By city: [Logan](../cities/logan-ut.md) (10), [Clearfield](../cities/clearfield-
 
 ## RNs and LPNs
 
-**96 open in Utah. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $44.26 and $53.12, with $48.11 in the middle. The 28 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/utah?utm_source=github&utm_medium=per-diem-jobs-list).
+**95 open in Utah. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.26 and $53.25, with $47.97 in the middle. The 27 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/utah?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifePoint Health | [Registered Nurse (RN) ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Vernal, UT and 33 more |  | Dec 29 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care $37.00 per hour - Clearfield, UT](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-37-00-per-hour-clearfield-ut?utm_source=github&utm_medium=per-diem-jobs-list) | Clearfield, UT | $37/hr | Dec 29 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care $39.90 per hour - Clearfield, UT](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-39-90-per-hour-clearfield-ut?utm_source=github&utm_medium=per-diem-jobs-list) | Clearfield, UT | $39.90/hr | Dec 29 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care $42.80 per hour - Clearfield, UT](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-42-80-per-hour-clearfield-ut?utm_source=github&utm_medium=per-diem-jobs-list) | Clearfield, UT | $42.80/hr | Dec 29 |
@@ -30,7 +31,6 @@ By city: [Logan](../cities/logan-ut.md) (10), [Clearfield](../cities/clearfield-
 | Nursa | [Per Diem Registered Nurse RN - Long Term Care $51.87 per hour - Clearfield, UT](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-long-term-care-51-87-per-hour-clearfield-ut?utm_source=github&utm_medium=per-diem-jobs-list) | Clearfield, UT | $51.87/hr | Dec 29 |
 | Nursa | [Per Diem Registered Nurse RN - Long Term Care, RHB, Skilled Nursing $47.20 per hour - Logan, UT](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-long-term-care-rhb-skilled-nursing-47-20-per-hour-logan-ut?utm_source=github&utm_medium=per-diem-jobs-list) | Logan, UT | $47.20/hr | Dec 29 |
 | LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Price, UT and 28 more |  | Dec 28 |
-| LifePoint Health | [Registered Nurse (RN) - (ICU)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Vernal, UT and 33 more |  | Dec 28 |
 | Intermountain Health | [Registered Nurse Operating Room PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-operating-room-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Salt Lake City, UT and 2 more | $35.22-$57.29/hr | Dec 28 |
 | Everleap Fertility | [Per Diem Surgical Center Nurse](https://nursingjobs.now/jobs/everleap-fertility/per-diem-surgical-center-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Sandy, UT and 2 more | $42.50-$54/hr | Dec 23 |
 | VitalCore Health Strategies | [Licensed Practical Nurse](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Ogden, UT and 14 more |  | Dec 23 |
@@ -38,7 +38,6 @@ By city: [Logan](../cities/logan-ut.md) (10), [Clearfield](../cities/clearfield-
 | Intermountain Health | [Registered Nurse Layton Parkway InstaCare PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-layton-parkway-instacare-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Layton, UT | $35.22-$53.29/hr | Dec 21 |
 | Intermountain Health | [Registered Nurse Hospitalist Coordinator PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-hospitalist-coordinator-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sandy, UT | $41.20-$62.17/hr | Dec 18 |
 | Intermountain Health | [Behavioral Health Nurse PRN](https://nursingjobs.now/jobs/intermountain-health/behavioral-health-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Salt Lake City, UT | $35.22-$53.29/hr | Dec 17 |
-| Intermountain Health | [Registered Nurse Transplant Organ Procurement and Perfusion PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-transplant-organ-procurement-and-perfusion-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Murray, UT and 1 more | $41.20-$62.17/hr | Dec 17 |
 | VitalCore Health Strategies | [Registered Nurse](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Ogden, UT and 23 more |  | Dec 16 |
 | Ageless Mens Health | [Registered Nurse (RN), per diem](https://nursingjobs.now/jobs/ageless-mens-health/registered-nurse-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Ogden, UT and 1 more | $34-$39/hr | Dec 16 |
 | Enhabit Home Health & Hospice | [Registered Nurse (RN) - Hospice - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/registered-nurse-rn-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. George, UT and 36 more |  | Dec 16 |
@@ -50,7 +49,7 @@ By city: [Logan](../cities/logan-ut.md) (10), [Clearfield](../cities/clearfield-
 
 ## Nursing assistants and technicians
 
-**72 open in Utah. Updated Dec 29, 2026.** The 11 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/utah?utm_source=github&utm_medium=per-diem-jobs-list).
+**72 open in Utah. Updated Dec 30, 2026.** The 11 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/utah?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -68,7 +67,7 @@ By city: [Logan](../cities/logan-ut.md) (10), [Clearfield](../cities/clearfield-
 
 ## Nurse practitioners, PAs and CRNAs
 
-**9 open in Utah. Updated Dec 29, 2026.** The 9 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/utah?utm_source=github&utm_medium=per-diem-jobs-list).
+**9 open in Utah. Updated Dec 30, 2026.** The 9 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/utah?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

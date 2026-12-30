@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Greenville, SC (2027)"
-description: "13 open per diem and PRN jobs in Greenville, South Carolina, with the pay each posting states. Updated every day."
+description: "15 open per diem and PRN jobs in Greenville, South Carolina, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Greenville, SC (2027)
 
-**13 open per diem and PRN jobs in Greenville, SC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in South Carolina, with filters](https://nursingjobs.now/prn-jobs/south-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
+**15 open per diem and PRN jobs in Greenville, SC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in South Carolina, with filters](https://nursingjobs.now/prn-jobs/south-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in South Carolina](../states/south-carolina.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=SC&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -15,6 +15,8 @@ description: "13 open per diem and PRN jobs in Greenville, South Carolina, with 
 |---|---|---|---|
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care, RHB $34.71 per hour - Greenville, SC](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-rhb-34-71-per-hour-greenville-sc?utm_source=github&utm_medium=per-diem-jobs-list) | $34.71/hr | Dec 28 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing, Acute Care $39.96 per hour - Greenville, SC](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-acute-care-39-96-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $39.96/hr | Dec 28 |
+| Shriners Children's | [Nurse I (LVN/LPN)](https://nursingjobs.now/jobs/shriners-childrens/nurse-i-lvn-lpn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
+| Shriners Children's | [Registered Nurse (RN) - Inpatient Services](https://nursingjobs.now/jobs/shriners-childrens/registered-nurse-rn-inpatient-services?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care, RHB $33.15 per hour - Greenville, SC](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-rhb-33-15-per-hour-greenville-sc?utm_source=github&utm_medium=per-diem-jobs-list) | $33.15/hr | Dec 26 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing, Acute Care $43.85 per hour - Greenville, SC](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-acute-care-43-85-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $43.85/hr | Dec 25 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing, Acute Care $44.56 per hour - Greenville, SC](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-acute-care-44-56-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $44.56/hr | Dec 25 |

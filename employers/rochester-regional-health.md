@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Rochester Regional Health, with the 
 
 # Rochester Regional Health: per diem and PRN jobs (2027)
 
-**18 open per diem and PRN jobs at Rochester Regional Health, from its own job site. Updated Dec 29, 2026.** [Rochester Regional Health on NursingJobs.Now](https://nursingjobs.now/employers/rochester-regional-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**17 open per diem and PRN jobs at Rochester Regional Health, from its own job site. Updated Dec 30, 2026.** [Rochester Regional Health on NursingJobs.Now](https://nursingjobs.now/employers/rochester-regional-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -30,4 +30,3 @@ description: "Open per diem and PRN jobs at Rochester Regional Health, with the 
 | [Certified Nursing Assistant (CNA), Long Term Care (Per Diem, Varied) - Clifton Springs, NY](https://nursingjobs.now/jobs/rochester-regional-health/certified-nursing-assistant-cna-long-term-care-per-diem-varied-clifton-springs-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Clifton Springs, NY | $20-$22/hr | Dec 3 |
 | [Patient Care Tech - RN Nursing Student - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/patient-care-tech-rn-nursing-student-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY | $20.00/hr | Dec 2 |
 | [Certified Nurse Aide - Gouverneur, NY](https://nursingjobs.now/jobs/rochester-regional-health/certified-nurse-aide-gouverneur-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Gouverneur, NY | $19.65-$28.79/hr | Dec 1 |
-| [Nurse Aide - Gouverneur, NY](https://nursingjobs.now/jobs/rochester-regional-health/nurse-aide-gouverneur-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Gouverneur, NY | $19.65-$28.79/hr | Dec 1 |

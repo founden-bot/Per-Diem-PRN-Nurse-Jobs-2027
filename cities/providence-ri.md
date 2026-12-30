@@ -5,15 +5,15 @@ description: "8 open per diem and PRN jobs in Providence, Rhode Island, with the
 
 # Per Diem and PRN Nurse Jobs in Providence, RI (2027)
 
-**8 open per diem and PRN jobs in Providence, RI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Rhode Island, with filters](https://nursingjobs.now/prn-jobs/rhode-island?utm_source=github&utm_medium=per-diem-jobs-list).
+**8 open per diem and PRN jobs in Providence, RI, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Rhode Island, with filters](https://nursingjobs.now/prn-jobs/rhode-island?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Rhode Island](../states/rhode-island.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=RI&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | $17.35-$30/hr | Dec 28 |
+| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | $17.35-$30/hr | Dec 29 |
 | Marquis Health Consulting Services | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/marquis-health-consulting-services/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | $16-$28.50/hr | Dec 23 |
 | Marquis Health Consulting Services | [Registered Nurse (RN)](https://nursingjobs.now/jobs/marquis-health-consulting-services/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | $33-$55/hr | Dec 23 |
 | Science 37 | [Per Diem Clinical Research Nurse - Home Visits](https://nursingjobs.now/jobs/science-37/per-diem-clinical-research-nurse-home-visits?utm_source=github&utm_medium=per-diem-jobs-list) | $50-$55/hr | Dec 18 |

@@ -1,25 +1,33 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Colorado (2027)"
-description: "364 open per diem and PRN jobs in Colorado, at Nursa, AdventHealth, Intermountain Health and others, with the pay each posting states. Updated every day."
+description: "365 open per diem and PRN jobs in Colorado, at Nursa, AdventHealth, Intermountain Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Colorado (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New per diem and PRN jobs in Colorado by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=CO&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Pueblo](../cities/pueblo-co.md) (17), [Denver](../cities/denver-co.md) (15), [Boulder](../cities/boulder-co.md) (11), [Fort Collins](../cities/fort-collins-co.md) (5), [Lakewood](../cities/lakewood-co.md) (5), [Parker](../cities/parker-co.md) (5)
+By city: [Pueblo](../cities/pueblo-co.md) (17), [Denver](../cities/denver-co.md) (16), [Boulder](../cities/boulder-co.md) (11), [Parker](../cities/parker-co.md) (6), [Fort Collins](../cities/fort-collins-co.md) (5)
 
 ## RNs and LPNs
 
-**256 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $44.08 and $54.92, with $48.75 in the middle. The 71 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/colorado?utm_source=github&utm_medium=per-diem-jobs-list).
+**258 open in Colorado. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.09 and $54.92, with $49.23 in the middle. The 73 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/colorado?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Lakewood, CO and 132 more |  | Dec 29 |
+| Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO and 135 more |  | Dec 29 |
+| Sandstone Care | [Nurse (PRN)](https://nursingjobs.now/jobs/sandstone-care/nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Castle Rock, CO | $32.70-$42.40/hr | Dec 29 |
+| Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO and 139 more |  | Dec 29 |
+| LifePoint Health | [Registered Nurse (RN), Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Englewood, CO and 36 more |  | Dec 29 |
+| AdventHealth | [Registered Nurse](https://nursingjobs.now/jobs/adventhealth/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, CO and 6 more | $31.85-$59.83/hr | Dec 29 |
+| Boulder Community Hospital | [Registered Nurse - ECT](https://nursingjobs.now/jobs/boulder-community-hospital/registered-nurse-ect?utm_source=github&utm_medium=per-diem-jobs-list) | Boulder, CO | $35.48-$63.17/hr | Dec 29 |
+| Humana | [Home Health Registered Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Colorado Springs, CO and 33 more | $69,500-$116,800/yr | Dec 29 |
+| Humana | [Home Health Registered Nurse PRN](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Pueblo, CO and 17 more | $69,500-$138,100/yr | Dec 29 |
+| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Englewood, CO and 63 more | $34.95-$84.15/hr | Dec 29 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $42.12 per hour - Pueblo, CO](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-42-12-per-hour-pueblo-co?utm_source=github&utm_medium=per-diem-jobs-list) | Pueblo, CO | $42.12/hr | Dec 29 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $43.29 per hour - Pueblo, CO](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-43-29-per-hour-pueblo-co?utm_source=github&utm_medium=per-diem-jobs-list) | Pueblo, CO | $43.29/hr | Dec 29 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $44.07 per hour - Pueblo, CO](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-44-07-per-hour-pueblo-co?utm_source=github&utm_medium=per-diem-jobs-list) | Pueblo, CO | $44.07/hr | Dec 29 |
@@ -30,52 +38,50 @@ By city: [Pueblo](../cities/pueblo-co.md) (17), [Denver](../cities/denver-co.md)
 | Nursa | [Per Diem Registered Nurse RN - Skilled Nursing $53.44 per hour - Pueblo, CO](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-53-44-per-hour-pueblo-co?utm_source=github&utm_medium=per-diem-jobs-list) | Pueblo, CO | $53.44/hr | Dec 29 |
 | Nursa | [Per Diem Registered Nurse RN - Skilled Nursing $54.92 per hour - Pueblo, CO](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-54-92-per-hour-pueblo-co?utm_source=github&utm_medium=per-diem-jobs-list) | Pueblo, CO | $54.92/hr | Dec 29 |
 | Nursa | [Per Diem Registered Nurse RN - Skilled Nursing $55.91 per hour - Pueblo, CO](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-55-91-per-hour-pueblo-co?utm_source=github&utm_medium=per-diem-jobs-list) | Pueblo, CO | $55.91/hr | Dec 29 |
-| Life Care Centers of America | [MDS Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-coordinator-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO and 28 more |  | Dec 28 |
-| Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO and 138 more |  | Dec 28 |
-| AdventHealth | [Registered Nurse](https://nursingjobs.now/jobs/adventhealth/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, CO and 6 more | $31.85-$59.83/hr | Dec 28 |
+| PACS Group | [LPN-PRN](https://nursingjobs.now/jobs/pacs-group/lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Pueblo, CO and 12 more |  | Dec 29 |
+| PACS Group | [Registered Nurse-PRN](https://nursingjobs.now/jobs/pacs-group/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Boulder, CO and 5 more |  | Dec 29 |
+| Life Care Centers of America | [MDS Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-coordinator-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO and 29 more |  | Dec 28 |
+| Bloom Healthcare | [Hospice Registered Nurse / PRN Role / (North Region)](https://nursingjobs.now/jobs/bloom-healthcare/hospice-registered-nurse-prn-role-north-region?utm_source=github&utm_medium=per-diem-jobs-list) | Longmont, CO | $55-$60/hr | Dec 28 |
+| Bloom Healthcare | [Hospice Registered Nurse / PRN Role / (South/Central Region)](https://nursingjobs.now/jobs/bloom-healthcare/hospice-registered-nurse-prn-role-south-central-region?utm_source=github&utm_medium=per-diem-jobs-list) | Highlands Ranch, CO | $55-$60/hr | Dec 28 |
 | Intermountain Health | [Registered Nurse Labor and Delivery PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-labor-and-delivery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wheat Ridge, CO and 2 more | $37.45-$57.29/hr | Dec 28 |
-| Intermountain Health | [Registered Nurse NICU PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-nicu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Brighton, CO and 2 more | $37.45-$57.29/hr | Dec 28 |
+| Intermountain Health | [Registered Nurse NICU PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-nicu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Brighton, CO and 1 more | $37.45-$57.29/hr | Dec 28 |
 | Intermountain Health | [Registered Nurse Operating Room PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-operating-room-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, CO and 2 more | $35.22-$57.29/hr | Dec 28 |
-| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Englewood, CO and 64 more | $34.95-$84.15/hr | Dec 28 |
-| LifePoint Health | [Registered Nurse (RN) Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Englewood, CO and 36 more |  | Dec 27 |
 | Enliven Home Infusion Specialists Colorado | [Home Infusion Registered Nurse (RN)](https://nursingjobs.now/jobs/enliven-home-infusion-specialists-colorado/home-infusion-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Lakewood, CO and 15 more | $50-$55/hr | Dec 26 |
 | St. Paul's Senior Services | [PRN Hospice RN (Field & Inpatient)](https://nursingjobs.now/jobs/st-pauls-senior-services/prn-hospice-rn-field-inpatient?utm_source=github&utm_medium=per-diem-jobs-list) | Thornton, CO | $42.34-$50.81/hr | Dec 23 |
 | Atlas Healthcare Partners | [PRN Registered Nurse - PreOp/PACU](https://nursingjobs.now/jobs/atlas-healthcare-partners/prn-registered-nurse-preop-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Greeley, CO and 2 more |  | Dec 23 |
 | Denver Health | [Registered Nurse - Peds/PICU - PRN](https://nursingjobs.now/jobs/denver-health/registered-nurse-peds-picu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO | $36.00-$57.77/hr | Dec 23 |
-| Humana | [Home Health Registered Nurse PRN](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Pueblo, CO and 16 more | $69,500-$127,400/yr | Dec 23 |
 | Intermountain Health | [Registered Nurse Interventional Radiology PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-interventional-radiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wheat Ridge, CO | $37.45-$57.29/hr | Dec 23 |
 | Vail Health | [Registered Nurse, Cath Lab- PRN](https://nursingjobs.now/jobs/vail-health/registered-nurse-cath-lab-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Vail, Colorado | $40.56-$64.68/hr | Dec 22 |
-| VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Colorado Springs, CO and 31 more |  | Dec 22 |
+| VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Colorado Springs, CO and 30 more |  | Dec 22 |
 | AdventHealth | [seasonal RN nights](https://nursingjobs.now/jobs/adventhealth/seasonal-rn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Greenwood Village, CO and 1 more |  | Dec 22 |
 | ComForCare | [Registered Nurse - PRN](https://nursingjobs.now/jobs/comforcare/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Boulder, CO and 3 more |  | Dec 22 |
 | Intermountain Health | [Registered Nurse Heart and Vascular PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-heart-and-vascular-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, CO and 1 more | $35.22-$53.29/hr | Dec 22 |
 | Aspen Valley Health | [Registered Nurse (RN) - Same Day Surgery and PACU - PRN](https://nursingjobs.now/jobs/aspen-valley-health/registered-nurse-rn-same-day-surgery-and-pacu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Aspen, CO | $45.15-$72.24/hr | Dec 21 |
 | Denver Health | [Registered Nurse (RN) Labor & Delivery - PRN](https://nursingjobs.now/jobs/denver-health/registered-nurse-rn-labor-delivery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO | $37.80-$60.66/hr | Dec 21 |
-| PACS Group | [LPN, PRN](https://nursingjobs.now/jobs/pacs-group/lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Pueblo, CO and 10 more |  | Dec 21 |
 | ScionHealth | [Registered Nurse RN Per Diem Nights](https://nursingjobs.now/jobs/scionhealth/registered-nurse-rn-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO and 1 more | $41.84-$53.22/hr | Dec 21 |
 | Intermountain Health | [RN Care Manager - PRN](https://nursingjobs.now/jobs/intermountain-health/rn-care-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, CO and 3 more | $36.92-$62.17/hr | Dec 20 |
 | Northpoint Recovery | [Registered Nurse (RN) - PRN](https://nursingjobs.now/jobs/northpoint-recovery/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Loveland, CO and 1 more | $34-$51/hr | Dec 18 |
 | Banner Health | [Registered Nurse Emergency Department PRN](https://nursingjobs.now/jobs/banner-health/registered-nurse-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Brush, CO | $36.14-$60.23/hr | Dec 18 |
 | Montrose Regional Health | [Registered Nurse (RN) - Surgical Services - PRN](https://nursingjobs.now/jobs/montrose-regional-health/registered-nurse-rn-surgical-services-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Montrose, CO | $35.12-$56.19/hr | Dec 18 |
 | Panorama Eye Care | [PRN Registered Nurse Pre-op and Recovery (PACU)](https://nursingjobs.now/jobs/panorama-eye-care/prn-registered-nurse-pre-op-and-recovery-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Collins, CO | $40-$45/hr | Dec 17 |
+| Boulder Community Hospital | [RN Internal Traveler - Endoscopy](https://nursingjobs.now/jobs/boulder-community-hospital/rn-internal-traveler-endoscopy?utm_source=github&utm_medium=per-diem-jobs-list) | Boulder, CO | $70-$120/hr | Dec 17 |
 | Ciel Senior Living | [Registered Nurse Skilled Nursing - PRN](https://nursingjobs.now/jobs/ciel-senior-living/registered-nurse-skilled-nursing-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lakewood, CO | $41-$52/hr | Dec 17 |
 | AdventHealth | [Med Surg RN Contract Assignment - 36 hrs./wk. - Nights - $78.60/hr.](https://nursingjobs.now/jobs/adventhealth/med-surg-rn-contract-assignment-36-hrs-wk-nights-78-60-hr?utm_source=github&utm_medium=per-diem-jobs-list) | Parker, CO | $78.60/hr | Dec 17 |
-| AdventHealth | [Registered Nurse (RN) Pre-Admission Testing (PAT) - Avista Surgery Center PRN](https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-pre-admission-testing-pat-avista-surgery-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, CO | $34.60-$59.83/hr | Dec 17 |
 | AdventHealth | [RN Float Pool Med/Surg Tele Contract - $90/hr. - 36hrs./wk. - Nights](https://nursingjobs.now/jobs/adventhealth/rn-float-pool-med-surg-tele-contract-90-hr-36hrs-wk-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Greenwood Village, CO | $90/hr | Dec 17 |
 | AdventHealth | [StaffFlex Regional Float Pool ED RN Contract Nights $86/HR + Shift Diff](https://nursingjobs.now/jobs/adventhealth/staffflex-regional-float-pool-ed-rn-contract-nights-86-hr-shift-diff?utm_source=github&utm_medium=per-diem-jobs-list) | Greenwood Village, CO | $86/hr | Dec 17 |
 | AdventHealth | [Registered Nurse RN Hospice PRN](https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Aurora, CO and 3 more | $34.60-$59.83/hr | Dec 17 |
 | AdventHealth | [Registered Nurse (RN) - Operating Room](https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, CO and 1 more | $35.39-$65.82/hr | Dec 17 |
 | AdventHealth | [RN Med Surg Oncology/Chemo Certified Contract - Nights - 36hrs./wk. - $85/hr.](https://nursingjobs.now/jobs/adventhealth/rn-med-surg-oncology-chemo-certified-contract-nights-36hrs-wk-85-hr?utm_source=github&utm_medium=per-diem-jobs-list) | Parker, CO | $85/hr | Dec 17 |
 | AdventHealth | [Emergency RN Nights Contract $84/hr 36hrs](https://nursingjobs.now/jobs/adventhealth/emergency-rn-nights-contract-84-hr-36hrs?utm_source=github&utm_medium=per-diem-jobs-list) | Castle Rock, CO | $84/hr | Dec 17 |
+| AdventHealth | [ICU RN Nights Contract $84/HR + Shift Diff 36hrs](https://nursingjobs.now/jobs/adventhealth/icu-rn-nights-contract-84-hr-shift-diff-36hrs?utm_source=github&utm_medium=per-diem-jobs-list) | Parker, CO | $84/hr | Dec 17 |
 | BrightStar Care Franchise Network | [PRN Licensed Practical Nurse](https://nursingjobs.now/jobs/brightstar-care-franchise-network/prn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Broomfield, CO | $40-$48/hr | Dec 17 |
-| Humana | [Home Health Registered Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Colorado Springs, CO and 31 more | $69,500-$116,800/yr | Dec 17 |
 | Intermountain Health | [Registered Nurse Inpatient Wound Care PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-inpatient-wound-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, CO | $37.45-$57.29/hr | Dec 17 |
 | Montrose Regional Health | [Licensed Practical Nurse - Acute Rehab Unit - PRN](https://nursingjobs.now/jobs/montrose-regional-health/licensed-practical-nurse-acute-rehab-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Montrose, CO | $22.54-$39.42/hr | Dec 17 |
 | Montrose Regional Health | [Registered Nurse (RN) - Acute Rehab Unit - PRN](https://nursingjobs.now/jobs/montrose-regional-health/registered-nurse-rn-acute-rehab-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Montrose, CO | $33.11-$52.98/hr | Dec 17 |
 | Southwest Health System | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/southwest-health-system/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Cortez, CO | $20.21-$30.31/hr | Dec 17 |
 | Southwest Health System | [Registered Nurse - Emergency &Trauma Services](https://nursingjobs.now/jobs/southwest-health-system/registered-nurse-emergency-trauma-services?utm_source=github&utm_medium=per-diem-jobs-list) | Cortez, CO | $31.38-$53.56/hr | Dec 17 |
 | Soleo Health | [Infusion Nurse - Home Infusion - Per Diem](https://nursingjobs.now/jobs/soleo-health/infusion-nurse-home-infusion-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Parker, CO and 1 more |  | Dec 16 |
-| BAART Programs | [Dispensing Nurse - LPN](https://nursingjobs.now/jobs/baart-programs/dispensing-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Brighton, CO and 5 more |  | Dec 16 |
+| BAART Programs | [Dispensing Nurse - LPN](https://nursingjobs.now/jobs/baart-programs/dispensing-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Brighton, CO and 4 more |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Registered Nurse (RN) - Hospice - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/registered-nurse-rn-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Pueblo, CO and 36 more |  | Dec 16 |
 | AccentCare | [Registered Nurse / RN, PRN](https://nursingjobs.now/jobs/accentcare/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Loveland, CO and 1 more | $40-$60/hr | Dec 15 |
 | CommonSpirit Health | [RN Home Health](https://nursingjobs.now/jobs/commonspirit-health/rn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Durango, CO and 17 more | $35.01-$74.67/hr | Dec 15 |
@@ -83,25 +89,23 @@ By city: [Pueblo](../cities/pueblo-co.md) (17), [Denver](../cities/denver-co.md)
 | Craig Hospital | [RN Urology, PRN](https://nursingjobs.now/jobs/craig-hospital/rn-urology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Englewood, CO | $36.93-$53.18/hr | Dec 15 |
 | Intermountain Health | [Registered Nurse Home Health PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO | $37.45-$57.29/hr | Dec 15 |
 | National Jewish Health | [Registered Nurse (RN) - Inpatient/Day Unit - PRN](https://nursingjobs.now/jobs/national-jewish-health/registered-nurse-rn-inpatient-day-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO | $36.66-$48.48/hr | Dec 15 |
-| PACS Group | [Registered Nurse-PRN](https://nursingjobs.now/jobs/pacs-group/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Boulder, CO and 5 more |  | Dec 15 |
-| Boulder Community Hospital | [Registered Nurse - ECT](https://nursingjobs.now/jobs/boulder-community-hospital/registered-nurse-ect?utm_source=github&utm_medium=per-diem-jobs-list) | Boulder, CO | $40.00-$63.17/hr | Dec 14 |
 | Denver Health | [Registered Nurse (RN) - Adult Inpatient Psychiatry - PRN](https://nursingjobs.now/jobs/denver-health/registered-nurse-rn-adult-inpatient-psychiatry-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO | $36.00-$57.77/hr | Dec 14 |
 | Intermountain Health | [Registered Nurse Heart and Vascular Clinic PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-heart-and-vascular-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Brighton, CO | $35.22-$53.29/hr | Dec 14 |
 | CorrHealth | [Licensed Practical Nurse - PRN - Fort Collins, CO](https://nursingjobs.now/jobs/corrhealth/licensed-practical-nurse-prn-fort-collins-co?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Collins, CO | $30-$35/hr | Dec 13 |
-| Universal Health Services | [Registered Nurse- PRN](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Colorado Springs, CO and 5 more |  | Dec 11 |
-| Erickson Senior Living | [Registered Nurse PRN](https://nursingjobs.now/jobs/erickson-senior-living/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wind Crest, CO and 1 more | $37.05-$47/hr | Dec 11 |
 
 ## Nursing assistants and technicians
 
-**93 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $22.14 and $25.47, with $23.76 in the middle. The 35 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/colorado?utm_source=github&utm_medium=per-diem-jobs-list).
+**92 open in Colorado. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $22.14 and $25.47, with $23.76 in the middle. The 34 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/colorado?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Cañon City, CO and 145 more |  | Dec 29 |
+| Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Westminster, CO and 140 more |  | Dec 29 |
+| Life Care Centers of America | [Certified Medication Aide (CMA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-medication-aide-cma?utm_source=github&utm_medium=per-diem-jobs-list) | Longmont, CO and 8 more |  | Dec 29 |
+| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Longmont, CO and 33 more | $17.35-$30/hr | Dec 29 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $23.72 per hour - Pueblo, CO](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-23-72-per-hour-pueblo-co?utm_source=github&utm_medium=per-diem-jobs-list) | Pueblo, CO | $23.72/hr | Dec 29 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $26.71 per hour - Pueblo, CO](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-26-71-per-hour-pueblo-co?utm_source=github&utm_medium=per-diem-jobs-list) | Pueblo, CO | $26.71/hr | Dec 29 |
-| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Longmont, CO and 31 more | $17.35-$30/hr | Dec 28 |
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=per-diem-jobs-list) | Carbondale, CO and 20 more |  | Dec 28 |
+| PACS Group | [CNA PRN](https://nursingjobs.now/jobs/pacs-group/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wheat Ridge, CO and 17 more |  | Dec 29 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=per-diem-jobs-list) | Carbondale, CO and 19 more |  | Dec 28 |
 | Erickson Senior Living | [CNA Per Diem](https://nursingjobs.now/jobs/erickson-senior-living/cna-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Highlands Ranch, CO and 1 more | $20-$26.50/hr | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, Behavioral Health $21.05 per hour - Boulder, CO](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-behavioral-health-21-05-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Boulder, CO | $21.05/hr | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, Behavioral Health $22.73 per hour - Boulder, CO](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-behavioral-health-22-73-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Boulder, CO | $22.73/hr | Dec 28 |
@@ -113,10 +117,7 @@ By city: [Pueblo](../cities/pueblo-co.md) (17), [Denver](../cities/denver-co.md)
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $22.73 per hour - Greeley, CO](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-22-73-per-hour-greeley-co?utm_source=github&utm_medium=per-diem-jobs-list) | Greeley, CO | $22.73/hr | Dec 28 |
 | Christian Living Communities | [PRN QMAP – Assisted Living / Thursday, 6:00 PM – 6:30 AM (Overnight)](https://nursingjobs.now/jobs/christian-living-communities/prn-qmap-assisted-living-thursday-6-00-pm-6-30-am-overnight?utm_source=github&utm_medium=per-diem-jobs-list) | Centennial, Colorado | $20.85-$24.20/hr | Dec 23 |
 | MBK Senior Living | [PRN QMAP](https://nursingjobs.now/jobs/mbk-senior-living/prn-qmap?utm_source=github&utm_medium=per-diem-jobs-list) | CO and 1 more | $18-$22/hr | Dec 23 |
-| Life Care Centers of America | [Certified Medication Aide (CMA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-medication-aide-cma?utm_source=github&utm_medium=per-diem-jobs-list) | Carbondale, CO and 8 more |  | Dec 22 |
 | Boulder Community Hospital | [Patient Care Associate- Float Pool](https://nursingjobs.now/jobs/boulder-community-hospital/patient-care-associate-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Boulder, CO | $12-$17.78/hr | Dec 22 |
-| PACS Group | [CNA, PRN](https://nursingjobs.now/jobs/pacs-group/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Boulder, CO and 16 more |  | Dec 21 |
-| Christian Living Communities | [Flex Team - Personal Care Partner II (QMAP) /PRN](https://nursingjobs.now/jobs/christian-living-communities/flex-team-personal-care-partner-ii-qmap-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, Colorado |  | Dec 18 |
 | Malone Healthcare | [SH 4853 Kindred Hospital Aurora - Per Diem: CNA Days](https://nursingjobs.now/jobs/malone-healthcare/sh-4853-kindred-hospital-aurora-per-diem-cna-days?utm_source=github&utm_medium=per-diem-jobs-list) | Aurora, CO | $938.50/wk | Dec 18 |
 | Christian Living Communities | [Assisted Living QMAP - PRN Day Shift (6:45 AM–7:15 PM) / Every Other Sunday](https://nursingjobs.now/jobs/christian-living-communities/assisted-living-qmap-prn-day-shift-6-45-am-7-15-pm-every-other-sunday?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Junction, Colorado |  | Dec 18 |
 | Ciel Senior Living | [Certified Nursing Assistant - PRN](https://nursingjobs.now/jobs/ciel-senior-living/certified-nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lakewood, CO | $22-$26.50/hr | Dec 17 |
@@ -135,7 +136,7 @@ By city: [Pueblo](../cities/pueblo-co.md) (17), [Denver](../cities/denver-co.md)
 
 ## Nurse practitioners, PAs and CRNAs
 
-**15 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $65.99 and $73.99, with $68.75 in the middle. The 15 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/colorado?utm_source=github&utm_medium=per-diem-jobs-list).
+**15 open in Colorado. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $65.99 and $73.99, with $68.75 in the middle. The 15 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/colorado?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

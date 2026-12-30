@@ -1,18 +1,21 @@
 ---
 title: "Per Diem (PRN) ER Tech Jobs (2027)"
-description: "51 open jobs whose title says ER tech, with the place and the pay each posting states. Updated every day."
+description: "54 open jobs whose title says ER tech, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) ER Tech Jobs (2027)
 
-**51 open jobs whose title names this work, in 24 states and Washington, DC. Updated Dec 29, 2026.**
+**54 open jobs whose title names this work, in 24 states and Washington, DC. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [ER tech pay, state by state](https://nursingjobs.now/salaries/er-technician?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Ally Medical Management | [PRN ER TECH Mid-Shift](https://nursingjobs.now/jobs/ally-medical-management/prn-er-tech-mid-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Cedar Park, TX |  | Dec 29 |
+| McLeod Health | [Emergency Department Tech, PRN, Clarendon](https://nursingjobs.now/jobs/mcleod-health/emergency-department-tech-prn-clarendon?utm_source=github&utm_medium=per-diem-jobs-list) | Manning, SC |  | Dec 29 |
+| Saratoga Hospital | [Emergency Department Technician](https://nursingjobs.now/jobs/saratoga-hospital/emergency-department-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Saratoga Springs, NY | $18.80-$30.44/hr | Dec 29 |
 | Broward Health | [Emergency Room Technician](https://nursingjobs.now/jobs/broward-health/emergency-room-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Lauderdale, FL and 2 more |  | Dec 23 |
 | MUSC Health | [Emergency Room Tech MUSC Florence Emergency and Urgent Care - PRN](https://nursingjobs.now/jobs/musc-health/emergency-room-tech-musc-florence-emergency-and-urgent-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | SC |  | Dec 23 |
 | MUSC Health | [Emergency Room Tech MUSC Florence Freestanding Emergency Room - PRN](https://nursingjobs.now/jobs/musc-health/emergency-room-tech-musc-florence-freestanding-emergency-room-prn?utm_source=github&utm_medium=per-diem-jobs-list) | SC |  | Dec 23 |
@@ -20,6 +23,7 @@ description: "51 open jobs whose title says ER tech, with the place and the pay 
 | Trinity Health | [ER Tech Newton Iowa PRN](https://nursingjobs.now/jobs/trinity-health/er-tech-newton-iowa-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Newton, IA |  | Dec 23 |
 | Baylor Scott & White Health | [ED Support Tech 2 PRN](https://nursingjobs.now/jobs/baylor-scott-and-white-health/ed-support-tech-2-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Grapevine, TX |  | Dec 22 |
 | Baystate Health | [ED Technician Per Diem](https://nursingjobs.now/jobs/baystate-health/ed-technician-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, Massachusetts | $19.29-$25.87/hr | Dec 22 |
+| Brattleboro Memorial Hospital | [Emergency Technician / Per Diem / Brattleboro Memorial Hospital](https://nursingjobs.now/jobs/brattleboro-memorial-hospital/emergency-technician-per-diem-brattleboro-memorial-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Brattleboro, VT |  | Dec 22 |
 | CHS (Community Health Systems) | [ER Technician - Collier - PRN - Mid-shift](https://nursingjobs.now/jobs/chs-community-health-systems/er-technician-collier-prn-mid-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Naples, FL |  | Dec 22 |
 | Children's National Hospital | [Emergency Services Tech Specialist PRN (as needed)](https://nursingjobs.now/jobs/childrens-national-hospital/emergency-services-tech-specialist-prn-as-needed?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, DC | $21.81-$43.62/hr | Dec 22 |
 | DHR Health | [Emergency Room Technician- PRN- Nights (6:45PM - 7:15AM)- Emergency Room](https://nursingjobs.now/jobs/dhr-health/emergency-room-technician-prn-nights-6-45pm-7-15am-emergency-room?utm_source=github&utm_medium=per-diem-jobs-list) | Edinburg, TX |  | Dec 22 |
@@ -62,5 +66,4 @@ description: "51 open jobs whose title says ER tech, with the place and the pay 
 | Baptist Health (Kentucky) | [Blankenbaker Free Standing ER/UC ER Tech PRN](https://nursingjobs.now/jobs/baptist-health-kentucky/blankenbaker-free-standing-er-uc-er-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 7 |
 | Nutex Health | [Inpatient/Emergency Department Tech (PRN)](https://nursingjobs.now/jobs/nutex-health/inpatient-emergency-department-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Edmond, OK |  | Dec 7 |
 | Bitterroot Health | [ED Tech I (120226) PRN](https://nursingjobs.now/jobs/bitterroot-health/ed-tech-i-120226-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Hamilton, MT |  | Dec 2 |
-| Ochsner Health | [Emergency Department Technician - OMC Iberville Freestanding ED - PRN](https://nursingjobs.now/jobs/ochsner-health/emergency-department-technician-omc-iberville-freestanding-ed-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Plaquemine, LA |  | Nov 25 |
 | Western Missouri Medical Center | [ED Tech (PRN)](https://nursingjobs.now/jobs/western-missouri-medical-center/ed-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Warrensburg, MO |  | Nov 24 |

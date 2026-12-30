@@ -1,18 +1,19 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Tucson, AZ (2027)"
-description: "19 open per diem and PRN jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
+description: "20 open per diem and PRN jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Tucson, AZ (2027)
 
-**19 open per diem and PRN jobs in Tucson, AZ, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Arizona, with filters](https://nursingjobs.now/prn-jobs/arizona?utm_source=github&utm_medium=per-diem-jobs-list).
+**20 open per diem and PRN jobs in Tucson, AZ, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Arizona, with filters](https://nursingjobs.now/prn-jobs/arizona?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Arizona](../states/arizona.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=AZ&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| CHS (Community Health Systems) | [Patient Care Technician Telemetry / PRN / Days](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-telemetry-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $20.36 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-20-36-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $20.36/hr | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $21.30 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-21-30-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $21.30/hr | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $21.63 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-21-63-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $21.63/hr | Dec 28 |

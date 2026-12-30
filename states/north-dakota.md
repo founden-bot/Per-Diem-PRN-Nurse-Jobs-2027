@@ -7,7 +7,7 @@ description: "21 open per diem and PRN jobs in North Dakota, at Sanford Health, 
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New per diem and PRN jobs in North Dakota by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=ND&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ By city: [Fargo](../cities/fargo-nd.md) (6), [Grand Forks](../cities/grand-forks
 
 ## RNs and LPNs
 
-**14 open in North Dakota. Updated Dec 29, 2026.** The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
+**14 open in North Dakota. Updated Dec 30, 2026.** The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -36,17 +36,17 @@ By city: [Fargo](../cities/fargo-nd.md) (6), [Grand Forks](../cities/grand-forks
 
 ## Nursing assistants and technicians
 
-**3 open in North Dakota. Updated Dec 29, 2026.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
+**3 open in North Dakota. Updated Dec 30, 2026.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sanford Health | [CNA - Certified Nursing Assistant - PRN - St. Vincent's](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn-st-vincent-s?utm_source=github&utm_medium=per-diem-jobs-list) | Bismarck, ND and 1 more | $19.50-$25.50/hr | Dec 29 |
 | Sanford Health | [CNA - Certified Nursing Assistant - PRN](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bottineau, ND and 5 more |  | Dec 28 |
-| Sanford Health | [CNA - Certified Nursing Assistant - PRN - St. Vincent's](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn-st-vincent-s?utm_source=github&utm_medium=per-diem-jobs-list) | Bismarck, ND and 1 more | $19.50-$25.50/hr | Dec 4 |
 | Community Health Care | [PRN LPN/Clinical Nursing Assistant](https://nursingjobs.now/jobs/community-health-care/prn-lpn-clinical-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Grafton, ND |  | Dec 1 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**4 open in North Dakota. Updated Dec 29, 2026.** The 4 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
+**4 open in North Dakota. Updated Dec 30, 2026.** The 4 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

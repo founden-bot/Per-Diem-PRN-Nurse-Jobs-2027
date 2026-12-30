@@ -5,9 +5,9 @@ description: "14 open per diem and PRN jobs in Independence, Missouri, with the 
 
 # Per Diem and PRN Nurse Jobs in Independence, MO (2027)
 
-**14 open per diem and PRN jobs in Independence, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
+**14 open per diem and PRN jobs in Independence, MO, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Missouri](../states/missouri.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MO&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 

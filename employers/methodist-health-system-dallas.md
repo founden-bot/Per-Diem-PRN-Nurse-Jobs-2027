@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Methodist Health System (Dallas), wi
 
 # Methodist Health System (Dallas): per diem and PRN jobs (2027)
 
-**6 open per diem and PRN jobs at Methodist Health System (Dallas), from its own job site. Updated Dec 29, 2026.** [Methodist Health System (Dallas) on NursingJobs.Now](https://nursingjobs.now/employers/methodist-health-system-dallas?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**5 open per diem and PRN jobs at Methodist Health System (Dallas), from its own job site. Updated Dec 30, 2026.** [Methodist Health System (Dallas) on NursingJobs.Now](https://nursingjobs.now/employers/methodist-health-system-dallas?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -18,4 +18,3 @@ description: "Open per diem and PRN jobs at Methodist Health System (Dallas), wi
 | [Registered Nurse - PRN Tier 1 - Mother Baby](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-prn-tier-1-mother-baby?utm_source=github&utm_medium=per-diem-jobs-list) | Dallas, Texas |  | Dec 24 |
 | [Registered Nurse - PRN Tier 1 - Nights - Labor & Delivery](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-prn-tier-1-nights-labor-delivery?utm_source=github&utm_medium=per-diem-jobs-list) | Celina, Texas |  | Dec 24 |
 | [Registered Nurse - Interventional Radiology - PRN](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-interventional-radiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Dallas, Texas |  | Dec 23 |
-| [Patient Care Technician - PRN - Neuro Trauma Unit](https://nursingjobs.now/jobs/methodist-health-system-dallas/patient-care-technician-prn-neuro-trauma-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Mansfield, Texas |  | Dec 22 |

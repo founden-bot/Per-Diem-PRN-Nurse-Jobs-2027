@@ -1,18 +1,20 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Phoenix, AZ (2027)"
-description: "20 open per diem and PRN jobs in Phoenix, Arizona, with the pay each posting states. Updated every day."
+description: "22 open per diem and PRN jobs in Phoenix, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Phoenix, AZ (2027)
 
-**20 open per diem and PRN jobs in Phoenix, AZ, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Arizona, with filters](https://nursingjobs.now/prn-jobs/arizona?utm_source=github&utm_medium=per-diem-jobs-list).
+**22 open per diem and PRN jobs in Phoenix, AZ, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Arizona, with filters](https://nursingjobs.now/prn-jobs/arizona?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Arizona](../states/arizona.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=AZ&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Innovative Renal Care | [Registered Nurse](https://nursingjobs.now/jobs/innovative-renal-care/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | $30-$55/hr | Dec 29 |
+| Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $36.08 per hour - Phoenix, AZ](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-36-08-per-hour-phoenix-az?utm_source=github&utm_medium=per-diem-jobs-list) | $36.08/hr | Dec 29 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - RHB $19.50 per hour - Phoenix, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-rhb-19-50-per-hour-phoenix-az?utm_source=github&utm_medium=per-diem-jobs-list) | $19.50/hr | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - RHB $20.00 per hour - Phoenix, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-rhb-20-00-per-hour-phoenix-az?utm_source=github&utm_medium=per-diem-jobs-list) | $20/hr | Dec 28 |

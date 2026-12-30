@@ -1,24 +1,25 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Vermont (2027)"
-description: "19 open per diem and PRN jobs in Vermont, at Northeastern Vermont Regional Hospital, Benchmark Senior Living, Southwestern Vermont Health Care and others, with the pay each posting states. Updated every day."
+description: "23 open per diem and PRN jobs in Vermont, at Northeastern Vermont Regional Hospital, Brattleboro Memorial Hospital, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Vermont (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New per diem and PRN jobs in Vermont by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=VT&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
 ## RNs and LPNs
 
-**13 open in Vermont. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.00 and $50.25, with $42.61 in the middle. The 13 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/vermont?utm_source=github&utm_medium=per-diem-jobs-list).
+**14 open in Vermont. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $40.63 and $53.60, with $42.61 in the middle. The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/vermont?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Rutland, VT and 63 more | $34.95-$84.15/hr | Dec 29 |
 | Northeastern Vermont Regional Hospital | [Registered Nurse Emergency Department](https://nursingjobs.now/jobs/northeastern-vermont-regional-hospital/registered-nurse-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | St. Johnsbury, VT | $34.09-$51.13/hr | Dec 22 |
-| BAART Programs | [Dispensing Nurse - LPN](https://nursingjobs.now/jobs/baart-programs/dispensing-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Bennington, VT and 5 more |  | Dec 16 |
+| BAART Programs | [Dispensing Nurse - LPN](https://nursingjobs.now/jobs/baart-programs/dispensing-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Bennington, VT and 4 more |  | Dec 16 |
 | Mt. Ascutney Hospital and Health Center | [Registered Nurse (RN), Emergency Department- Per Diem](https://nursingjobs.now/jobs/mt-ascutney-hospital-and-health-center/registered-nurse-rn-emergency-department-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Windsor, VT |  | Dec 16 |
 | Brattleboro Memorial Hospital | [Registered Nurse / Infusion / Per Diem](https://nursingjobs.now/jobs/brattleboro-memorial-hospital/registered-nurse-infusion-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Brattleboro, VT | $39.93-$69.52/hr | Dec 15 |
 | Gifford Health Care | [LPN](https://nursingjobs.now/jobs/gifford-health-care/lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Randolph, VT | $25.22-$37.83/hr | Dec 10 |
@@ -33,14 +34,24 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 ## Nursing assistants and technicians
 
-**6 open in Vermont. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $25.91 and $26.98, with $26.11 in the middle. The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/vermont?utm_source=github&utm_medium=per-diem-jobs-list).
+**8 open in Vermont. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.98 and $26.76, with $26.01 in the middle. The 8 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/vermont?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Brattleboro Memorial Hospital | [Emergency Technician / Per Diem / Brattleboro Memorial Hospital](https://nursingjobs.now/jobs/brattleboro-memorial-hospital/emergency-technician-per-diem-brattleboro-memorial-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Brattleboro, VT |  | Dec 22 |
 | Gifford Health Care | [LNA](https://nursingjobs.now/jobs/gifford-health-care/lna?utm_source=github&utm_medium=per-diem-jobs-list) | Randolph, VT | $20.89-$31.33/hr | Dec 22 |
 | Northeastern Vermont Regional Hospital | [Licensed Nursing Assistant/Unit Secretary](https://nursingjobs.now/jobs/northeastern-vermont-regional-hospital/licensed-nursing-assistant-unit-secretary?utm_source=github&utm_medium=per-diem-jobs-list) | St. Johnsbury, VT | $20.73-$31.09/hr | Dec 22 |
 | Benchmark Senior Living | [LNA Per Diem](https://nursingjobs.now/jobs/benchmark-senior-living/lna-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Shelburne, VT | up to $26.50/hr | Dec 17 |
 | Rutland Regional Medical Center | [Emergency Room Technician I](https://nursingjobs.now/jobs/rutland-regional-medical-center/emergency-room-technician-i?utm_source=github&utm_medium=per-diem-jobs-list) | Rutland, VT | $21.96-$31.99/hr | Dec 15 |
 | Southwestern Vermont Health Care | [Emergency Department Technician-Emergency Department](https://nursingjobs.now/jobs/southwestern-vermont-health-care/emergency-department-technician-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Bennington, VT | $18-$24/hr | Dec 15 |
 | Porter Medical Center | [Licensed Nurse Assistant (LNA) - Helen Porter Rehabilitation and Nursing - Per Diem](https://nursingjobs.now/jobs/porter-medical-center/licensed-nurse-assistant-lna-helen-porter-rehabilitation-and-nursing-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Middlebury, VT | $21.99-$32.67/hr | Dec 11 |
+| Brattleboro Memorial Hospital | [LNA / PCU / Per Diem](https://nursingjobs.now/jobs/brattleboro-memorial-hospital/lna-pcu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Brattleboro, VT | $19-$27.68/hr | Nov 24 |
+
+## Nurse practitioners, PAs and CRNAs
+
+**1 open in Vermont. Updated Dec 30, 2026.** The 1 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/vermont?utm_source=github&utm_medium=per-diem-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| Brattleboro Memorial Hospital | [Certified Nurse Midwife / Four Seasons OB/GYN & Midwifery / Per Diem](https://nursingjobs.now/jobs/brattleboro-memorial-hospital/certified-nurse-midwife-four-seasons-ob-gyn-midwifery-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Brattleboro, VT |  | Dec 15 |
 

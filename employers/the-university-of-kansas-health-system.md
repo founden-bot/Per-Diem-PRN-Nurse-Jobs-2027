@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at The University of Kansas Health Syst
 
 # The University of Kansas Health System: per diem and PRN jobs (2027)
 
-**21 open per diem and PRN jobs at The University of Kansas Health System, from its own job site. Updated Dec 29, 2026.** [The University of Kansas Health System on NursingJobs.Now](https://nursingjobs.now/employers/the-university-of-kansas-health-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**22 open per diem and PRN jobs at The University of Kansas Health System, from its own job site. Updated Dec 30, 2026.** [The University of Kansas Health System on NursingJobs.Now](https://nursingjobs.now/employers/the-university-of-kansas-health-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [ED PRN APP](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/ed-prn-app?utm_source=github&utm_medium=per-diem-jobs-list) | Gardner, KS |  | Dec 30 |
 | [ED APRN PRN](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/ed-aprn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Great Bend, KS |  | Dec 29 |
 | [PRN Registered Nurse ED](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-ed?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, KS |  | Dec 29 |
 | [RN - Ortho/Spine - PRN - Days](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/rn-ortho-spine-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Olathe, KS |  | Dec 23 |

@@ -5,9 +5,9 @@ description: "6 open per diem and PRN jobs in Cleveland, Ohio, with the pay each
 
 # Per Diem and PRN Nurse Jobs in Cleveland, OH (2027)
 
-**6 open per diem and PRN jobs in Cleveland, OH, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Ohio, with filters](https://nursingjobs.now/prn-jobs/ohio?utm_source=github&utm_medium=per-diem-jobs-list).
+**6 open per diem and PRN jobs in Cleveland, OH, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Ohio, with filters](https://nursingjobs.now/prn-jobs/ohio?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Ohio](../states/ohio.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=OH&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 

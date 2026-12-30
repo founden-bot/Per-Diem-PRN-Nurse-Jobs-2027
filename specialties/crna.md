@@ -1,20 +1,20 @@
 ---
 title: "Per Diem (PRN) CRNA Jobs (2027)"
-description: "51 open jobs whose title says CRNA, with the place and the pay each posting states. Updated every day."
+description: "50 open jobs whose title says CRNA, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) CRNA Jobs (2027)
 
-**51 open jobs whose title names this work, in 20 states. Updated Dec 29, 2026.**
+**50 open jobs whose title names this work, in 20 states. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [CRNA pay, state by state](https://nursingjobs.now/salaries/crna?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [PRN Nurse Anesthetist - Mercy Hospital Perry, Perryville, MO](https://nursingjobs.now/jobs/mercy/prn-nurse-anesthetist-mercy-hospital-perry-perryville-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Perryville, MO |  | Dec 28 |
-| Sentara Health | [Certified Registered Nurse Anesthetist - Anesthesiology (PRN)](https://nursingjobs.now/jobs/sentara-health/certified-registered-nurse-anesthetist-anesthesiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Elizabeth City, NC and 2 more | $249,995-$405,600/yr | Dec 24 |
+| MUSC Health | [CRNA PRN / MUSC Health Lancaster Medical Center near Charlotte, NC / Lancaster, SC](https://nursingjobs.now/jobs/musc-health/crna-prn-musc-health-lancaster-medical-center-near-charlotte-nc-lancaster-sc?utm_source=github&utm_medium=per-diem-jobs-list) | Lancaster, SC and 1 more |  | Dec 29 |
 | Kirby Medical Center | [Certified Registered Nurse Anesthetist-PRN](https://nursingjobs.now/jobs/kirby-medical-center/certified-registered-nurse-anesthetist-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Monticello, IL | $129-$160/hr | Dec 23 |
 | Penn State Health | [CRNA (Per Diem) - Ortho Sports Med & Imaging](https://nursingjobs.now/jobs/penn-state-health/crna-per-diem-ortho-sports-med-imaging?utm_source=github&utm_medium=per-diem-jobs-list) | Lancaster, PA |  | Dec 23 |
 | UPMC | [CRNA - Senior, Casual, UPMC Memorial](https://nursingjobs.now/jobs/upmc/crna-senior-casual-upmc-memorial?utm_source=github&utm_medium=per-diem-jobs-list) | York, PA | $149.96-$217.43/hr | Dec 23 |
@@ -32,11 +32,10 @@ description: "51 open jobs whose title says CRNA, with the place and the pay eac
 | Penn State Health | [Nurse Anesthetist - Anesthesia](https://nursingjobs.now/jobs/penn-state-health/nurse-anesthetist-anesthesia?utm_source=github&utm_medium=per-diem-jobs-list) | Reading, PA |  | Dec 17 |
 | Premier Health | [CRNA at Miami Valley Hospital (PRN)](https://nursingjobs.now/jobs/premier-health/crna-at-miami-valley-hospital-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Dayton, OH |  | Dec 17 |
 | Saint Luke's Health System | [Anesthetist PRN](https://nursingjobs.now/jobs/saint-lukes-health-system/anesthetist-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO and 1 more |  | Dec 17 |
+| Sentara Health | [Certified Registered Nurse Anesthetist – Anesthesiology (PRN)](https://nursingjobs.now/jobs/sentara-health/certified-registered-nurse-anesthetist-anesthesiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Elizabeth City, NC and 2 more | $249,995-$405,600/yr | Dec 17 |
 | Stony Brook Eastern Long Island Hospital | [Certified Registered Nurse Anesthetist- Per Diem- Anesthesiology](https://nursingjobs.now/jobs/stony-brook-eastern-long-island-hospital/certified-registered-nurse-anesthetist-per-diem-anesthesiology?utm_source=github&utm_medium=per-diem-jobs-list) | Greenport, NY |  | Dec 17 |
 | University of Miami | [Certified Registered Nurse Anesthetist - Per Diem (H) - Sole Mia](https://nursingjobs.now/jobs/university-of-miami/certified-registered-nurse-anesthetist-per-diem-h-sole-mia?utm_source=github&utm_medium=per-diem-jobs-list) | North Miami, FL |  | Dec 17 |
-| MUSC Health | [CAA / CRNA (General) / PRN / MUSC Health Pee Dee Division - Florence, Black River, and Marion SC](https://nursingjobs.now/jobs/musc-health/caa-crna-general-prn-musc-health-pee-dee-division-florence-black-river-and-marion-sc?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, SC and 2 more |  | Dec 15 |
 | WVU Medicine | [PRN CRNA](https://nursingjobs.now/jobs/wvu-medicine/prn-crna?utm_source=github&utm_medium=per-diem-jobs-list) | Morgantown, WV |  | Dec 15 |
-| MUSC Health | [CRNA PRN / MUSC Health Lancaster Medical Center near Charlotte, NC / Lancaster, SC](https://nursingjobs.now/jobs/musc-health/crna-prn-musc-health-lancaster-medical-center-near-charlotte-nc-lancaster-sc?utm_source=github&utm_medium=per-diem-jobs-list) | Lancaster, SC and 1 more |  | Dec 14 |
 | Mercyhealth | [PRN CRNA - Rockford, IL](https://nursingjobs.now/jobs/mercyhealth/prn-crna-rockford-il?utm_source=github&utm_medium=per-diem-jobs-list) | Rockford, IL | $105-$200/hr | Dec 9 |
 | WVU Medicine | [CRNA - PRN - Independent Model](https://nursingjobs.now/jobs/wvu-medicine/crna-prn-independent-model?utm_source=github&utm_medium=per-diem-jobs-list) | Buckhannon, WV |  | Dec 9 |
 | Jackson Health System | [Nurse Anesthetist, CRNA, Anesthesia Unit, Per Diem, Flexible Shifts, Jackson South M.C.](https://nursingjobs.now/jobs/jackson-health-system/nurse-anesthetist-crna-anesthesia-unit-per-diem-flexible-shifts-jackson-south-m-c?utm_source=github&utm_medium=per-diem-jobs-list) | Miami, FL |  | Dec 7 |

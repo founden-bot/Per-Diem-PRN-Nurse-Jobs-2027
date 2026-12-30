@@ -7,7 +7,7 @@ description: "87 open per diem and PRN jobs in Maine, at Nursa, Northern Light H
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New per diem and PRN jobs in Maine by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=ME&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,10 +15,12 @@ By city: [Gorham](../cities/gorham-me.md) (18), [Bangor](../cities/bangor-me.md)
 
 ## RNs and LPNs
 
-**58 open in Maine. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $45.50 and $51.87, with $49.14 in the middle. The 38 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maine?utm_source=github&utm_medium=per-diem-jobs-list).
+**58 open in Maine. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $45.40 and $51.76, with $49.14 in the middle. The 38 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maine?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Humana | [Home Health Registered Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, ME and 33 more | $69,500-$116,800/yr | Dec 29 |
+| Humana | [Home Health Registered Nurse PRN](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, ME and 17 more | $69,500-$138,100/yr | Dec 29 |
 | Northern Light Health | [Licensed Practical Nurse](https://nursingjobs.now/jobs/northern-light-health/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, ME and 3 more |  | Dec 28 |
 | Northern Light Health | [Registered Nurse I - PICC Program](https://nursingjobs.now/jobs/northern-light-health/registered-nurse-i-picc-program?utm_source=github&utm_medium=per-diem-jobs-list) | Bangor, ME | $29.68-$45.55/hr | Dec 28 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $45.37 per hour - Auburn, ME](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-45-37-per-hour-auburn-me?utm_source=github&utm_medium=per-diem-jobs-list) | Auburn, ME | $45.37/hr | Dec 28 |
@@ -34,18 +36,16 @@ By city: [Gorham](../cities/gorham-me.md) (18), [Bangor](../cities/bangor-me.md)
 | Northern Light Health | [Registered Nurse II](https://nursingjobs.now/jobs/northern-light-health/registered-nurse-ii?utm_source=github&utm_medium=per-diem-jobs-list) | Ellsworth, ME and 7 more | $32.65-$50.11/hr | Dec 24 |
 | Northern Light Health | [RN- Internal Travel](https://nursingjobs.now/jobs/northern-light-health/rn-internal-travel?utm_source=github&utm_medium=per-diem-jobs-list) | Ellsworth, ME and 3 more |  | Dec 24 |
 | Northern Light Health | [Staff RN](https://nursingjobs.now/jobs/northern-light-health/staff-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Presque Isle, ME |  | Dec 24 |
-| Humana | [Home Health Registered Nurse PRN](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, ME and 16 more | $69,500-$127,400/yr | Dec 23 |
 | Northern Light Health | [Care Manager- RN](https://nursingjobs.now/jobs/northern-light-health/care-manager-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Bangor, ME and 3 more | $35.92-$55.13/hr | Dec 23 |
 | Northern Light Health | [RN Psych- Internal Travel](https://nursingjobs.now/jobs/northern-light-health/rn-psych-internal-travel?utm_source=github&utm_medium=per-diem-jobs-list) | Bangor, ME |  | Dec 22 |
 | Marathon Health | [Occupational Health RN - PRN](https://nursingjobs.now/jobs/marathon-health/occupational-health-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | GEV, ME | $38.00-$48.00/hr | Dec 21 |
 | Covenant Health (New England) | [RN Case Manager Per-Diem](https://nursingjobs.now/jobs/covenant-health-new-england/rn-case-manager-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Lewiston, ME |  | Dec 17 |
-| Humana | [Home Health Registered Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, ME and 31 more | $69,500-$116,800/yr | Dec 17 |
 | Northern Light Health | [Registered Nurse I](https://nursingjobs.now/jobs/northern-light-health/registered-nurse-i?utm_source=github&utm_medium=per-diem-jobs-list) | Ellsworth, ME and 2 more |  | Dec 17 |
 | Northern Light Health | [Registered Nurse II - Emergency Department - Per Diem](https://nursingjobs.now/jobs/northern-light-health/registered-nurse-ii-emergency-department-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, ME | $41.33-$58.46/hr | Dec 17 |
 | Acadia Healthcare | [LPN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Rumford, ME and 20 more |  | Dec 16 |
 | Acadia Healthcare | [LPN Dispensing Nurse- PRN](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Waterville, ME and 9 more |  | Dec 16 |
 | MaineGeneral Health | [Registered Nurse (RN) - Oakland Family Medicine, per diem](https://nursingjobs.now/jobs/mainegeneral-health/registered-nurse-rn-oakland-family-medicine-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Oakland, ME |  | Dec 16 |
-| UnitedHealth Group | [Registered Nurse - PRN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, ME and 6 more |  | Dec 16 |
+| UnitedHealth Group | [Registered Nurse - PRN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, ME and 5 more | $30.83-$54.41/hr | Dec 16 |
 | Acadia Healthcare | [Dispensing Nurse - PRN](https://nursingjobs.now/jobs/acadia-healthcare/dispensing-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, ME | $25.37-$31.56/hr | Dec 15 |
 | MaineGeneral Health | [Infusion Clinic Registered Nurse (RN) - Waterville, per diem](https://nursingjobs.now/jobs/mainegeneral-health/infusion-clinic-registered-nurse-rn-waterville-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Waterville, ME |  | Dec 15 |
 | MaineGeneral Health | [Perioperative RN - Augusta; per diem / OR experience is required](https://nursingjobs.now/jobs/mainegeneral-health/perioperative-rn-augusta-per-diem-or-experience-is-required?utm_source=github&utm_medium=per-diem-jobs-list) | Augusta, ME |  | Dec 14 |
@@ -60,7 +60,7 @@ By city: [Gorham](../cities/gorham-me.md) (18), [Bangor](../cities/bangor-me.md)
 
 ## Nursing assistants and technicians
 
-**23 open in Maine. Updated Dec 29, 2026.** The 22 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maine?utm_source=github&utm_medium=per-diem-jobs-list).
+**23 open in Maine. Updated Dec 30, 2026.** The 22 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maine?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -89,7 +89,7 @@ By city: [Gorham](../cities/gorham-me.md) (18), [Bangor](../cities/bangor-me.md)
 
 ## Nurse practitioners, PAs and CRNAs
 
-**6 open in Maine. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $72.50 and $76.69, with $75.00 in the middle. The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maine?utm_source=github&utm_medium=per-diem-jobs-list).
+**6 open in Maine. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $72.50 and $76.69, with $75.00 in the middle. The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maine?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

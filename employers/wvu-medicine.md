@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at WVU Medicine, with the pay each post
 
 # WVU Medicine: per diem and PRN jobs (2027)
 
-**36 open per diem and PRN jobs at WVU Medicine, from its own job site. Updated Dec 29, 2026.** [WVU Medicine on NursingJobs.Now](https://nursingjobs.now/employers/wvu-medicine?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**36 open per diem and PRN jobs at WVU Medicine, from its own job site. Updated Dec 30, 2026.** [WVU Medicine on NursingJobs.Now](https://nursingjobs.now/employers/wvu-medicine?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Registered Nurse - FCMS (PRN)](https://nursingjobs.now/jobs/wvu-medicine/registered-nurse-fcms-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Oakland, MD | $40.00/hr | Dec 29 |
 | [2 West Med Surg/Tele/Stepdown Registered Nurse Casual-Varied Shifts](https://nursingjobs.now/jobs/wvu-medicine/2-west-med-surg-tele-stepdown-registered-nurse-casual-varied-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Princeton, WV |  | Dec 28 |
 | [6 East Registered Nurse - PRN](https://nursingjobs.now/jobs/wvu-medicine/6-east-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Morgantown, WV |  | Dec 24 |
 | [Float Pool RN PRN](https://nursingjobs.now/jobs/wvu-medicine/float-pool-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Parkersburg, WV |  | Dec 23 |
@@ -40,7 +41,6 @@ description: "Open per diem and PRN jobs at WVU Medicine, with the pay each post
 | [Patient Care Tech- PRN](https://nursingjobs.now/jobs/wvu-medicine/patient-care-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Petersburg, WV |  | Dec 8 |
 | [Patient Care Technician - Behavioral Health - PRN](https://nursingjobs.now/jobs/wvu-medicine/patient-care-technician-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Martinsburg, WV |  | Dec 8 |
 | [Registered Nurse PRN](https://nursingjobs.now/jobs/wvu-medicine/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Oakland, MD |  | Dec 8 |
-| [UHC-Patient Care Tech PRN-7C INTERMEDIATE CARE UNIT](https://nursingjobs.now/jobs/wvu-medicine/uhc-patient-care-tech-prn-7c-intermediate-care-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Bridgeport, WV |  | Dec 8 |
 | [Advanced Practice Professional - PRN NICU](https://nursingjobs.now/jobs/wvu-medicine/advanced-practice-professional-prn-nicu?utm_source=github&utm_medium=per-diem-jobs-list) | Uniontown, PA and 1 more |  | Dec 4 |
 | [Patient Care Tech Critical Care casual](https://nursingjobs.now/jobs/wvu-medicine/patient-care-tech-critical-care-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Weirton, WV |  | Dec 4 |
 | [Registered Nurse - Med Surg (PRN)](https://nursingjobs.now/jobs/wvu-medicine/registered-nurse-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Oakland, MD | $40.00/hr | Nov 30 |

@@ -1,18 +1,19 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Janesville, WI (2027)"
-description: "8 open per diem and PRN jobs in Janesville, Wisconsin, with the pay each posting states. Updated every day."
+description: "9 open per diem and PRN jobs in Janesville, Wisconsin, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Janesville, WI (2027)
 
-**8 open per diem and PRN jobs in Janesville, WI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Wisconsin, with filters](https://nursingjobs.now/prn-jobs/wisconsin?utm_source=github&utm_medium=per-diem-jobs-list).
+**9 open per diem and PRN jobs in Janesville, WI, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Wisconsin, with filters](https://nursingjobs.now/prn-jobs/wisconsin?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Wisconsin](../states/wisconsin.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=WI&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Mercyhealth | [Registered Nurse, Medical Unit - PRN](https://nursingjobs.now/jobs/mercyhealth/registered-nurse-medical-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $35.85-$55.56/hr | Dec 29 |
 | VitalCore Health Strategies | [Licensed Practical Nurse](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
 | Mercyhealth | [PRN Neonatal Nurse Practitioner - Janesville, WI](https://nursingjobs.now/jobs/mercyhealth/prn-neonatal-nurse-practitioner-janesville-wi?utm_source=github&utm_medium=per-diem-jobs-list) | $69-$80/hr | Dec 15 |
 | Mercyhealth | [PRN Neonatal Nurse Practitioner - Rockford, IL](https://nursingjobs.now/jobs/mercyhealth/prn-neonatal-nurse-practitioner-rockford-il?utm_source=github&utm_medium=per-diem-jobs-list) | $69-$80/hr | Dec 15 |

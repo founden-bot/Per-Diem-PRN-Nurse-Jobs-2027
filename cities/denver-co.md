@@ -1,19 +1,20 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Denver, CO (2027)"
-description: "15 open per diem and PRN jobs in Denver, Colorado, with the pay each posting states. Updated every day."
+description: "16 open per diem and PRN jobs in Denver, Colorado, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Denver, CO (2027)
 
-**15 open per diem and PRN jobs in Denver, CO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Colorado, with filters](https://nursingjobs.now/prn-jobs/colorado?utm_source=github&utm_medium=per-diem-jobs-list).
+**16 open per diem and PRN jobs in Denver, CO, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Colorado, with filters](https://nursingjobs.now/prn-jobs/colorado?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Colorado](../states/colorado.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=CO&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
+| Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
+| Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | Life Care Centers of America | [MDS Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-coordinator-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $24.15 per hour - Los Angeles, CA](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-24-15-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $24.15/hr | Dec 28 |
 | Denver Health | [Registered Nurse - Peds/PICU - PRN](https://nursingjobs.now/jobs/denver-health/registered-nurse-peds-picu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $36.00-$57.77/hr | Dec 23 |

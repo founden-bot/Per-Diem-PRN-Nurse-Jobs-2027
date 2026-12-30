@@ -7,7 +7,7 @@ description: "88 open per diem and PRN jobs in Alabama, at Baptist Health Montgo
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New per diem and PRN jobs in Alabama by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=AL&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,17 +15,18 @@ By city: [Birmingham](../cities/birmingham-al.md) (21), [Montgomery](../cities/m
 
 ## RNs and LPNs
 
-**73 open in Alabama. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.00 and $38.70, with $38.27 in the middle. The 68 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alabama?utm_source=github&utm_medium=per-diem-jobs-list).
+**73 open in Alabama. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $29.00 and $38.70, with $38.27 in the middle. The 68 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alabama?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifePoint Health | [Registered Nurse (RN) - Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Muscle Shoals, AL and 43 more |  | Dec 30 |
+| LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Muscle Shoals, AL and 21 more |  | Dec 29 |
+| LifePoint Health | [Registered Nurse (RN) ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, AL and 33 more |  | Dec 29 |
+| Perimeter Healthcare | [Registered Nurse (RN) PRN](https://nursingjobs.now/jobs/perimeter-healthcare/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Luverne, AL |  | Dec 29 |
 | CHS (Community Health Systems) | [PRN ICU RN](https://nursingjobs.now/jobs/chs-community-health-systems/prn-icu-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Enterprise, AL |  | Dec 28 |
-| LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Muscle Shoals, AL and 40 more |  | Dec 28 |
 | LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, AL and 28 more |  | Dec 28 |
 | LifePoint Health | [Registered Nurse - RN - Medical-Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Muscle Shoals, AL and 36 more |  | Dec 28 |
-| LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Muscle Shoals, AL and 21 more |  | Dec 28 |
 | Compassus | [Hospice Registered Nurse Case Manager PRN](https://nursingjobs.now/jobs/compassus/hospice-registered-nurse-case-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Troy, AL and 5 more |  | Dec 28 |
-| LifePoint Health | [Registered Nurse (RN) - (ICU)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, AL and 33 more |  | Dec 28 |
 | CHS (Community Health Systems) | [RN Ortho PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-ortho-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gadsden, AL |  | Dec 28 |
 | Baptist Health Montgomery | [LPN Cardiology PRN](https://nursingjobs.now/jobs/baptist-health-montgomery/lpn-cardiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Montgomery, AL |  | Dec 28 |
 | Baptist Health Montgomery | [Med/ONC - RN - Registered PRN 7A](https://nursingjobs.now/jobs/baptist-health-montgomery/med-onc-rn-registered-prn-7a?utm_source=github&utm_medium=per-diem-jobs-list) | Montgomery, AL |  | Dec 28 |
@@ -52,11 +53,10 @@ By city: [Birmingham](../cities/birmingham-al.md) (21), [Montgomery](../cities/m
 | Enhabit Home Health & Hospice | [Licensed Practical Nurse (LPN) - Home Health - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/licensed-practical-nurse-lpn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Carrollton, AL and 46 more |  | Dec 17 |
 | UAB Medicine | [RN - Registered Nurse - TKC Nuclear Cardiology - Flexi (886)](https://nursingjobs.now/jobs/uab-medicine/rn-registered-nurse-tkc-nuclear-cardiology-flexi-886?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL | $29.44-$47.10/hr | Dec 17 |
 | LifePoint Health | [Registered Nurse (RN) Nursery](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-nursery?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, AL and 1 more |  | Dec 16 |
-| KabaFusion | [Home Infusion Registered Nurse (RN) - PRN](https://nursingjobs.now/jobs/kabafusion/home-infusion-registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Auburn, AL and 59 more |  | Dec 16 |
+| KabaFusion | [Home Infusion Registered Nurse (RN) - PRN](https://nursingjobs.now/jobs/kabafusion/home-infusion-registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Auburn, AL and 58 more |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Registered Nurse (RN) - Home Health - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/registered-nurse-rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, AL and 74 more |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Registered Nurse (RN) - Hospice - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/registered-nurse-rn-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Decatur, AL and 36 more |  | Dec 16 |
 | Right at Home Birmingham | [In Home Care Registered Nurse - PRN](https://nursingjobs.now/jobs/right-at-home-birmingham/in-home-care-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Hoover, AL |  | Dec 16 |
-| ScionHealth | [RN-Outpatient PRN Days](https://nursingjobs.now/jobs/scionhealth/rn-outpatient-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Andalusia, AL |  | Dec 16 |
 | Baptist Health Montgomery | [RN - Hospice](https://nursingjobs.now/jobs/baptist-health-montgomery/rn-hospice?utm_source=github&utm_medium=per-diem-jobs-list) | Baptist Hospice, AL and 1 more |  | Dec 15 |
 | Right at Home Huntsville | [In Home Care Registered Nurse - PRN](https://nursingjobs.now/jobs/right-at-home-huntsville/in-home-care-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Huntsville, AL |  | Dec 15 |
 | Right at Home Montgomery | [In Home Care Registered Nurse - PRN](https://nursingjobs.now/jobs/right-at-home-montgomery/in-home-care-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Montgomery, AL |  | Dec 15 |
@@ -90,7 +90,7 @@ By city: [Birmingham](../cities/birmingham-al.md) (21), [Montgomery](../cities/m
 
 ## Nursing assistants and technicians
 
-**11 open in Alabama. Updated Dec 29, 2026.** The 11 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alabama?utm_source=github&utm_medium=per-diem-jobs-list).
+**11 open in Alabama. Updated Dec 30, 2026.** The 11 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alabama?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -108,12 +108,12 @@ By city: [Birmingham](../cities/birmingham-al.md) (21), [Montgomery](../cities/m
 
 ## Nurse practitioners, PAs and CRNAs
 
-**4 open in Alabama. Updated Dec 29, 2026.** The 4 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alabama?utm_source=github&utm_medium=per-diem-jobs-list).
+**4 open in Alabama. Updated Dec 30, 2026.** The 4 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alabama?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Premise Health | [Nurse Practitioner - PRN](https://nursingjobs.now/jobs/premise-health/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Huntsville, AL and 3 more |  | Dec 29 |
 | UnitedHealth Group | [Nurse Practitioner Per Diem- Alabama Hospice Care](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-per-diem-alabama-hospice-care?utm_source=github&utm_medium=per-diem-jobs-list) | Trussville, AL | $46.00-$69.00/hr | Dec 28 |
 | Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Vance, AL and 24 more |  | Dec 23 |
 | UAB Medicine | [Nurse Practitioner or Physician Assistant - Post Discharge Clinic](https://nursingjobs.now/jobs/uab-medicine/nurse-practitioner-or-physician-assistant-post-discharge-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL |  | Dec 15 |
-| Premise Health | [Nurse Practitioner, PRN](https://nursingjobs.now/jobs/premise-health/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Huntsville, AL and 2 more |  | Dec 3 |
 

@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Deaconess Health System, with the pa
 
 # Deaconess Health System: per diem and PRN jobs (2027)
 
-**34 open per diem and PRN jobs at Deaconess Health System, from its own job site. Updated Dec 29, 2026.** [Deaconess Health System on NursingJobs.Now](https://nursingjobs.now/employers/deaconess-health-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**35 open per diem and PRN jobs at Deaconess Health System, from its own job site. Updated Dec 30, 2026.** [Deaconess Health System on NursingJobs.Now](https://nursingjobs.now/employers/deaconess-health-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [PRN Patient Care Technician - Post Anesthesia Care Unit (PACU)](https://nursingjobs.now/jobs/deaconess-health-system/prn-patient-care-technician-post-anesthesia-care-unit-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Newburgh, IN |  | Dec 30 |
 | [Nurse Practitioner Clinic - PRN](https://nursingjobs.now/jobs/deaconess-health-system/nurse-practitioner-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Anna, IL | $100,000-$150,000/yr | Dec 28 |
 | [PRN Registered Nurse - Endoscopy (RN)](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-endoscopy-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Newburgh, IN and 1 more |  | Dec 28 |
 | [Registered Nurse - ER - prn](https://nursingjobs.now/jobs/deaconess-health-system/registered-nurse-er-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Anna, IL | $37.50-$47.50/hr | Dec 28 |

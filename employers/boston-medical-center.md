@@ -5,15 +5,15 @@ description: "Open per diem and PRN jobs at Boston Medical Center, with the pay 
 
 # Boston Medical Center: per diem and PRN jobs (2027)
 
-**8 open per diem and PRN jobs at Boston Medical Center, from its own job site. Updated Dec 29, 2026.** [Boston Medical Center on NursingJobs.Now](https://nursingjobs.now/employers/boston-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**8 open per diem and PRN jobs at Boston Medical Center, from its own job site. Updated Dec 30, 2026.** [Boston Medical Center on NursingJobs.Now](https://nursingjobs.now/employers/boston-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Nursing Supervisor - Per Diem](https://nursingjobs.now/jobs/boston-medical-center/nursing-supervisor-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Brockton, MA | $50.00-$72.60/hr | Dec 28 |
+| [Registered Nurse, Adult Primary Care/General Internal Medicine, Per Diem](https://nursingjobs.now/jobs/boston-medical-center/registered-nurse-adult-primary-care-general-internal-medicine-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $41.59-$102.00/hr | Dec 29 |
 | [Labor & Delivery Registered Nurse Per Diem](https://nursingjobs.now/jobs/boston-medical-center/labor-delivery-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $39.80-$93.69/hr | Dec 23 |
 | [Registered Nurse, Faster Paths, Per Diem](https://nursingjobs.now/jobs/boston-medical-center/registered-nurse-faster-paths-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $34.38-$50.00/hr | Dec 22 |
 | [Registered Nurse, IV Team (Per Diem)](https://nursingjobs.now/jobs/boston-medical-center/registered-nurse-iv-team-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $38.05-$75.33/hr | Dec 22 |

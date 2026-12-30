@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Northwestern Medicine, with the pay 
 
 # Northwestern Medicine: per diem and PRN jobs (2027)
 
-**13 open per diem and PRN jobs at Northwestern Medicine, from its own job site. Updated Dec 29, 2026.** [Northwestern Medicine on NursingJobs.Now](https://nursingjobs.now/employers/northwestern-medicine?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**14 open per diem and PRN jobs at Northwestern Medicine, from its own job site. Updated Dec 30, 2026.** [Northwestern Medicine on NursingJobs.Now](https://nursingjobs.now/employers/northwestern-medicine?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Patient Flow Coordinator RN-Immediate Care Centers Casual Days](https://nursingjobs.now/jobs/northwestern-medicine/patient-flow-coordinator-rn-immediate-care-centers-casual-days?utm_source=github&utm_medium=per-diem-jobs-list) | Orland Park, IL |  | Dec 29 |
 | [Emergency Department Technician-Casual Rotating Shifts](https://nursingjobs.now/jobs/northwestern-medicine/emergency-department-technician-casual-rotating-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Woodstock, IL |  | Dec 23 |
 | [Patient Care Technician-Medical Surgical Observation Casual Rotating Shifts](https://nursingjobs.now/jobs/northwestern-medicine/patient-care-technician-medical-surgical-observation-casual-rotating-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | McHenry, IL |  | Dec 23 |
 | [Registered Nurse-Emergency Department Casual Rotating Shifts](https://nursingjobs.now/jobs/northwestern-medicine/registered-nurse-emergency-department-casual-rotating-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Woodstock, IL |  | Dec 23 |

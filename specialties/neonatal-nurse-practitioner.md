@@ -1,20 +1,19 @@
 ---
 title: "Per Diem (PRN) Neonatal Nurse Practitioner (NNP) Jobs (2027)"
-description: "17 open jobs whose title says neonatal nurse practitioner (NNP), with the place and the pay each posting states. Updated every day."
+description: "16 open jobs whose title says neonatal nurse practitioner (NNP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Neonatal Nurse Practitioner (NNP) Jobs (2027)
 
-**17 open jobs whose title names this work, in 13 states. Updated Dec 29, 2026.**
+**16 open jobs whose title names this work, in 13 states. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [Neonatal nurse practitioner (NNP) pay, state by state](https://nursingjobs.now/salaries/neonatal-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | University of Maryland Medical System | [Neonatal Nurse Practitioner (NNP)- PRN](https://nursingjobs.now/jobs/university-of-maryland-medical-system/neonatal-nurse-practitioner-nnp-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Towson, MD |  | Dec 28 |
-| Rady Children's Health | [Nurse Practitioner, Neonatal (Per-Diem) - Neonatal, ICU (NICU)](https://nursingjobs.now/jobs/rady-childrens-health/nurse-practitioner-neonatal-per-diem-neonatal-icu-nicu?utm_source=github&utm_medium=per-diem-jobs-list) | Murrieta, CA | $70.62-$131.14/hr | Dec 26 |
 | Johns Hopkins Medicine | [APP (NP - PA) - NICU PRN - Main Campus - St. Petersburg, FL](https://nursingjobs.now/jobs/johns-hopkins-medicine/app-np-pa-nicu-prn-main-campus-st-petersburg-fl?utm_source=github&utm_medium=per-diem-jobs-list) | St. Petersburg, FL |  | Dec 22 |
 | Munson Healthcare | [Neonatal Nurse Practitioner (NNP)-PRN](https://nursingjobs.now/jobs/munson-healthcare/neonatal-nurse-practitioner-nnp-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Traverse City, Michigan |  | Dec 22 |
 | Trinity Health | [Neonatal Nurse Practitioner (Per-Diem) - Saint Joseph Mishawaka Medical Center](https://nursingjobs.now/jobs/trinity-health/neonatal-nurse-practitioner-per-diem-saint-joseph-mishawaka-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Mishawaka, IN |  | Dec 22 |

@@ -1,19 +1,21 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Philadelphia, PA (2027)"
-description: "32 open per diem and PRN jobs in Philadelphia, Pennsylvania, with the pay each posting states. Updated every day."
+description: "33 open per diem and PRN jobs in Philadelphia, Pennsylvania, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Philadelphia, PA (2027)
 
-**32 open per diem and PRN jobs in Philadelphia, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Pennsylvania, with filters](https://nursingjobs.now/prn-jobs/pennsylvania?utm_source=github&utm_medium=per-diem-jobs-list).
+**33 open per diem and PRN jobs in Philadelphia, PA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Pennsylvania, with filters](https://nursingjobs.now/prn-jobs/pennsylvania?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Pennsylvania](../states/pennsylvania.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=PA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Temple Health | [Registered Nurse, Per Diem, PACU, Jeanes Campus](https://nursingjobs.now/jobs/temple-health/registered-nurse-per-diem-pacu-jeanes-campus?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | Jefferson Health | [Patient Care Tech PRN Days, B-1 Acute Care Elderly](https://nursingjobs.now/jobs/jefferson-health/patient-care-tech-prn-days-b-1-acute-care-elderly?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
+| Shriners Children's | [Registered Nurse- Inpatient Srervices](https://nursingjobs.now/jobs/shriners-childrens/registered-nurse-inpatient-srervices?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | Affinity Hospice Management | [Hospice CNA](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-cna?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 24 |
 | Jefferson Health | [Intensive Care Nursery RN, Unit Per Diem Nights](https://nursingjobs.now/jobs/jefferson-health/intensive-care-nursery-rn-unit-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
 | Marquis Health Consulting Services | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/marquis-health-consulting-services/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | $16-$28.50/hr | Dec 23 |
@@ -27,7 +29,6 @@ description: "32 open per diem and PRN jobs in Philadelphia, Pennsylvania, with 
 | Merakey | [Psychiatric Mental Health Nurse Practitioner (PMHNP) - PRN](https://nursingjobs.now/jobs/merakey/psychiatric-mental-health-nurse-practitioner-pmhnp-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |
 | Temple Health | [Advanced Practice Provider, SICU, Per Diem, Temple University Hospital - Main Campus](https://nursingjobs.now/jobs/temple-health/advanced-practice-provider-sicu-per-diem-temple-university-hospital-main-campus?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |
 | Temple Health | [Nursing Assistant 1 Med Surg Unit Per Diem Fox Chase Cancer Center](https://nursingjobs.now/jobs/temple-health/nursing-assistant-1-med-surg-unit-per-diem-fox-chase-cancer-center?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |
-| Temple Health | [Nursing Assistant 3A Med Surg Unit Per Diem Fox Chase Cancer Center](https://nursingjobs.now/jobs/temple-health/nursing-assistant-3a-med-surg-unit-per-diem-fox-chase-cancer-center?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |
 | Temple Health | [Nursing Assistant, 2C Med Surg, Per Diem, Jeanes Campus](https://nursingjobs.now/jobs/temple-health/nursing-assistant-2c-med-surg-per-diem-jeanes-campus?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |
 | Temple Health | [Nursing Assistant, Telemetry Unit, Per Diem, Jeanes Campus](https://nursingjobs.now/jobs/temple-health/nursing-assistant-telemetry-unit-per-diem-jeanes-campus?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |
 | Temple Health | [PRN RN Hemodialysis](https://nursingjobs.now/jobs/temple-health/prn-rn-hemodialysis?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |

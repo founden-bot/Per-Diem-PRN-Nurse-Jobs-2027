@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Meridian, MS (2027)"
-description: "7 open per diem and PRN jobs in Meridian, Mississippi, with the pay each posting states. Updated every day."
+description: "8 open per diem and PRN jobs in Meridian, Mississippi, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Meridian, MS (2027)
 
-**7 open per diem and PRN jobs in Meridian, MS, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Mississippi, with filters](https://nursingjobs.now/prn-jobs/mississippi?utm_source=github&utm_medium=per-diem-jobs-list).
+**8 open per diem and PRN jobs in Meridian, MS, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Mississippi, with filters](https://nursingjobs.now/prn-jobs/mississippi?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Mississippi](../states/mississippi.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MS&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -18,5 +18,6 @@ description: "7 open per diem and PRN jobs in Meridian, Mississippi, with the pa
 | Ochsner Health | [RN - Telemetry & Medsurg - PRN - Nights](https://nursingjobs.now/jobs/ochsner-health/rn-telemetry-medsurg-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 14 |
 | Ochsner Health | [RN - Specialty / MedSurg - PRN - Nights](https://nursingjobs.now/jobs/ochsner-health/rn-specialty-medsurg-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 8 |
 | Ochsner Health | [RN - Specialty / Medsurg - PRN - Day Shift](https://nursingjobs.now/jobs/ochsner-health/rn-specialty-medsurg-prn-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 8 |
+| Ochsner Health | [CNA - Orthopedic & Medsurg - PRN](https://nursingjobs.now/jobs/ochsner-health/cna-orthopedic-medsurg-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 30 |
 | Ochsner Health | [RN - Heart Station - PRN](https://nursingjobs.now/jobs/ochsner-health/rn-heart-station-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 30 |
 | Ochsner Health | [RN - Telemetry - PRN - Nights](https://nursingjobs.now/jobs/ochsner-health/rn-telemetry-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 30 |

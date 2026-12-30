@@ -5,14 +5,16 @@ description: "Open per diem and PRN jobs at Virtua Health, with the pay each pos
 
 # Virtua Health: per diem and PRN jobs (2027)
 
-**17 open per diem and PRN jobs at Virtua Health, from its own job site. Updated Dec 29, 2026.** [Virtua Health on NursingJobs.Now](https://nursingjobs.now/employers/virtua-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**19 open per diem and PRN jobs at Virtua Health, from its own job site. Updated Dec 30, 2026.** [Virtua Health on NursingJobs.Now](https://nursingjobs.now/employers/virtua-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Per Diem - Neurocritical Care Nurse Practitioner/Physician Assistant - Camden, NJ](https://nursingjobs.now/jobs/virtua-health/per-diem-neurocritical-care-nurse-practitioner-physician-assistant-camden-nj?utm_source=github&utm_medium=per-diem-jobs-list) | Camden, NJ |  | Dec 29 |
+| [RN - Per Diem Level 1 Med Surg 4A/2B Voorhees](https://nursingjobs.now/jobs/virtua-health/rn-per-diem-level-1-med-surg-4a-2b-voorhees?utm_source=github&utm_medium=per-diem-jobs-list) | Voorhees Township, NJ |  | Dec 29 |
 | [Med Surg/Renal Registered Nurse- Per Diem Night](https://nursingjobs.now/jobs/virtua-health/med-surg-renal-registered-nurse-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list) | Mount Holly Township, NJ |  | Dec 24 |
 | [Behavioral Health RN Per Diem- Willingboro](https://nursingjobs.now/jobs/virtua-health/behavioral-health-rn-per-diem-willingboro?utm_source=github&utm_medium=per-diem-jobs-list) | Willingboro Township, NJ |  | Dec 23 |
 | [Birth Assistant RN, Per Diem, Voorhees](https://nursingjobs.now/jobs/virtua-health/birth-assistant-rn-per-diem-voorhees?utm_source=github&utm_medium=per-diem-jobs-list) | Voorhees Township, NJ |  | Dec 23 |

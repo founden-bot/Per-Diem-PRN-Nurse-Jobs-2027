@@ -5,15 +5,16 @@ description: "Open per diem and PRN jobs at Benchmark Senior Living, with the pa
 
 # Benchmark Senior Living: per diem and PRN jobs (2027)
 
-**12 open per diem and PRN jobs at Benchmark Senior Living, from its own job site. Updated Dec 29, 2026.** [Benchmark Senior Living on NursingJobs.Now](https://nursingjobs.now/employers/benchmark-senior-living?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**13 open per diem and PRN jobs at Benchmark Senior Living, from its own job site. Updated Dec 30, 2026.** [Benchmark Senior Living on NursingJobs.Now](https://nursingjobs.now/employers/benchmark-senior-living?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Per Diem LPN](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | South Windsor, CT and 1 more |  | Dec 27 |
+| [Per Diem - RN Nurse](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-rn-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Middletown, RI |  | Dec 29 |
+| [Per Diem LPN](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | South Windsor, CT and 2 more |  | Dec 27 |
 | [CNA/HHA - Assisted Living - Part Time and Per Diem](https://nursingjobs.now/jobs/benchmark-senior-living/cna-hha-assisted-living-part-time-and-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Lincoln, MA |  | Dec 18 |
 | [LNA Per Diem](https://nursingjobs.now/jobs/benchmark-senior-living/lna-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Shelburne, VT | up to $26.50/hr | Dec 17 |
 | [CNA Certified Nursing Assistant - Skilled Nursing Rehab - Per Diem](https://nursingjobs.now/jobs/benchmark-senior-living/cna-certified-nursing-assistant-skilled-nursing-rehab-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Lincoln, MA |  | Dec 10 |

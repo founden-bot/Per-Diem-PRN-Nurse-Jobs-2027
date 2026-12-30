@@ -5,16 +5,16 @@ description: "21 open per diem and PRN jobs in New York, New York, with the pay 
 
 # Per Diem and PRN Nurse Jobs in New York, NY (2027)
 
-**21 open per diem and PRN jobs in New York, NY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in New York, with filters](https://nursingjobs.now/prn-jobs/new-york?utm_source=github&utm_medium=per-diem-jobs-list).
+**21 open per diem and PRN jobs in New York, NY, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in New York, with filters](https://nursingjobs.now/prn-jobs/new-york?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in New York](../states/new-york.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=NY&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| NYU Langone Health | [Per Diem Lactation Specialist (RN)](https://nursingjobs.now/jobs/nyu-langone-health/per-diem-lactation-specialist-rn?utm_source=github&utm_medium=per-diem-jobs-list) | $60/hr | Dec 29 |
 | Mount Sinai Health System | [Clinical Nurse-Wound Care-WOCN-Mount Sinai Hospital-Per Diem/Days](https://nursingjobs.now/jobs/mount-sinai-health-system/clinical-nurse-wound-care-wocn-mount-sinai-hospital-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
-| Mount Sinai Health System | [Staff Nurse - Inpatient BMT Oncology - Mount Sinai Hospital - Per Diem Days](https://nursingjobs.now/jobs/mount-sinai-health-system/staff-nurse-inpatient-bmt-oncology-mount-sinai-hospital-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | NewYork-Presbyterian | [Staff Nurse - RN - Operating Room - Per Diem - Rotating](https://nursingjobs.now/jobs/newyork-presbyterian/staff-nurse-rn-operating-room-per-diem-rotating?utm_source=github&utm_medium=per-diem-jobs-list) | $86.2600/hr | Dec 28 |
 | Mount Sinai Health System | [Clinical Coordinator RN - Oncology Office Practice - Mount Sinai Hospital - Per Diem Days](https://nursingjobs.now/jobs/mount-sinai-health-system/clinical-coordinator-rn-oncology-office-practice-mount-sinai-hospital-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | $85.94/hr | Dec 26 |
 | Medcor | [Family Nurse Practitioner or Physician Assistant - (PRN)](https://nursingjobs.now/jobs/medcor/family-nurse-practitioner-or-physician-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $64-$83.05/hr | Dec 24 |

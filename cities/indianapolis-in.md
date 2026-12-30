@@ -1,19 +1,18 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Indianapolis, IN (2027)"
-description: "10 open per diem and PRN jobs in Indianapolis, Indiana, with the pay each posting states. Updated every day."
+description: "9 open per diem and PRN jobs in Indianapolis, Indiana, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Indianapolis, IN (2027)
 
-**10 open per diem and PRN jobs in Indianapolis, IN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Indiana, with filters](https://nursingjobs.now/prn-jobs/indiana?utm_source=github&utm_medium=per-diem-jobs-list).
+**9 open per diem and PRN jobs in Indianapolis, IN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Indiana, with filters](https://nursingjobs.now/prn-jobs/indiana?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Indiana](../states/indiana.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=IN&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | $34.95-$84.15/hr | Dec 28 |
 | Affinity Hospice Management | [Hospice CNA](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-cna?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 24 |
 | Recovery Centers of America | [Licensed Practical Nurse](https://nursingjobs.now/jobs/recovery-centers-of-america/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
 | Recovery Centers of America | [Registered Nurse](https://nursingjobs.now/jobs/recovery-centers-of-america/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |

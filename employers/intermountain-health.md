@@ -5,16 +5,16 @@ description: "Open per diem and PRN jobs at Intermountain Health, with the pay e
 
 # Intermountain Health: per diem and PRN jobs (2027)
 
-**29 open per diem and PRN jobs at Intermountain Health, from its own job site. Updated Dec 29, 2026.** [Intermountain Health on NursingJobs.Now](https://nursingjobs.now/employers/intermountain-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**28 open per diem and PRN jobs at Intermountain Health, from its own job site. Updated Dec 30, 2026.** [Intermountain Health on NursingJobs.Now](https://nursingjobs.now/employers/intermountain-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Registered Nurse Labor and Delivery PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-labor-and-delivery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wheat Ridge, CO and 2 more | $37.45-$57.29/hr | Dec 28 |
-| [Registered Nurse NICU PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-nicu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Brighton, CO and 2 more | $37.45-$57.29/hr | Dec 28 |
+| [Registered Nurse NICU PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-nicu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Brighton, CO and 1 more | $37.45-$57.29/hr | Dec 28 |
 | [Registered Nurse Operating Room PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-operating-room-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, CO and 2 more | $35.22-$57.29/hr | Dec 28 |
 | [Registered Nurse Interventional Radiology PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-interventional-radiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wheat Ridge, CO | $37.45-$57.29/hr | Dec 23 |
 | [Registered Nurse Heart and Vascular PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-heart-and-vascular-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, CO and 1 more | $35.22-$53.29/hr | Dec 22 |
@@ -27,7 +27,6 @@ description: "Open per diem and PRN jobs at Intermountain Health, with the pay e
 | [Behavioral Health Nurse PRN](https://nursingjobs.now/jobs/intermountain-health/behavioral-health-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Salt Lake City, UT | $35.22-$53.29/hr | Dec 17 |
 | [Registered Nurse ICU PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Billings, MT | $38.37-$57.29/hr | Dec 17 |
 | [Registered Nurse Inpatient Wound Care PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-inpatient-wound-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, CO | $37.45-$57.29/hr | Dec 17 |
-| [Registered Nurse Transplant Organ Procurement and Perfusion PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-transplant-organ-procurement-and-perfusion-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Murray, UT and 1 more | $41.20-$62.17/hr | Dec 17 |
 | [Emergency Tech EMT PRN](https://nursingjobs.now/jobs/intermountain-health/emergency-tech-emt-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Billings, MT | $19.50-$26.48/hr | Dec 15 |
 | [Registered Nurse Home Health PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO | $37.45-$57.29/hr | Dec 15 |
 | [Family Medicine APP - PRN](https://nursingjobs.now/jobs/intermountain-health/family-medicine-app-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Provo, UT and 2 more | $62.01-$79.24/hr | Dec 14 |

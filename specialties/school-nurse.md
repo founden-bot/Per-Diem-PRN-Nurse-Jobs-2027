@@ -5,9 +5,9 @@ description: "5 open jobs whose title says School nurse, with the place and the 
 
 # Per Diem (PRN) School Nurse Jobs (2027)
 
-**5 open jobs whose title names this work, in 4 states. Updated Dec 29, 2026.**
+**5 open jobs whose title names this work, in 4 states. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [School nurse pay, state by state](https://nursingjobs.now/salaries/school-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 

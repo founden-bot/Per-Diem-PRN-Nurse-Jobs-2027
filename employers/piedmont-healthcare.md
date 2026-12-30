@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Piedmont Healthcare, with the pay ea
 
 # Piedmont Healthcare: per diem and PRN jobs (2027)
 
-**21 open per diem and PRN jobs at Piedmont Healthcare, from its own job site. Updated Dec 29, 2026.** [Piedmont Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/piedmont-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**21 open per diem and PRN jobs at Piedmont Healthcare, from its own job site. Updated Dec 30, 2026.** [Piedmont Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/piedmont-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 

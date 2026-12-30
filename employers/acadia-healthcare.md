@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Acadia Healthcare, with the pay each
 
 # Acadia Healthcare: per diem and PRN jobs (2027)
 
-**17 open per diem and PRN jobs at Acadia Healthcare, from its own job site. Updated Dec 29, 2026.** [Acadia Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/acadia-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**16 open per diem and PRN jobs at Acadia Healthcare, from its own job site. Updated Dec 30, 2026.** [Acadia Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/acadia-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -27,6 +27,5 @@ description: "Open per diem and PRN jobs at Acadia Healthcare, with the pay each
 | [Registered Nurse - PRN Weekends](https://nursingjobs.now/jobs/acadia-healthcare/registered-nurse-prn-weekends?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN |  | Dec 10 |
 | [PRN Registered Nurse (RN)](https://nursingjobs.now/jobs/acadia-healthcare/prn-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ and 3 more |  | Dec 9 |
 | [RN PRN Admissions - Intake Behavioral Health](https://nursingjobs.now/jobs/acadia-healthcare/rn-prn-admissions-intake-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN |  | Dec 7 |
-| [RN Admissions PRN](https://nursingjobs.now/jobs/acadia-healthcare/rn-admissions-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, LA and 3 more |  | Dec 4 |
 | [RN / LPN (PRN)](https://nursingjobs.now/jobs/acadia-healthcare/rn-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sheboygan, WI |  | Dec 3 |
 | [Nurse Practitioner - Substance Use Disorders](https://nursingjobs.now/jobs/acadia-healthcare/nurse-practitioner-substance-use-disorders?utm_source=github&utm_medium=per-diem-jobs-list) | Williamsburg, PA |  | Nov 18 |

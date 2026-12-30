@@ -5,9 +5,9 @@ description: "5 open per diem and PRN jobs in Austin, Texas, with the pay each p
 
 # Per Diem and PRN Nurse Jobs in Austin, TX (2027)
 
-**5 open per diem and PRN jobs in Austin, TX, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Texas, with filters](https://nursingjobs.now/prn-jobs/texas?utm_source=github&utm_medium=per-diem-jobs-list).
+**5 open per diem and PRN jobs in Austin, TX, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Texas, with filters](https://nursingjobs.now/prn-jobs/texas?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Texas](../states/texas.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=TX&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 

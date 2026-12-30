@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Johns Hopkins Medicine, with the pay
 
 # Johns Hopkins Medicine: per diem and PRN jobs (2027)
 
-**6 open per diem and PRN jobs at Johns Hopkins Medicine, from its own job site. Updated Dec 29, 2026.** [Johns Hopkins Medicine on NursingJobs.Now](https://nursingjobs.now/employers/johns-hopkins-medicine?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**7 open per diem and PRN jobs at Johns Hopkins Medicine, from its own job site. Updated Dec 30, 2026.** [Johns Hopkins Medicine on NursingJobs.Now](https://nursingjobs.now/employers/johns-hopkins-medicine?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Registered Nurse II PRN - Occupational Health - Bethesda, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/registered-nurse-ii-prn-occupational-health-bethesda-md?utm_source=github&utm_medium=per-diem-jobs-list) | Bethesda, MD |  | Dec 29 |
 | [APP (NP - PA) - NICU PRN - Main Campus - St. Petersburg, FL](https://nursingjobs.now/jobs/johns-hopkins-medicine/app-np-pa-nicu-prn-main-campus-st-petersburg-fl?utm_source=github&utm_medium=per-diem-jobs-list) | St. Petersburg, FL |  | Dec 22 |
 | [Nurse Practitioner I - PRN - OCC HEALTH - Bethesda, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/nurse-practitioner-i-prn-occ-health-bethesda-md?utm_source=github&utm_medium=per-diem-jobs-list) | Bethesda, MD |  | Dec 22 |
 | [Nurse Practitioner I - PRN - OCC HEALTH - Washington, DC](https://nursingjobs.now/jobs/johns-hopkins-medicine/nurse-practitioner-i-prn-occ-health-washington-dc?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, DC |  | Dec 22 |

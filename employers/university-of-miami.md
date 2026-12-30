@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at University of Miami, with the pay ea
 
 # University of Miami: per diem and PRN jobs (2027)
 
-**12 open per diem and PRN jobs at University of Miami, from its own job site. Updated Dec 29, 2026.** [University of Miami on NursingJobs.Now](https://nursingjobs.now/employers/university-of-miami?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**10 open per diem and PRN jobs at University of Miami, from its own job site. Updated Dec 30, 2026.** [University of Miami on NursingJobs.Now](https://nursingjobs.now/employers/university-of-miami?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -18,8 +18,6 @@ description: "Open per diem and PRN jobs at University of Miami, with the pay ea
 | [Registered Nurse - PACU - Per Diem Days](https://nursingjobs.now/jobs/university-of-miami/registered-nurse-pacu-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Miami, FL |  | Dec 24 |
 | [Registered Nurse - Specialty - Operating Room - Per Diem](https://nursingjobs.now/jobs/university-of-miami/registered-nurse-specialty-operating-room-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Doral, FL and 1 more |  | Dec 24 |
 | [Registered Nurse 2 – Operating Room - Per Diem](https://nursingjobs.now/jobs/university-of-miami/registered-nurse-2-operating-room-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Miami, FL |  | Dec 24 |
-| [Intake Nurse Navigator - Per Diem](https://nursingjobs.now/jobs/university-of-miami/intake-nurse-navigator-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Miami, FL |  | Dec 23 |
-| [Registered Nurse, Intermediate Care Unit, Per Diem](https://nursingjobs.now/jobs/university-of-miami/registered-nurse-intermediate-care-unit-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Miami, FL |  | Dec 23 |
 | [Certified Nursing Assistant, Medical / Surgical, Per Diem (PD)](https://nursingjobs.now/jobs/university-of-miami/certified-nursing-assistant-medical-surgical-per-diem-pd?utm_source=github&utm_medium=per-diem-jobs-list) | Miami, FL |  | Dec 17 |
 | [Certified Registered Nurse Anesthetist - Per Diem (H) - Sole Mia](https://nursingjobs.now/jobs/university-of-miami/certified-registered-nurse-anesthetist-per-diem-h-sole-mia?utm_source=github&utm_medium=per-diem-jobs-list) | North Miami, FL |  | Dec 17 |
 | [Certified Nursing Assistant, Cardiovascular Intensive Care Unit (CVICU), Per Diem (PD)](https://nursingjobs.now/jobs/university-of-miami/certified-nursing-assistant-cardiovascular-intensive-care-unit-cvicu-per-diem-pd?utm_source=github&utm_medium=per-diem-jobs-list) | Miami, FL |  | Dec 11 |

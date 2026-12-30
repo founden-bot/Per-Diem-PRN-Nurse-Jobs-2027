@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Liberty Healthcare Management, with 
 
 # Liberty Healthcare Management: per diem and PRN jobs (2027)
 
-**16 open per diem and PRN jobs at Liberty Healthcare Management, from its own job site. Updated Dec 29, 2026.** [Liberty Healthcare Management on NursingJobs.Now](https://nursingjobs.now/employers/liberty-healthcare-management?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**16 open per diem and PRN jobs at Liberty Healthcare Management, from its own job site. Updated Dec 30, 2026.** [Liberty Healthcare Management on NursingJobs.Now](https://nursingjobs.now/employers/liberty-healthcare-management?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Hospice Registered Nurse](https://nursingjobs.now/jobs/liberty-healthcare-management/hospice-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Siler City, NC and 12 more |  | Dec 29 |
 | [Certified Nursing Assistant - Southport Health and Rehabilitation Center](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-southport-health-and-rehabilitation-center?utm_source=github&utm_medium=per-diem-jobs-list) | Southport, NC |  | Dec 28 |
 | [Licensed Practical Nurse - Liberty Commons of Alamance County](https://nursingjobs.now/jobs/liberty-healthcare-management/licensed-practical-nurse-liberty-commons-of-alamance-county?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, NC |  | Dec 28 |
 | [Licensed Practical Nurse - Southport Health and Rehabilitation Center](https://nursingjobs.now/jobs/liberty-healthcare-management/licensed-practical-nurse-southport-health-and-rehabilitation-center?utm_source=github&utm_medium=per-diem-jobs-list) | Southport, NC |  | Dec 28 |
@@ -22,7 +23,6 @@ description: "Open per diem and PRN jobs at Liberty Healthcare Management, with 
 | [Certified Nursing Assistant - The Oaks](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-the-oaks?utm_source=github&utm_medium=per-diem-jobs-list) | Winston-Salem, NC |  | Dec 23 |
 | [Certified Nursing Assistant - Liberty Commons of Alamance County](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-liberty-commons-of-alamance-county?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, NC |  | Dec 22 |
 | [Hospice Licensed Practical Nurse](https://nursingjobs.now/jobs/liberty-healthcare-management/hospice-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Southern Pines, NC and 3 more |  | Dec 21 |
-| [Hospice Registered Nurse](https://nursingjobs.now/jobs/liberty-healthcare-management/hospice-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Southern Pines, NC and 11 more |  | Dec 21 |
 | [Registered Nurse - Three Rivers Health and Rehabilitation Center](https://nursingjobs.now/jobs/liberty-healthcare-management/registered-nurse-three-rivers-health-and-rehabilitation-center?utm_source=github&utm_medium=per-diem-jobs-list) | Windsor, NC |  | Dec 21 |
 | [Certified Nursing Assistant - Three Rivers Health and Rehabilitation Center](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-three-rivers-health-and-rehabilitation-center?utm_source=github&utm_medium=per-diem-jobs-list) | Windsor, NC |  | Dec 15 |
 | [Certified Nursing Assistant - Liberty Commons of Halifax County](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-liberty-commons-of-halifax-county?utm_source=github&utm_medium=per-diem-jobs-list) | Weldon, NC |  | Dec 10 |

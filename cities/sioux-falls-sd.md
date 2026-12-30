@@ -5,21 +5,21 @@ description: "18 open per diem and PRN jobs in Sioux Falls, South Dakota, with t
 
 # Per Diem and PRN Nurse Jobs in Sioux Falls, SD (2027)
 
-**18 open per diem and PRN jobs in Sioux Falls, SD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in South Dakota, with filters](https://nursingjobs.now/prn-jobs/south-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
+**18 open per diem and PRN jobs in Sioux Falls, SD, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in South Dakota, with filters](https://nursingjobs.now/prn-jobs/south-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in South Dakota](../states/south-dakota.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=SD&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Avera Health | [Patient Care Technician (PCT) / Neuro / PRN](https://nursingjobs.now/jobs/avera-health/patient-care-technician-pct-neuro-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $18.25-$23.75/hr | Dec 29 |
 | Avera Health | [Patient Care Technician (PCT) / Short Stay 3 Medical / PRN](https://nursingjobs.now/jobs/avera-health/patient-care-technician-pct-short-stay-3-medical-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $18.25-$23.75/hr | Dec 28 |
 | Avera Health | [Patient Care Technician / Orthopedic Trauma / PRN](https://nursingjobs.now/jobs/avera-health/patient-care-technician-orthopedic-trauma-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $18.25-$23.75/hr | Dec 28 |
 | Avera Health | [Registered Nurse (RN) / Surgery PRN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-surgery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $31.50-$49.50/hr | Dec 28 |
 | Avera Health | [Patient Care Technician (PCT) / Senior Unit / PRN](https://nursingjobs.now/jobs/avera-health/patient-care-technician-pct-senior-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $18.25-$23.75/hr | Dec 18 |
 | Malone Healthcare | [House Supervisor - 4459 (PRN - Night)](https://nursingjobs.now/jobs/malone-healthcare/house-supervisor-4459-prn-night?utm_source=github&utm_medium=per-diem-jobs-list) | $1,681/wk | Dec 18 |
 | LMMC | [PRN - Certified Medical Assistant , Licensed Practical Nurse, Registered Nurse](https://nursingjobs.now/jobs/lmmc/prn-certified-medical-assistant-licensed-practical-nurse-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |
-| Sanford Health | [Patient Care Technician - Nephrology - PRN](https://nursingjobs.now/jobs/sanford-health/patient-care-technician-nephrology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $16.50-$22.50/hr | Dec 16 |
 | Avera Health | [Registered Nurse (RN) Transfer Center Coordinator PRN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-transfer-center-coordinator-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $35.00-$52.50/hr | Dec 15 |
 | Avera Health | [Registered Nurse (RN) / Wound Care / PRN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-wound-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $29.50-$44.25/hr | Dec 15 |
 | Avera Health | [Registered Nurse (RN) / MCK OP Hospital Infusion / PRN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-mck-op-hospital-infusion-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $31.50-$47.25/hr | Dec 14 |

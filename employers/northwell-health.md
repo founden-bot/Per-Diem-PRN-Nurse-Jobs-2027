@@ -5,17 +5,17 @@ description: "Open per diem and PRN jobs at Northwell Health, with the pay each 
 
 # Northwell Health: per diem and PRN jobs (2027)
 
-**6 open per diem and PRN jobs at Northwell Health, from its own job site. Updated Dec 29, 2026.** [Northwell Health on NursingJobs.Now](https://nursingjobs.now/employers/northwell-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**6 open per diem and PRN jobs at Northwell Health, from its own job site. Updated Dec 30, 2026.** [Northwell Health on NursingJobs.Now](https://nursingjobs.now/employers/northwell-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Registered Nurse Casual (RN) - Operating Room](https://nursingjobs.now/jobs/northwell-health/registered-nurse-casual-rn-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Staten Island, NY | $64.73/hr | Dec 29 |
 | [Registered Nurse - Ambulatory Imaging- Per Diem](https://nursingjobs.now/jobs/northwell-health/registered-nurse-ambulatory-imaging-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Smithtown, NY | $68,000-$115,000/yr | Dec 24 |
 | [Registered Nurse Casual (RN) - OP Oncology Program/Adult Oncology](https://nursingjobs.now/jobs/northwell-health/registered-nurse-casual-rn-op-oncology-program-adult-oncology?utm_source=github&utm_medium=per-diem-jobs-list) | Staten Island, NY | $64.73/hr | Dec 24 |
 | [RN Per Diem & Contract - FlexStaff](https://nursingjobs.now/jobs/northwell-health/rn-per-diem-contract-flexstaff?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Success, NY and 1 more | $52-$95/hr | Dec 22 |
-| [Registered Nurse, Per Diem/Contracts - FlexStaff](https://nursingjobs.now/jobs/northwell-health/registered-nurse-per-diem-contracts-flexstaff?utm_source=github&utm_medium=per-diem-jobs-list) | Manhasset, NY | $52-$95/hr | Dec 21 |
 | [Registered Nurse, ICU - Per Diem/Contracts - FlexStaff](https://nursingjobs.now/jobs/northwell-health/registered-nurse-icu-per-diem-contracts-flexstaff?utm_source=github&utm_medium=per-diem-jobs-list) | Mount Kisco, NY | $52-$90/hr | Dec 17 |
 | [Nurse Practitioner Per Diem](https://nursingjobs.now/jobs/northwell-health/nurse-practitioner-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Staten Island, NY | $121,200-$212,100/yr | Nov 19 |

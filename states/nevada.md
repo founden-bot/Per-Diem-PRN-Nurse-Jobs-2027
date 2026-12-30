@@ -1,28 +1,28 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Nevada (2027)"
-description: "92 open per diem and PRN jobs in Nevada, at Universal Health Services, Nursa, Carson Tahoe Health and others, with the pay each posting states. Updated every day."
+description: "90 open per diem and PRN jobs in Nevada, at Universal Health Services, Nursa, LifePoint Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Nevada (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New per diem and PRN jobs in Nevada by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=NV&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Reno](../cities/reno-nv.md) (22), [Las Vegas](../cities/las-vegas-nv.md) (19), [Carson City](../cities/carson-city-nv.md) (6), [Elko](../cities/elko-nv.md) (5)
+By city: [Reno](../cities/reno-nv.md) (22), [Las Vegas](../cities/las-vegas-nv.md) (19), [Elko](../cities/elko-nv.md) (5)
 
 ## RNs and LPNs
 
-**62 open in Nevada. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $44.92 and $55.75, with $53.21 in the middle. The 35 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/nevada?utm_source=github&utm_medium=per-diem-jobs-list).
+**62 open in Nevada. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.92 and $55.75, with $53.21 in the middle. The 35 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/nevada?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Las Vegas, NV and 132 more |  | Dec 29 |
+| LifeCare Home Health | [IPU Hospice Registered Nurse PRN](https://nursingjobs.now/jobs/lifecare-home-health/ipu-hospice-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Las Vegas, NV |  | Dec 29 |
+| LifePoint Health | [Registered Nurse (RN) ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Elko, NV and 33 more |  | Dec 29 |
 | Renown Health | [Registered Nurse](https://nursingjobs.now/jobs/renown-health/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Reno, NV | $35.22-$55.61/hr | Dec 29 |
 | LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Elko, NV and 28 more |  | Dec 28 |
-| LifePoint Health | [Registered Nurse (RN) - (ICU)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Elko, NV and 33 more |  | Dec 28 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $34.98 per hour - North Las Vegas, NV](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-34-98-per-hour-north-las-vegas-nv?utm_source=github&utm_medium=per-diem-jobs-list) | North Las Vegas, NV | $34.98/hr | Dec 28 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing, GERO, VENT $44.41 per hour - Reno, NV](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-gero-vent-44-41-per-hour-reno-nv?utm_source=github&utm_medium=per-diem-jobs-list) | Reno, NV | $44.41/hr | Dec 28 |
 | Nursa | [Per Diem Registered Nurse RN - Intensive Care Unit (ICU), MSTELE, LTACH $54.01 per hour - Reno, NV](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-intensive-care-unit-icu-mstele-ltach-54-01-per-hour-reno-nv?utm_source=github&utm_medium=per-diem-jobs-list) | Reno, NV | $54.01/hr | Dec 28 |
@@ -57,11 +57,12 @@ By city: [Reno](../cities/reno-nv.md) (22), [Las Vegas](../cities/las-vegas-nv.m
 
 ## Nursing assistants and technicians
 
-**22 open in Nevada. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $18.42 and $25.24, with $22.75 in the middle. The 22 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/nevada?utm_source=github&utm_medium=per-diem-jobs-list).
+**20 open in Nevada. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.42 and $25.24, with $22.75 in the middle. The 20 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/nevada?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Certified Nurse Aide CNA](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Elko, NV and 28 more |  | Dec 28 |
+| LifePoint Health | [Certified Nurse Aide (CNA)](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Elko, NV and 29 more |  | Dec 29 |
+| PACS Group | [CNA PRN](https://nursingjobs.now/jobs/pacs-group/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Las Vegas, NV and 17 more |  | Dec 29 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Intensive Care Unit (ICU), MSTELE, LTACH $25.93 per hour - Reno, NV](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-intensive-care-unit-icu-mstele-ltach-25-93-per?utm_source=github&utm_medium=per-diem-jobs-list) | Reno, NV | $25.93/hr | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Pediatric, Skilled Nursing, VENT $26.65 per hour - Reno, NV](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-pediatric-skilled-nursing-vent-26-65-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Reno, NV | $26.65/hr | Dec 28 |
 | ScionHealth | [Certified Nursing Assistant CNA Per Diem Days](https://nursingjobs.now/jobs/scionhealth/certified-nursing-assistant-cna-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Las Vegas, NV and 2 more | $16.88-$30.17/hr | Dec 28 |
@@ -71,22 +72,19 @@ By city: [Reno](../cities/reno-nv.md) (22), [Las Vegas](../cities/las-vegas-nv.m
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Intensive Care Unit (ICU), MSTELE, LTACH $24.01 per hour - Reno, NV](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-intensive-care-unit-icu-mstele-ltach-24-01-per?utm_source=github&utm_medium=per-diem-jobs-list) | Reno, NV | $24.01/hr | Dec 22 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Intensive Care Unit (ICU), MSTELE, LTACH $26.65 per hour - Reno, NV](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-intensive-care-unit-icu-mstele-ltach-26-65-per?utm_source=github&utm_medium=per-diem-jobs-list) | Reno, NV | $26.65/hr | Dec 22 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Home Health $18.01 per hour - Las Vegas, NV](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-home-health-18-01-per-hour-las-vegas-nv?utm_source=github&utm_medium=per-diem-jobs-list) | Las Vegas, NV | $18.01/hr | Dec 21 |
-| PACS Group | [CNA, PRN](https://nursingjobs.now/jobs/pacs-group/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Las Vegas, NV and 16 more |  | Dec 21 |
 | Chapters Health System | [Per Diem Certified Nursing Assistant - Home Care](https://nursingjobs.now/jobs/chapters-health-system/per-diem-certified-nursing-assistant-home-care?utm_source=github&utm_medium=per-diem-jobs-list) | Las Vegas, NV |  | Dec 18 |
 | Universal Health Services | [Nursing Student Apprentice MS Tele V (Per Diem Varied)](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-ms-tele-v-per-diem-varied?utm_source=github&utm_medium=per-diem-jobs-list) | Henderson, NV | $18/hr | Dec 15 |
 | Universal Health Services | [Unit Clerk/Certified Nursing Assistant- SICU (Per Diem)](https://nursingjobs.now/jobs/universal-health-services/unit-clerk-certified-nursing-assistant-sicu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Las Vegas, NV | $18-$23.31/hr | Dec 15 |
 | Universal Health Services | [SENIOR ER TECH, Per Diem](https://nursingjobs.now/jobs/universal-health-services/senior-er-tech-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Reno, NV | $21.15-$30.14/hr | Dec 11 |
-| Carson Tahoe Health | [Patient Care Sitter](https://nursingjobs.now/jobs/carson-tahoe-health/patient-care-sitter?utm_source=github&utm_medium=per-diem-jobs-list) | Carson City, NV |  | Dec 7 |
 | Universal Health Services | [Nursing Student Apprentice IMC (Per Diem Varied)](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-imc-per-diem-varied?utm_source=github&utm_medium=per-diem-jobs-list) | Henderson, NV | $18/hr | Dec 6 |
 | Cross Country Healthcare | [Per Diem Certified Nurse Assistant - Long Term Care - Boulder City, NV](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-certified-nurse-assistant-long-term-care-boulder-city-nv?utm_source=github&utm_medium=per-diem-jobs-list) | Boulder City, NV |  | Dec 2 |
 | Universal Health Services | [Nursing Student Apprentice MS Tele 4E (Per Diem Days)](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-ms-tele-4e-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Henderson, NV | $18/hr | Dec 1 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Acute Care $19.63 per hour - Las Vegas, NV](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-acute-care-19-63-per-hour-las-vegas-nv?utm_source=github&utm_medium=per-diem-jobs-list) | Las Vegas, NV | $19.63/hr | Nov 29 |
 | Universal Health Services | [CNA, Float Pool, Per Diem](https://nursingjobs.now/jobs/universal-health-services/cna-float-pool-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Reno, NV | $18.13-$27.20/hr | Nov 17 |
-| Carson Tahoe Health | [Certified Nursing Assistant I per Diem](https://nursingjobs.now/jobs/carson-tahoe-health/certified-nursing-assistant-i-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Carson City, NV |  | Nov 16 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**8 open in Nevada. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $65.99 and $77.50, with $72.50 in the middle. The 8 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/nevada?utm_source=github&utm_medium=per-diem-jobs-list).
+**8 open in Nevada. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $65.99 and $77.50, with $72.50 in the middle. The 8 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/nevada?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

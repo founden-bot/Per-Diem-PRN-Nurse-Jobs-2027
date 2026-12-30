@@ -5,15 +5,18 @@ description: "Open per diem and PRN jobs at Mercy, with the pay each posting sta
 
 # Mercy: per diem and PRN jobs (2027)
 
-**36 open per diem and PRN jobs at Mercy, from its own job site. Updated Dec 29, 2026.** [Mercy on NursingJobs.Now](https://nursingjobs.now/employers/mercy?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**36 open per diem and PRN jobs at Mercy, from its own job site. Updated Dec 30, 2026.** [Mercy on NursingJobs.Now](https://nursingjobs.now/employers/mercy?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [RN – Emergency Department (ED) – GIG/PRN / $40/Hr + Shift Incentives](https://nursingjobs.now/jobs/mercy/rn-emergency-department-ed-gig-prn-40-hr-shift-incentives?utm_source=github&utm_medium=per-diem-jobs-list) | Ada, OK | $40/hr | Dec 29 |
+| [Registered Nurse - ICU (PRN)](https://nursingjobs.now/jobs/mercy/registered-nurse-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rogers, AR |  | Dec 29 |
 | [PRN Nurse Anesthetist - Mercy Hospital Perry, Perryville, MO](https://nursingjobs.now/jobs/mercy/prn-nurse-anesthetist-mercy-hospital-perry-perryville-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Perryville, MO |  | Dec 28 |
+| [RN - Pre-OP/Post-OP - PRN - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-pre-op-post-op-prn-mercy-jefferson?utm_source=github&utm_medium=per-diem-jobs-list) | Festus, MO |  | Dec 28 |
 | [RN - Co-Worker Health (PRN Days)](https://nursingjobs.now/jobs/mercy/rn-co-worker-health-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 23 |
 | [Registered Nurse (RN) - Pain Management & Spine Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 22 |
 | [Registered Nurse-PRN- Mercy St. Francis ER](https://nursingjobs.now/jobs/mercy/registered-nurse-prn-mercy-st-francis-er?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain View, MO |  | Dec 17 |
@@ -26,7 +29,6 @@ description: "Open per diem and PRN jobs at Mercy, with the pay each posting sta
 | [(PRN) Physician Assistant or Nurse Practitioner - Emergency Medicine - Oklahoma City](https://nursingjobs.now/jobs/mercy/prn-physician-assistant-or-nurse-practitioner-emergency-medicine-oklahoma-city?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK |  | Dec 4 |
 | [Registered Nurse - OB Emergency Department / PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-ob-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK |  | Dec 4 |
 | [LPN, Ortho, PRN](https://nursingjobs.now/jobs/mercy/lpn-ortho-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 2 |
-| [RN Dialysis (PRN)](https://nursingjobs.now/jobs/mercy/rn-dialysis-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Smith, AR |  | Dec 2 |
 | [RN- Cardiac Tele- PRN](https://nursingjobs.now/jobs/mercy/rn-cardiac-tele-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 1 |
 | [Registered Nurse -PRN-Mercy Aurora ER](https://nursingjobs.now/jobs/mercy/registered-nurse-prn-mercy-aurora-er?utm_source=github&utm_medium=per-diem-jobs-list) | Aurora, MO |  | Nov 25 |
 | [Registered Nurse (PRN)](https://nursingjobs.now/jobs/mercy/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Joplin, MO |  | Nov 24 |
@@ -35,8 +37,6 @@ description: "Open per diem and PRN jobs at Mercy, with the pay each posting sta
 | [Registered Nurse - PRN ER Aurora](https://nursingjobs.now/jobs/mercy/registered-nurse-prn-er-aurora?utm_source=github&utm_medium=per-diem-jobs-list) | Aurora, MO |  | Nov 20 |
 | [LPN - PRN, Days, Primary Care Clinic](https://nursingjobs.now/jobs/mercy/lpn-prn-days-primary-care-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | Cape Girardeau, MO |  | Nov 17 |
 | [Nurse Technician - CVPCU, PRN](https://nursingjobs.now/jobs/mercy/nurse-technician-cvpcu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 28 |
-| [Nurse Technician- Facility Float Pool (PRN)](https://nursingjobs.now/jobs/mercy/nurse-technician-facility-float-pool-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Smith, AR | $18.00/hr | Dec 28 |
-| [RN - Pre-OP/Post-OP - PRN - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-pre-op-post-op-prn-mercy-jefferson?utm_source=github&utm_medium=per-diem-jobs-list) | Festus, MO |  | Dec 28 |
 | [Nurse Technician-NT - PRN- Part Time Cassville](https://nursingjobs.now/jobs/mercy/nurse-technician-nt-prn-part-time-cassville?utm_source=github&utm_medium=per-diem-jobs-list) | Cassville, MO |  | Dec 21 |
 | [Patient Care Associate-PCA-Surgical & Orthopedic Unit-PRN- ALL SHIFTS](https://nursingjobs.now/jobs/mercy/patient-care-associate-pca-surgical-orthopedic-unit-prn-all-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, MO |  | Dec 14 |
 | [Registered Nurse - Labor & Birth / Nights, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-labor-birth-nights-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK |  | Dec 4 |

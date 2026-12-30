@@ -1,26 +1,30 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Boston, MA (2027)"
-description: "33 open per diem and PRN jobs in Boston, Massachusetts, with the pay each posting states. Updated every day."
+description: "35 open per diem and PRN jobs in Boston, Massachusetts, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Boston, MA (2027)
 
-**33 open per diem and PRN jobs in Boston, MA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Massachusetts, with filters](https://nursingjobs.now/prn-jobs/massachusetts?utm_source=github&utm_medium=per-diem-jobs-list).
+**35 open per diem and PRN jobs in Boston, MA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Massachusetts, with filters](https://nursingjobs.now/prn-jobs/massachusetts?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Massachusetts](../states/massachusetts.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| One Medical | [Per Diem Family Nurse Practitioner or Physician Assistant (Casual Employee)](https://nursingjobs.now/jobs/one-medical/per-diem-family-nurse-practitioner-or-physician-assistant-casual-employee?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
+| Beth Israel Lahey Health | [Hematology Oncology Treatment RN, Per-Diem Days](https://nursingjobs.now/jobs/beth-israel-lahey-health/hematology-oncology-treatment-rn-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | $38.00-$98.19/hr | Dec 29 |
+| Beth Israel Lahey Health | [Registered Nurse - Cardiac Surgery (Per Diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-cardiac-surgery-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $38.00-$98.19/hr | Dec 29 |
+| Boston Medical Center | [Registered Nurse, Adult Primary Care/General Internal Medicine, Per Diem](https://nursingjobs.now/jobs/boston-medical-center/registered-nurse-adult-primary-care-general-internal-medicine-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $41.59-$102.00/hr | Dec 29 |
+| Dana-Farber Cancer Institute | [Per Diem Research Nurse - SAC](https://nursingjobs.now/jobs/dana-farber-cancer-institute/per-diem-research-nurse-sac?utm_source=github&utm_medium=per-diem-jobs-list) | $44.14-$109.51/hr | Dec 29 |
+| Mass General Brigham | [Interventional Radiology/Nephrology Nurse - Per Diem- Faulkner](https://nursingjobs.now/jobs/mass-general-brigham/interventional-radiology-nephrology-nurse-per-diem-faulkner?utm_source=github&utm_medium=per-diem-jobs-list) | $41.36-$100.00/hr | Dec 29 |
 | Beth Israel Lahey Health | [Patient Care Technician - BIDMC Neurosciences (Per Diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/patient-care-technician-bidmc-neurosciences-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $20.50-$27.59/hr | Dec 28 |
 | Beth Israel Lahey Health | [Patient Care Technician Per Diem](https://nursingjobs.now/jobs/beth-israel-lahey-health/patient-care-technician-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $20.50-$27.59/hr | Dec 28 |
+| One Medical | [Per Diem Family Nurse Practitioner or Physician Assistant (Casual Employee)](https://nursingjobs.now/jobs/one-medical/per-diem-family-nurse-practitioner-or-physician-assistant-casual-employee?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | Mass General Brigham | [Nursing Supervisor Per Diem E/N Faulkner](https://nursingjobs.now/jobs/mass-general-brigham/nursing-supervisor-per-diem-e-n-faulkner?utm_source=github&utm_medium=per-diem-jobs-list) | $53.45-$77.78/hr | Dec 24 |
 | Beth Israel Lahey Health | [Patient Care Technician - Per Diem (BIDMC)](https://nursingjobs.now/jobs/beth-israel-lahey-health/patient-care-technician-per-diem-bidmc?utm_source=github&utm_medium=per-diem-jobs-list) | $20.50-$27.59/hr | Dec 23 |
 | Boston Medical Center | [Labor & Delivery Registered Nurse Per Diem](https://nursingjobs.now/jobs/boston-medical-center/labor-delivery-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $39.80-$93.69/hr | Dec 23 |
 | Mass General Brigham | [Emergency Nurse Per Diem Faulkner](https://nursingjobs.now/jobs/mass-general-brigham/emergency-nurse-per-diem-faulkner?utm_source=github&utm_medium=per-diem-jobs-list) | $41.36-$100.00/hr | Dec 23 |
-| Mass General Brigham | [Patient Transport Associate – Per Diem](https://nursingjobs.now/jobs/mass-general-brigham/patient-transport-associate-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $17.71-$24.28/hr | Dec 23 |
 | Beth Israel Lahey Health | [Registered Nurse Childbirth Educator, Antepartum/Postpartum- Per diem, Rotating](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-childbirth-educator-antepartum-postpartum-per-diem-rotating?utm_source=github&utm_medium=per-diem-jobs-list) | $38.00-$98.19/hr | Dec 22 |
 | Boston Medical Center | [Registered Nurse, Faster Paths, Per Diem](https://nursingjobs.now/jobs/boston-medical-center/registered-nurse-faster-paths-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $34.38-$50.00/hr | Dec 22 |
 | Boston Medical Center | [Registered Nurse, IV Team (Per Diem)](https://nursingjobs.now/jobs/boston-medical-center/registered-nurse-iv-team-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $38.05-$75.33/hr | Dec 22 |
@@ -32,7 +36,6 @@ description: "33 open per diem and PRN jobs in Boston, Massachusetts, with the p
 | Beth Israel Lahey Health | [Patient Care Tech Per diem](https://nursingjobs.now/jobs/beth-israel-lahey-health/patient-care-tech-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $20.50-$27.59/hr | Dec 18 |
 | Beth Israel Lahey Health | [Registered Nurse, Per Diem - Employee Health](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-per-diem-employee-health?utm_source=github&utm_medium=per-diem-jobs-list) | $34.26-$71.22/hr | Dec 18 |
 | Boston Medical Center | [Registered Nurse, NICU, Per Diem](https://nursingjobs.now/jobs/boston-medical-center/registered-nurse-nicu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $38.05-$75.33/hr | Dec 18 |
-| Beth Israel Lahey Health | [Experienced Registered Nurse- Klarman 10- Complex and Vascular Surgery- Per Diem](https://nursingjobs.now/jobs/beth-israel-lahey-health/experienced-registered-nurse-klarman-10-complex-and-vascular-surgery-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $38.00-$98.19/hr | Dec 17 |
 | Beth Israel Lahey Health | [Patient Care Technician - Farr 9, Med/Surg (Per Diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/patient-care-technician-farr-9-med-surg-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $20.50-$27.59/hr | Dec 17 |
 | Tufts Medicine | [Registered Nurse, RN - Wound Center](https://nursingjobs.now/jobs/tufts-medicine/registered-nurse-rn-wound-center?utm_source=github&utm_medium=per-diem-jobs-list) | $43.01-$70.95/hr | Dec 17 |
 | Universal Health Services | [Psychiatric Nurse Practitioner for PRN / Arbour Hospital / Jamaica Plain, Massachusetts](https://nursingjobs.now/jobs/universal-health-services/psychiatric-nurse-practitioner-for-prn-arbour-hospital-jamaica-plain-massachusetts?utm_source=github&utm_medium=per-diem-jobs-list) | $90.00/hr | Dec 17 |
@@ -43,6 +46,5 @@ description: "33 open per diem and PRN jobs in Boston, Massachusetts, with the p
 | Chelsea Jewish Lifecare (Boston, MA) | [Resident Care Assistant (HHA/CNA)](https://nursingjobs.now/jobs/chelsea-jewish-lifecare-boston-ma/resident-care-assistant-hha-cna?utm_source=github&utm_medium=per-diem-jobs-list) | $18-$20/hr | Dec 3 |
 | Boston Children's Hospital | [Psych NP, Psych Consult Service for Emergency Medicine (Per Diem)](https://nursingjobs.now/jobs/boston-childrens-hospital/psych-np-psych-consult-service-for-emergency-medicine-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $60-$96.28/hr | Dec 2 |
 | Mass General Brigham | [Neonatal Nurse Practitioner NNP PNP Per Diem BWH](https://nursingjobs.now/jobs/mass-general-brigham/neonatal-nurse-practitioner-nnp-pnp-per-diem-bwh?utm_source=github&utm_medium=per-diem-jobs-list) | $50.70-$134.78/hr | Dec 2 |
-| Mass General Brigham | [PCA / Per Diem / Rotation - BWH Orthopedic Surgery - 12cd](https://nursingjobs.now/jobs/mass-general-brigham/pca-per-diem-rotation-bwh-orthopedic-surgery-12cd?utm_source=github&utm_medium=per-diem-jobs-list) | $20.58-$26.58/hr | Dec 1 |
 | Mass General Brigham | [Certified Registered Nurse Anesthetist, Per Diem MGH](https://nursingjobs.now/jobs/mass-general-brigham/certified-registered-nurse-anesthetist-per-diem-mgh?utm_source=github&utm_medium=per-diem-jobs-list) | $200.00/hr | Nov 23 |
 | Mass General Brigham | [Nurse Practitioner- Infusion / PER DIEM / BWH,](https://nursingjobs.now/jobs/mass-general-brigham/nurse-practitioner-infusion-per-diem-bwh?utm_source=github&utm_medium=per-diem-jobs-list) | $50.70-$134.78/hr | Nov 16 |

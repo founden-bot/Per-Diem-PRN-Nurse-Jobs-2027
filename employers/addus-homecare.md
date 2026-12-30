@@ -5,20 +5,20 @@ description: "Open per diem and PRN jobs at Addus HomeCare, with the pay each po
 
 # Addus HomeCare: per diem and PRN jobs (2027)
 
-**17 open per diem and PRN jobs at Addus HomeCare, from its own job site. Updated Dec 29, 2026.** [Addus HomeCare on NursingJobs.Now](https://nursingjobs.now/employers/addus-homecare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**17 open per diem and PRN jobs at Addus HomeCare, from its own job site. Updated Dec 30, 2026.** [Addus HomeCare on NursingJobs.Now](https://nursingjobs.now/employers/addus-homecare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Registered Nurse PRN](https://nursingjobs.now/jobs/addus-homecare/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Belen, NM and 4 more |  | Dec 29 |
-| [Nurse Practitioner- PRN](https://nursingjobs.now/jobs/addus-homecare/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM and 5 more |  | Dec 24 |
-| [CNA- PRN](https://nursingjobs.now/jobs/addus-homecare/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM and 4 more |  | Dec 17 |
+| [Nurse Practitioner- PRN](https://nursingjobs.now/jobs/addus-homecare/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM and 4 more |  | Dec 24 |
+| [CNA- PRN](https://nursingjobs.now/jobs/addus-homecare/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM and 3 more |  | Dec 17 |
 | [Hospice CNA Nights PRN](https://nursingjobs.now/jobs/addus-homecare/hospice-cna-nights-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Columbus, OH | $18-$25/hr | Dec 17 |
-| [Hospice Nurse Practitioner - PRN](https://nursingjobs.now/jobs/addus-homecare/hospice-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Richmond, VA | $27.00/hr | Dec 17 |
-| [Hospice RN PRN](https://nursingjobs.now/jobs/addus-homecare/hospice-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Richmond, VA | $27.00/hr | Dec 17 |
+| [Hospice Nurse Practitioner - PRN](https://nursingjobs.now/jobs/addus-homecare/hospice-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Richmond, VA |  | Dec 17 |
+| [Hospice RN PRN](https://nursingjobs.now/jobs/addus-homecare/hospice-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Richmond, VA |  | Dec 17 |
 | [LPN LVN PRN](https://nursingjobs.now/jobs/addus-homecare/lpn-lvn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Las Vegas, NM |  | Dec 17 |
 | [LPN- PRN](https://nursingjobs.now/jobs/addus-homecare/lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Consequences, NM and 2 more |  | Dec 17 |
 | [LPN- PRN On-Call Weekends](https://nursingjobs.now/jobs/addus-homecare/lpn-prn-on-call-weekends?utm_source=github&utm_medium=per-diem-jobs-list) | Martin, TN |  | Dec 17 |

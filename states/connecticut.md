@@ -1,52 +1,56 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Connecticut (2027)"
-description: "139 open per diem and PRN jobs in Connecticut, at Hartford HealthCare, Masonicare, Trinity Health and others, with the pay each posting states. Updated every day."
+description: "147 open per diem and PRN jobs in Connecticut, at Hartford HealthCare, Masonicare, Trinity Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Connecticut (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New per diem and PRN jobs in Connecticut by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=CT&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Hartford](../cities/hartford-ct.md) (10), [Waterbury](../cities/waterbury-ct.md) (6), [Enfield](../cities/enfield-ct.md) (5), [Norwich](../cities/norwich-ct.md) (5)
+By city: [Hartford](../cities/hartford-ct.md) (12), [Waterbury](../cities/waterbury-ct.md) (6), [Enfield](../cities/enfield-ct.md) (5), [New Britain](../cities/new-britain-ct.md) (5), [Norwich](../cities/norwich-ct.md) (5)
 
 ## RNs and LPNs
 
-**78 open in Connecticut. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $37.63 and $51.50, with $49.50 in the middle. The 52 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/connecticut?utm_source=github&utm_medium=per-diem-jobs-list).
+**85 open in Connecticut. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $36.97 and $50.38, with $46.25 in the middle. The 54 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/connecticut?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Masonicare | [RN Hospice Visiting Nurse (PRN)](https://nursingjobs.now/jobs/masonicare/rn-hospice-visiting-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Glastonbury, CT |  | Dec 23 |
-| Masonicare | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/masonicare/lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Rocky Hill, CT |  | Dec 14 |
-| Masonicare | [LPN- Licensed Practical Nurse - (PER DIEM)](https://nursingjobs.now/jobs/masonicare/lpn-licensed-practical-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Shelton, CT |  | Dec 7 |
-| Masonicare | [RN Nursing Supervisor (PER DIEM)](https://nursingjobs.now/jobs/masonicare/rn-nursing-supervisor-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Wallingford, CT | $37.98-$52/hr | Nov 22 |
+| Affirmed Home Care | [Pediatric Per diem role open to Licensed Practical Nurses and Registered Nurses](https://nursingjobs.now/jobs/affirmed-home-care/pediatric-per-diem-role-open-to-licensed-practical-nurses-and-registered-nurses?utm_source=github&utm_medium=per-diem-jobs-list) | Groton, CT | $30.00-$40.00/hr | Dec 29 |
+| Affirmed Home Care | [Pediatric Registered Nurse (RN) - Per Diem](https://nursingjobs.now/jobs/affirmed-home-care/pediatric-registered-nurse-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Somers, CT and 2 more | $40-$50/hr | Dec 29 |
+| Civita Care Center at Long Ridge | [(RN) Nursing Supervisor](https://nursingjobs.now/jobs/civita-care-center-at-long-ridge/rn-nursing-supervisor?utm_source=github&utm_medium=per-diem-jobs-list) | Stamford, CT | $50-$53/hr | Dec 29 |
+| Civita Care Center at West River | [RN Supervisor: Per Diem](https://nursingjobs.now/jobs/civita-care-center-at-west-river/rn-supervisor-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Milford, CT | $50-$55/hr | Dec 29 |
+| Humana | [Home Health Registered Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | New Haven, CT and 33 more | $69,500-$116,800/yr | Dec 29 |
+| Premise Health | [Licensed Practical Nurse](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Groton, CT and 11 more |  | Dec 29 |
+| Trinity Health | [Per Diem Registered Nurse, RN, Med/Surg Tele](https://nursingjobs.now/jobs/trinity-health/per-diem-registered-nurse-rn-med-surg-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Hartford, CT and 2 more |  | Dec 29 |
+| UnitedHealth Group | [RN Hospice Registered Nurse PRN - New London](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-registered-nurse-prn-new-london?utm_source=github&utm_medium=per-diem-jobs-list) | East Hartford, CT | $45.00-$50.00/hr | Dec 29 |
 | Trinity Health | [Operating Room RN - Per Diem](https://nursingjobs.now/jobs/trinity-health/operating-room-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Hartford, CT | $37.25-$61.75/hr | Dec 28 |
-| Benchmark Senior Living | [Per Diem LPN](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | South Windsor, CT and 1 more |  | Dec 27 |
-| Civita Care Center at West River | [RN Supervisor: Per Diem](https://nursingjobs.now/jobs/civita-care-center-at-west-river/rn-supervisor-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Milford, CT | $50-$55/hr | Dec 27 |
+| Benchmark Senior Living | [Per Diem LPN](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | South Windsor, CT and 2 more |  | Dec 27 |
 | Monarch Communities | [Per Diem LPN Wellness Nurse](https://nursingjobs.now/jobs/monarch-communities/per-diem-lpn-wellness-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Southbury, Connecticut | $34-$36/hr | Dec 24 |
 | Hartford HealthCare | [Licensed Practical Nurse (LPN, Per Diem) - Pediatrics](https://nursingjobs.now/jobs/hartford-healthcare/licensed-practical-nurse-lpn-per-diem-pediatrics?utm_source=github&utm_medium=per-diem-jobs-list) | New Britain, CT |  | Dec 23 |
+| Masonicare | [RN Hospice Visiting Nurse (PRN)](https://nursingjobs.now/jobs/masonicare/rn-hospice-visiting-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Glastonbury, CT |  | Dec 23 |
+| Hartford HealthCare | [Registered Nurse (RN) - Post Partum (Per Diem)](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-post-partum-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Norwich, CT |  | Dec 23 |
 | Hartford HealthCare | [Registered Nurse (RN) - NICU (Per Diem)](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-nicu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Norwich, CT |  | Dec 23 |
 | Hartford HealthCare | [Registered Nurse (RN) - Shea Per Diem](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-shea-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Willimantic, CT |  | Dec 23 |
 | Hartford HealthCare | [Registered Nurse (RN) - Flu Clinics (Per Diem)](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-flu-clinics-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Wethersfield, CT |  | Dec 23 |
+| Hartford HealthCare | [RN Emergency Department (per diem)](https://nursingjobs.now/jobs/hartford-healthcare/rn-emergency-department-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Willimantic, CT and 1 more |  | Dec 23 |
 | Trinity Health | [Registered Nurse (RN) - Wound Care (Per Diem)](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-wound-care-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Waterbury, CT |  | Dec 23 |
+| Hartford HealthCare | [Registered Nurse (RN)- Surgical Svc Short Stay (PER DIEM)](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-surgical-svc-short-stay-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Bridgeport, CT |  | Dec 22 |
+| Hartford HealthCare | [Registered Nurse (RN) - Med Surg ( Per Diem)](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-med-surg-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | New Britain, CT |  | Dec 22 |
+| Hartford HealthCare | [Registered Nurse (RN) - Telemetry ( Per Diem)](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-telemetry-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | New Britain, CT |  | Dec 22 |
 | The Children's Center of Hamden | [Registered Nurse - RN](https://nursingjobs.now/jobs/the-childrens-center-of-hamden/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Hamden, CT | $38-$44/hr | Dec 21 |
 | Hartford HealthCare | [Registered Nurse (RN) - Adolescent Inpatient](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-adolescent-inpatient?utm_source=github&utm_medium=per-diem-jobs-list) | Hartford, CT |  | Dec 21 |
 | Elara Caring | [Registered Nurse Psych Visits PRN](https://nursingjobs.now/jobs/elara-caring/registered-nurse-psych-visits-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Danbury, CT and 2 more | $45.00-$65.00/hr | Dec 21 |
-| Hartford HealthCare | [Registered Nurse (RN) - OR Ambulatory PACU (Per Diem)](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-or-ambulatory-pacu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Norwich, CT |  | Dec 18 |
-| Hartford HealthCare | [Registered Nurse (RN) - Behavioral Health](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Middletown, CT |  | Dec 18 |
-| Hartford HealthCare | [Licensed Practical Nurse (LPN) - Assisted Living - Per Diem](https://nursingjobs.now/jobs/hartford-healthcare/licensed-practical-nurse-lpn-assisted-living-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Plantsville, CT |  | Dec 17 |
 | CureCare | [Home Infusion RN - Connecticut](https://nursingjobs.now/jobs/curecare/home-infusion-rn-connecticut?utm_source=github&utm_medium=per-diem-jobs-list) | Manchester, CT and 5 more | $45-$55/hr | Dec 17 |
 | Charter Senior Living | [Licensed Practical Nurse](https://nursingjobs.now/jobs/charter-senior-living/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Bristol, CT and 8 more |  | Dec 17 |
 | Charter Senior Living | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/charter-senior-living/lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Woodbridge, CT and 8 more | $21-$40/hr | Dec 17 |
-| Humana | [Home Health Registered Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | New Haven, CT and 31 more | $69,500-$116,800/yr | Dec 17 |
 | Trinity Health | [Interventional Radiology RN - Per Diem](https://nursingjobs.now/jobs/trinity-health/interventional-radiology-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Hartford, CT | $37.25-$61.75/hr | Dec 17 |
 | Monarch Communities | [Licensed Practical Nurse (LPN) - Per-Diem - All Shifts](https://nursingjobs.now/jobs/monarch-communities/licensed-practical-nurse-lpn-per-diem-all-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Litchfield, Connecticut | $34-$35/hr | Dec 16 |
-| Hartford HealthCare | [Registered Nurse (RN)](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | New Britain, CT and 3 more |  | Dec 16 |
-| Hartford HealthCare | [Registered Nurse(RN) - Adult Psych](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-adult-psych?utm_source=github&utm_medium=per-diem-jobs-list) | Westport, CT |  | Dec 16 |
 | Trinity Health | [Registered Nurse RN NICU, Per DIem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-nicu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Hartford, CT and 1 more | $37.25-$61.75/hr | Dec 15 |
+| Masonicare | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/masonicare/lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Rocky Hill, CT |  | Dec 14 |
 | Hospital for Special Surgery | [Clinical Nurse I - SPU - PER DIEM - CT](https://nursingjobs.now/jobs/hospital-for-special-surgery/clinical-nurse-i-spu-per-diem-ct?utm_source=github&utm_medium=per-diem-jobs-list) | Stamford, CT | $83.00/hr | Dec 14 |
 | Hospital for Special Surgery | [Clinical Nurse - Radiology - Per Diem - Stamford](https://nursingjobs.now/jobs/hospital-for-special-surgery/clinical-nurse-radiology-per-diem-stamford?utm_source=github&utm_medium=per-diem-jobs-list) | Stamford, CT | $83.00/hr | Dec 14 |
 | Option Care Health | [Home Infusion RN - Per Diem - Newington](https://nursingjobs.now/jobs/option-care-health/home-infusion-rn-per-diem-newington?utm_source=github&utm_medium=per-diem-jobs-list) | Newington, CT | $44.67-$74.44/hr | Dec 11 |
@@ -56,7 +60,7 @@ By city: [Hartford](../cities/hartford-ct.md) (10), [Waterbury](../cities/waterb
 | Benchmark Senior Living | [Per Diem LPN - Assisted Living](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-lpn-assisted-living?utm_source=github&utm_medium=per-diem-jobs-list) | South Windsor, CT |  | Dec 10 |
 | RestorixHealth | [HBO Technician/EMT/LPN- PRN](https://nursingjobs.now/jobs/restorixhealth/hbo-technician-emt-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Waterford, CT |  | Dec 9 |
 | Affirmed Home Care | [Pediatric Licensed Practical Nurse & Registered Nurse (LPN & RN) - Per Diem](https://nursingjobs.now/jobs/affirmed-home-care/pediatric-licensed-practical-nurse-registered-nurse-lpn-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Danbury, CT | $40.00/hr | Dec 9 |
-| Civita Care Center at Long Ridge | [(RN) Nursing Supervisor](https://nursingjobs.now/jobs/civita-care-center-at-long-ridge/rn-nursing-supervisor?utm_source=github&utm_medium=per-diem-jobs-list) | Stamford, CT | $50-$53/hr | Dec 8 |
+| Masonicare | [LPN- Licensed Practical Nurse - (PER DIEM)](https://nursingjobs.now/jobs/masonicare/lpn-licensed-practical-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Shelton, CT |  | Dec 7 |
 | Pathwell Health | [Home Health Registered Nurse RN](https://nursingjobs.now/jobs/pathwell-health/home-health-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Southbury, CT and 9 more | $75,000-$120,000/yr | Dec 5 |
 | Trinity Health | [Registered Nurse (RN) – Oncology Unit Per Diem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-oncology-unit-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Hartford, CT | $37.25-$61.75/hr | Dec 3 |
 | RestorixHealth | [Wound Care Nurse - RN - Floater -PRN](https://nursingjobs.now/jobs/restorixhealth/wound-care-nurse-rn-floater-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Waterbury, CT and 4 more |  | Dec 2 |
@@ -66,20 +70,19 @@ By city: [Hartford](../cities/hartford-ct.md) (10), [Waterbury](../cities/waterb
 | Pathwell Health | [Home Health Licensed Practical Nurse LPN](https://nursingjobs.now/jobs/pathwell-health/home-health-licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Waterbury, CT and 2 more | $60,000-$80,000/yr | Nov 29 |
 | Pathwell Health | [Home Health Weekend Registered Nurse](https://nursingjobs.now/jobs/pathwell-health/home-health-weekend-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Waterbury, CT and 1 more | $90,000-$120,000/yr | Nov 27 |
 | Trinity Health | [Breast Health, RN Nurse Navigator, Per Diem](https://nursingjobs.now/jobs/trinity-health/breast-health-rn-nurse-navigator-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Hartford, CT |  | Nov 25 |
+| Masonicare | [RN Nursing Supervisor (PER DIEM)](https://nursingjobs.now/jobs/masonicare/rn-nursing-supervisor-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Wallingford, CT | $37.98-$52/hr | Nov 22 |
 | OCLI Vision | [Registered Nurse](https://nursingjobs.now/jobs/ocli-vision/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Norwalk, CT and 1 more | $35-$48/hr | Nov 20 |
 | Elara Caring | [Licensed Practical Nurse Psych Visits PRN](https://nursingjobs.now/jobs/elara-caring/licensed-practical-nurse-psych-visits-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mansfield, CT | $30.26-$45.00/hr | Nov 19 |
-| Complete Care at Meriden | [RN Registered Nurse](https://nursingjobs.now/jobs/complete-care-at-meriden/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Meriden, CT |  | Nov 15 |
-| Complete Care at Middlebury | [RN Registered Nurse](https://nursingjobs.now/jobs/complete-care-at-middlebury/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Middlebury, CT |  | Nov 15 |
-| Wachusett Healthcare | [RN Supervisor PT or Per Diem New Increased Pay Rates](https://nursingjobs.now/jobs/wachusett-healthcare/rn-supervisor-pt-or-per-diem-new-increased-pay-rates?utm_source=github&utm_medium=per-diem-jobs-list) | Plainfield, CT |  | Nov 15 |
 
 ## Nursing assistants and technicians
 
-**47 open in Connecticut. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $19.63 and $23.41, with $22.00 in the middle. The 33 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/connecticut?utm_source=github&utm_medium=per-diem-jobs-list).
+**48 open in Connecticut. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.63 and $23.41, with $22.00 in the middle. The 33 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/connecticut?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Masonicare | [CNA - Certified Nursing Assistant (PER DIEM)](https://nursingjobs.now/jobs/masonicare/cna-certified-nursing-assistant-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Newington, CT and 4 more |  | Dec 28 |
 | Masonicare | [CNA Certified Nursing Assistant](https://nursingjobs.now/jobs/masonicare/cna-certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Rocky Hill, CT | $18.50-$25/hr | Dec 23 |
+| Masonicare | [CNA Home Health Aide (DAY SHIFT)](https://nursingjobs.now/jobs/masonicare/cna-home-health-aide-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Wallingford, CT and 2 more |  | Dec 29 |
 | Hartford HealthCare | [Patient Care Tech (PCT, CNA, EMT)](https://nursingjobs.now/jobs/hartford-healthcare/patient-care-tech-pct-cna-emt?utm_source=github&utm_medium=per-diem-jobs-list) | Willimantic, CT |  | Dec 28 |
 | Hartford HealthCare | [Patient Care Tech (PCT, CNA, EMT) Emergency Room General](https://nursingjobs.now/jobs/hartford-healthcare/patient-care-tech-pct-cna-emt-emergency-room-general?utm_source=github&utm_medium=per-diem-jobs-list) | Willimantic, CT |  | Dec 28 |
 | Hartford HealthCare | [Student Nursing Technician](https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Connecticut, CT and 1 more |  | Dec 28 |
@@ -98,23 +101,22 @@ By city: [Hartford](../cities/hartford-ct.md) (10), [Waterbury](../cities/waterb
 | Hartford HealthCare | [Patient Care Technician (PCT, CNA, EMT)](https://nursingjobs.now/jobs/hartford-healthcare/patient-care-technician-pct-cna-emt?utm_source=github&utm_medium=per-diem-jobs-list) | Norwich, CT and 1 more |  | Dec 15 |
 | EPOCH Senior Living | [CNA](https://nursingjobs.now/jobs/epoch-senior-living/cna?utm_source=github&utm_medium=per-diem-jobs-list) | Brookfield, CT and 1 more | $18-$24/hr | Dec 14 |
 | Hartford HealthCare | [Patient Care Tech (PCA, CNA, EMT) / Critical Care (Per Diem)](https://nursingjobs.now/jobs/hartford-healthcare/patient-care-tech-pca-cna-emt-critical-care-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Bridgeport, CT |  | Dec 14 |
+| Hartford HealthCare | [Certified Nursing Assistant (CNA) - Skilled Nursing - Per Diem](https://nursingjobs.now/jobs/hartford-healthcare/certified-nursing-assistant-cna-skilled-nursing-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Newington, CT and 1 more |  | Dec 14 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - GERO $24.25 per hour - Enfield, CT](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-gero-24-25-per-hour-enfield-ct?utm_source=github&utm_medium=per-diem-jobs-list) | Enfield, CT | $24.25/hr | Dec 14 |
 | Ark Healthcare and Rehabilitation at Branford Hills | [Full Time/ Part Time/ Per Diem Certified Nursing Assistants](https://nursingjobs.now/jobs/ark-healthcare-and-rehabilitation-at-branford-hills/full-time-part-time-per-diem-certified-nursing-assistants?utm_source=github&utm_medium=per-diem-jobs-list) | Branford, CT |  | Dec 9 |
 | Hartford HealthCare | [Psychiatric Technician Per Diem Flex (PCT) - Behavioral Health](https://nursingjobs.now/jobs/hartford-healthcare/psychiatric-technician-per-diem-flex-pct-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Vernon, CT |  | Dec 8 |
 | Hartford HealthCare | [Patient Care Technician (PCT, CNA, EMT) - Emergency Room (Per Diem)](https://nursingjobs.now/jobs/hartford-healthcare/patient-care-technician-pct-cna-emt-emergency-room-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Torrington, CT |  | Dec 7 |
-| Hartford HealthCare | [Student Nursing Technician - Per Diem](https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Meriden, CT and 1 more |  | Dec 7 |
-| Masonicare | [CNA Private Duty Caregiver](https://nursingjobs.now/jobs/masonicare/cna-private-duty-caregiver?utm_source=github&utm_medium=per-diem-jobs-list) | Mystic, CT and 3 more |  | Dec 7 |
+| Masonicare | [CNA Private Duty Caregiver](https://nursingjobs.now/jobs/masonicare/cna-private-duty-caregiver?utm_source=github&utm_medium=per-diem-jobs-list) | Hartford, CT and 2 more |  | Dec 7 |
 | Elara Caring | [Certified Nursing Assistant CNA PRN](https://nursingjobs.now/jobs/elara-caring/certified-nursing-assistant-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Waterbury, CT | $19.00-$20.00/hr | Dec 7 |
 | Felician Sisters of North America | [Certified Nurse Assistant(CNA) Nurse Assistant(NA); Casual-Unscheduled](https://nursingjobs.now/jobs/felician-sisters-of-north-america/certified-nurse-assistant-cna-nurse-assistant-na-casual-unscheduled?utm_source=github&utm_medium=per-diem-jobs-list) | Enfield, CT | $18.23-$30.59/hr | Nov 30 |
 | Benchmark Senior Living | [Per Diem CNA - Assisted Living](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-cna-assisted-living?utm_source=github&utm_medium=per-diem-jobs-list) | Brookfield, CT and 1 more |  | Nov 29 |
 | Pathwell Health | [Home Health Certified Nursing Aide CNA](https://nursingjobs.now/jobs/pathwell-health/home-health-certified-nursing-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Bridgeport, CT and 2 more | $16.35-$21.35/hr | Nov 24 |
-| Masonicare | [CNA Home Health Aide (DAY SHIFT)](https://nursingjobs.now/jobs/masonicare/cna-home-health-aide-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Groton, CT and 1 more |  | Nov 23 |
 | Masonicare | [CNA Home Health Aide (PER DIEM)](https://nursingjobs.now/jobs/masonicare/cna-home-health-aide-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | New Britain, CT and 1 more |  | Nov 23 |
 | Elara Caring | [Certified Nurses Aide Visits PRN](https://nursingjobs.now/jobs/elara-caring/certified-nurses-aide-visits-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Hartford, CT | $19.00-$20.00/hr | Nov 23 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**14 open in Connecticut. Updated Dec 29, 2026.** The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/connecticut?utm_source=github&utm_medium=per-diem-jobs-list).
+**14 open in Connecticut. Updated Dec 30, 2026.** The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/connecticut?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

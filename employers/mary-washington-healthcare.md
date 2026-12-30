@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Mary Washington Healthcare, with the
 
 # Mary Washington Healthcare: per diem and PRN jobs (2027)
 
-**13 open per diem and PRN jobs at Mary Washington Healthcare, from its own job site. Updated Dec 29, 2026.** [Mary Washington Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/mary-washington-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**13 open per diem and PRN jobs at Mary Washington Healthcare, from its own job site. Updated Dec 30, 2026.** [Mary Washington Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/mary-washington-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Patient Safety Attendant (PSA) - PRN - /Nights (7p-7:30a)](https://nursingjobs.now/jobs/mary-washington-healthcare/patient-safety-attendant-psa-prn-nights-7p-7-30a?utm_source=github&utm_medium=per-diem-jobs-list) | Fredericksburg, VA | $17.00/hr | Dec 29 |
 | [Registered Nurse (RN), Associate Wellness - PRN](https://nursingjobs.now/jobs/mary-washington-healthcare/registered-nurse-rn-associate-wellness-prn?utm_source=github&utm_medium=per-diem-jobs-list) | VA | $37.56-$56.34/hr | Dec 28 |
 | [Nurse Navigator (Radiology)-Full Time, Part Time and PRN-Multiple Outpatient Fredericksburg Locations](https://nursingjobs.now/jobs/mary-washington-healthcare/nurse-navigator-radiology-full-time-part-time-and-prn-multiple-outpatient-fredericksburg?utm_source=github&utm_medium=per-diem-jobs-list) | Fredericksburg, VA | $39.44-$59.15/hr | Dec 21 |
 | [Nurse Navigator (Radiology)-PRN](https://nursingjobs.now/jobs/mary-washington-healthcare/nurse-navigator-radiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fredericksburg, VA and 1 more | $39.44-$59.15/hr | Dec 21 |
@@ -25,4 +26,3 @@ description: "Open per diem and PRN jobs at Mary Washington Healthcare, with the
 | [Registered Nurse (RN)-Behavioral Health (Psychiatric)-PRN Days](https://nursingjobs.now/jobs/mary-washington-healthcare/registered-nurse-rn-behavioral-health-psychiatric-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Fredericksburg, VA | $49.00/hr | Dec 14 |
 | [NP or PA - PRN - Urgent Care - King George, VA](https://nursingjobs.now/jobs/mary-washington-healthcare/np-or-pa-prn-urgent-care-king-george-va?utm_source=github&utm_medium=per-diem-jobs-list) | King George, VA | $58.61-$73.26/hr | Dec 11 |
 | [NP or PA - PRN - Interventional Radiology](https://nursingjobs.now/jobs/mary-washington-healthcare/np-or-pa-prn-interventional-radiology?utm_source=github&utm_medium=per-diem-jobs-list) | Fredericksburg, VA | $54.52-$73.26/hr | Dec 8 |
-| [Patient Transporter - PRN - Day/Evening](https://nursingjobs.now/jobs/mary-washington-healthcare/patient-transporter-prn-day-evening?utm_source=github&utm_medium=per-diem-jobs-list) | Fredericksburg, VA and 1 more | $17.00/hr | Dec 8 |

@@ -5,24 +5,25 @@ description: "Open per diem and PRN jobs at Wellstar Health System, with the pay
 
 # Wellstar Health System: per diem and PRN jobs (2027)
 
-**20 open per diem and PRN jobs at Wellstar Health System, from its own job site. Updated Dec 29, 2026.** [Wellstar Health System on NursingJobs.Now](https://nursingjobs.now/employers/wellstar-health-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**21 open per diem and PRN jobs at Wellstar Health System, from its own job site. Updated Dec 30, 2026.** [Wellstar Health System on NursingJobs.Now](https://nursingjobs.now/employers/wellstar-health-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Perioperative Nursing Asst- PRN Days](https://nursingjobs.now/jobs/wellstar-health-system/perioperative-nursing-asst-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Austell, GA |  | Dec 29 |
+| [RN - Acute Care - Neuro - PRN Night Shift](https://nursingjobs.now/jobs/wellstar-health-system/rn-acute-care-neuro-prn-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Roswell, GA |  | Dec 29 |
+| [RN - Acute Care Neuro PRN Day Shift](https://nursingjobs.now/jobs/wellstar-health-system/rn-acute-care-neuro-prn-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Roswell, GA |  | Dec 29 |
+| [Registered Nurse (RN) - PRN - Paulding Emergency Department](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-prn-paulding-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Hiram, GA |  | Dec 29 |
 | [Registered Nurse (RN) Vascular Unit- MedSurg-PRN-Various Shifts-Cobb Hospital](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-vascular-unit-medsurg-prn-various-shifts-cobb-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Austell, GA |  | Dec 28 |
 | [Registered Nurse Charge (RN) - Acute Care - Cardiac Telemetry -PRN Days-Douglas](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-charge-rn-acute-care-cardiac-telemetry-prn-days-douglas?utm_source=github&utm_medium=per-diem-jobs-list) | Douglasville, GA |  | Dec 28 |
 | [Registered Nurse (RN) PRN Labor & Delivery - Nights](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-prn-labor-delivery-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Griffin, GA |  | Dec 24 |
 | [Registered Nurse (RN) Periop - PRN Wednesday (mid shift)](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-periop-prn-wednesday-mid-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Austell, GA |  | Dec 24 |
 | [Licensed Practical Nurse (LPN) Augusta Oncology Clinic](https://nursingjobs.now/jobs/wellstar-health-system/licensed-practical-nurse-lpn-augusta-oncology-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | Augusta, GA |  | Dec 22 |
 | [Nurse Professional Development Educator Specialist – North Fulton – PRN, Day Shift](https://nursingjobs.now/jobs/wellstar-health-system/nurse-professional-development-educator-specialist-north-fulton-prn-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Roswell, GA |  | Dec 21 |
-| [Weekend PRN Registered Nurse - Outpatient Infusion Center @ Paulding](https://nursingjobs.now/jobs/wellstar-health-system/weekend-prn-registered-nurse-outpatient-infusion-center-paulding?utm_source=github&utm_medium=per-diem-jobs-list) | Hiram, GA |  | Dec 21 |
-| [RN Clinical Nurse- Surgery Center- WMCG - PRN](https://nursingjobs.now/jobs/wellstar-health-system/rn-clinical-nurse-surgery-center-wmcg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Evans, GA |  | Dec 20 |
-| [RN ICU - Nights - Extended Assignment Team](https://nursingjobs.now/jobs/wellstar-health-system/rn-icu-nights-extended-assignment-team?utm_source=github&utm_medium=per-diem-jobs-list) | Marietta, GA |  | Dec 20 |
-| [Registered Nurse (RN) OR-WMCG-PRN](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-or-wmcg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Augusta, GA |  | Dec 20 |
+| [Care Partner Surgical Unit-PRN Nights](https://nursingjobs.now/jobs/wellstar-health-system/care-partner-surgical-unit-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Austell, GA |  | Dec 20 |
 | [Nursing Assistant (Care Partner) - Float Pool - PRN - Nights](https://nursingjobs.now/jobs/wellstar-health-system/nursing-assistant-care-partner-float-pool-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | LaGrange, GA |  | Dec 16 |
 | [Nursing Assistant - Float Pool - PRN - Days](https://nursingjobs.now/jobs/wellstar-health-system/nursing-assistant-float-pool-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | LaGrange, GA |  | Dec 16 |
 | [Care Partner - Nursing Assistant - Acute Care - Neuro - PRN Night Shift](https://nursingjobs.now/jobs/wellstar-health-system/care-partner-nursing-assistant-acute-care-neuro-prn-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Roswell, GA |  | Dec 14 |

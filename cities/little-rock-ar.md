@@ -5,19 +5,19 @@ description: "16 open per diem and PRN jobs in Little Rock, Arkansas, with the p
 
 # Per Diem and PRN Nurse Jobs in Little Rock, AR (2027)
 
-**16 open per diem and PRN jobs in Little Rock, AR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Arkansas, with filters](https://nursingjobs.now/prn-jobs/arkansas?utm_source=github&utm_medium=per-diem-jobs-list).
+**16 open per diem and PRN jobs in Little Rock, AR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Arkansas, with filters](https://nursingjobs.now/prn-jobs/arkansas?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Arkansas](../states/arkansas.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=AR&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Baptist Health (Arkansas) | [Clinic Nurse LPN](https://nursingjobs.now/jobs/baptist-health-arkansas/clinic-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
+| University of Arkansas for Medical Sciences | [RN - Emergency Department IHA+ PRN](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-emergency-department-iha-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $75/hr | Dec 29 |
+| University of Arkansas for Medical Sciences | [RN PRN - Infusion B](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-prn-infusion-b?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | Arkansas Children's | [RN PRN Hematology/Oncology Clinic](https://nursingjobs.now/jobs/arkansas-childrens/rn-prn-hematology-oncology-clinic?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
-| Baptist Health (Arkansas) | [Clinic Nurse LPN](https://nursingjobs.now/jobs/baptist-health-arkansas/clinic-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
-| Baptist Health (Arkansas) | [Clinic Specialty Nurse RN](https://nursingjobs.now/jobs/baptist-health-arkansas/clinic-specialty-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | Baptist Health (Arkansas) | [PCT RN Student IHA - LRPCT Resource Team](https://nursingjobs.now/jobs/baptist-health-arkansas/pct-rn-student-iha-lrpct-resource-team?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
-| Baptist Health (Arkansas) | [Registered Nurse IHA Job 1](https://nursingjobs.now/jobs/baptist-health-arkansas/registered-nurse-iha-job-1?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | CVS Health | [Cardiopulmonary Patient Educator-Per Diem-Registered Nurse](https://nursingjobs.now/jobs/cvs-health/cardiopulmonary-patient-educator-per-diem-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | $26.01-$62.32/hr | Dec 28 |
 | Baptist Health (Arkansas) | [RN Specialty Critical Care](https://nursingjobs.now/jobs/baptist-health-arkansas/rn-specialty-critical-care?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
 | The Blossoms at West Dixon | [Licensed Practical Nurse (LPN) ALF](https://nursingjobs.now/jobs/the-blossoms-at-west-dixon/licensed-practical-nurse-lpn-alf?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 19 |

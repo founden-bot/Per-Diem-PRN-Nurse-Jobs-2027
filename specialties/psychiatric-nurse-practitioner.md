@@ -5,9 +5,9 @@ description: "24 open jobs whose title says psychiatric nurse practitioner (PMHN
 
 # Per Diem (PRN) Psychiatric Nurse Practitioner (PMHNP) Jobs (2027)
 
-**24 open jobs whose title names this work, in 16 states. Updated Dec 29, 2026.**
+**24 open jobs whose title names this work, in 16 states. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [Psychiatric nurse practitioner (PMHNP) pay, state by state](https://nursingjobs.now/salaries/psychiatric-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 

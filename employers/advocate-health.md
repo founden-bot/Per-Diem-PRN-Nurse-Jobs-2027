@@ -5,16 +5,18 @@ description: "Open per diem and PRN jobs at Advocate Health, with the pay each p
 
 # Advocate Health: per diem and PRN jobs (2027)
 
-**17 open per diem and PRN jobs at Advocate Health, from its own job site. Updated Dec 29, 2026.** [Advocate Health on NursingJobs.Now](https://nursingjobs.now/employers/advocate-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**19 open per diem and PRN jobs at Advocate Health, from its own job site. Updated Dec 30, 2026.** [Advocate Health on NursingJobs.Now](https://nursingjobs.now/employers/advocate-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Registered Nurse (RN) - Med/Surg PRN Days](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-med-surg-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Wadesboro, NC | $38.20-$57.30/hr | Dec 29 |
 | [Registered Nurse (RN) - Maternity LDRP - PRN](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-maternity-ldrp-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Matthews, NC | $38.20-$57.30/hr | Dec 28 |
 | [Registered Nurse (RN) - General Surgery/Trauma Step Down - PRN](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-general-surgery-trauma-step-down-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rome, GA | $38.20-$57.30/hr | Dec 22 |
+| [Registered Nurse AH Pineville Med Surg Ortho Spine PRN Days](https://nursingjobs.now/jobs/advocate-health/registered-nurse-ah-pineville-med-surg-ortho-spine-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Charlotte, NC | $38.20-$57.30/hr | Dec 22 |
 | [Medical Assistant (MA) or Licensed Practical Nurse (LPN) Clinic - Primary Care - PRN](https://nursingjobs.now/jobs/advocate-health/medical-assistant-ma-or-licensed-practical-nurse-lpn-clinic-primary-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mequon, WI | $21.85-$32.80/hr | Dec 20 |
 | [Registered Nurse (RN) - Endoscopy PRN](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-endoscopy-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Charlotte, NC | $38.20-$57.30/hr | Dec 18 |
 | [Casual Pool A ICU RN](https://nursingjobs.now/jobs/advocate-health/casual-pool-a-icu-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Oshkosh, WI | $38.20-$57.30/hr | Dec 17 |

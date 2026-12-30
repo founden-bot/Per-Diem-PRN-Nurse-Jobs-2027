@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Mercyhealth, with the pay each posti
 
 # Mercyhealth: per diem and PRN jobs (2027)
 
-**16 open per diem and PRN jobs at Mercyhealth, from its own job site. Updated Dec 29, 2026.** [Mercyhealth on NursingJobs.Now](https://nursingjobs.now/employers/mercyhealth?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**16 open per diem and PRN jobs at Mercyhealth, from its own job site. Updated Dec 30, 2026.** [Mercyhealth on NursingJobs.Now](https://nursingjobs.now/employers/mercyhealth?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Registered Nurse, Medical Unit - PRN](https://nursingjobs.now/jobs/mercyhealth/registered-nurse-medical-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Janesville, WI | $35.85-$55.56/hr | Dec 29 |
 | [PRN Neonatal Nurse Practitioner - Janesville, WI](https://nursingjobs.now/jobs/mercyhealth/prn-neonatal-nurse-practitioner-janesville-wi?utm_source=github&utm_medium=per-diem-jobs-list) | Rockford, IL and 1 more | $69-$80/hr | Dec 15 |
 | [PRN Neonatal Nurse Practitioner - Rockford, IL](https://nursingjobs.now/jobs/mercyhealth/prn-neonatal-nurse-practitioner-rockford-il?utm_source=github&utm_medium=per-diem-jobs-list) | Rockford, IL and 1 more | $69-$80/hr | Dec 15 |
 | [Student Nurse Intern, Emergency Department - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Freeport, IL | $17.34/hr | Dec 14 |
@@ -27,5 +28,4 @@ description: "Open per diem and PRN jobs at Mercyhealth, with the pay each posti
 | [Registered Nurse, Neurological & Ortho Care - PRN](https://nursingjobs.now/jobs/mercyhealth/registered-nurse-neurological-ortho-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Janesville, WI | $34.45-$51.68/hr | Dec 7 |
 | [Student Nurse Intern, ICU - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Freeport, IL | $17.34/hr | Dec 7 |
 | [Registered Nurse, Gastroenterology Clinic](https://nursingjobs.now/jobs/mercyhealth/registered-nurse-gastroenterology-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | Janesville, WI | $33.78-$50.67/hr | Dec 4 |
-| [Unit clerk/ CNA](https://nursingjobs.now/jobs/mercyhealth/unit-clerk-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Rockford, IL | $18.65-$27.04/hr | Dec 4 |
 | [Student Nurse Intern, Surg/Peds Unit - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-surg-peds-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Janesville, WI | $17.34/hr | Dec 3 |

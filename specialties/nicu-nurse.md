@@ -1,24 +1,22 @@
 ---
 title: "Per Diem (PRN) NICU Nurse Jobs (2027)"
-description: "27 open jobs whose title says NICU nurse, with the place and the pay each posting states. Updated every day."
+description: "23 open jobs whose title says NICU nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) NICU Nurse Jobs (2027)
 
-**27 open jobs whose title names this work, in 17 states and Washington, DC. Updated Dec 29, 2026.**
+**23 open jobs whose title names this work, in 15 states and Washington, DC. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [NICU nurse pay, state by state](https://nursingjobs.now/salaries/nicu-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Geisinger | [RN - Registered Nurse Per Diem - NEW NICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-per-diem-new-nicu?utm_source=github&utm_medium=per-diem-jobs-list) | Scranton, PA |  | Dec 28 |
-| CHRISTUS Health | [Registered Nurse - ICU Neonatal - San Antonio, TX](https://nursingjobs.now/jobs/christus-health/registered-nurse-icu-neonatal-san-antonio-tx?utm_source=github&utm_medium=per-diem-jobs-list) | San Antonio, TX |  | Dec 22 |
-| CHRISTUS Health | [Registered Nurse - ICU Neonatal - Lake Charles, LA](https://nursingjobs.now/jobs/christus-health/registered-nurse-icu-neonatal-lake-charles-la?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Charles, LA |  | Nov 18 |
 | HonorHealth | [RN NICU PRN Days](https://nursingjobs.now/jobs/honorhealth/rn-nicu-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Scottsdale, AZ |  | Dec 28 |
 | HonorHealth | [RN NICU PRN Nights](https://nursingjobs.now/jobs/honorhealth/rn-nicu-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Scottsdale, AZ |  | Dec 28 |
-| Intermountain Health | [Registered Nurse NICU PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-nicu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Brighton, CO and 2 more | $37.45-$57.29/hr | Dec 28 |
+| Intermountain Health | [Registered Nurse NICU PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-nicu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Brighton, CO and 1 more | $37.45-$57.29/hr | Dec 28 |
 | MU Health Care | [RN - Neonatal ICU PRN](https://nursingjobs.now/jobs/mu-health-care/rn-neonatal-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, MO | $36.40/hr | Dec 28 |
 | Jefferson Health | [Registered Nurse - Per Diem NICU Unit](https://nursingjobs.now/jobs/jefferson-health/registered-nurse-per-diem-nicu-unit?utm_source=github&utm_medium=per-diem-jobs-list) | East Stroudsburg, PA |  | Dec 27 |
 | Erlanger Health | [RN - Children's Hospital - NICU - PRN](https://nursingjobs.now/jobs/erlanger-health/rn-children-s-hospital-nicu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Chattanooga, TN |  | Dec 23 |
@@ -31,8 +29,6 @@ description: "27 open jobs whose title says NICU nurse, with the place and the p
 | CHS (Community Health Systems) | [RN NICU PRN Nights](https://nursingjobs.now/jobs/chs-community-health-systems/rn-nicu-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL |  | Dec 21 |
 | Boston Medical Center | [Registered Nurse, NICU, Per Diem](https://nursingjobs.now/jobs/boston-medical-center/registered-nurse-nicu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $38.05-$75.33/hr | Dec 18 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): NICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-nicu?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL and 3 more | $1,262-$2,413/wk | Dec 18 |
-| Beth Israel Lahey Health | [Registered Nurse (RN) - Neonatal Unit - Per Diem, Rotating](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-rn-neonatal-unit-per-diem-rotating?utm_source=github&utm_medium=per-diem-jobs-list) | Newburyport, MA | $36.93-$80.96/hr | Dec 17 |
-| Williamson Health | [Registered Nurse - NICU - PRN - Nights](https://nursingjobs.now/jobs/williamson-health/registered-nurse-nicu-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Franklin, TN |  | Dec 17 |
 | Trinity Health | [Registered Nurse RN NICU, Per DIem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-nicu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Hartford, CT and 1 more | $37.25-$61.75/hr | Dec 15 |
 | Inova | [Registered Nurse (RN) NICU PRN](https://nursingjobs.now/jobs/inova/registered-nurse-rn-nicu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fairfax, VA and 1 more | $39-$68.51/hr | Dec 14 |
 | Universal Health Services | [Registered Nurse - NICU](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-nicu?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, DC | $41.38-$55.68/hr | Dec 14 |

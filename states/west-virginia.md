@@ -1,25 +1,28 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in West Virginia (2027)"
-description: "88 open per diem and PRN jobs in West Virginia, at WVU Medicine, Marshall Health Network, ScionHealth and others, with the pay each posting states. Updated every day."
+description: "89 open per diem and PRN jobs in West Virginia, at WVU Medicine, Marshall Health Network, ScionHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in West Virginia (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New per diem and PRN jobs in West Virginia by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=WV&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Huntington](../cities/huntington-wv.md) (14), [Point Pleasant](../cities/point-pleasant-wv.md) (8), [Logan](../cities/logan-wv.md) (6), [Morgantown](../cities/morgantown-wv.md) (6), [Beckley](../cities/beckley-wv.md) (5), [Buckhannon](../cities/buckhannon-wv.md) (5)
+By city: [Huntington](../cities/huntington-wv.md) (14), [Morgantown](../cities/morgantown-wv.md) (8), [Point Pleasant](../cities/point-pleasant-wv.md) (8), [Beckley](../cities/beckley-wv.md) (5), [Buckhannon](../cities/buckhannon-wv.md) (5), [Logan](../cities/logan-wv.md) (5)
 
 ## RNs and LPNs
 
-**50 open in West Virginia. Updated Dec 29, 2026.** The 35 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/west-virginia?utm_source=github&utm_medium=per-diem-jobs-list).
+**52 open in West Virginia. Updated Dec 30, 2026.** The 36 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/west-virginia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Maxim Healthcare Services | [PRN LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/prn-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Morgantown, WV and 1 more | $23-$27/hr | Dec 29 |
+| Maxim Healthcare Services | [PRN RN](https://nursingjobs.now/jobs/maxim-healthcare-services/prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Morgantown, WV and 1 more | $28-$33/hr | Dec 29 |
 | UnitedHealth Group | [Registered Nurse - Per Diem](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Petersburg, WV | $34.46-$51.69/hr | Dec 8 |
+| Marshall Health Network | [RN - Recovery Phase II (Per Diem) - 6217](https://nursingjobs.now/jobs/marshall-health-network/rn-recovery-phase-ii-per-diem-6217?utm_source=github&utm_medium=per-diem-jobs-list) | Huntington, WV |  | Dec 30 |
 | Marshall Health Network | [Licensed Practical Nurse PRN](https://nursingjobs.now/jobs/marshall-health-network/licensed-practical-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Point Pleasant, WV |  | Dec 29 |
 | LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Beckley, WV and 28 more |  | Dec 28 |
 | LifePoint Health | [Registered Nurse - RN - Medical-Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Beckley, WV and 36 more |  | Dec 28 |
@@ -31,7 +34,6 @@ By city: [Huntington](../cities/huntington-wv.md) (14), [Point Pleasant](../citi
 | WVU Medicine | [Resource Pool Med-Surg PRN RN](https://nursingjobs.now/jobs/wvu-medicine/resource-pool-med-surg-prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Morgantown, WV |  | Dec 23 |
 | LifePoint Health | [Registered Nurse(RN)PACU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Beckley, WV and 7 more |  | Dec 22 |
 | WVU Medicine | [PRN LPN Hospice Keyser](https://nursingjobs.now/jobs/wvu-medicine/prn-lpn-hospice-keyser?utm_source=github&utm_medium=per-diem-jobs-list) | Keyser, WV |  | Dec 22 |
-| ScionHealth | [RN ICU PRN Nights](https://nursingjobs.now/jobs/scionhealth/rn-icu-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Logan, WV and 2 more |  | Dec 21 |
 | WVU Medicine | [PRN - TCTU RN](https://nursingjobs.now/jobs/wvu-medicine/prn-tctu-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Morgantown, WV |  | Dec 21 |
 | Marshall Health Network | [RN - Oncology (Casual) - 6023](https://nursingjobs.now/jobs/marshall-health-network/rn-oncology-casual-6023?utm_source=github&utm_medium=per-diem-jobs-list) | Huntington, WV |  | Dec 19 |
 | Marshall Health Network | [Patient Care Supervisor-Registered Nurse PRN](https://nursingjobs.now/jobs/marshall-health-network/patient-care-supervisor-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Point Pleasant, WV |  | Dec 17 |
@@ -41,7 +43,6 @@ By city: [Huntington](../cities/huntington-wv.md) (14), [Point Pleasant](../citi
 | Marshall Health Network | [Registered Nurse - PRN- ER](https://nursingjobs.now/jobs/marshall-health-network/registered-nurse-prn-er?utm_source=github&utm_medium=per-diem-jobs-list) | Point Pleasant, WV |  | Dec 17 |
 | Marshall Health Network | [Registered Nurse - PRN - ICU](https://nursingjobs.now/jobs/marshall-health-network/registered-nurse-prn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Point Pleasant, WV |  | Dec 17 |
 | Marshall Health Network | [RN - 3 East Surgical (Casual) - 6080](https://nursingjobs.now/jobs/marshall-health-network/rn-3-east-surgical-casual-6080?utm_source=github&utm_medium=per-diem-jobs-list) | Huntington, WV |  | Dec 17 |
-| Marshall Health Network | [RN - ED (Casual) - 6230](https://nursingjobs.now/jobs/marshall-health-network/rn-ed-casual-6230?utm_source=github&utm_medium=per-diem-jobs-list) | Huntington, WV |  | Dec 17 |
 | UnitedHealth Group | [Licensed Practical Nurse LPN or Licensed Vocation Nurse LVN Per Diem](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn-or-licensed-vocation-nurse-lvn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Westover, WV | $22.39-$33.58/hr | Dec 17 |
 | WVU Medicine | [PACU Casual RN](https://nursingjobs.now/jobs/wvu-medicine/pacu-casual-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Parkersburg, WV |  | Dec 17 |
 | WVU Medicine | [Registered Nurse (PRN) - Emergency Department](https://nursingjobs.now/jobs/wvu-medicine/registered-nurse-prn-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Keyser, WV |  | Dec 17 |
@@ -57,7 +58,7 @@ By city: [Huntington](../cities/huntington-wv.md) (14), [Point Pleasant](../citi
 
 ## Nursing assistants and technicians
 
-**21 open in West Virginia. Updated Dec 29, 2026.** The 21 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/west-virginia?utm_source=github&utm_medium=per-diem-jobs-list).
+**20 open in West Virginia. Updated Dec 30, 2026.** The 20 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/west-virginia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -76,7 +77,6 @@ By city: [Huntington](../cities/huntington-wv.md) (14), [Point Pleasant](../citi
 | WVU Medicine | [Patient Care Technician - Behavioral Health - PRN](https://nursingjobs.now/jobs/wvu-medicine/patient-care-technician-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Martinsburg, WV |  | Dec 8 |
 | WVU Medicine | [PRN CNA - (Med/Surg)](https://nursingjobs.now/jobs/wvu-medicine/prn-cna-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Buckhannon, WV |  | Dec 8 |
 | WVU Medicine | [PRN Patient Care Tech Non Certified - (Med/Surg)](https://nursingjobs.now/jobs/wvu-medicine/prn-patient-care-tech-non-certified-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Buckhannon, WV |  | Dec 8 |
-| WVU Medicine | [UHC-Patient Care Tech PRN-7C INTERMEDIATE CARE UNIT](https://nursingjobs.now/jobs/wvu-medicine/uhc-patient-care-tech-prn-7c-intermediate-care-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Bridgeport, WV |  | Dec 8 |
 | ScionHealth | [Nursing Assistant - PRN Days](https://nursingjobs.now/jobs/scionhealth/nursing-assistant-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Huntington, WV |  | Dec 4 |
 | Valley Health (Virginia) | [Certified Nursing Assistant - Per Diem - War Memorial Hospital](https://nursingjobs.now/jobs/valley-health-virginia/certified-nursing-assistant-per-diem-war-memorial-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Berkeley Springs, WV | $18.59-$24.16/hr | Dec 4 |
 | WVU Medicine | [Patient Care Tech Critical Care casual](https://nursingjobs.now/jobs/wvu-medicine/patient-care-tech-critical-care-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Weirton, WV |  | Dec 4 |
@@ -85,7 +85,7 @@ By city: [Huntington](../cities/huntington-wv.md) (14), [Point Pleasant](../citi
 
 ## Nurse practitioners, PAs and CRNAs
 
-**17 open in West Virginia. Updated Dec 29, 2026.** The 17 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/west-virginia?utm_source=github&utm_medium=per-diem-jobs-list).
+**17 open in West Virginia. Updated Dec 30, 2026.** The 17 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/west-virginia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

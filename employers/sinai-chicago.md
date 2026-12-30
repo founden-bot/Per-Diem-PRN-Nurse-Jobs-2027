@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Sinai Chicago, with the pay each pos
 
 # Sinai Chicago: per diem and PRN jobs (2027)
 
-**13 open per diem and PRN jobs at Sinai Chicago, from its own job site. Updated Dec 29, 2026.** [Sinai Chicago on NursingJobs.Now](https://nursingjobs.now/employers/sinai-chicago?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**14 open per diem and PRN jobs at Sinai Chicago, from its own job site. Updated Dec 30, 2026.** [Sinai Chicago on NursingJobs.Now](https://nursingjobs.now/employers/sinai-chicago?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -20,6 +20,7 @@ description: "Open per diem and PRN jobs at Sinai Chicago, with the pay each pos
 | [Hemodialysis Tech](https://nursingjobs.now/jobs/sinai-chicago/hemodialysis-tech?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL | $19-$24/hr | Dec 21 |
 | [PCT](https://nursingjobs.now/jobs/sinai-chicago/pct?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL | $18.74-$21.50/hr | Dec 17 |
 | [Registered Nurse Patient Transfer & Navig Ation Ctr](https://nursingjobs.now/jobs/sinai-chicago/registered-nurse-patient-transfer-navig-ation-ctr?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL | $53/hr | Dec 16 |
+| [PACU RN Registry](https://nursingjobs.now/jobs/sinai-chicago/pacu-rn-registry?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL | $48.13/hr | Dec 15 |
 | [HEMODIALYSIS TECH Registry](https://nursingjobs.now/jobs/sinai-chicago/hemodialysis-tech-registry?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL | $24/hr | Dec 8 |
 | [3309 - Patient Safety Assistant Registry](https://nursingjobs.now/jobs/sinai-chicago/3309-patient-safety-assistant-registry?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL |  | Dec 4 |
 | [Greeter \*CNA & Bilingual Spanish Required](https://nursingjobs.now/jobs/sinai-chicago/greeter-cna-bilingual-spanish-required?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL | $21.50/hr | Nov 19 |

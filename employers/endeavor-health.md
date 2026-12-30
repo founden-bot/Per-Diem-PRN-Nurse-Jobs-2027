@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Endeavor Health, with the pay each p
 
 # Endeavor Health: per diem and PRN jobs (2027)
 
-**15 open per diem and PRN jobs at Endeavor Health, from its own job site. Updated Dec 29, 2026.** [Endeavor Health on NursingJobs.Now](https://nursingjobs.now/employers/endeavor-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**14 open per diem and PRN jobs at Endeavor Health, from its own job site. Updated Dec 30, 2026.** [Endeavor Health on NursingJobs.Now](https://nursingjobs.now/employers/endeavor-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -23,7 +23,6 @@ description: "Open per diem and PRN jobs at Endeavor Health, with the pay each p
 | [RN - Postpartum Per Diem - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-postpartum-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington Heights, IL | $37.25-$57.74/hr | Dec 16 |
 | [RN - Resource Team/Float Pool - Per Diem - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-resource-team-float-pool-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington Heights, IL | $37.25-$57.74/hr | Dec 16 |
 | [Advanced Practice Provider - Immediate Care - Per Diem](https://nursingjobs.now/jobs/endeavor-health/advanced-practice-provider-immediate-care-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Evanston, IL and 1 more | $65.00-$75.00/hr | Dec 12 |
-| [Patient Care Technician - Emergency Department - Evening - Per Diem](https://nursingjobs.now/jobs/endeavor-health/patient-care-technician-emergency-department-evening-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Elmhurst, IL | $19.71-$28.58/hr | Dec 11 |
 | [Per Diem Neonatal Nurse Practitioner](https://nursingjobs.now/jobs/endeavor-health/per-diem-neonatal-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Elmhurst, IL | $90/hr | Dec 11 |
 | [Advanced Practice Provider (APRN/PA) - Critical Care - Per Diem](https://nursingjobs.now/jobs/endeavor-health/advanced-practice-provider-aprn-pa-critical-care-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Evanston, IL and 3 more | $65.00-$70.00/hr | Dec 3 |
 | [Per Diem Patient Care Technician- Per Diem Level 1 - Medical Pulmonary Unit - Nights](https://nursingjobs.now/jobs/endeavor-health/per-diem-patient-care-technician-per-diem-level-1-medical-pulmonary-unit-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington Heights, IL | $19.71-$28.58/hr | Dec 1 |

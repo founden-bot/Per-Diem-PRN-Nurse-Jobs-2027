@@ -1,28 +1,37 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Georgia (2027)"
-description: "317 open per diem and PRN jobs in Georgia, at Piedmont Healthcare, Wellstar Health System, Emory Healthcare and others, with the pay each posting states. Updated every day."
+description: "318 open per diem and PRN jobs in Georgia, at Piedmont Healthcare, Wellstar Health System, Emory Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Georgia (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New per diem and PRN jobs in Georgia by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=GA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Atlanta](../cities/atlanta-ga.md) (23), [Augusta](../cities/augusta-ga.md) (11), [Gainesville](../cities/gainesville-ga.md) (9), [Macon](../cities/macon-ga.md) (6), [Springfield](../cities/springfield-ga.md) (6), [Grovetown](../cities/grovetown-ga.md) (5), [Savannah](../cities/savannah-ga.md) (5)
+By city: [Atlanta](../cities/atlanta-ga.md) (23), [Augusta](../cities/augusta-ga.md) (10), [Gainesville](../cities/gainesville-ga.md) (7), [Macon](../cities/macon-ga.md) (6), [Springfield](../cities/springfield-ga.md) (6), [Grovetown](../cities/grovetown-ga.md) (5), [Roswell](../cities/roswell-ga.md) (5), [Savannah](../cities/savannah-ga.md) (5)
 
 ## RNs and LPNs
 
-**249 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $33.13 and $47.75, with $43.00 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/georgia?utm_source=github&utm_medium=per-diem-jobs-list).
+**248 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $32.41 and $47.75, with $42.70 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/georgia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [MDS Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-coordinator-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Lawrenceville, GA and 28 more |  | Dec 28 |
-| LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Gainesville, GA and 40 more |  | Dec 28 |
-| LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Gainesville, GA and 21 more |  | Dec 28 |
-| Innovative Renal Care | [Registered Nurse](https://nursingjobs.now/jobs/innovative-renal-care/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Waynesboro, GA and 33 more | $30-$55/hr | Dec 28 |
+| Innovative Renal Care | [Registered Nurse](https://nursingjobs.now/jobs/innovative-renal-care/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Waynesboro, GA and 35 more | $30-$55/hr | Dec 29 |
+| LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Gainesville, GA and 21 more |  | Dec 29 |
+| CHS (Community Health Systems) | [Registered Nurse Critical Care PRN](https://nursingjobs.now/jobs/chs-community-health-systems/registered-nurse-critical-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Statesboro, GA |  | Dec 29 |
+| Humana | [Home Health Registered Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Peachtree City, GA and 33 more | $69,500-$116,800/yr | Dec 29 |
+| Humana | [Home Health Registered Nurse PRN](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rome, GA and 17 more | $69,500-$138,100/yr | Dec 29 |
+| Northeast Georgia Health System | [Registered Nurse - (RN) - Behavior Health - PRN](https://nursingjobs.now/jobs/northeast-georgia-health-system/registered-nurse-rn-behavior-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gainesville, GA |  | Dec 29 |
+| Northeast Georgia Health System | [Registered Nurse RN - Cardiac Cath Prep and Recovery - PRN](https://nursingjobs.now/jobs/northeast-georgia-health-system/registered-nurse-rn-cardiac-cath-prep-and-recovery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gainesville, GA and 1 more |  | Dec 29 |
+| Trinity Health | [Contingent Home care LPN-revisit nurse](https://nursingjobs.now/jobs/trinity-health/contingent-home-care-lpn-revisit-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Watkinsville, GA |  | Dec 29 |
+| Upson Regional Medical Center | [Staff RN II](https://nursingjobs.now/jobs/upson-regional-medical-center/staff-rn-ii?utm_source=github&utm_medium=per-diem-jobs-list) | Thomaston, GA |  | Dec 29 |
+| Wellstar Health System | [Perioperative Nursing Asst- PRN Days](https://nursingjobs.now/jobs/wellstar-health-system/perioperative-nursing-asst-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Austell, GA |  | Dec 29 |
+| Wellstar Health System | [Registered Nurse (RN) - PRN - Paulding Emergency Department](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-prn-paulding-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Hiram, GA |  | Dec 29 |
+| Wellstar Health System | [RN - Acute Care Neuro PRN Day Shift](https://nursingjobs.now/jobs/wellstar-health-system/rn-acute-care-neuro-prn-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Roswell, GA |  | Dec 29 |
+| Wellstar Health System | [RN - Acute Care - Neuro - PRN Night Shift](https://nursingjobs.now/jobs/wellstar-health-system/rn-acute-care-neuro-prn-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Roswell, GA |  | Dec 29 |
 | Northeast Georgia Health System | [Registered Nurse RN - Emergency Department ED - Flexible PRN plans - Up to $52/hour](https://nursingjobs.now/jobs/northeast-georgia-health-system/registered-nurse-rn-emergency-department-ed-flexible-prn-plans-up-to-52-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Winder, GA |  | Dec 28 |
 | PruittHealth | [Licensed Practical Nurse Charge Nurse](https://nursingjobs.now/jobs/pruitthealth/licensed-practical-nurse-charge-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Augusta, GA |  | Dec 28 |
 | Wellstar Health System | [Registered Nurse Charge (RN) - Acute Care - Cardiac Telemetry -PRN Days-Douglas](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-charge-rn-acute-care-cardiac-telemetry-prn-days-douglas?utm_source=github&utm_medium=per-diem-jobs-list) | Douglasville, GA |  | Dec 28 |
@@ -31,13 +40,13 @@ By city: [Atlanta](../cities/atlanta-ga.md) (23), [Augusta](../cities/augusta-ga
 | Affinity Hospice Management | [Hospice Registered Nurse](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Fulton County, GA and 2 more |  | Dec 24 |
 | PruittHealth | [Licensed Practical Nurse](https://nursingjobs.now/jobs/pruitthealth/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Carrollton, GA and 53 more |  | Dec 24 |
 | PruittHealth | [Registered Nurse](https://nursingjobs.now/jobs/pruitthealth/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, GA and 44 more |  | Dec 24 |
+| PruittHealth | [Registered Nurse PRN](https://nursingjobs.now/jobs/pruitthealth/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Vidalia, GA and 3 more |  | Dec 24 |
 | PruittHealth | [Registered Nurse Wound Care](https://nursingjobs.now/jobs/pruitthealth/registered-nurse-wound-care?utm_source=github&utm_medium=per-diem-jobs-list) | Vidalia, GA and 14 more |  | Dec 24 |
 | Wellstar Health System | [Registered Nurse (RN) Periop - PRN Wednesday (mid shift)](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-periop-prn-wednesday-mid-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Austell, GA |  | Dec 24 |
 | Wellstar Health System | [Registered Nurse (RN) PRN Labor & Delivery - Nights](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-prn-labor-delivery-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Griffin, GA |  | Dec 24 |
 | LifePoint Health | [Registered Nurse (RN) Rehabilitation PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gainesville, GA and 8 more |  | Dec 23 |
 | Gifted Healthcare | [Travel PRN LTAC Registered Nurse (RN) job in Savannah, GA - Savannah, GA](https://nursingjobs.now/jobs/gifted-healthcare/travel-prn-ltac-registered-nurse-rn-job-in-savannah-ga-savannah-ga?utm_source=github&utm_medium=per-diem-jobs-list) | Savannah, GA |  | Dec 23 |
 | Grady Health System | [Registered Nurse - Surgery/Trauma - PRN day](https://nursingjobs.now/jobs/grady-health-system/registered-nurse-surgery-trauma-prn-day?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA |  | Dec 23 |
-| Humana | [Home Health Registered Nurse PRN](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rome, GA and 16 more | $69,500-$127,400/yr | Dec 23 |
 | Northeast Georgia Health System | [Registered Nurse - (RN) - Hospice In Patient - PRN - Hours Vary](https://nursingjobs.now/jobs/northeast-georgia-health-system/registered-nurse-rn-hospice-in-patient-prn-hours-vary?utm_source=github&utm_medium=per-diem-jobs-list) | Gainesville, GA |  | Dec 23 |
 | Northeast Georgia Health System | [RN - Long Term Care - Habersham - PRN](https://nursingjobs.now/jobs/northeast-georgia-health-system/rn-long-term-care-habersham-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Demorest, GA |  | Dec 23 |
 | PruittHealth | [Registered Nurse - MDS Coordinator](https://nursingjobs.now/jobs/pruitthealth/registered-nurse-mds-coordinator?utm_source=github&utm_medium=per-diem-jobs-list) | Athens, GA and 7 more |  | Dec 23 |
@@ -53,16 +62,10 @@ By city: [Atlanta](../cities/atlanta-ga.md) (23), [Augusta](../cities/augusta-ga
 | Senior Helpers | [Registered Nurse](https://nursingjobs.now/jobs/senior-helpers/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Tucker, GA and 8 more |  | Dec 21 |
 | Angels of Care Pediatric Home Health | [Private Duty Registered Nurse (PRN) / Private Duty Licensed Practical Nurse (LPN) – Pediatric Home Health](https://nursingjobs.now/jobs/angels-of-care-pediatric-home-health/private-duty-registered-nurse-prn-private-duty-licensed-practical-nurse-lpn-pediatric?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA and 3 more |  | Dec 21 |
 | Humana | [Home Health Licensed Practical Nurse PRN](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rome, GA and 17 more | $47,700-$87,600/yr | Dec 21 |
-| Northeast Georgia Health System | [Utilization Review RN - PRN - Days & Weekends](https://nursingjobs.now/jobs/northeast-georgia-health-system/utilization-review-rn-prn-days-weekends?utm_source=github&utm_medium=per-diem-jobs-list) | Gainesville, GA |  | Dec 21 |
 | St. Josephs Candler | [Staff Nurse](https://nursingjobs.now/jobs/st-josephs-candler/staff-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Savannah, GA and 1 more | $26.43-$55.98/hr | Dec 21 |
 | Wellstar Health System | [Nurse Professional Development Educator Specialist – North Fulton – PRN, Day Shift](https://nursingjobs.now/jobs/wellstar-health-system/nurse-professional-development-educator-specialist-north-fulton-prn-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Roswell, GA |  | Dec 21 |
-| Wellstar Health System | [Weekend PRN Registered Nurse - Outpatient Infusion Center @ Paulding](https://nursingjobs.now/jobs/wellstar-health-system/weekend-prn-registered-nurse-outpatient-infusion-center-paulding?utm_source=github&utm_medium=per-diem-jobs-list) | Hiram, GA |  | Dec 21 |
-| Wellstar Health System | [Registered Nurse (RN) OR-WMCG-PRN](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-or-wmcg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Augusta, GA |  | Dec 20 |
-| Wellstar Health System | [RN Clinical Nurse- Surgery Center- WMCG - PRN](https://nursingjobs.now/jobs/wellstar-health-system/rn-clinical-nurse-surgery-center-wmcg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Evans, GA |  | Dec 20 |
-| Wellstar Health System | [RN ICU - Nights - Extended Assignment Team](https://nursingjobs.now/jobs/wellstar-health-system/rn-icu-nights-extended-assignment-team?utm_source=github&utm_medium=per-diem-jobs-list) | Marietta, GA |  | Dec 20 |
 | Malone Healthcare | [Registered Nurse - 4530 (PRN - Night)](https://nursingjobs.now/jobs/malone-healthcare/registered-nurse-4530-prn-night?utm_source=github&utm_medium=per-diem-jobs-list) | Savannah, GA | $1,779/wk | Dec 18 |
 | Malone Healthcare | [Registered Nurse - 4517 (PRN - Night)](https://nursingjobs.now/jobs/malone-healthcare/registered-nurse-4517-prn-night?utm_source=github&utm_medium=per-diem-jobs-list) | Augusta, GA | $1,737/wk | Dec 18 |
-| PruittHealth | [Registered Nurse - PRN](https://nursingjobs.now/jobs/pruitthealth/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Vidalia, GA and 3 more |  | Dec 18 |
 | Tift Regional Health System | [Registered Nurse (ASN)](https://nursingjobs.now/jobs/tift-regional-health-system/registered-nurse-asn?utm_source=github&utm_medium=per-diem-jobs-list) | Tifton, GA |  | Dec 18 |
 | Medcor | [EMT, Paramedic, or LPN (PRN)](https://nursingjobs.now/jobs/medcor/emt-paramedic-or-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Midway, GA and 5 more |  | Dec 17 |
 | Mia Aesthetics Services | [Registered Nurse - PRN](https://nursingjobs.now/jobs/mia-aesthetics-services/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA and 2 more |  | Dec 17 |
@@ -96,27 +99,26 @@ By city: [Atlanta](../cities/atlanta-ga.md) (23), [Augusta](../cities/augusta-ga
 | IV Nutrition | [Registered Nurse (RN) Full Time/Part Time/PRN](https://nursingjobs.now/jobs/iv-nutrition/registered-nurse-rn-full-time-part-time-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Johns Creek, GA | $30-$40/hr | Dec 17 |
 | Cornerstone Caregiving. (Dallas, GA) | [Registered Nurse PRN](https://nursingjobs.now/jobs/cornerstone-caregiving-dallas-ga/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Douglasville, GA | $50/hr | Dec 17 |
 | Enhabit Home Health & Hospice | [Licensed Practical Nurse (LPN) - Home Health - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/licensed-practical-nurse-lpn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Augusta, GA and 46 more |  | Dec 17 |
-| Humana | [Home Health Registered Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Peachtree City, GA and 31 more | $69,500-$116,800/yr | Dec 17 |
-| Northeast Georgia Health System | [Registered Nurse RN - Cardiac Intermediate Care Unit - Resource Pool - PRN Nights](https://nursingjobs.now/jobs/northeast-georgia-health-system/registered-nurse-rn-cardiac-intermediate-care-unit-resource-pool-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Gainesville, GA |  | Dec 17 |
-| Northeast Georgia Health System | [Registered Nurse RN - Critical Care - Resource Pool - PRN](https://nursingjobs.now/jobs/northeast-georgia-health-system/registered-nurse-rn-critical-care-resource-pool-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gainesville, GA |  | Dec 17 |
 
 ## Nursing assistants and technicians
 
-**51 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $17.58 and $19.62, with $18.50 in the middle. The 51 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/georgia?utm_source=github&utm_medium=per-diem-jobs-list).
+**54 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $17.56 and $19.31, with $18.50 in the middle. The 54 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/georgia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Augusta, GA and 31 more | $17.35-$30/hr | Dec 28 |
+| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Augusta, GA and 33 more | $17.35-$30/hr | Dec 29 |
+| Upson Regional Medical Center | [Nurse Tech](https://nursingjobs.now/jobs/upson-regional-medical-center/nurse-tech?utm_source=github&utm_medium=per-diem-jobs-list) | Thomaston, GA |  | Dec 29 |
 | Home Dialysis Services and Dialysis Care Center | [Patient Care Tech - In Center](https://nursingjobs.now/jobs/home-dialysis-services-and-dialysis-care-center/patient-care-tech-in-center?utm_source=github&utm_medium=per-diem-jobs-list) | Macon, GA and 14 more |  | Dec 28 |
+| Right at Home Macon, GA | [Nursing Assistant (CNA)](https://nursingjobs.now/jobs/right-at-home-macon-ga/nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Macon, GA and 1 more | $11-$15/hr | Dec 27 |
 | Affinity Hospice Management | [Hospice CNA](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Athens, GA and 9 more |  | Dec 24 |
-| PruittHealth | [Certified Nursing Assistant](https://nursingjobs.now/jobs/pruitthealth/certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, GA and 64 more |  | Dec 24 |
+| PruittHealth | [Certified Nursing Assistant](https://nursingjobs.now/jobs/pruitthealth/certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, GA and 63 more |  | Dec 24 |
 | Right at Home Macon, GA | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/right-at-home-macon-ga/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Milledgeville, GA | $11-$15/hr | Dec 23 |
 | Trinity Health | [PCA (PRN)](https://nursingjobs.now/jobs/trinity-health/pca-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Watkinsville, GA |  | Dec 23 |
 | Bridge Senior Living | [Med Tech PRN - Sandy Springs, GA](https://nursingjobs.now/jobs/bridge-senior-living/med-tech-prn-sandy-springs-ga?utm_source=github&utm_medium=per-diem-jobs-list) | Sandy Springs, GA |  | Dec 22 |
 | St. Josephs Candler | [Certified Nursing Assistant](https://nursingjobs.now/jobs/st-josephs-candler/certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Savannah, GA | $16.09-$24.39/hr | Dec 22 |
 | Morgan Medical Center | [Emergency Department Patient Care Tech PRN](https://nursingjobs.now/jobs/morgan-medical-center/emergency-department-patient-care-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Madison, GA |  | Dec 21 |
 | Aegis Therapies | [CNA Restorative - PRN](https://nursingjobs.now/jobs/aegis-therapies/cna-restorative-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Alma, GA and 24 more |  | Dec 21 |
-| Upson Regional Medical Center | [Nurse Tech](https://nursingjobs.now/jobs/upson-regional-medical-center/nurse-tech?utm_source=github&utm_medium=per-diem-jobs-list) | Thomaston, GA |  | Dec 21 |
+| Wellstar Health System | [Care Partner Surgical Unit-PRN Nights](https://nursingjobs.now/jobs/wellstar-health-system/care-partner-surgical-unit-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Austell, GA |  | Dec 20 |
 | Effingham Hospital | [Certified Nursing Assistant (PRN)](https://nursingjobs.now/jobs/effingham-hospital/certified-nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, GA |  | Dec 17 |
 | Effingham Hospital | [Patient Care Tech (Med Surg) - PRN](https://nursingjobs.now/jobs/effingham-hospital/patient-care-tech-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, GA |  | Dec 17 |
 | Emory Healthcare | [Emergency Department Technician](https://nursingjobs.now/jobs/emory-healthcare/emergency-department-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA and 1 more | $21.88/hr | Dec 17 |
@@ -128,6 +130,7 @@ By city: [Atlanta](../cities/atlanta-ga.md) (23), [Augusta](../cities/augusta-ga
 | Piedmont Healthcare | [Patient Care Tech - Float Pool, PRN, Variable Shifts](https://nursingjobs.now/jobs/piedmont-healthcare/patient-care-tech-float-pool-prn-variable-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, GA |  | Dec 17 |
 | Piedmont Healthcare | [Patient Care Tech Float - Surgical Support Services, PRN](https://nursingjobs.now/jobs/piedmont-healthcare/patient-care-tech-float-surgical-support-services-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Augusta, GA |  | Dec 17 |
 | Piedmont Healthcare | [Patient Sitter-PRN](https://nursingjobs.now/jobs/piedmont-healthcare/patient-sitter-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jasper, GA |  | Dec 17 |
+| Cornerstone Caregiving. (Dallas, GA) | [Certified Nursing Assistant](https://nursingjobs.now/jobs/cornerstone-caregiving-dallas-ga/certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Douglasville, GA | $15-$20/hr | Dec 17 |
 | Professional Care Match | [Traveling CNAs Live in and Local Hourly Shifts Caregiver Assignments](https://nursingjobs.now/jobs/professional-care-match/traveling-cnas-live-in-and-local-hourly-shifts-caregiver-assignments?utm_source=github&utm_medium=per-diem-jobs-list) | Johns Creek, GA and 1 more | $16.15-$19/hr | Dec 17 |
 | St. Josephs Candler | [Patient Care Tech](https://nursingjobs.now/jobs/st-josephs-candler/patient-care-tech?utm_source=github&utm_medium=per-diem-jobs-list) | Savannah, GA | $17.09-$25.94/hr | Dec 17 |
 | Enhabit Home Health & Hospice | [Hospice CNA - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/hospice-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Kennesaw, GA and 27 more |  | Dec 16 |
@@ -142,6 +145,7 @@ By city: [Atlanta](../cities/atlanta-ga.md) (23), [Augusta](../cities/augusta-ga
 | Wellstar Health System | [Care Partner - Nursing Assistant - Acute Care - Neuro - PRN Night Shift](https://nursingjobs.now/jobs/wellstar-health-system/care-partner-nursing-assistant-acute-care-neuro-prn-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Roswell, GA |  | Dec 14 |
 | Wellstar Health System | [Care Partner PRN WMCG](https://nursingjobs.now/jobs/wellstar-health-system/care-partner-prn-wmcg?utm_source=github&utm_medium=per-diem-jobs-list) | Grovetown, GA |  | Dec 14 |
 | Right at Home East Atlanta | [Office Aide (CNA Floater )- Flexible Availability required/ This is not a PRN role.](https://nursingjobs.now/jobs/right-at-home-east-atlanta/office-aide-cna-floater-flexible-availability-required-this-is-not-a-prn-role?utm_source=github&utm_medium=per-diem-jobs-list) | Rome, GA | $17-$18/hr | Dec 13 |
+| Caring Hands United | [HIRING NOW! PRN PCA/ CNA - Home Care Aide - LAGRANGE - HIRING NOW!](https://nursingjobs.now/jobs/caring-hands-united/hiring-now-prn-pca-cna-home-care-aide-lagrange-hiring-now?utm_source=github&utm_medium=per-diem-jobs-list) | LaGrange, GA |  | Dec 10 |
 | Wellstar Health System | [Care Partner PRN WMCG- Day](https://nursingjobs.now/jobs/wellstar-health-system/care-partner-prn-wmcg-day?utm_source=github&utm_medium=per-diem-jobs-list) | Grovetown, GA |  | Dec 10 |
 | Wellstar Health System | [Care Partner PRN WMCG-Night](https://nursingjobs.now/jobs/wellstar-health-system/care-partner-prn-wmcg-night?utm_source=github&utm_medium=per-diem-jobs-list) | Grovetown, GA |  | Dec 10 |
 | Appling Healthcare | [Pavilion PRN CNA](https://nursingjobs.now/jobs/appling-healthcare/pavilion-prn-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Baxley, GA |  | Dec 9 |
@@ -151,7 +155,6 @@ By city: [Atlanta](../cities/atlanta-ga.md) (23), [Augusta](../cities/augusta-ga
 | Ennoble Care | [Per Diem Certified Nursing Assistant (Cherokee County, GA)](https://nursingjobs.now/jobs/ennoble-care/per-diem-certified-nursing-assistant-cherokee-county-ga?utm_source=github&utm_medium=per-diem-jobs-list) | Cherokree County, GA | $18.50/hr | Dec 2 |
 | Appling Healthcare | [Senior Care Unit MHT/CNA (PRN)](https://nursingjobs.now/jobs/appling-healthcare/senior-care-unit-mht-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Baxley, GA |  | Nov 30 |
 | Professional Care Match | [Hourly Home Care CNA](https://nursingjobs.now/jobs/professional-care-match/hourly-home-care-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Roswell, GA | $16.15-$19/hr | Nov 23 |
-| Right at Home Macon, GA | [Nursing Assistant (CNA)](https://nursingjobs.now/jobs/right-at-home-macon-ga/nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Macon, GA and 1 more | $11-$15/hr | Nov 22 |
 | ComForCare | [Experienced PCA/CNA for Cumming Flexible PRN](https://nursingjobs.now/jobs/comforcare/experienced-pca-cna-for-cumming-flexible-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Cumming, GA | $17-$20/hr | Nov 19 |
 | ComForCare | [Experienced PCA/CNA PRN and Close to Home in Suwanee GA](https://nursingjobs.now/jobs/comforcare/experienced-pca-cna-prn-and-close-to-home-in-suwanee-ga?utm_source=github&utm_medium=per-diem-jobs-list) | Suwannee, GA | $17-$20/hr | Nov 19 |
 | ComForCare | [Experienced PCA/CNA PRN for Atlanta](https://nursingjobs.now/jobs/comforcare/experienced-pca-cna-prn-for-atlanta?utm_source=github&utm_medium=per-diem-jobs-list) | Duluth, GA | $17-$20/hr | Nov 19 |
@@ -160,12 +163,11 @@ By city: [Atlanta](../cities/atlanta-ga.md) (23), [Augusta](../cities/augusta-ga
 
 ## Nurse practitioners, PAs and CRNAs
 
-**17 open in Georgia. Updated Dec 29, 2026.** The 17 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/georgia?utm_source=github&utm_medium=per-diem-jobs-list).
+**16 open in Georgia. Updated Dec 30, 2026.** The 16 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/georgia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA and 24 more |  | Dec 23 |
-| LifeCare Home Health | [Nurse Practitioner Palliative Care - PRN](https://nursingjobs.now/jobs/lifecare-home-health/nurse-practitioner-palliative-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Chula, GA |  | Dec 18 |
 | Emory Healthcare | [NP / PA, PRN Schedule, Emergency Medicine](https://nursingjobs.now/jobs/emory-healthcare/np-pa-prn-schedule-emergency-medicine?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA |  | Dec 17 |
 | Piedmont Healthcare | [APP-Retail - PRN (FAMILY Nurse Practitioner – Columbus)](https://nursingjobs.now/jobs/piedmont-healthcare/app-retail-prn-family-nurse-practitioner-columbus?utm_source=github&utm_medium=per-diem-jobs-list) | Columbus, GA |  | Dec 17 |
 | Piedmont Healthcare | [Emergency Services - PRN – Nurse Practitioner/Physician Assistant -Piedmont Atlanta Hospital](https://nursingjobs.now/jobs/piedmont-healthcare/emergency-services-prn-nurse-practitioner-physician-assistant-piedmont-atlanta-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA |  | Dec 17 |

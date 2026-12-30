@@ -1,19 +1,20 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Springfield, MO (2027)"
-description: "8 open per diem and PRN jobs in Springfield, Missouri, with the pay each posting states. Updated every day."
+description: "9 open per diem and PRN jobs in Springfield, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Springfield, MO (2027)
 
-**8 open per diem and PRN jobs in Springfield, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
+**9 open per diem and PRN jobs in Springfield, MO, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Missouri](../states/missouri.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MO&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
+| LifePoint Health | [Registered Nurse (RN) - Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
+| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | $34.95-$84.15/hr | Dec 29 |
 | LifePoint Health | [Registered Nurse (RN) Rehabilitation PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
 | CoxHealth | [Registered Nurse - Neuro 800 West Tower South - PRN - Night Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-neuro-800-west-tower-south-prn-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 19 |
 | BAYADA Home Health Care | [Registered Nurse (RN), Per Diem, Hospice](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-per-diem-hospice?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 18 |

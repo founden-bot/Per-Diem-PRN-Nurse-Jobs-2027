@@ -1,37 +1,44 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Kansas (2027)"
-description: "111 open per diem and PRN jobs in Kansas, at The University of Kansas Health System, Sanford Health, AdventHealth and others, with the pay each posting states. Updated every day."
+description: "118 open per diem and PRN jobs in Kansas, at The University of Kansas Health System, AdventHealth, Sanford Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Kansas (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New per diem and PRN jobs in Kansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=KS&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Great Bend](../cities/great-bend-ks.md) (10), [Kansas City](../cities/kansas-city-ks.md) (10), [Hutchinson](../cities/hutchinson-ks.md) (9), [Topeka](../cities/topeka-ks.md) (9), [Olathe](../cities/olathe-ks.md) (6), [Shawnee Mission](../cities/shawnee-mission-ks.md) (6), [Wichita](../cities/wichita-ks.md) (5)
+By city: [Great Bend](../cities/great-bend-ks.md) (10), [Kansas City](../cities/kansas-city-ks.md) (10), [Hutchinson](../cities/hutchinson-ks.md) (9), [Overland Park](../cities/overland-park-ks.md) (9), [Topeka](../cities/topeka-ks.md) (9), [Shawnee Mission](../cities/shawnee-mission-ks.md) (6), [McPherson](../cities/mcpherson-ks.md) (5), [Olathe](../cities/olathe-ks.md) (5), [Wichita](../cities/wichita-ks.md) (5)
 
 ## RNs and LPNs
 
-**81 open in Kansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $31.00 and $46.94, with $40.00 in the middle. The 75 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/kansas?utm_source=github&utm_medium=per-diem-jobs-list).
+**86 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $32.25 and $54.17, with $46.94 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/kansas?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): Telemetry](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, KS and 11 more | $1,685-$2,735/wk | Dec 29 |
+| Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS and 135 more |  | Dec 29 |
+| Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS and 139 more |  | Dec 29 |
+| Presbyterian Manors of Mid-America | [Registered Nurse (RN) - PRN](https://nursingjobs.now/jobs/presbyterian-manors-of-mid-america/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Clay Center, KS | $33.00/hr | Dec 29 |
+| Presbyterian Manors of Mid-America | [Licensed Practical Nurse (LPN) - PRN](https://nursingjobs.now/jobs/presbyterian-manors-of-mid-america/licensed-practical-nurse-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Clay Center, KS | $28.00/hr | Dec 29 |
+| LifePoint Health | [Registered Nurse (RN), Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Olathe, KS and 36 more |  | Dec 29 |
 | The University of Kansas Health System | [PRN Registered Nurse ED](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-ed?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, KS |  | Dec 29 |
-| Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Seneca, KS and 132 more |  | Dec 29 |
-| Life Care Centers of America | [MDS Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-coordinator-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, KS and 28 more |  | Dec 28 |
+| AdventHealth | [Med/Surg RN Contract Day $61.25/hr 36hrs](https://nursingjobs.now/jobs/adventhealth/med-surg-rn-contract-day-61-25-hr-36hrs?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS | $61.25/hr | Dec 29 |
+| AdventHealth | [OR RN Contract 40hrs](https://nursingjobs.now/jobs/adventhealth/or-rn-contract-40hrs?utm_source=github&utm_medium=per-diem-jobs-list) | Lenexa, KS and 1 more | $66.50/hr | Dec 29 |
+| AdventHealth | [RN ICU Nights Contract $70/hr 36hrs](https://nursingjobs.now/jobs/adventhealth/rn-icu-nights-contract-70-hr-36hrs?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS | $70/hr | Dec 29 |
+| Premise Health | [Licensed Practical Nurse](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Hesston, KS and 11 more |  | Dec 29 |
+| Life Care Centers of America | [MDS Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-coordinator-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, KS and 29 more |  | Dec 28 |
 | Saint Luke's Health System | [Registered Nurse PRN Plus Community Hospital MSI](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-prn-plus-community-hospital-msi?utm_source=github&utm_medium=per-diem-jobs-list) | Roeland Park, KS |  | Dec 28 |
 | Sanford Health | [RN - Registered Nurse - PRN Days](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Hutchinson, KS and 1 more | $32.00-$48.00/hr | Dec 28 |
-| LifePoint Health | [Registered Nurse (RN) Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Olathe, KS and 36 more |  | Dec 27 |
 | Gifted Healthcare | [Travel PRN LTAC Registered Nurse (RN) job in Wichita, KS - Wichita, KS](https://nursingjobs.now/jobs/gifted-healthcare/travel-prn-ltac-registered-nurse-rn-job-in-wichita-ks-wichita-ks?utm_source=github&utm_medium=per-diem-jobs-list) | Wichita, KS |  | Dec 23 |
 | The University of Kansas Health System | [RN - Ortho/Spine - PRN - Days](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/rn-ortho-spine-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Olathe, KS |  | Dec 23 |
 | The University of Kansas Health System | [RN - Ortho/Spine - PRN - Nights](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/rn-ortho-spine-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Olathe, KS |  | Dec 23 |
-| Premise Health | [Licensed Practical Nurse](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Hesston, KS and 10 more |  | Dec 23 |
 | Stormont Vail Health | [Ambulatory LPN - Wound Care Center General - PRN](https://nursingjobs.now/jobs/stormont-vail-health/ambulatory-lpn-wound-care-center-general-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Topeka, KS |  | Dec 23 |
 | Stormont Vail Health | [Specialty Registered Nurse - Cancer Center General - PRN](https://nursingjobs.now/jobs/stormont-vail-health/specialty-registered-nurse-cancer-center-general-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Topeka, KS |  | Dec 23 |
-| VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Topeka, KS and 31 more |  | Dec 22 |
+| VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Topeka, KS and 30 more |  | Dec 22 |
 | HMG Healthcare | [LVN/RN Charge Nurse (PRN)](https://nursingjobs.now/jobs/hmg-healthcare/lvn-rn-charge-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Topeka, KS and 6 more |  | Dec 22 |
 | The University of Kansas Health System | [Nursing Associate PRN - All Health System Specialties](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/nursing-associate-prn-all-health-system-specialties?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, KS |  | Dec 21 |
 | Elara Caring | [PRN Hospice Registered Nurse](https://nursingjobs.now/jobs/elara-caring/prn-hospice-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Topeka, KS and 5 more |  | Dec 21 |
@@ -45,23 +52,22 @@ By city: [Great Bend](../cities/great-bend-ks.md) (10), [Kansas City](../cities/
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): ER](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-er?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, KS and 10 more | $1,816-$2,964/wk | Dec 18 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): OR](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-or?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS and 1 more | $2,978-$3,269/wk | Dec 18 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): PACU](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS and 1 more | $2,130-$2,860/wk | Dec 18 |
-| Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): Telemetry](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, KS and 11 more | $1,685-$2,735/wk | Dec 18 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): ICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, KS and 12 more | $1,960-$2,860/wk | Dec 18 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): PCU/IMC/Stepdown](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-pcu-imc-stepdown?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, KS and 3 more | $1,803-$2,339/wk | Dec 18 |
 | Sanford Health | [RN / Registered Nurse - PRN](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Ellsworth, KS and 9 more |  | Dec 18 |
 | Pinnacle Park Nursing & Rehab Center | [RN-Registered Nurse/ LPN- PRN day shift](https://nursingjobs.now/jobs/pinnacle-park-nursing-and-rehab-center/rn-registered-nurse-lpn-prn-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Salina, KS |  | Dec 17 |
+| McPherson Hospital | [Registered Nurse ICU (PRN Days)](https://nursingjobs.now/jobs/mcpherson-hospital/registered-nurse-icu-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | McPherson, KS |  | Dec 17 |
 | McPherson Hospital | [Registered Nurse Med/Surg PRN](https://nursingjobs.now/jobs/mcpherson-hospital/registered-nurse-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | McPherson, KS |  | Dec 17 |
 | McPherson Hospital | [Registered Nurse (RN) Labor and Delivery PRN](https://nursingjobs.now/jobs/mcpherson-hospital/registered-nurse-rn-labor-and-delivery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | McPherson, KS |  | Dec 17 |
 | AdventHealth | [Registered Nurse Sexual Assault PRN Ottawa](https://nursingjobs.now/jobs/adventhealth/registered-nurse-sexual-assault-prn-ottawa?utm_source=github&utm_medium=per-diem-jobs-list) | Shawnee Mission, KS | $32.83-$61.05/hr | Dec 17 |
 | Hutchinson Regional Healthcare System | [Registered Nurse (RN) - Rehab Unit - PRN](https://nursingjobs.now/jobs/hutchinson-regional-healthcare-system/registered-nurse-rn-rehab-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Hutchinson, KS |  | Dec 17 |
 | VitalCore Health Strategies | [Registered Nurse](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Olathe, KS and 23 more |  | Dec 16 |
-| BAART Programs | [Dispensing Nurse - LPN](https://nursingjobs.now/jobs/baart-programs/dispensing-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Topeka, KS and 5 more |  | Dec 16 |
+| BAART Programs | [Dispensing Nurse - LPN](https://nursingjobs.now/jobs/baart-programs/dispensing-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Topeka, KS and 4 more |  | Dec 16 |
 | Elara Caring | [PRN Home Health Licensed Practical Nurse](https://nursingjobs.now/jobs/elara-caring/prn-home-health-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Manhattan, KS and 1 more |  | Dec 16 |
 | Elara Caring | [PRN Home Health Registered Nurse](https://nursingjobs.now/jobs/elara-caring/prn-home-health-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Manhattan, KS and 4 more |  | Dec 16 |
 | LMH Health | [RN - Skilled Nursing Unit - PRN](https://nursingjobs.now/jobs/lmh-health/rn-skilled-nursing-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lawrence, KS |  | Dec 16 |
 | RestorixHealth | [Wound Care Nurse - RN - PRN](https://nursingjobs.now/jobs/restorixhealth/wound-care-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sabetha, KS and 7 more |  | Dec 15 |
 | EyeCare Partners | [Registered Nurse, Pre-Op/PACU - PRN - Emporia, KS](https://nursingjobs.now/jobs/eyecare-partners/registered-nurse-pre-op-pacu-prn-emporia-ks?utm_source=github&utm_medium=per-diem-jobs-list) | Emporia, KS |  | Dec 15 |
-| Presbyterian Manors of Mid-America | [Health Services LPN-PRN Various Shifts](https://nursingjobs.now/jobs/presbyterian-manors-of-mid-america/health-services-lpn-prn-various-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Clay Center, KS | $28.00/hr | Dec 14 |
 | McPherson Hospital | [Registered Nurse (RN) Emergency Department](https://nursingjobs.now/jobs/mcpherson-hospital/registered-nurse-rn-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | McPherson, KS |  | Dec 13 |
 | Summit BHC | [PRN RN/LPN](https://nursingjobs.now/jobs/summit-bhc/prn-rn-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Bel Aire, KS |  | Dec 11 |
 | Hutchinson Regional Healthcare System | [Intensive Care Unit (ICU) - Registered Nurse (PRN) - Nights](https://nursingjobs.now/jobs/hutchinson-regional-healthcare-system/intensive-care-unit-icu-registered-nurse-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Hutchinson, KS |  | Dec 10 |
@@ -78,7 +84,6 @@ By city: [Great Bend](../cities/great-bend-ks.md) (10), [Kansas City](../cities/
 | HaysMed | [Clinic LPN](https://nursingjobs.now/jobs/haysmed/clinic-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Larned, KS | $19-$27/hr | Dec 4 |
 | HaysMed | [Clinic RN](https://nursingjobs.now/jobs/haysmed/clinic-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Larned, KS | $26-$38/hr | Dec 4 |
 | Hutchinson Regional Healthcare System | [PRN - Registered Nurse (RN) LDRP](https://nursingjobs.now/jobs/hutchinson-regional-healthcare-system/prn-registered-nurse-rn-ldrp?utm_source=github&utm_medium=per-diem-jobs-list) | Hutchinson, KS |  | Dec 4 |
-| Presbyterian Manors of Mid-America | [Health Services RN-PRN Various Shifts](https://nursingjobs.now/jobs/presbyterian-manors-of-mid-america/health-services-rn-prn-various-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Clay Center, KS | $35.00/hr | Dec 3 |
 | Stormont Vail Health | [Acute Care RN (Flint Hills) - Medical Nursing - PRN](https://nursingjobs.now/jobs/stormont-vail-health/acute-care-rn-flint-hills-medical-nursing-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Junction City, KS |  | Dec 3 |
 | HaysMed | [RN - Periop](https://nursingjobs.now/jobs/haysmed/rn-periop?utm_source=github&utm_medium=per-diem-jobs-list) | Hays, KS and 1 more |  | Dec 2 |
 | RestorixHealth | [Wound Care Nurse - RN/LPN - PRN](https://nursingjobs.now/jobs/restorixhealth/wound-care-nurse-rn-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Girard, KS |  | Dec 1 |
@@ -97,16 +102,18 @@ By city: [Great Bend](../cities/great-bend-ks.md) (10), [Kansas City](../cities/
 
 ## Nursing assistants and technicians
 
-**20 open in Kansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $15.75 and $21.50, with $21.25 in the middle. The 20 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/kansas?utm_source=github&utm_medium=per-diem-jobs-list).
+**21 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $15.63 and $21.25, with $21.25 in the middle. The 21 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/kansas?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Frontline Management | [Certified Nursing Assisant (CNA)- PRN](https://nursingjobs.now/jobs/frontline-management/certified-nursing-assisant-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Dodge City, KS and 1 more |  | Dec 29 |
+| Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS and 140 more |  | Dec 29 |
+| Presbyterian Manors of Mid-America | [Transportation Services Assist-CNA/Activities-PRN Days](https://nursingjobs.now/jobs/presbyterian-manors-of-mid-america/transportation-services-assist-cna-activities-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Clay Center, KS | $14.50/hr | Dec 29 |
 | Sanford Health | [CNA - Certified Nursing Assistant - PRN Evenings](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn-evenings?utm_source=github&utm_medium=per-diem-jobs-list) | Hutchinson, KS | $17.00-$25.50/hr | Dec 28 |
 | Sanford Health | [CNA - PRN](https://nursingjobs.now/jobs/sanford-health/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | GSS KS Oberlin Decatur Cty, KS and 1 more | $17.00-$25.50/hr | Dec 28 |
 | Sanford Health | [CNA - Ellis - PRN](https://nursingjobs.now/jobs/sanford-health/cna-ellis-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Ellis, KS |  | Dec 23 |
 | The University of Kansas Health System | [GBC Med Surg CNA PRN](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/gbc-med-surg-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Great Bend, KS |  | Dec 22 |
 | Azria Health Woodhaven | [CNA PRN](https://nursingjobs.now/jobs/azria-health-woodhaven/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Great Bend, KS |  | Dec 22 |
-| Sanford Health | [CNA - Olathe LTC- PRN](https://nursingjobs.now/jobs/sanford-health/cna-olathe-ltc-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Olathe, KS | $18.00-$25.50/hr | Dec 22 |
 | Aegis Therapies | [CNA Restorative - PRN](https://nursingjobs.now/jobs/aegis-therapies/cna-restorative-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Emporia, KS and 24 more |  | Dec 21 |
 | Sanford Health | [CNA - Liberal - PRN](https://nursingjobs.now/jobs/sanford-health/cna-liberal-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Liberal, KS | $17-$25.50/hr | Dec 21 |
 | The University of Kansas Health System | [Patient Care Assistant (CNA) - Med Surg - PRN](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/patient-care-assistant-cna-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Great Bend, KS |  | Dec 20 |
@@ -114,7 +121,6 @@ By city: [Great Bend](../cities/great-bend-ks.md) (10), [Kansas City](../cities/
 | Hutchinson Regional Healthcare System | [Intensive Care Unit (ICU) - Patient Care Tech - PRN](https://nursingjobs.now/jobs/hutchinson-regional-healthcare-system/intensive-care-unit-icu-patient-care-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Hutchinson, KS |  | Dec 15 |
 | Sanford Health | [CMA - Certified Medication Assistant - Assisted Living - PRN](https://nursingjobs.now/jobs/sanford-health/cma-certified-medication-assistant-assisted-living-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Hutchinson, KS | $18.50-$28.00/hr | Dec 14 |
 | AdventHealth | [Student Nurse Tech](https://nursingjobs.now/jobs/adventhealth/student-nurse-tech?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS and 12 more | $16.42-$31.01/hr | Dec 11 |
-| Presbyterian Manors of Mid-America | [Transportation Services Assist-CNA/Activities-PRN Days](https://nursingjobs.now/jobs/presbyterian-manors-of-mid-america/transportation-services-assist-cna-activities-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Clay Center, KS | $14.50/hr | Dec 10 |
 | Sanford Health | [Nursing Assistant - PRN](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Atwood, KS | $15.00/hr | Dec 10 |
 | Sanford Health | [CNA - Certified Nursing Assistant - PRN Nights](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Wamego, KS | $17.00-$25.50/hr | Dec 9 |
 | Aegis Therapies | [Wellness Instructor - Restorative CNA - PRN](https://nursingjobs.now/jobs/aegis-therapies/wellness-instructor-restorative-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Parsons, KS and 3 more |  | Dec 4 |
@@ -124,10 +130,11 @@ By city: [Great Bend](../cities/great-bend-ks.md) (10), [Kansas City](../cities/
 
 ## Nurse practitioners, PAs and CRNAs
 
-**10 open in Kansas. Updated Dec 29, 2026.** The 10 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/kansas?utm_source=github&utm_medium=per-diem-jobs-list).
+**11 open in Kansas. Updated Dec 30, 2026.** The 11 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/kansas?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| The University of Kansas Health System | [ED PRN APP](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/ed-prn-app?utm_source=github&utm_medium=per-diem-jobs-list) | Gardner, KS |  | Dec 30 |
 | The University of Kansas Health System | [ED APRN PRN](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/ed-aprn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Great Bend, KS |  | Dec 29 |
 | CareMed | [Per Diem Wound Care Nurse Practitioner - Ottawa, KS](https://nursingjobs.now/jobs/caremed/per-diem-wound-care-nurse-practitioner-ottawa-ks?utm_source=github&utm_medium=per-diem-jobs-list) | Ottawa, KS |  | Dec 27 |
 | Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Hesston, KS and 24 more |  | Dec 23 |

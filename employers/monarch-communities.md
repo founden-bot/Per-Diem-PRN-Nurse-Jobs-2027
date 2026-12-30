@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Monarch Communities, with the pay ea
 
 # Monarch Communities: per diem and PRN jobs (2027)
 
-**19 open per diem and PRN jobs at Monarch Communities, from its own job site. Updated Dec 29, 2026.** [Monarch Communities on NursingJobs.Now](https://nursingjobs.now/employers/monarch-communities?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**19 open per diem and PRN jobs at Monarch Communities, from its own job site. Updated Dec 30, 2026.** [Monarch Communities on NursingJobs.Now](https://nursingjobs.now/employers/monarch-communities?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 

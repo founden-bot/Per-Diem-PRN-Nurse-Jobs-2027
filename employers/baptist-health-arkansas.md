@@ -5,19 +5,19 @@ description: "Open per diem and PRN jobs at Baptist Health (Arkansas), with the 
 
 # Baptist Health (Arkansas): per diem and PRN jobs (2027)
 
-**18 open per diem and PRN jobs at Baptist Health (Arkansas), from its own job site. Updated Dec 29, 2026.** [Baptist Health (Arkansas) on NursingJobs.Now](https://nursingjobs.now/employers/baptist-health-arkansas?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**18 open per diem and PRN jobs at Baptist Health (Arkansas), from its own job site. Updated Dec 30, 2026.** [Baptist Health (Arkansas) on NursingJobs.Now](https://nursingjobs.now/employers/baptist-health-arkansas?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Clinic Nurse LPN](https://nursingjobs.now/jobs/baptist-health-arkansas/clinic-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR and 3 more |  | Dec 28 |
-| [Clinic Specialty Nurse RN](https://nursingjobs.now/jobs/baptist-health-arkansas/clinic-specialty-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR |  | Dec 28 |
+| [Clinic Nurse LPN](https://nursingjobs.now/jobs/baptist-health-arkansas/clinic-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR and 3 more |  | Dec 29 |
+| [RN Specialty Labor and Delivery](https://nursingjobs.now/jobs/baptist-health-arkansas/rn-specialty-labor-and-delivery?utm_source=github&utm_medium=per-diem-jobs-list) | Monticello, AR and 2 more |  | Dec 29 |
+| [Registered Nurse IHA Job 1](https://nursingjobs.now/jobs/baptist-health-arkansas/registered-nurse-iha-job-1?utm_source=github&utm_medium=per-diem-jobs-list) | Magnolia, AR and 5 more |  | Dec 29 |
 | [PCT RN Student IHA - LRPCT Resource Team](https://nursingjobs.now/jobs/baptist-health-arkansas/pct-rn-student-iha-lrpct-resource-team?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR |  | Dec 28 |
 | [Patient Care Tech I](https://nursingjobs.now/jobs/baptist-health-arkansas/patient-care-tech-i?utm_source=github&utm_medium=per-diem-jobs-list) | Conway, AR and 2 more |  | Dec 28 |
-| [Registered Nurse IHA Job 1](https://nursingjobs.now/jobs/baptist-health-arkansas/registered-nurse-iha-job-1?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR and 4 more |  | Dec 28 |
 | [IVR Cath Lab RN I](https://nursingjobs.now/jobs/baptist-health-arkansas/ivr-cath-lab-rn-i?utm_source=github&utm_medium=per-diem-jobs-list) | Conway, AR |  | Dec 23 |
 | [RN Med Surg](https://nursingjobs.now/jobs/baptist-health-arkansas/rn-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Conway, AR and 6 more |  | Dec 23 |
 | [LPN](https://nursingjobs.now/jobs/baptist-health-arkansas/lpn?utm_source=github&utm_medium=per-diem-jobs-list) | North Little Rock, AR and 1 more |  | Dec 22 |

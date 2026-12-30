@@ -1,20 +1,20 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Washington, DC (2027)"
-description: "26 open per diem and PRN jobs in Washington, District of Columbia, with the pay each posting states. Updated every day."
+description: "25 open per diem and PRN jobs in Washington, District of Columbia, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Washington, DC (2027)
 
-**26 open per diem and PRN jobs in Washington, DC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in District of Columbia, with filters](https://nursingjobs.now/prn-jobs/district-of-columbia?utm_source=github&utm_medium=per-diem-jobs-list).
+**25 open per diem and PRN jobs in Washington, DC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in District of Columbia, with filters](https://nursingjobs.now/prn-jobs/district-of-columbia?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in District of Columbia](../states/district-of-columbia.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=DC&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | $17.35-$30/hr | Dec 28 |
-| Innovative Renal Care | [Registered Nurse](https://nursingjobs.now/jobs/innovative-renal-care/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | $30-$55/hr | Dec 28 |
+| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | $17.35-$30/hr | Dec 29 |
+| Innovative Renal Care | [Registered Nurse](https://nursingjobs.now/jobs/innovative-renal-care/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | $30-$55/hr | Dec 29 |
 | Children's National Hospital | [Emergency Services Tech Specialist PRN (as needed)](https://nursingjobs.now/jobs/childrens-national-hospital/emergency-services-tech-specialist-prn-as-needed?utm_source=github&utm_medium=per-diem-jobs-list) | $21.81-$43.62/hr | Dec 22 |
 | Children's National Hospital | [Radiology Registered Nurse II - PRN](https://nursingjobs.now/jobs/childrens-national-hospital/radiology-registered-nurse-ii-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $41.69-$60.18/hr | Dec 22 |
 | Johns Hopkins Medicine | [Nurse Practitioner I - PRN - OCC HEALTH - Washington, DC](https://nursingjobs.now/jobs/johns-hopkins-medicine/nurse-practitioner-i-prn-occ-health-washington-dc?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
@@ -26,7 +26,6 @@ description: "26 open per diem and PRN jobs in Washington, District of Columbia,
 | Universal Health Services | [Registered Nurse - NICU](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-nicu?utm_source=github&utm_medium=per-diem-jobs-list) | $41.38-$55.68/hr | Dec 14 |
 | Universal Health Services | [Registered Nurse (RN)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 13 |
 | Children's National Hospital | [SANE Nurse - PRN (as needed)](https://nursingjobs.now/jobs/childrens-national-hospital/sane-nurse-prn-as-needed?utm_source=github&utm_medium=per-diem-jobs-list) | $41.69-$60.18/hr | Dec 10 |
-| Supplemental Health Care | [Travel PRN PACU Registered Nurse - Washington, DC](https://nursingjobs.now/jobs/supplemental-healthcare/travel-prn-pacu-registered-nurse-washington-dc?utm_source=github&utm_medium=per-diem-jobs-list) | $49-$51/hr | Dec 10 |
 | Universal Health Services | [Registered Nurse - Emergency Department](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | $37.05-$55.50/hr | Dec 10 |
 | Universal Health Services | [Registered Nurse - Medical Surgical](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | $50.88/hr | Dec 10 |
 | Universal Health Services | [Registered Nurse RN-PRN](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 10 |

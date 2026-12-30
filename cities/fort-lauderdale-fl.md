@@ -1,18 +1,19 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Fort Lauderdale, FL (2027)"
-description: "7 open per diem and PRN jobs in Fort Lauderdale, Florida, with the pay each posting states. Updated every day."
+description: "8 open per diem and PRN jobs in Fort Lauderdale, Florida, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Fort Lauderdale, FL (2027)
 
-**7 open per diem and PRN jobs in Fort Lauderdale, FL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Florida, with filters](https://nursingjobs.now/prn-jobs/florida?utm_source=github&utm_medium=per-diem-jobs-list).
+**8 open per diem and PRN jobs in Fort Lauderdale, FL, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Florida, with filters](https://nursingjobs.now/prn-jobs/florida?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Florida](../states/florida.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=FL&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Broward Health | [Registered Nurse Medical/Surgical](https://nursingjobs.now/jobs/broward-health/registered-nurse-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | Broward Health | [Emergency Room Technician](https://nursingjobs.now/jobs/broward-health/emergency-room-technician?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
 | Broward Health | [Registered Nurse Ambulatory](https://nursingjobs.now/jobs/broward-health/registered-nurse-ambulatory?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
 | Empath Health | [Hospice RN Case Manager - PRN](https://nursingjobs.now/jobs/empath-health/hospice-rn-case-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |

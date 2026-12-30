@@ -5,17 +5,17 @@ description: "12 open per diem and PRN jobs in New Orleans, Louisiana, with the 
 
 # Per Diem and PRN Nurse Jobs in New Orleans, LA (2027)
 
-**12 open per diem and PRN jobs in New Orleans, LA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Louisiana, with filters](https://nursingjobs.now/prn-jobs/louisiana?utm_source=github&utm_medium=per-diem-jobs-list).
+**12 open per diem and PRN jobs in New Orleans, LA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Louisiana, with filters](https://nursingjobs.now/prn-jobs/louisiana?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Louisiana](../states/louisiana.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=LA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LCMC Health | [Nurse Tech ED PRN](https://nursingjobs.now/jobs/lcmc-health/nurse-tech-ed-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
+| LCMC Health | [PCT Spinal Cord Injury Rehab PRN](https://nursingjobs.now/jobs/lcmc-health/pct-spinal-cord-injury-rehab-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
+| LCMC Health | [RN Labor & Delivery PRN Nights](https://nursingjobs.now/jobs/lcmc-health/rn-labor-delivery-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | LCMC Health | [RN Transitional Recovery Unit PRN Days](https://nursingjobs.now/jobs/lcmc-health/rn-transitional-recovery-unit-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
-| Ochsner Health | [RN- Pediatric PRN](https://nursingjobs.now/jobs/ochsner-health/rn-pediatric-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | LCMC Health | [Dialysis Tech PRN](https://nursingjobs.now/jobs/lcmc-health/dialysis-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
 | LCMC Health | [RN- Ortho & Spine- Med/Surg PRN Days](https://nursingjobs.now/jobs/lcmc-health/rn-ortho-spine-med-surg-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
 | LCMC Health | [Patient Care Technician Certified Acute Medicine PRN Days](https://nursingjobs.now/jobs/lcmc-health/patient-care-technician-certified-acute-medicine-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |

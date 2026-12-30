@@ -5,9 +5,9 @@ description: "11 open per diem and PRN jobs in Rochester, New York, with the pay
 
 # Per Diem and PRN Nurse Jobs in Rochester, NY (2027)
 
-**11 open per diem and PRN jobs in Rochester, NY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in New York, with filters](https://nursingjobs.now/prn-jobs/new-york?utm_source=github&utm_medium=per-diem-jobs-list).
+**11 open per diem and PRN jobs in Rochester, NY, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in New York, with filters](https://nursingjobs.now/prn-jobs/new-york?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in New York](../states/new-york.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=NY&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 

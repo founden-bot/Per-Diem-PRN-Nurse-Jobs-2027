@@ -5,18 +5,18 @@ description: "Open per diem and PRN jobs at SolutionHealth, with the pay each po
 
 # SolutionHealth: per diem and PRN jobs (2027)
 
-**13 open per diem and PRN jobs at SolutionHealth, from its own job site. Updated Dec 29, 2026.** [SolutionHealth on NursingJobs.Now](https://nursingjobs.now/employers/solutionhealth?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**13 open per diem and PRN jobs at SolutionHealth, from its own job site. Updated Dec 30, 2026.** [SolutionHealth on NursingJobs.Now](https://nursingjobs.now/employers/solutionhealth?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Registered Nurse RN - Immediate Care Pepperell - Per Diem](https://nursingjobs.now/jobs/solutionhealth/registered-nurse-rn-immediate-care-pepperell-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Pepperell, MA | $32.95/hr | Dec 29 |
 | [Registered Nurse - Cardiovascular Testing - Per Diem](https://nursingjobs.now/jobs/solutionhealth/registered-nurse-cardiovascular-testing-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Manchester, NH |  | Dec 22 |
 | [Registered Nurse Ambulatory - Thoracic Surgery - Per Diem](https://nursingjobs.now/jobs/solutionhealth/registered-nurse-ambulatory-thoracic-surgery-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Manchester, NH |  | Dec 15 |
 | [Registered Nurse RN - Family Practice Nashua - Per Diem](https://nursingjobs.now/jobs/solutionhealth/registered-nurse-rn-family-practice-nashua-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Nashua, NH |  | Dec 15 |
-| [Patient Transporter - Per Diem](https://nursingjobs.now/jobs/solutionhealth/patient-transporter-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Manchester, NH |  | Dec 14 |
 | [Medical Assistant / LPN - Specialty Float Pool - Per Diem](https://nursingjobs.now/jobs/solutionhealth/medical-assistant-lpn-specialty-float-pool-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Manchester, NH |  | Dec 11 |
 | [Registered Nurse Ambulatory - Rheumatology - Per Diem](https://nursingjobs.now/jobs/solutionhealth/registered-nurse-ambulatory-rheumatology-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Manchester, NH |  | Dec 11 |
 | [Registered Nurse Ambulatory - Specialty Float Pool - Per Diem](https://nursingjobs.now/jobs/solutionhealth/registered-nurse-ambulatory-specialty-float-pool-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Manchester, NH |  | Dec 11 |

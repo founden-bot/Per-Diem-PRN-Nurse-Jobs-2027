@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at CVS Health, with the pay each postin
 
 # CVS Health: per diem and PRN jobs (2027)
 
-**44 open per diem and PRN jobs at CVS Health, from its own job site. Updated Dec 29, 2026.** [CVS Health on NursingJobs.Now](https://nursingjobs.now/employers/cvs-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**45 open per diem and PRN jobs at CVS Health, from its own job site. Updated Dec 30, 2026.** [CVS Health on NursingJobs.Now](https://nursingjobs.now/employers/cvs-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [In-Home Health - Nurse Practitioner or Physician Assistant (Per Diem)- Springfield MA](https://nursingjobs.now/jobs/cvs-health/in-home-health-nurse-practitioner-or-physician-assistant-per-diem-springfield-ma?utm_source=github&utm_medium=per-diem-jobs-list) | MA | $46.03-$99.14/hr | Dec 29 |
 | [Cardiopulmonary Patient Educator-Per Diem-Registered Nurse](https://nursingjobs.now/jobs/cvs-health/cardiopulmonary-patient-educator-per-diem-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR and 2 more | $26.01-$62.32/hr | Dec 28 |
 | [Registered Nurse - RN - Home Infusion - PRN](https://nursingjobs.now/jobs/cvs-health/registered-nurse-rn-home-infusion-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Des Moines, IA | $26.01-$56.14/hr | Dec 20 |
 | [In-Home Nurse Practitioner or Physician Assistant Per Diem - Eugene](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-eugene?utm_source=github&utm_medium=per-diem-jobs-list) | OR | $41.85-$90.13/hr | Dec 17 |
