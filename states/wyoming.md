@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Wyoming (2027)"
-description: "15 open per diem and PRN jobs in Wyoming, at Campbell County Health, Village Caregiving, Symbii Home Health and others, with the pay each posting states. Updated every day."
+description: "15 open per diem and PRN jobs in Wyoming, at Campbell County Health, Village Caregiving, Naven Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Wyoming (2027)

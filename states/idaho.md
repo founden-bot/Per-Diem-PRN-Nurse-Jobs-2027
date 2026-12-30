@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Idaho (2027)"
-description: "57 open per diem and PRN jobs in Idaho, at Nursa, Trinity Health, Kootenai Health and others, with the pay each posting states. Updated every day."
+description: "57 open per diem and PRN jobs in Idaho, at Nursa, Trinity Health, ScionHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Idaho (2027)

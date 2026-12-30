@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Alaska (2027)"
-description: "19 open per diem and PRN jobs in Alaska, at Providence, Alaska Native Tribal Health Consortium, Central Peninsula Hospital and others, with the pay each posting states. Updated every day."
+description: "19 open per diem and PRN jobs in Alaska, at Providence, Alaska Native Tribal Health Consortium, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Alaska (2027)

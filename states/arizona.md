@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Arizona (2027)"
-description: "231 open per diem and PRN jobs in Arizona, at Nursa, HonorHealth, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "231 open per diem and PRN jobs in Arizona, at Nursa, LifePoint Health, HonorHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Arizona (2027)

@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Arkansas (2027)"
-description: "109 open per diem and PRN jobs in Arkansas, at Baptist Health (Arkansas), LifePoint Health, Unity Health and others, with the pay each posting states. Updated every day."
+description: "109 open per diem and PRN jobs in Arkansas, at Baptist Health (Arkansas), LifePoint Health, Baxter Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Arkansas (2027)

@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Oregon (2027)"
-description: "213 open per diem and PRN jobs in Oregon, at Nursa, PACS Group, Adventist Health and others, with the pay each posting states. Updated every day."
+description: "213 open per diem and PRN jobs in Oregon, at Nursa, PACS Group, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Oregon (2027)

@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Illinois (2027)"
-description: "240 open per diem and PRN jobs in Illinois, at Endeavor Health, Northwestern Medicine, Sinai Chicago and others, with the pay each posting states. Updated every day."
+description: "240 open per diem and PRN jobs in Illinois, at Endeavor Health, Sinai Chicago, Northwestern Medicine and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Illinois (2027)

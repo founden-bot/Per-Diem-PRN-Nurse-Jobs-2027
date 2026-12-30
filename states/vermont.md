@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Vermont (2027)"
-description: "19 open per diem and PRN jobs in Vermont, at Northeastern Vermont Regional Hospital, Benchmark Senior Living, Gifford Health Care and others, with the pay each posting states. Updated every day."
+description: "19 open per diem and PRN jobs in Vermont, at Northeastern Vermont Regional Hospital, Benchmark Senior Living, Southwestern Vermont Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Vermont (2027)

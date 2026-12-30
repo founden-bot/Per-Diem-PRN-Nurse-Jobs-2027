@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Nebraska (2027)"
-description: "53 open per diem and PRN jobs in Nebraska, at Right at Home Northeast & Central Nebraska, Avera Health, Sanford Health and others, with the pay each posting states. Updated every day."
+description: "53 open per diem and PRN jobs in Nebraska, at Sanford Health, Right at Home Northeast & Central Nebraska, Avera Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Nebraska (2027)

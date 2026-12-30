@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Wisconsin (2027)"
-description: "72 open per diem and PRN jobs in Wisconsin, at Mercyhealth, LifePoint Health, Advocate Health and others, with the pay each posting states. Updated every day."
+description: "72 open per diem and PRN jobs in Wisconsin, at Mercyhealth, LifePoint Health, Sanford Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Wisconsin (2027)
