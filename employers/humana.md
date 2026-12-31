@@ -5,17 +5,16 @@ description: "Open per diem and PRN jobs at Humana, with the pay each posting st
 
 # Humana: per diem and PRN jobs (2027)
 
-**7 open per diem and PRN jobs at Humana, from its own job site. Updated Dec 30, 2026.** [Humana on NursingJobs.Now](https://nursingjobs.now/employers/humana?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**6 open per diem and PRN jobs at Humana, from its own job site. Updated Dec 31, 2026.** [Humana on NursingJobs.Now](https://nursingjobs.now/employers/humana?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Home Health Registered Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Colorado Springs, CO and 34 more | $69,500-$116,800/yr | Dec 30 |
 | [Home Health Registered Nurse PRN](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Prescott, AZ and 17 more | $69,500-$138,100/yr | Dec 29 |
-| [Home Health Registered Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Colorado Springs, CO and 33 more | $69,500-$116,800/yr | Dec 29 |
-| [Home Health Licensed Vocational Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-licensed-vocational-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Albany, TX and 4 more | $53,000-$73,000/yr | Dec 23 |
 | [Home Health Licensed Practical Nurse PRN](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, AL and 17 more | $47,700-$87,600/yr | Dec 21 |
 | [Home Health Licensed Practical Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Owensboro, KY and 7 more | $53,000-$73,000/yr | Dec 14 |
 | [Nurse Practitioner (PRN)](https://nursingjobs.now/jobs/humana/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Shreveport, LA and 1 more | $149,800-$206,100/yr | Dec 7 |

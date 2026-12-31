@@ -5,14 +5,16 @@ description: "Open per diem and PRN jobs at WVU Medicine, with the pay each post
 
 # WVU Medicine: per diem and PRN jobs (2027)
 
-**36 open per diem and PRN jobs at WVU Medicine, from its own job site. Updated Dec 30, 2026.** [WVU Medicine on NursingJobs.Now](https://nursingjobs.now/employers/wvu-medicine?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**38 open per diem and PRN jobs at WVU Medicine, from its own job site. Updated Dec 31, 2026.** [WVU Medicine on NursingJobs.Now](https://nursingjobs.now/employers/wvu-medicine?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [ED PRN Patient Care Sitter](https://nursingjobs.now/jobs/wvu-medicine/ed-prn-patient-care-sitter?utm_source=github&utm_medium=per-diem-jobs-list) | Summersville, WV |  | Dec 30 |
+| [Registered Nurse/LPN Medsurg (PRN)](https://nursingjobs.now/jobs/wvu-medicine/registered-nurse-lpn-medsurg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Oakland, MD | $40.00/hr | Dec 30 |
 | [Registered Nurse - FCMS (PRN)](https://nursingjobs.now/jobs/wvu-medicine/registered-nurse-fcms-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Oakland, MD | $40.00/hr | Dec 29 |
 | [2 West Med Surg/Tele/Stepdown Registered Nurse Casual-Varied Shifts](https://nursingjobs.now/jobs/wvu-medicine/2-west-med-surg-tele-stepdown-registered-nurse-casual-varied-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Princeton, WV |  | Dec 28 |
 | [6 East Registered Nurse - PRN](https://nursingjobs.now/jobs/wvu-medicine/6-east-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Morgantown, WV |  | Dec 24 |

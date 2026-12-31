@@ -5,17 +5,17 @@ description: "29 open jobs whose title says Sitter, with the place and the pay e
 
 # Per Diem (PRN) Sitter Jobs (2027)
 
-**29 open jobs whose title names this work, in 15 states. Updated Dec 30, 2026.**
+**29 open jobs whose title names this work, in 16 states. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [Sitter pay, state by state](https://nursingjobs.now/salaries/patient-sitter?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| WVU Medicine | [ED PRN Patient Care Sitter](https://nursingjobs.now/jobs/wvu-medicine/ed-prn-patient-care-sitter?utm_source=github&utm_medium=per-diem-jobs-list) | Summersville, WV |  | Dec 30 |
 | Cone Health | [Observer Non Nursing Sitter](https://nursingjobs.now/jobs/cone-health/observer-non-nursing-sitter?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, NC |  | Dec 29 |
 | Mary Washington Healthcare | [Patient Safety Attendant (PSA) - PRN - /Nights (7p-7:30a)](https://nursingjobs.now/jobs/mary-washington-healthcare/patient-safety-attendant-psa-prn-nights-7p-7-30a?utm_source=github&utm_medium=per-diem-jobs-list) | Fredericksburg, VA | $17.00/hr | Dec 29 |
-| Texas Health Resources | [Patient Sitter, PRN, Rotating, Float Pool](https://nursingjobs.now/jobs/texas-health-resources/patient-sitter-prn-rotating-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Denton, TX |  | Dec 29 |
 | Tufts Medicine | [Observational Sitter - PD](https://nursingjobs.now/jobs/tufts-medicine/observational-sitter-pd?utm_source=github&utm_medium=per-diem-jobs-list) | Melrose, MA | $17.00-$18.78/hr | Dec 29 |
 | Valley Health (Virginia) | [Safety Companion, Float, Per Diem](https://nursingjobs.now/jobs/valley-health-virginia/safety-companion-float-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Winchester, VA | $17.00-$20.40/hr | Dec 29 |
 | Main Line Health | [Weekend Virtual Patient Safety Associate - Radnor, PA](https://nursingjobs.now/jobs/main-line-health/weekend-virtual-patient-safety-associate-radnor-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Radnor Township, PA |  | Dec 28 |

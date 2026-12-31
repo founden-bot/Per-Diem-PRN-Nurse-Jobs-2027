@@ -5,21 +5,20 @@ description: "Open per diem and PRN jobs at Cleveland Clinic, with the pay each 
 
 # Cleveland Clinic: per diem and PRN jobs (2027)
 
-**16 open per diem and PRN jobs at Cleveland Clinic, from its own job site. Updated Dec 30, 2026.** [Cleveland Clinic on NursingJobs.Now](https://nursingjobs.now/employers/cleveland-clinic?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**15 open per diem and PRN jobs at Cleveland Clinic, from its own job site. Updated Dec 31, 2026.** [Cleveland Clinic on NursingJobs.Now](https://nursingjobs.now/employers/cleveland-clinic?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [RN PRN Pediatrics](https://nursingjobs.now/jobs/cleveland-clinic/rn-prn-pediatrics?utm_source=github&utm_medium=per-diem-jobs-list) | Cleveland, OH |  | Dec 30 |
 | [PRN RN - Acute Cardiology and Cardiothoracic Surgery](https://nursingjobs.now/jobs/cleveland-clinic/prn-rn-acute-cardiology-and-cardiothoracic-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | Akron, OH |  | Dec 28 |
 | [PRN RN - Endoscopy](https://nursingjobs.now/jobs/cleveland-clinic/prn-rn-endoscopy?utm_source=github&utm_medium=per-diem-jobs-list) | Canton, OH |  | Dec 28 |
 | [PRN RN - Surgical ICU/Medical ICU](https://nursingjobs.now/jobs/cleveland-clinic/prn-rn-surgical-icu-medical-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Akron, OH |  | Dec 28 |
 | [RN PRN Special Delivery Unit](https://nursingjobs.now/jobs/cleveland-clinic/rn-prn-special-delivery-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Cleveland, OH |  | Dec 23 |
-| [PRN RN - Emergency Department](https://nursingjobs.now/jobs/cleveland-clinic/prn-rn-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Garfield Heights, OH and 3 more |  | Dec 22 |
-| [PRN RN - Med/Surg and Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/prn-rn-med-surg-and-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Canton, OH |  | Dec 22 |
-| [Experienced RN - PRN Acute Dialysis](https://nursingjobs.now/jobs/cleveland-clinic/experienced-rn-prn-acute-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) | Euclid, OH |  | Dec 21 |
+| [PRN RN - Emergency Department](https://nursingjobs.now/jobs/cleveland-clinic/prn-rn-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Garfield Heights, OH and 4 more |  | Dec 22 |
 | [Advanced Practice Provider (NP/PA): Cardiothoracic Surgery/Vascular III Per Diem](https://nursingjobs.now/jobs/cleveland-clinic/advanced-practice-provider-np-pa-cardiothoracic-surgery-vascular-iii-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Stuart, FL |  | Dec 17 |
 | [Advanced Practice Provider (NP/PA/CNS) Hematology Oncology II (PRN)](https://nursingjobs.now/jobs/cleveland-clinic/advanced-practice-provider-np-pa-cns-hematology-oncology-ii-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Cleveland, OH |  | Dec 17 |
 | [State Tested Nursing Assistant, Hospice - PRN Flex](https://nursingjobs.now/jobs/cleveland-clinic/state-tested-nursing-assistant-hospice-prn-flex?utm_source=github&utm_medium=per-diem-jobs-list) | Akron, OH |  | Dec 15 |

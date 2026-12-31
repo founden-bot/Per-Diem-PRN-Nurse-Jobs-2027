@@ -1,26 +1,27 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Nebraska (2027)"
-description: "49 open per diem and PRN jobs in Nebraska, at Right at Home Northeast & Central Nebraska, Sanford Health, Avera Health and others, with the pay each posting states. Updated every day."
+description: "50 open per diem and PRN jobs in Nebraska, at Right at Home Northeast & Central Nebraska, Sanford Health, Avera Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Nebraska (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New per diem and PRN jobs in Nebraska by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=NE&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Omaha](../cities/omaha-ne.md) (9), [Lincoln](../cities/lincoln-ne.md) (6)
+By city: [Omaha](../cities/omaha-ne.md) (8), [Lincoln](../cities/lincoln-ne.md) (6)
 
 ## RNs and LPNs
 
-**30 open in Nebraska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $30.29 and $40.38, with $33.50 in the middle. The 30 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/nebraska?utm_source=github&utm_medium=per-diem-jobs-list).
+**30 open in Nebraska. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $30.57 and $40.25, with $35.44 in the middle. The 30 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/nebraska?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Sanford Health | [LPN Long Term Care (LTC) - PRN](https://nursingjobs.now/jobs/sanford-health/lpn-long-term-care-ltc-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Atkinson, NE and 1 more | $27.12-$36/hr | Dec 15 |
 | Sanford Health | [RN Long Term Care (LTC) - PRN](https://nursingjobs.now/jobs/sanford-health/rn-long-term-care-ltc-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Atkinson, NE and 1 more | $32-$48/hr | Nov 30 |
+| Emerald Nursing and Rehab Lakeview | [PRN Nurse](https://nursingjobs.now/jobs/emerald-nursing-and-rehab-lakeview/prn-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Island, NE | $35-$45/hr | Dec 30 |
 | Avera Health | [Registered Nurse (RN) / Surgery PRN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-surgery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | O'Neill, NE and 1 more | $31.50-$49.50/hr | Dec 28 |
 | Adept Nursing & Rehab of Central City | [Registered Nurse](https://nursingjobs.now/jobs/adept-nursing-and-rehab-of-central-city/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Central City, NE | $32-$38.88/hr | Dec 27 |
 | Bryan Health | [Clinic RN-Advance Skin & Body Aesthetics](https://nursingjobs.now/jobs/bryan-health/clinic-rn-advance-skin-body-aesthetics?utm_source=github&utm_medium=per-diem-jobs-list) | Lincoln, NE |  | Dec 24 |
@@ -39,7 +40,6 @@ By city: [Omaha](../cities/omaha-ne.md) (9), [Lincoln](../cities/lincoln-ne.md) 
 | Nebraska Medicine | [Staff Nurse - Cardiopulmonary Rehab (Casual)](https://nursingjobs.now/jobs/nebraska-medicine/staff-nurse-cardiopulmonary-rehab-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Bellevue, NE |  | Dec 14 |
 | Nebraska Methodist Health System | [Registered Nurse - Wound Care - PRN/Casual - Days](https://nursingjobs.now/jobs/nebraska-methodist-health-system/registered-nurse-wound-care-prn-casual-days?utm_source=github&utm_medium=per-diem-jobs-list) | Omaha, NE |  | Dec 10 |
 | UnitedHealth Group | [PRN Weekend LPN - Hospice (Omaha, NE)](https://nursingjobs.now/jobs/unitedhealth-group/prn-weekend-lpn-hospice-omaha-ne?utm_source=github&utm_medium=per-diem-jobs-list) | Omaha, NE | $20-$36/hr | Dec 9 |
-| Children's Nebraska | [Staff RN - Bedside SPC / Infusion - PRN](https://nursingjobs.now/jobs/childrens-nebraska/staff-rn-bedside-spc-infusion-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Omaha, NE |  | Dec 8 |
 | Winnebago Comprehensive Healthcare System | [PRN Clinical Nurse ED](https://nursingjobs.now/jobs/winnebago-comprehensive-healthcare-system/prn-clinical-nurse-ed?utm_source=github&utm_medium=per-diem-jobs-list) | Winnebago, NE |  | Dec 8 |
 | LMMC | [PRN- Certified Medical Assistant or Paramedic or Licensed Practical Nurse or Registered Nurse](https://nursingjobs.now/jobs/lmmc/prn-certified-medical-assistant-or-paramedic-or-licensed-practical-nurse-or-registered?utm_source=github&utm_medium=per-diem-jobs-list) | Omaha, NE |  | Dec 4 |
 | Avera Health | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Clinic / PRN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | O'Neill, NE |  | Nov 24 |
@@ -52,18 +52,19 @@ By city: [Omaha](../cities/omaha-ne.md) (9), [Lincoln](../cities/lincoln-ne.md) 
 
 ## Nursing assistants and technicians
 
-**16 open in Nebraska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.75 and $23.25, with $21.50 in the middle. The 16 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/nebraska?utm_source=github&utm_medium=per-diem-jobs-list).
+**17 open in Nebraska. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.75 and $23.25, with $21.50 in the middle. The 17 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/nebraska?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Avera Health | [Transportation Associate / PRN](https://nursingjobs.now/jobs/avera-health/transportation-associate-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Creighton, NE | $17.75-$21.75/hr | Dec 29 |
-| Sanford Health | [CNA - Certified Nursing Assistant - PRN](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Syracuse, NE and 5 more |  | Dec 28 |
+| Adept Nursing & Rehab of Grand Island | [Certified Medication Aide](https://nursingjobs.now/jobs/adept-nursing-and-rehab-of-grand-island/certified-medication-aide?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Island, NE |  | Dec 27 |
+| Right at Home Northeast & Central Nebraska | [CNA PRN 107](https://nursingjobs.now/jobs/right-at-home-northeast-and-central-nebraska/cna-prn-107?utm_source=github&utm_medium=per-diem-jobs-list) | Wayne, NE | $20-$23/hr | Dec 27 |
 | Adept Nursing & Rehab of Central City | [Certified Nurse Aide Per Diem](https://nursingjobs.now/jobs/adept-nursing-and-rehab-of-central-city/certified-nurse-aide-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Central City, NE |  | Dec 27 |
+| Sanford Health | [CNA - Certified Nursing Assistant - PRN](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Syracuse, NE and 4 more |  | Dec 23 |
 | Sanford Health | [CMA / Certified Medication Assistant - PRN](https://nursingjobs.now/jobs/sanford-health/cma-certified-medication-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Syracuse, NE and 1 more | $19-$28/hr | Dec 17 |
 | Right at Home Northeast & Central Nebraska | [CNAs and CMAs needed for contract and PRN 108](https://nursingjobs.now/jobs/right-at-home-northeast-and-central-nebraska/cnas-and-cmas-needed-for-contract-and-prn-108?utm_source=github&utm_medium=per-diem-jobs-list) | Newman Grove, NE and 1 more |  | Dec 16 |
 | Right at Home Northeast & Central Nebraska | [CNAs needed for area PRN facility shifts 108](https://nursingjobs.now/jobs/right-at-home-northeast-and-central-nebraska/cnas-needed-for-area-prn-facility-shifts-108?utm_source=github&utm_medium=per-diem-jobs-list) | Emerson, NE | $17.00-$19.00/hr | Dec 16 |
 | Right at Home Northeast & Central Nebraska | [In search of CNAs for in home & PRN Facility Shifts! 108](https://nursingjobs.now/jobs/right-at-home-northeast-and-central-nebraska/in-search-of-cnas-for-in-home-prn-facility-shifts-108?utm_source=github&utm_medium=per-diem-jobs-list) | O'Neill, NE |  | Dec 16 |
-| Right at Home Northeast & Central Nebraska | [CNA PRN 107](https://nursingjobs.now/jobs/right-at-home-northeast-and-central-nebraska/cna-prn-107?utm_source=github&utm_medium=per-diem-jobs-list) | Wayne, NE | $20-$23/hr | Dec 15 |
 | Right at Home Northeast & Central Nebraska | [CNA's needed now! PRN Shifts Available! 131](https://nursingjobs.now/jobs/right-at-home-northeast-and-central-nebraska/cna-s-needed-now-prn-shifts-available-131?utm_source=github&utm_medium=per-diem-jobs-list) | Stromsburg, NE | $20-$23/hr | Dec 14 |
 | Waterford Communities Assisted Living and Memory Care | [Certified Nursing Assistant, PRN CV](https://nursingjobs.now/jobs/waterford-communities-assisted-living-and-memory-care/certified-nursing-assistant-prn-cv?utm_source=github&utm_medium=per-diem-jobs-list) | Lincoln, NE |  | Dec 14 |
 | Waterford Communities Assisted Living and Memory Care | [Medication Aide PT PRN CV](https://nursingjobs.now/jobs/waterford-communities-assisted-living-and-memory-care/medication-aide-pt-prn-cv?utm_source=github&utm_medium=per-diem-jobs-list) | Lincoln, NE |  | Dec 14 |
@@ -75,7 +76,7 @@ By city: [Omaha](../cities/omaha-ne.md) (9), [Lincoln](../cities/lincoln-ne.md) 
 
 ## Nurse practitioners, PAs and CRNAs
 
-**3 open in Nebraska. Updated Dec 30, 2026.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/nebraska?utm_source=github&utm_medium=per-diem-jobs-list).
+**3 open in Nebraska. Updated Dec 31, 2026.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/nebraska?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

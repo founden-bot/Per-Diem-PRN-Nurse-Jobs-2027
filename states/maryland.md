@@ -1,25 +1,34 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Maryland (2027)"
-description: "106 open per diem and PRN jobs in Maryland, at University of Maryland Medical System, GBMC HealthCare, Trinity Health and others, with the pay each posting states. Updated every day."
+description: "113 open per diem and PRN jobs in Maryland, at University of Maryland Medical System, GBMC HealthCare, WVU Medicine and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Maryland (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New per diem and PRN jobs in Maryland by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MD&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Baltimore](../cities/baltimore-md.md) (24), [Oakland](../cities/oakland-md.md) (6), [Silver Spring](../cities/silver-spring-md.md) (6)
+By city: [Baltimore](../cities/baltimore-md.md) (25), [Oakland](../cities/oakland-md.md) (7), [Essex](../cities/essex-md.md) (6), [Silver Spring](../cities/silver-spring-md.md) (6), [Rockville](../cities/rockville-md.md) (5)
 
 ## RNs and LPNs
 
-**75 open in Maryland. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $40.82 and $50.94, with $45.00 in the middle. The 59 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maryland?utm_source=github&utm_medium=per-diem-jobs-list).
+**79 open in Maryland. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $40.82 and $50.99, with $45.00 in the middle. The 60 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maryland?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Innovative Renal Care | [Registered Nurse](https://nursingjobs.now/jobs/innovative-renal-care/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Adelphi, MD and 35 more | $30-$55/hr | Dec 29 |
+| ChristianaCare | [Registered Nurse - Per Diem - Med/Surg](https://nursingjobs.now/jobs/christianacare/registered-nurse-per-diem-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Elkton, MD | $52/hr | Dec 21 |
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Clinton, MD and 22 more |  | Dec 30 |
+| Marquis Health Consulting Services | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/marquis-health-consulting-services/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Rockville, MD and 31 more | $28-$50/hr | Dec 30 |
+| University of Maryland Medical System | [Clinical Nurse II (RN), ED - UMMS Staffing Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-rn-ed-umms-staffing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Glen Burnie, MD and 1 more |  | Dec 30 |
+| University of Maryland Medical System | [Clinical Nurse II (RN), ER - UMMS Staffing Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-rn-er-umms-staffing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Towson, MD |  | Dec 30 |
+| University of Maryland Medical System | [Clinical Nurse II (RN), Interventional Radiology - UMMS Staffing Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-rn-interventional-radiology-umms-staffing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD |  | Dec 30 |
+| University of Maryland Medical System | [Clinical Nurse II (RN), MedSurg/Tele - UMMS Staffing Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-rn-medsurg-tele-umms-staffing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Glen Burnie, MD and 3 more |  | Dec 30 |
+| University of Maryland Medical System | [Clinical Nurse (RN), Cardiac Surgery ICU - UMMS Staffing Center - Short Term Assignment](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-rn-cardiac-surgery-icu-umms-staffing-center-short-term-assignment?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD |  | Dec 30 |
+| University of Maryland Medical System | [Clinical Nurse (RN), ICU - UMMS Staffing Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-rn-icu-umms-staffing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD |  | Dec 30 |
+| WVU Medicine | [Registered Nurse/LPN Medsurg (PRN)](https://nursingjobs.now/jobs/wvu-medicine/registered-nurse-lpn-medsurg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Oakland, MD | $40.00/hr | Dec 30 |
 | Thrive USA Home Care | [PRN RN](https://nursingjobs.now/jobs/thrive-usa-home-care/prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Hagerstown, MD and 24 more |  | Dec 29 |
 | Erickson Senior Living | [Home Care Registered Nurse (PRN/Flex)](https://nursingjobs.now/jobs/erickson-senior-living/home-care-registered-nurse-prn-flex?utm_source=github&utm_medium=per-diem-jobs-list) | Parkville, MD | $48.00/hr | Dec 29 |
 | Johns Hopkins Medicine | [Registered Nurse II PRN - Occupational Health - Bethesda, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/registered-nurse-ii-prn-occupational-health-bethesda-md?utm_source=github&utm_medium=per-diem-jobs-list) | Bethesda, MD |  | Dec 29 |
@@ -29,35 +38,27 @@ By city: [Baltimore](../cities/baltimore-md.md) (24), [Oakland](../cities/oaklan
 | University of Maryland Medical System | [Registered Nurse Infusion Center PRN](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-infusion-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Aberdeen, MD | $47.38/hr | Dec 28 |
 | PruittHealth | [Registered Nurse Wound Care](https://nursingjobs.now/jobs/pruitthealth/registered-nurse-wound-care?utm_source=github&utm_medium=per-diem-jobs-list) | Charlotte Hall, MD and 14 more |  | Dec 24 |
 | Recovery Centers of America | [Licensed Practical Nurse](https://nursingjobs.now/jobs/recovery-centers-of-america/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Waldorf, MD and 1 more |  | Dec 23 |
+| TLC Nursing Associates | [Per Diem Long Term Care Licensed Practical Nurse - Essex, MD](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-long-term-care-licensed-practical-nurse-essex-md?utm_source=github&utm_medium=per-diem-jobs-list) | Essex, MD | $51/hr | Dec 23 |
 | Adventist HealthCare | [Care Navigator/Discharge Planner RN or Social Worker, Per Diem, Care Navigation](https://nursingjobs.now/jobs/adventist-healthcare/care-navigator-discharge-planner-rn-or-social-worker-per-diem-care-navigation?utm_source=github&utm_medium=per-diem-jobs-list) | Silver Spring, MD | $48/hr | Dec 23 |
 | Marquis Health Consulting Services | [Registered Nurse (RN)](https://nursingjobs.now/jobs/marquis-health-consulting-services/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Towson, MD and 28 more | $33-$55/hr | Dec 23 |
 | Recovery Centers of America | [Registered Nurse](https://nursingjobs.now/jobs/recovery-centers-of-america/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Earleville, MD and 7 more |  | Dec 22 |
-| Trinity Health | [Registered Nurse (RN) - Per Diem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Germantown, MD and 2 more |  | Dec 22 |
 | University of Maryland Medical System | [PAM RN PRN Unit Based Tier IV- Cardiac Step Down](https://nursingjobs.now/jobs/university-of-maryland-medical-system/pam-rn-prn-unit-based-tier-iv-cardiac-step-down?utm_source=github&utm_medium=per-diem-jobs-list) | Towson, MD |  | Dec 22 |
 | Sevita | [Registered Nurse (Per Diem) (Russian Speaking)](https://nursingjobs.now/jobs/sevita/registered-nurse-per-diem-russian-speaking?utm_source=github&utm_medium=per-diem-jobs-list) | Gaithersburg, MD |  | Dec 21 |
-| ChristianaCare | [Registered Nurse - Per Diem - Med/Surg](https://nursingjobs.now/jobs/christianacare/registered-nurse-per-diem-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Elkton, MD | $52/hr | Dec 21 |
 | HomeCentris | [Registered Nurse](https://nursingjobs.now/jobs/homecentris/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Owings Mills, MD and 1 more | $70-$125/hr | Dec 18 |
 | University of Maryland Medical System | [Clinical Nurse II (RN), Case Manager - UMMS Staffing Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-rn-case-manager-umms-staffing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD |  | Dec 18 |
-| University of Maryland Medical System | [Clinical Nurse II (RN), ED - UMMS Staffing Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-rn-ed-umms-staffing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD |  | Dec 18 |
 | University of Maryland Medical System | [Clinical Nurse II (RN), ICU - UMMS Staffing Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-rn-icu-umms-staffing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD |  | Dec 18 |
-| University of Maryland Medical System | [Clinical Nurse II (RN), MedSurg/Tele - UMMS Staffing Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-rn-medsurg-tele-umms-staffing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Easton, MD and 1 more |  | Dec 18 |
-| Charter Senior Living | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/charter-senior-living/lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Pikesville, MD and 8 more | $21-$40/hr | Dec 17 |
+| Charter Senior Living | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/charter-senior-living/lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Pikesville, MD and 9 more | $21-$40/hr | Dec 17 |
 | Trinity Health | [PRN Hospice Registered Nurse (RN)](https://nursingjobs.now/jobs/trinity-health/prn-hospice-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Silver Spring, MD and 1 more |  | Dec 17 |
 | Acadia Healthcare | [LPN Dispensing Nurse- PRN](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | La Vale, MD and 9 more |  | Dec 16 |
 | Johns Hopkins Medicine | [Registered Nurse II PRN- Bloomberg 10 South, Pediatrics - Baltimore, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/registered-nurse-ii-prn-bloomberg-10-south-pediatrics-baltimore-md?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD |  | Dec 16 |
 | Johns Hopkins Medicine | [RN - Per diem - Preop PACU - White Marsh ASC - White Marsh, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/rn-per-diem-preop-pacu-white-marsh-asc-white-marsh-md?utm_source=github&utm_medium=per-diem-jobs-list) | White Marsh, MD |  | Dec 16 |
 | Maxim Healthcare Services | [LPN Homecare - PRN - Pediatric - Vent](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-prn-pediatric-vent?utm_source=github&utm_medium=per-diem-jobs-list) | Sparks Corner, MD | $40 /hr | Dec 15 |
-| University of Maryland Medical System | [Registered Nurse, Wound Care Clinic, PRN](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-wound-care-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Glen Burnie, MD |  | Dec 14 |
 | Village Caregiving | [PRN Registered Nurse (RN)](https://nursingjobs.now/jobs/village-caregiving/prn-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Cumberland, MD and 6 more | $60/hr | Dec 14 |
-| University of Maryland Medical System | [Clinical Nurse (RN), MedSurg/Tele - UMMS Staffing Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-rn-medsurg-tele-umms-staffing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Largo, MD |  | Dec 14 |
-| University of Maryland Medical System | [Clinical Nurse (RN), OR - UMMS Staffing Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-rn-or-umms-staffing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Largo, MD |  | Dec 14 |
 | Adventist HealthCare | [Registered Nurse (RN), Per Diem Night Shift, Progressive Care Unit](https://nursingjobs.now/jobs/adventist-healthcare/registered-nurse-rn-per-diem-night-shift-progressive-care-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Rockville, MD |  | Dec 11 |
 | GBMC HealthCare | [Employee Health Nurse (PRN)](https://nursingjobs.now/jobs/gbmc-healthcare/employee-health-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD | $32.18-$49.46/hr | Dec 11 |
-| University of Maryland Medical System | [Registered Nurse (RN), M&B, PRN](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-m-b-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Glen Burnie, MD |  | Dec 11 |
 | GBMC HealthCare | [General Operating Room Registered Nurse 2 PRN](https://nursingjobs.now/jobs/gbmc-healthcare/general-operating-room-registered-nurse-2-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD | $32.18-$49.46/hr | Dec 10 |
 | UPMC | [Professional Staff Nurse, Casual - Obstetrics/Nursery](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-casual-obstetrics-nursery?utm_source=github&utm_medium=per-diem-jobs-list) | Cumberland, MD | $41.69/hr | Dec 9 |
 | Capital Caring Health | [Registered Nurse (RN) - Per Diem - Montgomery County - Capital Caring Health](https://nursingjobs.now/jobs/capital-caring-health/registered-nurse-rn-per-diem-montgomery-county-capital-caring-health?utm_source=github&utm_medium=per-diem-jobs-list) | Greenbelt, MD |  | Dec 9 |
-| Marquis Health Consulting Services | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/marquis-health-consulting-services/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Rockville, MD and 30 more | $28-$50/hr | Dec 9 |
 | WVU Medicine | [Emergency Department RN (Casual)](https://nursingjobs.now/jobs/wvu-medicine/emergency-department-rn-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Oakland, MD | $31.00-$42.11/hr | Dec 8 |
 | WVU Medicine | [ICU RN Casual](https://nursingjobs.now/jobs/wvu-medicine/icu-rn-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Oakland, MD | $31.00-$42.11/hr | Dec 8 |
 | WVU Medicine | [Registered Nurse PRN](https://nursingjobs.now/jobs/wvu-medicine/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Oakland, MD |  | Dec 8 |
@@ -81,15 +82,19 @@ By city: [Baltimore](../cities/baltimore-md.md) (24), [Oakland](../cities/oaklan
 
 ## Nursing assistants and technicians
 
-**20 open in Maryland. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.66 and $20.39, with $20.12 in the middle. The 20 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maryland?utm_source=github&utm_medium=per-diem-jobs-list).
+**23 open in Maryland. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.97 and $21.42, with $20.35 in the middle. The 23 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maryland?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Salisbury, MD and 33 more | $17.35-$30/hr | Dec 29 |
+| Adventist HealthCare | [Certified Nursing Assistant (CNA), Per Diem Day Shift, Float Pool ll](https://nursingjobs.now/jobs/adventist-healthcare/certified-nursing-assistant-cna-per-diem-day-shift-float-pool-ll?utm_source=github&utm_medium=per-diem-jobs-list) | Rockville, MD | $26/hr | Dec 30 |
+| University of Maryland Medical System | [Clinical Transporter, Days, PRN](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-transporter-days-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bel Air, MD |  | Dec 30 |
 | Allegro Senior Living | [Caregiver / CNA / PCA – Part-Time & PRN](https://nursingjobs.now/jobs/allegro-senior-living/caregiver-cna-pca-part-time-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Frederick, MD and 2 more | $18.83/hr | Dec 29 |
-| Nursa | [Per Diem CNA-II - Assisted Living $20.25 per hour - Ellicott City, MD](https://nursingjobs.now/jobs/nursa/per-diem-cna-ii-assisted-living-20-25-per-hour-ellicott-city-md?utm_source=github&utm_medium=per-diem-jobs-list) | Ellicott City, MD | $20.25/hr | Dec 23 |
+| Nursa | [Per Diem CNA-II - Assisted Living $20.25 per hour - Essex, MD](https://nursingjobs.now/jobs/nursa/per-diem-cna-ii-assisted-living-20-25-per-hour-essex-md?utm_source=github&utm_medium=per-diem-jobs-list) | Essex, MD | $20.25/hr | Dec 29 |
+| Nursa | [Per Diem CNA-II - Assisted Living $21.19 per hour - Essex, MD](https://nursingjobs.now/jobs/nursa/per-diem-cna-ii-assisted-living-21-19-per-hour-essex-md?utm_source=github&utm_medium=per-diem-jobs-list) | Essex, MD | $21.19/hr | Dec 29 |
+| Nursa | [Per Diem CNA-II - Assisted Living $21.37 per hour - Essex, MD](https://nursingjobs.now/jobs/nursa/per-diem-cna-ii-assisted-living-21-37-per-hour-essex-md?utm_source=github&utm_medium=per-diem-jobs-list) | Essex, MD | $21.37/hr | Dec 29 |
+| Nursa | [Per Diem CNA-II - Assisted Living $21.56 per hour - Essex, MD](https://nursingjobs.now/jobs/nursa/per-diem-cna-ii-assisted-living-21-56-per-hour-essex-md?utm_source=github&utm_medium=per-diem-jobs-list) | Essex, MD | $21.56/hr | Dec 29 |
+| Nursa | [Per Diem CNA-II - Home Health $20.81 per hour - Bel Air, MD](https://nursingjobs.now/jobs/nursa/per-diem-cna-ii-home-health-20-81-per-hour-bel-air-md?utm_source=github&utm_medium=per-diem-jobs-list) | Bel Air, MD | $20.81/hr | Dec 29 |
 | Aegis Therapies | [CNA Restorative - PRN](https://nursingjobs.now/jobs/aegis-therapies/cna-restorative-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Westminster, MD and 24 more |  | Dec 21 |
-| Nursa | [Per Diem CNA-II - Assisted Living $20.25 per hour - Essex, MD](https://nursingjobs.now/jobs/nursa/per-diem-cna-ii-assisted-living-20-25-per-hour-essex-md?utm_source=github&utm_medium=per-diem-jobs-list) | Essex, MD | $20.25/hr | Dec 21 |
 | Nursa | [Per Diem CNA-II - Assisted Living $20.44 per hour - Essex, MD](https://nursingjobs.now/jobs/nursa/per-diem-cna-ii-assisted-living-20-44-per-hour-essex-md?utm_source=github&utm_medium=per-diem-jobs-list) | Essex, MD | $20.44/hr | Dec 21 |
 | GBMC HealthCare | [Emergency Department Nursing Student PRN 7a-7p](https://nursingjobs.now/jobs/gbmc-healthcare/emergency-department-nursing-student-prn-7a-7p?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD | $16.57-$23.67/hr | Dec 18 |
 | University of Maryland Medical System | [Student Nurse, Neurotrauma IMC](https://nursingjobs.now/jobs/university-of-maryland-medical-system/student-nurse-neurotrauma-imc?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD |  | Dec 14 |
@@ -101,14 +106,13 @@ By city: [Baltimore](../cities/baltimore-md.md) (24), [Oakland](../cities/oaklan
 | University of Maryland Medical System | [Transporter, PRN Nights](https://nursingjobs.now/jobs/university-of-maryland-medical-system/transporter-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Glen Burnie, MD |  | Dec 2 |
 | Adventist HealthCare | [Certified Nursing Assistant, Per Diem Night Shift, Float Pool ll](https://nursingjobs.now/jobs/adventist-healthcare/certified-nursing-assistant-per-diem-night-shift-float-pool-ll?utm_source=github&utm_medium=per-diem-jobs-list) | Rockville, MD | $26/hr | Dec 1 |
 | GBMC HealthCare | [Emergency Department Nursing Student PRN 1p-1a](https://nursingjobs.now/jobs/gbmc-healthcare/emergency-department-nursing-student-prn-1p-1a?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD | $16.57-$23.67/hr | Nov 25 |
-| GBMC HealthCare | [Emergency Department Nursing Student PRN 7p-7a](https://nursingjobs.now/jobs/gbmc-healthcare/emergency-department-nursing-student-prn-7p-7a?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD | $16.57-$23.67/hr | Nov 25 |
 | University of Maryland Medical System | [Patient Care Technician I PRN (Emergency Department)](https://nursingjobs.now/jobs/university-of-maryland-medical-system/patient-care-technician-i-prn-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Queenstown, MD | $19.50/hr | Nov 24 |
 | University of Maryland Medical System | [Patient Care Technician, Union, PRN, Rotating](https://nursingjobs.now/jobs/university-of-maryland-medical-system/patient-care-technician-union-prn-rotating?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD |  | Nov 19 |
 | Erickson Senior Living | [CNA II PRN](https://nursingjobs.now/jobs/erickson-senior-living/cna-ii-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Catonsville, MD | $17.25/hr | Nov 17 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**11 open in Maryland. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $62.74 and $80.00, with $78.64 in the middle. The 11 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maryland?utm_source=github&utm_medium=per-diem-jobs-list).
+**11 open in Maryland. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $62.74 and $80.00, with $78.64 in the middle. The 11 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maryland?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

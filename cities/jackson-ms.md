@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Jackson, MS (2027)"
-description: "24 open per diem and PRN jobs in Jackson, Mississippi, with the pay each posting states. Updated every day."
+description: "21 open per diem and PRN jobs in Jackson, Mississippi, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Jackson, MS (2027)
 
-**24 open per diem and PRN jobs in Jackson, MS, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Mississippi, with filters](https://nursingjobs.now/prn-jobs/mississippi?utm_source=github&utm_medium=per-diem-jobs-list).
+**21 open per diem and PRN jobs in Jackson, MS, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Mississippi, with filters](https://nursingjobs.now/prn-jobs/mississippi?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Mississippi](../states/mississippi.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MS&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -18,7 +18,6 @@ description: "24 open per diem and PRN jobs in Jackson, Mississippi, with the pa
 | University of Mississippi Medical Center | [Fetal Center LPN - PRN](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/fetal-center-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | University of Mississippi Medical Center | [PRN - Nurse Practitioner - Pediatric Critical Care - Department of Pediatrics](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/prn-nurse-practitioner-pediatric-critical-care-department-of-pediatrics?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | University of Mississippi Medical Center | [RN I-PRN-Health System Tiered - Main Preop and Postop - Rotating Shift](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/rn-i-prn-health-system-tiered-main-preop-and-postop-rotating-shift?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 27 |
-| CHS (Community Health Systems) | [RN Behavioral Health PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
 | CHS (Community Health Systems) | [RN Emergency Room PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-emergency-room-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
 | CHS (Community Health Systems) | [RN ICU PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
 | FMOL Health | [Registered Nurse - CV Surgery - CC PRN Premium](https://nursingjobs.now/jobs/fmol-health/registered-nurse-cv-surgery-cc-prn-premium?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 21 |
@@ -32,8 +31,6 @@ description: "24 open per diem and PRN jobs in Jackson, Mississippi, with the pa
 | FMOL Health | [Certified Nursing Assistant PRN Premium-Med Surg 5](https://nursingjobs.now/jobs/fmol-health/certified-nursing-assistant-prn-premium-med-surg-5?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 14 |
 | University of Mississippi Medical Center | [RN-PRN Tiered - Children's of Mississippi - Adolescent Behavioral Health Unit](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/rn-prn-tiered-children-s-of-mississippi-adolescent-behavioral-health-unit?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 10 |
 | University of Mississippi Medical Center | [RN-PRN Tiered - Children's of Mississippi - Pediatric Intensive Care Unit](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/rn-prn-tiered-children-s-of-mississippi-pediatric-intensive-care-unit?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 10 |
-| Baptist Memorial Health Care | [PRN RN - Stepdown](https://nursingjobs.now/jobs/baptist-memorial-health-care/prn-rn-stepdown?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 9 |
 | Baptist Memorial Health Care | [RN-PRN](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 9 |
 | FMOL Health | [Registered Nurse PRN Premium - OB Emergency Dept. (NIGHTS)](https://nursingjobs.now/jobs/fmol-health/registered-nurse-prn-premium-ob-emergency-dept-nights?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 9 |
 | FMOL Health | [Registered Nurse - PRN Premium - Wound Care](https://nursingjobs.now/jobs/fmol-health/registered-nurse-prn-premium-wound-care?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 8 |
-| University of Mississippi Medical Center | [RN Inpatient - Bone Marrow Transplant - PRN](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/rn-inpatient-bone-marrow-transplant-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 4 |

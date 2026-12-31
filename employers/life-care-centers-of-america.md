@@ -5,18 +5,18 @@ description: "Open per diem and PRN jobs at Life Care Centers of America, with t
 
 # Life Care Centers of America: per diem and PRN jobs (2027)
 
-**15 open per diem and PRN jobs at Life Care Centers of America, from its own job site. Updated Dec 30, 2026.** [Life Care Centers of America on NursingJobs.Now](https://nursingjobs.now/employers/life-care-centers-of-america?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**15 open per diem and PRN jobs at Life Care Centers of America, from its own job site. Updated Dec 31, 2026.** [Life Care Centers of America on NursingJobs.Now](https://nursingjobs.now/employers/life-care-centers-of-america?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO and 135 more |  | Dec 29 |
-| [Certified Medication Aide (CMA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-medication-aide-cma?utm_source=github&utm_medium=per-diem-jobs-list) | Sierra Vista, AZ and 8 more |  | Dec 29 |
-| [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Phoenix, AZ and 140 more |  | Dec 29 |
-| [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO and 139 more |  | Dec 29 |
+| [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO and 137 more |  | Dec 30 |
+| [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Phoenix, AZ and 141 more |  | Dec 31 |
+| [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Mesa, AZ and 142 more |  | Dec 30 |
+| [Certified Medication Aide (CMA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-medication-aide-cma?utm_source=github&utm_medium=per-diem-jobs-list) | Sierra Vista, AZ and 7 more |  | Dec 29 |
 | [LPN Licensed Practical Nurse FT/PT/PRN](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse-ft-pt-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Attleboro, MA | $33-$43.50/hr | Dec 29 |
 | [RN Registered Nurse FT/PT/PRN](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse-ft-pt-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Attleboro, MA | $35-$45.50/hr | Dec 29 |
 | [MDS Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-coordinator-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Chandler, AZ and 29 more |  | Dec 28 |

@@ -1,20 +1,20 @@
 ---
 title: "Per Diem (PRN) CRNA Jobs (2027)"
-description: "50 open jobs whose title says CRNA, with the place and the pay each posting states. Updated every day."
+description: "47 open jobs whose title says CRNA, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) CRNA Jobs (2027)
 
-**50 open jobs whose title names this work, in 20 states. Updated Dec 30, 2026.**
+**47 open jobs whose title names this work, in 20 states. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [CRNA pay, state by state](https://nursingjobs.now/salaries/crna?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Mercy | [PRN Nurse Anesthetist - Mercy Hospital Perry, Perryville, MO](https://nursingjobs.now/jobs/mercy/prn-nurse-anesthetist-mercy-hospital-perry-perryville-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Perryville, MO |  | Dec 28 |
 | MUSC Health | [CRNA PRN / MUSC Health Lancaster Medical Center near Charlotte, NC / Lancaster, SC](https://nursingjobs.now/jobs/musc-health/crna-prn-musc-health-lancaster-medical-center-near-charlotte-nc-lancaster-sc?utm_source=github&utm_medium=per-diem-jobs-list) | Lancaster, SC and 1 more |  | Dec 29 |
+| Mercy | [PRN Nurse Anesthetist - Mercy Hospital Perry, Perryville, MO](https://nursingjobs.now/jobs/mercy/prn-nurse-anesthetist-mercy-hospital-perry-perryville-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Perryville, MO |  | Dec 28 |
 | Kirby Medical Center | [Certified Registered Nurse Anesthetist-PRN](https://nursingjobs.now/jobs/kirby-medical-center/certified-registered-nurse-anesthetist-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Monticello, IL | $129-$160/hr | Dec 23 |
 | Penn State Health | [CRNA (Per Diem) - Ortho Sports Med & Imaging](https://nursingjobs.now/jobs/penn-state-health/crna-per-diem-ortho-sports-med-imaging?utm_source=github&utm_medium=per-diem-jobs-list) | Lancaster, PA |  | Dec 23 |
 | UPMC | [CRNA - Senior, Casual, UPMC Memorial](https://nursingjobs.now/jobs/upmc/crna-senior-casual-upmc-memorial?utm_source=github&utm_medium=per-diem-jobs-list) | York, PA | $149.96-$217.43/hr | Dec 23 |
@@ -59,7 +59,4 @@ description: "50 open jobs whose title says CRNA, with the place and the pay eac
 | North American Partners in Anesthesia | [CRNA- North Knoxville Medical Center - Per Diem](https://nursingjobs.now/jobs/napa-anesthesia/crna-north-knoxville-medical-center-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Powell, TN | $175/hr | Nov 18 |
 | WVU Medicine | [PRN CRNA - Certified Registered Nurse Anesthetisst](https://nursingjobs.now/jobs/wvu-medicine/prn-crna-certified-registered-nurse-anesthetisst?utm_source=github&utm_medium=per-diem-jobs-list) | South Charleston, WV |  | Nov 17 |
 | WVU Medicine | [PRN CRNA - Certified Registered Nurse Anesthetist](https://nursingjobs.now/jobs/wvu-medicine/prn-crna-certified-registered-nurse-anesthetist?utm_source=github&utm_medium=per-diem-jobs-list) | Wheeling, WV and 4 more |  | Nov 17 |
-| Beth Israel Lahey Health | [CRNA Per Diem Beverly Hospital](https://nursingjobs.now/jobs/beth-israel-lahey-health/crna-per-diem-beverly-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Beverly, MA | $204.00/hr | Nov 16 |
 | CPIhealth | [PRN CRNA - Day Shift (No Nights or Weekends)](https://nursingjobs.now/jobs/cpihealth/prn-crna-day-shift-no-nights-or-weekends?utm_source=github&utm_medium=per-diem-jobs-list) | Colorado Springs, CO | $165/hr | Nov 16 |
-| Mercy | [Certified Registered Nurse Anesthetist - Mountain View (PRN)](https://nursingjobs.now/jobs/mercy/certified-registered-nurse-anesthetist-mountain-view-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain View, MO |  | Nov 16 |
-| Mercy | [Nurse Anesthetist - Cassville/Aurora, MO (PRN)](https://nursingjobs.now/jobs/mercy/nurse-anesthetist-cassville-aurora-mo-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Cassville, MO |  | Nov 16 |

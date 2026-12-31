@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Monarch Communities, with the pay ea
 
 # Monarch Communities: per diem and PRN jobs (2027)
 
-**19 open per diem and PRN jobs at Monarch Communities, from its own job site. Updated Dec 30, 2026.** [Monarch Communities on NursingJobs.Now](https://nursingjobs.now/employers/monarch-communities?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**19 open per diem and PRN jobs at Monarch Communities, from its own job site. Updated Dec 31, 2026.** [Monarch Communities on NursingJobs.Now](https://nursingjobs.now/employers/monarch-communities?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Care Manager (CNA/CHHA) PT & Per Diem](https://nursingjobs.now/jobs/monarch-communities/care-manager-cna-chha-pt-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Linwood, New Jersey | $21.00/hr | Dec 30 |
 | [Wellness Nurse (LPN) Part-Time/Per Diem](https://nursingjobs.now/jobs/monarch-communities/wellness-nurse-lpn-part-time-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Toms River Township, New Jersey | $36-$38/hr | Dec 28 |
 | [Wellness Nurse (LPN) Per-Diem](https://nursingjobs.now/jobs/monarch-communities/wellness-nurse-lpn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Beverly, MA and 3 more | $32-$41/hr | Dec 28 |
 | [Per Diem LPN Wellness Nurse](https://nursingjobs.now/jobs/monarch-communities/per-diem-lpn-wellness-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Southbury, Connecticut | $34-$36/hr | Dec 24 |
@@ -31,4 +32,3 @@ description: "Open per diem and PRN jobs at Monarch Communities, with the pay ea
 | [Licensed Practical Nurse (LPN) - Per-Diem - All Shifts](https://nursingjobs.now/jobs/monarch-communities/licensed-practical-nurse-lpn-per-diem-all-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Litchfield, Connecticut | $34-$35/hr | Dec 16 |
 | [Care Manager (CNA/CHHA) - Full-Time/Part-Time/Per Diem](https://nursingjobs.now/jobs/monarch-communities/care-manager-cna-chha-full-time-part-time-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Toms River Township, New Jersey | $21.00/hr | Dec 9 |
 | [Med Tech (Per-Diem) Certified CNA or HHA](https://nursingjobs.now/jobs/monarch-communities/med-tech-per-diem-certified-cna-or-hha?utm_source=github&utm_medium=per-diem-jobs-list) | Linwood, New Jersey | $22-$23/hr | Dec 7 |
-| [Caregiver (HHA/CNA)- All Shifts Part Time & Per Diem](https://nursingjobs.now/jobs/monarch-communities/caregiver-hha-cna-all-shifts-part-time-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Mahwah Township, New Jersey | $20.31-$21.31/hr | Dec 2 |

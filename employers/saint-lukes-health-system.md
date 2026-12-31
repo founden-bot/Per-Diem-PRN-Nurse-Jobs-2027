@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Saint Luke's Health System, with the
 
 # Saint Luke's Health System: per diem and PRN jobs (2027)
 
-**6 open per diem and PRN jobs at Saint Luke's Health System, from its own job site. Updated Dec 30, 2026.** [Saint Luke's Health System on NursingJobs.Now](https://nursingjobs.now/employers/saint-lukes-health-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**5 open per diem and PRN jobs at Saint Luke's Health System, from its own job site. Updated Dec 31, 2026.** [Saint Luke's Health System on NursingJobs.Now](https://nursingjobs.now/employers/saint-lukes-health-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -18,4 +18,3 @@ description: "Open per diem and PRN jobs at Saint Luke's Health System, with the
 | [Anesthetist PRN](https://nursingjobs.now/jobs/saint-lukes-health-system/anesthetist-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO and 1 more |  | Dec 17 |
 | [GI Advanced Practice Provider PRN](https://nursingjobs.now/jobs/saint-lukes-health-system/gi-advanced-practice-provider-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO |  | Dec 17 |
 | [Hospitalist Advanced Practice Provider PRN at Wright Memorial and Hedrick Medical Centers](https://nursingjobs.now/jobs/saint-lukes-health-system/hospitalist-advanced-practice-provider-prn-at-wright-memorial-and-hedrick-medical-centers?utm_source=github&utm_medium=per-diem-jobs-list) | Trenton, MO |  | Dec 3 |
-| [Registered Nurse- Emergency Department, PRN](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Iola, KS |  | Nov 18 |

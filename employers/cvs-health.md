@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at CVS Health, with the pay each postin
 
 # CVS Health: per diem and PRN jobs (2027)
 
-**45 open per diem and PRN jobs at CVS Health, from its own job site. Updated Dec 30, 2026.** [CVS Health on NursingJobs.Now](https://nursingjobs.now/employers/cvs-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**44 open per diem and PRN jobs at CVS Health, from its own job site. Updated Dec 31, 2026.** [CVS Health on NursingJobs.Now](https://nursingjobs.now/employers/cvs-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -57,4 +57,3 @@ description: "Open per diem and PRN jobs at CVS Health, with the pay each postin
 | [In-Home Health - Nurse Practitioner or Physician Assistant (Per Diem) - Duluth, MN](https://nursingjobs.now/jobs/cvs-health/in-home-health-nurse-practitioner-or-physician-assistant-per-diem-duluth-mn?utm_source=github&utm_medium=per-diem-jobs-list) | MN | $41.85-$90.13/hr | Nov 24 |
 | [In-Home Health - Nurse Practitioner or Physician Assistant (Per Diem) - Minneapolis, MN](https://nursingjobs.now/jobs/cvs-health/in-home-health-nurse-practitioner-or-physician-assistant-per-diem-minneapolis-mn?utm_source=github&utm_medium=per-diem-jobs-list) | MN | $41.85-$90.13/hr | Nov 24 |
 | [In-Home Nurse Practitioner or Physician Assistant Per Diem - Kalamazoo](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-kalamazoo?utm_source=github&utm_medium=per-diem-jobs-list) | MI | $41.85-$90.13/hr | Nov 24 |
-| [In-Home Nurse Practitioner or Physician Assistant Per Diem - Grand Rapids](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-grand-rapids?utm_source=github&utm_medium=per-diem-jobs-list) | MI | $41.85-$90.13/hr | Nov 16 |

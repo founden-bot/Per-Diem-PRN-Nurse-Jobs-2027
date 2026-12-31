@@ -5,16 +5,18 @@ description: "Open per diem and PRN jobs at Benchmark Senior Living, with the pa
 
 # Benchmark Senior Living: per diem and PRN jobs (2027)
 
-**13 open per diem and PRN jobs at Benchmark Senior Living, from its own job site. Updated Dec 30, 2026.** [Benchmark Senior Living on NursingJobs.Now](https://nursingjobs.now/employers/benchmark-senior-living?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**14 open per diem and PRN jobs at Benchmark Senior Living, from its own job site. Updated Dec 31, 2026.** [Benchmark Senior Living on NursingJobs.Now](https://nursingjobs.now/employers/benchmark-senior-living?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [CNA/HHA - Per Diem 3-11 and 11-7](https://nursingjobs.now/jobs/benchmark-senior-living/cna-hha-per-diem-3-11-and-11-7?utm_source=github&utm_medium=per-diem-jobs-list) | Centerville, MA | $18-$19.25/hr | Dec 30 |
+| [Per Diem - CNA/HHA](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-cna-hha?utm_source=github&utm_medium=per-diem-jobs-list) | Waltham, MA and 2 more |  | Dec 30 |
 | [Per Diem - RN Nurse](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-rn-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Middletown, RI |  | Dec 29 |
-| [Per Diem LPN](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | South Windsor, CT and 2 more |  | Dec 27 |
+| [Per Diem LPN](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | South Windsor, CT and 1 more |  | Dec 27 |
 | [CNA/HHA - Assisted Living - Part Time and Per Diem](https://nursingjobs.now/jobs/benchmark-senior-living/cna-hha-assisted-living-part-time-and-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Lincoln, MA |  | Dec 18 |
 | [LNA Per Diem](https://nursingjobs.now/jobs/benchmark-senior-living/lna-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Shelburne, VT | up to $26.50/hr | Dec 17 |
 | [CNA Certified Nursing Assistant - Skilled Nursing Rehab - Per Diem](https://nursingjobs.now/jobs/benchmark-senior-living/cna-certified-nursing-assistant-skilled-nursing-rehab-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Lincoln, MA |  | Dec 10 |
@@ -25,4 +27,3 @@ description: "Open per diem and PRN jobs at Benchmark Senior Living, with the pa
 | [Per Diem Med Tech/CMT](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-med-tech-cmt?utm_source=github&utm_medium=per-diem-jobs-list) | Middletown, RI |  | Nov 29 |
 | [LPN-Licensed Practical Nurse Per Diem](https://nursingjobs.now/jobs/benchmark-senior-living/lpn-licensed-practical-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Rye, NH and 2 more | $36-$44/hr | Nov 19 |
 | [RN- Registered Nurse Per Diem](https://nursingjobs.now/jobs/benchmark-senior-living/rn-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Shelburne, VT and 1 more | up to $42/hr | Nov 19 |
-| [Per Diem CNA/HHA](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-cna-hha?utm_source=github&utm_medium=per-diem-jobs-list) | Leominster, MA and 1 more |  | Nov 16 |

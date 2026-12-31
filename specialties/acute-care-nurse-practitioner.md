@@ -5,9 +5,9 @@ description: "6 open jobs whose title says acute care nurse practitioner (ACNP),
 
 # Per Diem (PRN) Acute Care Nurse Practitioner (ACNP) Jobs (2027)
 
-**6 open jobs whose title names this work, in 5 states. Updated Dec 30, 2026.**
+**6 open jobs whose title names this work, in 5 states. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [Acute care nurse practitioner (ACNP) pay, state by state](https://nursingjobs.now/salaries/acute-care-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 

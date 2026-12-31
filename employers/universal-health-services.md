@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Universal Health Services, with the 
 
 # Universal Health Services: per diem and PRN jobs (2027)
 
-**55 open per diem and PRN jobs at Universal Health Services, from its own job site. Updated Dec 30, 2026.** [Universal Health Services on NursingJobs.Now](https://nursingjobs.now/employers/universal-health-services?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**55 open per diem and PRN jobs at Universal Health Services, from its own job site. Updated Dec 31, 2026.** [Universal Health Services on NursingJobs.Now](https://nursingjobs.now/employers/universal-health-services?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -39,6 +39,7 @@ description: "Open per diem and PRN jobs at Universal Health Services, with the 
 | [REGISTERED NURSE, Med/Tele Unit - Per Diem Days](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-med-tele-unit-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Sparks, NV | $51.17-$55.24/hr | Dec 11 |
 | [Registered Nurse (RN)- Labor & Delivery](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-labor-delivery?utm_source=github&utm_medium=per-diem-jobs-list) | Las Vegas, NV and 1 more |  | Dec 11 |
 | [Registered Nurse - Behavioral Health](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID and 4 more |  | Dec 11 |
+| [Registered Nurse- PRN](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Colorado Springs, CO and 5 more |  | Dec 11 |
 | [SENIOR ER TECH, Per Diem](https://nursingjobs.now/jobs/universal-health-services/senior-er-tech-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Reno, NV | $21.15-$30.14/hr | Dec 11 |
 | [Nurse Tech - RN Student - Stepdown - PRN](https://nursingjobs.now/jobs/universal-health-services/nurse-tech-rn-student-stepdown-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Enid, OK |  | Dec 10 |
 | [Nurse Tech - RN Student- Med Surg - PRN](https://nursingjobs.now/jobs/universal-health-services/nurse-tech-rn-student-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Enid, OK |  | Dec 10 |
@@ -52,7 +53,6 @@ description: "Open per diem and PRN jobs at Universal Health Services, with the 
 | [House Supervisor (RN)](https://nursingjobs.now/jobs/universal-health-services/house-supervisor-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, DC | $41.70-$60.93/hr | Dec 9 |
 | [LPN/LVN](https://nursingjobs.now/jobs/universal-health-services/lpn-lvn?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, DE and 8 more |  | Dec 9 |
 | [Registered Nurse (RN)- Behavioral Health PRN](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Murray, KY |  | Dec 9 |
-| [Intake Nurse (RN) - PRN](https://nursingjobs.now/jobs/universal-health-services/intake-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Phoenix, AZ |  | Dec 7 |
 | [LPN/LVN-PRN](https://nursingjobs.now/jobs/universal-health-services/lpn-lvn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL |  | Dec 7 |
 | [Nursing Student Apprentice IMC (Per Diem Varied)](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-imc-per-diem-varied?utm_source=github&utm_medium=per-diem-jobs-list) | Henderson, NV | $18/hr | Dec 6 |
 | [LPN- Acute Rehab-PRN-Varried Shifts](https://nursingjobs.now/jobs/universal-health-services/lpn-acute-rehab-prn-varried-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Enid, OK |  | Dec 4 |

@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Emory Healthcare, with the pay each 
 
 # Emory Healthcare: per diem and PRN jobs (2027)
 
-**12 open per diem and PRN jobs at Emory Healthcare, from its own job site. Updated Dec 30, 2026.** [Emory Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/emory-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**11 open per diem and PRN jobs at Emory Healthcare, from its own job site. Updated Dec 31, 2026.** [Emory Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/emory-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -16,7 +16,6 @@ description: "Open per diem and PRN jobs at Emory Healthcare, with the pay each 
 | [Emergency Department Registered Nurse / 7pm - 7:30am / PRN](https://nursingjobs.now/jobs/emory-healthcare/emergency-department-registered-nurse-7pm-7-30am-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA | $49.50/hr | Dec 17 |
 | [Emergency Department Registered Nurse / PRN](https://nursingjobs.now/jobs/emory-healthcare/emergency-department-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA | $49.50/hr | Dec 17 |
 | [Emergency Department Technician](https://nursingjobs.now/jobs/emory-healthcare/emergency-department-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA and 1 more | $21.88/hr | Dec 17 |
-| [Float ED Tech / EMT A / Internal Travel Team](https://nursingjobs.now/jobs/emory-healthcare/float-ed-tech-emt-a-internal-travel-team?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA |  | Dec 17 |
 | [GI Endoscopy Lab Registry Registered Nurse](https://nursingjobs.now/jobs/emory-healthcare/gi-endoscopy-lab-registry-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA | $49.50/hr | Dec 17 |
 | [Inpatient Oncology RN (PRN/Nights)](https://nursingjobs.now/jobs/emory-healthcare/inpatient-oncology-rn-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA | $43.00/hr | Dec 17 |
 | [NP / PA, PRN Schedule, Emergency Medicine](https://nursingjobs.now/jobs/emory-healthcare/np-pa-prn-schedule-emergency-medicine?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA |  | Dec 17 |

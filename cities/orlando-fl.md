@@ -1,24 +1,25 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Orlando, FL (2027)"
-description: "10 open per diem and PRN jobs in Orlando, Florida, with the pay each posting states. Updated every day."
+description: "11 open per diem and PRN jobs in Orlando, Florida, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Orlando, FL (2027)
 
-**10 open per diem and PRN jobs in Orlando, FL, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Florida, with filters](https://nursingjobs.now/prn-jobs/florida?utm_source=github&utm_medium=per-diem-jobs-list).
+**11 open per diem and PRN jobs in Orlando, FL, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Florida, with filters](https://nursingjobs.now/prn-jobs/florida?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Florida](../states/florida.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=FL&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| AdventHealth | [RN OR Contract $70/hr 36hrs](https://nursingjobs.now/jobs/adventhealth/rn-or-contract-70-hr-36hrs?utm_source=github&utm_medium=per-diem-jobs-list) | $70/hr | Dec 30 |
+| HearthStone Communities | [LPN PER-DIEM 7A-7P](https://nursingjobs.now/jobs/hearthstone-communities/lpn-per-diem-7a-7p?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
+| Nemours Children's Health | [PRN APP - Cardiac Critical Care](https://nursingjobs.now/jobs/nemours/prn-app-cardiac-critical-care?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | Premise Health | [Licensed Practical Nurse](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | Thrive USA Home Care | [PRN RN](https://nursingjobs.now/jobs/thrive-usa-home-care/prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | AdventHealth | [AS Nursing Tutor PRN](https://nursingjobs.now/jobs/adventhealth/as-nursing-tutor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $15.00-$22.73/hr | Dec 28 |
 | AdventHealth | [BS Nursing Tutor PRN](https://nursingjobs.now/jobs/adventhealth/bs-nursing-tutor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $15.00-$22.73/hr | Dec 28 |
-| Chapters Health System | [LPN PRN - In-Patient Unit](https://nursingjobs.now/jobs/chapters-health-system/lpn-prn-in-patient-unit?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
-| Family Pillars Homecare | [Registered Nurse (RN) needed in Orlando, FL](https://nursingjobs.now/jobs/family-pillars-homecare/registered-nurse-rn-needed-in-orlando-fl?utm_source=github&utm_medium=per-diem-jobs-list) | $35/hr | Dec 23 |
 | Nemours Children's Health | [Nursing Assistant/Patient Care Tech (CNA) - Infusion Center (CASUAL/PRN) DAYS 8A-4:30P](https://nursingjobs.now/jobs/nemours/nursing-assistant-patient-care-tech-cna-infusion-center-casual-prn-days-8a-4-30p?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 16 |
 | Marathon Health | [PRN Family Nurse Practitioner](https://nursingjobs.now/jobs/marathon-health/prn-family-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | $55-$90/hr | Dec 15 |
 | Nemours Children's Health | [Pediatric Nurse Practitioner or Physician Assistant, Primary Care, Casual - The Villages](https://nursingjobs.now/jobs/nemours/pediatric-nurse-practitioner-or-physician-assistant-primary-care-casual-the-villages?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 9 |

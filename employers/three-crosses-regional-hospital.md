@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Three Crosses Regional Hospital, wit
 
 # Three Crosses Regional Hospital: per diem and PRN jobs (2027)
 
-**7 open per diem and PRN jobs at Three Crosses Regional Hospital, from its own job site. Updated Dec 30, 2026.** [Three Crosses Regional Hospital on NursingJobs.Now](https://nursingjobs.now/employers/three-crosses-regional-hospital?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**7 open per diem and PRN jobs at Three Crosses Regional Hospital, from its own job site. Updated Dec 31, 2026.** [Three Crosses Regional Hospital on NursingJobs.Now](https://nursingjobs.now/employers/three-crosses-regional-hospital?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 

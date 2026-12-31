@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Baxter Health, with the pay each pos
 
 # Baxter Health: per diem and PRN jobs (2027)
 
-**11 open per diem and PRN jobs at Baxter Health, from its own job site. Updated Dec 30, 2026.** [Baxter Health on NursingJobs.Now](https://nursingjobs.now/employers/baxter-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**12 open per diem and PRN jobs at Baxter Health, from its own job site. Updated Dec 31, 2026.** [Baxter Health on NursingJobs.Now](https://nursingjobs.now/employers/baxter-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Patient Care Tech (PCT) - 4 South Cardiac/Medical/Surgical Step Down](https://nursingjobs.now/jobs/baxter-health/patient-care-tech-pct-4-south-cardiac-medical-surgical-step-down?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 30 |
 | [Licensed Practical Nurse (LPN) - Fulton County Nursing](https://nursingjobs.now/jobs/baxter-health/licensed-practical-nurse-lpn-fulton-county-nursing?utm_source=github&utm_medium=per-diem-jobs-list) | Salem, AR |  | Dec 18 |
 | [Registered Nurse (RN) Staff - Cardiopulmonary Procedures](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-cardiopulmonary-procedures?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 18 |
 | [Registered Nurse (RN) Case Manager - Hospice of the Ozarks](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-case-manager-hospice-of-the-ozarks?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 16 |

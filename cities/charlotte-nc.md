@@ -1,24 +1,25 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Charlotte, NC (2027)"
-description: "13 open per diem and PRN jobs in Charlotte, North Carolina, with the pay each posting states. Updated every day."
+description: "14 open per diem and PRN jobs in Charlotte, North Carolina, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Charlotte, NC (2027)
 
-**13 open per diem and PRN jobs in Charlotte, NC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in North Carolina, with filters](https://nursingjobs.now/prn-jobs/north-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
+**14 open per diem and PRN jobs in Charlotte, NC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in North Carolina, with filters](https://nursingjobs.now/prn-jobs/north-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in North Carolina](../states/north-carolina.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=NC&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Favorite Healthcare Staffing | [Licensed Practical Nurse - Charlotte, NC](https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-charlotte-nc?utm_source=github&utm_medium=per-diem-jobs-list) | $37-$38/hr | Dec 30 |
+| VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
+| VitalCore Health Strategies | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/vitalcore-health-strategies/psychiatric-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | Angels of Care Pediatric Home Health | [Private Duty Registered Nurse (PRN) / Private Duty Licensed Vocational Nurse (LVN) – Pediatric Home Health](https://nursingjobs.now/jobs/angels-of-care-pediatric-home-health/private-duty-registered-nurse-prn-private-duty-licensed-vocational-nurse-lvn-pediatric?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | Griswold Home Care | [Registered Nurse](https://nursingjobs.now/jobs/griswold-home-care/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | $30-$65/hr | Dec 28 |
 | PruittHealth | [PRN CNA Home Health](https://nursingjobs.now/jobs/pruitthealth/prn-cna-home-health?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
 | VitalCore Health Strategies | [Registered Nurse (RN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
-| Advocate Health | [Registered Nurse AH Pineville Med Surg Ortho Spine PRN Days](https://nursingjobs.now/jobs/advocate-health/registered-nurse-ah-pineville-med-surg-ortho-spine-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | $38.20-$57.30/hr | Dec 22 |
-| VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
 | Advocate Health | [Registered Nurse (RN) - Endoscopy PRN](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-endoscopy-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $38.20-$57.30/hr | Dec 18 |
 | Novant Health | [Registered Nurse - PRN Labor and Delivery](https://nursingjobs.now/jobs/novant-health/registered-nurse-prn-labor-and-delivery?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |
 | Humana | [Nurse Practitioner (PRN)](https://nursingjobs.now/jobs/humana/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $149,800-$206,100/yr | Dec 7 |

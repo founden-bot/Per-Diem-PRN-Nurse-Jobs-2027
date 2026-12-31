@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Newburgh, IN (2027)"
-description: "8 open per diem and PRN jobs in Newburgh, Indiana, with the pay each posting states. Updated every day."
+description: "7 open per diem and PRN jobs in Newburgh, Indiana, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Newburgh, IN (2027)
 
-**8 open per diem and PRN jobs in Newburgh, IN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Indiana, with filters](https://nursingjobs.now/prn-jobs/indiana?utm_source=github&utm_medium=per-diem-jobs-list).
+**7 open per diem and PRN jobs in Newburgh, IN, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Indiana, with filters](https://nursingjobs.now/prn-jobs/indiana?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Indiana](../states/indiana.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=IN&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -20,4 +20,3 @@ description: "8 open per diem and PRN jobs in Newburgh, Indiana, with the pay ea
 | Deaconess Health System | [PRN Patient Care Technician - Surgery Oncology (PCT)](https://nursingjobs.now/jobs/deaconess-health-system/prn-patient-care-technician-surgery-oncology-pct?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 20 |
 | Deaconess Health System | [PRN Registered Nurse - Cardiac Observation Unit](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-cardiac-observation-unit?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 20 |
 | Deaconess Health System | [Nurse Practitioner or Physician Assistant - Behavioral Health - Brentwood - PRN/Supplemental](https://nursingjobs.now/jobs/deaconess-health-system/nurse-practitioner-or-physician-assistant-behavioral-health-brentwood-prn-supplemental?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 30 |
-| Aegis Therapies | [Restorative CNA - PRN](https://nursingjobs.now/jobs/aegis-therapies/restorative-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 16 |

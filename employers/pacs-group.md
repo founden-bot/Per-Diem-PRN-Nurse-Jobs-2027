@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at PACS Group, with the pay each postin
 
 # PACS Group: per diem and PRN jobs (2027)
 
-**27 open per diem and PRN jobs at PACS Group, from its own job site. Updated Dec 30, 2026.** [PACS Group on NursingJobs.Now](https://nursingjobs.now/employers/pacs-group?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**26 open per diem and PRN jobs at PACS Group, from its own job site. Updated Dec 31, 2026.** [PACS Group on NursingJobs.Now](https://nursingjobs.now/employers/pacs-group?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -39,4 +39,3 @@ description: "Open per diem and PRN jobs at PACS Group, with the pay each postin
 | [CNA PRN/part time](https://nursingjobs.now/jobs/pacs-group/cna-prn-part-time?utm_source=github&utm_medium=per-diem-jobs-list) | WA | $23.50-$29.38/hr | Nov 25 |
 | [CNA Part Time/On Call/Per DIem](https://nursingjobs.now/jobs/pacs-group/cna-part-time-on-call-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | San Diego, CA |  | Nov 25 |
 | [CNA (ON CALL/PRN)](https://nursingjobs.now/jobs/pacs-group/cna-on-call-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Richland, WA |  | Nov 23 |
-| [Certified Medication Aide (PRN)](https://nursingjobs.now/jobs/pacs-group/certified-medication-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list) | United States and 1 more |  | Nov 16 |

@@ -1,0 +1,20 @@
+---
+title: "Per Diem and PRN Nurse Jobs in Torrance, CA (2027)"
+description: "5 open per diem and PRN jobs in Torrance, California, with the pay each posting states. Updated every day."
+---
+
+# Per Diem and PRN Nurse Jobs in Torrance, CA (2027)
+
+**5 open per diem and PRN jobs in Torrance, CA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in California, with filters](https://nursingjobs.now/prn-jobs/california?utm_source=github&utm_medium=per-diem-jobs-list).
+
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+
+[This list in California](../states/california.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=CA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| Concentric Healthcare Solutions | [Intensive Care Unit Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/intensive-care-unit-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
+| Health Advocates Network | [RN - Dialysis](https://nursingjobs.now/jobs/health-advocates-network/rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
+| TLC Nursing Associates | [Per Diem ER Registered Nurse - Torrance, CA](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-er-registered-nurse-torrance-ca?utm_source=github&utm_medium=per-diem-jobs-list) | $90/hr | Dec 30 |
+| Medcor | [Nurse Practitioner or Physician Assistant Primary Care (PRN)](https://nursingjobs.now/jobs/medcor/nurse-practitioner-or-physician-assistant-primary-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $75-$85/hr | Dec 17 |

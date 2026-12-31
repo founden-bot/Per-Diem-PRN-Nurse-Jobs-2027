@@ -1,35 +1,35 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Delaware (2027)"
-description: "28 open per diem and PRN jobs in Delaware, at Bayhealth, Universal Health Services, Nemours Children's Health and others, with the pay each posting states. Updated every day."
+description: "27 open per diem and PRN jobs in Delaware, at Bayhealth, Universal Health Services, Nemours Children's Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Delaware (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New per diem and PRN jobs in Delaware by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=DE&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Dover](../cities/dover-de.md) (9), [Newark](../cities/newark-de.md) (6)
+By city: [Dover](../cities/dover-de.md) (9), [Newark](../cities/newark-de.md) (5)
 
 ## RNs and LPNs
 
-**19 open in Delaware. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.00 and $54.00, with $54.00 in the middle. The 19 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/delaware?utm_source=github&utm_medium=per-diem-jobs-list).
+**19 open in Delaware. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $44.00 and $54.00, with $54.00 in the middle. The 19 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/delaware?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | ChristianaCare | [Registered Nurse (RN) Per Diem 60 Operating Room](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-per-diem-60-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, DE | $54.00/hr | Dec 11 |
 | ChristianaCare | [Registered Nurse - Per Diem - Med/Surg OVERNIGHT](https://nursingjobs.now/jobs/christianacare/registered-nurse-per-diem-med-surg-overnight?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, DE | $54/hr | Dec 7 |
+| Acadia Healthcare | [LPN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, DE and 21 more |  | Dec 30 |
 | Bayhealth | [Collegiate Nurse Care Technician](https://nursingjobs.now/jobs/bayhealth/collegiate-nurse-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Milford, DE and 1 more |  | Dec 29 |
 | VitalCore Health Strategies | [Registered Nurse (RN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Georgetown, DE and 41 more |  | Dec 23 |
 | Nemours Children's Health | [Registered Nurse Per Diem-Staffing Resource Pool](https://nursingjobs.now/jobs/nemours/registered-nurse-per-diem-staffing-resource-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Wilmington, DE |  | Dec 23 |
-| Trinity Health | [Registered Nurse (RN) - Per Diem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Wilmington, DE and 2 more |  | Dec 22 |
 | Addus HomeCare | [PRN Home Care Registered Nurse](https://nursingjobs.now/jobs/addus-homecare/prn-home-care-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, DE and 1 more |  | Dec 17 |
 | Bayhealth | [Patient Care RN, PRN - Emergency Department](https://nursingjobs.now/jobs/bayhealth/patient-care-rn-prn-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Milton, DE and 2 more |  | Dec 17 |
 | Bayhealth | [Surgical Services RN, PRN - Operating Room](https://nursingjobs.now/jobs/bayhealth/surgical-services-rn-prn-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, DE |  | Dec 17 |
-| Acadia Healthcare | [LPN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, DE and 20 more |  | Dec 16 |
 | Nemours Children's Health | [Registered Nurse-Advanced Delivery Unit (casual)](https://nursingjobs.now/jobs/nemours/registered-nurse-advanced-delivery-unit-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Wilmington, DE |  | Dec 16 |
+| Trinity Health | [Registered Nurse (RN)- Per Diem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Wilmington, DE and 1 more |  | Dec 15 |
 | Universal Health Services | [PRN ADMISSIONS RN](https://nursingjobs.now/jobs/universal-health-services/prn-admissions-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, DE |  | Dec 14 |
 | Universal Health Services | [PRN RN](https://nursingjobs.now/jobs/universal-health-services/prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, DE |  | Dec 11 |
 | Brandywine Counseling & Community Services | [Dispensing Nurse - Per Diem - LPN or RN](https://nursingjobs.now/jobs/brandywine-counseling-and-community-services/dispensing-nurse-per-diem-lpn-or-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Milford, DE | $30/hr | Dec 11 |
@@ -41,11 +41,10 @@ By city: [Dover](../cities/dover-de.md) (9), [Newark](../cities/newark-de.md) (6
 
 ## Nursing assistants and technicians
 
-**6 open in Delaware. Updated Dec 30, 2026.** The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/delaware?utm_source=github&utm_medium=per-diem-jobs-list).
+**5 open in Delaware. Updated Dec 31, 2026.** The 5 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/delaware?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, DE and 33 more | $17.35-$30/hr | Dec 29 |
 | Bayhealth | [Nursing Assistant I - Day Surgery - Per Diem](https://nursingjobs.now/jobs/bayhealth/nursing-assistant-i-day-surgery-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, DE |  | Dec 28 |
 | Bayhealth | [Nursing Assistant I - Recovery Room - Per Diem](https://nursingjobs.now/jobs/bayhealth/nursing-assistant-i-recovery-room-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, DE |  | Dec 28 |
 | Monarch Communities | [Med Tech -Certified Medication Aide (FT/PT or Per-Diem)](https://nursingjobs.now/jobs/monarch-communities/med-tech-certified-medication-aide-ft-pt-or-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Rehoboth Beach, Delaware | $21-$23.75/hr | Dec 19 |
@@ -54,11 +53,11 @@ By city: [Dover](../cities/dover-de.md) (9), [Newark](../cities/newark-de.md) (6
 
 ## Nurse practitioners, PAs and CRNAs
 
-**3 open in Delaware. Updated Dec 30, 2026.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/delaware?utm_source=github&utm_medium=per-diem-jobs-list).
+**3 open in Delaware. Updated Dec 31, 2026.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/delaware?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Selbyville, DE and 24 more |  | Dec 23 |
+| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Selbyville, DE and 25 more |  | Dec 30 |
 | GoHealth Urgent Care | [Nurse Practitioner or Physician Assistant Urgent Care Per Diem](https://nursingjobs.now/jobs/gohealth-urgent-care/nurse-practitioner-or-physician-assistant-urgent-care-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Bear, DE and 9 more | $80/hr | Dec 4 |
 | UnitedHealth Group | [Hospice NP - PRN - Hospice - Newark, DE](https://nursingjobs.now/jobs/unitedhealth-group/hospice-np-prn-hospice-newark-de?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, DE | $55.00-$65.00/hr | Dec 3 |
 

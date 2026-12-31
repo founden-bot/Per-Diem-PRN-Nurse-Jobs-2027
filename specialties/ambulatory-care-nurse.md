@@ -1,21 +1,26 @@
 ---
 title: "Per Diem (PRN) Clinic RN Jobs (2027)"
-description: "57 open jobs whose title says Clinic RN, with the place and the pay each posting states. Updated every day."
+description: "62 open jobs whose title says Clinic RN, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Clinic RN Jobs (2027)
 
-**57 open jobs whose title names this work, in 31 states. Updated Dec 30, 2026.**
+**62 open jobs whose title names this work, in 31 states. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [Clinic RN pay, state by state](https://nursingjobs.now/salaries/ambulatory-care-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Mercy | [Registered Nurse (RN) - Pain Management & Spine Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 22 |
-| Mercy | [Registered Nurse -Washington Pain Therapy Clinic- PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-washington-pain-therapy-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, MO |  | Dec 15 |
 | Providence | [Clinic RN - PER DIEM Heart and Vascular Swedish Edmonds](https://nursingjobs.now/jobs/providence/clinic-rn-per-diem-heart-and-vascular-swedish-edmonds?utm_source=github&utm_medium=per-diem-jobs-list) | Edmonds, WA | $43.82-$68.03/hr | Nov 26 |
+| Adventist Health | [RN - Outpatient Surgery (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-outpatient-surgery-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bakersfield, CA | $49.60-$73.64/hr | Dec 31 |
+| Morris Hospital | [Clinic Registered Nurse](https://nursingjobs.now/jobs/morris-hospital/clinic-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Morris, IL and 1 more | $30.86-$46.29/hr | Dec 31 |
+| Baystate Health | [RN Practice Westfield Primary Care - Per Diem](https://nursingjobs.now/jobs/baystate-health/rn-practice-westfield-primary-care-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Westfield, Massachusetts | $35.00-$62.85/hr | Dec 30 |
+| Cone Health | [Urgent Care Greensboro PRN RN](https://nursingjobs.now/jobs/cone-health/urgent-care-greensboro-prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 30 |
+| Overlake Medical Center | [OMC Clinic Nurse - Redmond Urgent Care (Per Diem/Days)](https://nursingjobs.now/jobs/overlake-medical-center/omc-clinic-nurse-redmond-urgent-care-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Redmond, WA | $45.33-$68.00/hr | Dec 30 |
+| Sheridan Memorial Hospital | [Clinic Registered Nurse](https://nursingjobs.now/jobs/sheridan-memorial-hospital/clinic-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Sheridan, WY |  | Dec 30 |
+| Shriners Children's | [Registered Nurse (RN), Outpatient Clinic - Pre Diem](https://nursingjobs.now/jobs/shriners-childrens/registered-nurse-rn-outpatient-clinic-pre-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Pasadena, CA | $49.03-$69.22/hr | Dec 30 |
 | Boston Medical Center | [Registered Nurse, Adult Primary Care/General Internal Medicine, Per Diem](https://nursingjobs.now/jobs/boston-medical-center/registered-nurse-adult-primary-care-general-internal-medicine-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $41.59-$102.00/hr | Dec 29 |
 | Hunterdon Health Care System | [Outpatient RN Per Diem](https://nursingjobs.now/jobs/hunterdon-health-care-system/outpatient-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Lambertville, NJ | $38.00/hr | Dec 29 |
 | Panoramic Health | [PRN Registered Nurse - Ambulatory Surgical Center](https://nursingjobs.now/jobs/panoramic-health/prn-registered-nurse-ambulatory-surgical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Peoria, AZ |  | Dec 29 |
@@ -27,21 +32,22 @@ description: "57 open jobs whose title says Clinic RN, with the place and the pa
 | VCU Health | [Registered Nurse (RN) - Thoracic/Cardiac Surgery Clinic - PRN - Days](https://nursingjobs.now/jobs/vcu-health/registered-nurse-rn-thoracic-cardiac-surgery-clinic-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Richmond, VA | $31.00-$46.50/hr | Dec 28 |
 | Bryan Health | [Clinic RN-Advance Skin & Body Aesthetics](https://nursingjobs.now/jobs/bryan-health/clinic-rn-advance-skin-body-aesthetics?utm_source=github&utm_medium=per-diem-jobs-list) | Lincoln, NE |  | Dec 24 |
 | Northwell Health | [Registered Nurse - Ambulatory Imaging- Per Diem](https://nursingjobs.now/jobs/northwell-health/registered-nurse-ambulatory-imaging-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Smithtown, NY | $68,000-$115,000/yr | Dec 24 |
-| Broward Health | [Registered Nurse Ambulatory](https://nursingjobs.now/jobs/broward-health/registered-nurse-ambulatory?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Lauderdale, FL and 1 more |  | Dec 23 |
 | Deaconess Health System | [PRN Clinic Office Assistant; RN, LPN, CMA/RMA - Marion Express](https://nursingjobs.now/jobs/deaconess-health-system/prn-clinic-office-assistant-rn-lpn-cma-rma-marion-express?utm_source=github&utm_medium=per-diem-jobs-list) | Marion, IL | $19.52-$27.33/hr | Dec 23 |
 | Essentia Health | [Registered Nurse (RN) - Urgent Care (Casual Position) - Baxter, MN](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-urgent-care-casual-position-baxter-mn?utm_source=github&utm_medium=per-diem-jobs-list) | Baxter, MN |  | Dec 23 |
 | Hartford HealthCare | [Registered Nurse (RN) - Flu Clinics (Per Diem)](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-flu-clinics-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Wethersfield, CT |  | Dec 23 |
 | IU Health | [Registered Nurse - Ambulatory Procedural - Urgent Care Avon - PRN Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-urgent-care-avon-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Avon, IN |  | Dec 23 |
 | Methodist Le Bonheur Healthcare | [RN - Otolaryngology Clinic PRN](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/rn-otolaryngology-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Germantown, TN |  | Dec 23 |
 | RWJBarnabas Health | [Registered Nurse (RN) Ambulatory Surgical Center Per Diem Day](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-ambulatory-surgical-center-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Jersey City, NJ | $47.85-$67.04/hr | Dec 23 |
+| Gotham Per Diem | [CLINICS RN - New York, NY](https://nursingjobs.now/jobs/gotham-per-diem/clinics-rn-new-york-ny?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY | $59.70-$61.88/hr | Dec 22 |
 | MU Health Care | [PRN Registered Nurse (RN) – Keene St. Medical Center Urgent Care – Columbia, MO](https://nursingjobs.now/jobs/mu-health-care/prn-registered-nurse-rn-keene-st-medical-center-urgent-care-columbia-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, MO | $33.75/hr | Dec 22 |
+| Mercy | [Registered Nurse (RN) - Pain Management & Spine Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 22 |
 | St. Elizabeth Healthcare | [RN Coumadin Clinic - Medication Management](https://nursingjobs.now/jobs/st-elizabeth-healthcare/rn-coumadin-clinic-medication-management?utm_source=github&utm_medium=per-diem-jobs-list) | Edgewood, Kentucky and 1 more |  | Dec 22 |
 | Campbell County Health | [RN Outpatient Care](https://nursingjobs.now/jobs/campbell-county-health/rn-outpatient-care?utm_source=github&utm_medium=per-diem-jobs-list) | Gillette, WY |  | Dec 21 |
 | Deaconess Health System | [Clinic Office Assistant; RN, LPN, CMA/RMA (PRN)](https://nursingjobs.now/jobs/deaconess-health-system/clinic-office-assistant-rn-lpn-cma-rma-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Princeton, IN | $19.52-$27.33/hr | Dec 20 |
 | The University of Kansas Health System | [PRN Ambulatory Clinic Nurse (RN)-UROGYN](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-ambulatory-clinic-nurse-rn-urogyn?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, KS |  | Dec 20 |
 | LCMC Health | [PRN RN - Primary Care Clinic - Flex Pool](https://nursingjobs.now/jobs/lcmc-health/prn-rn-primary-care-clinic-flex-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Metairie, LA |  | Dec 18 |
 | Advocate Health | [Registered Nurse (RN) Radiology RN Outpatient Pavilion PRN Registry](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-radiology-rn-outpatient-pavilion-prn-registry?utm_source=github&utm_medium=per-diem-jobs-list) | Oak Lawn, IL | $38.20-$57.30/hr | Dec 17 |
-| LifePoint Health | [Registered Nurse (RN) Outpatient Services PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-outpatient-services-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sylva, NC and 1 more |  | Dec 17 |
+| LifePoint Health | [Registered Nurse (RN) Outpatient Services PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-outpatient-services-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Martinsville, VA and 1 more |  | Dec 17 |
 | Medcor | [Registered Nurse (Clinic) PRN](https://nursingjobs.now/jobs/medcor/registered-nurse-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Milan, IL and 1 more |  | Dec 17 |
 | Shriners Children's | [Registered Nurse (RN) - Outpatient Clinic - Per Diem](https://nursingjobs.now/jobs/shriners-childrens/registered-nurse-rn-outpatient-clinic-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Honolulu, HI and 1 more | $49.03-$74.20/hr | Dec 17 |
 | Baxter Health | [Registered Nurse (RN) Staff - Baxter Health Pain Clinic](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-baxter-health-pain-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 16 |
@@ -55,7 +61,6 @@ description: "57 open jobs whose title says Clinic RN, with the place and the pa
 | Connecticut Children's | [Primary Care- Registered Nurse Ambulatory- Per Diem](https://nursingjobs.now/jobs/connecticut-childrens/primary-care-registered-nurse-ambulatory-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Hartford, CT and 1 more |  | Dec 10 |
 | SolutionHealth | [Registered Nurse Ambulatory - Pulmonary - Per Diem](https://nursingjobs.now/jobs/solutionhealth/registered-nurse-ambulatory-pulmonary-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Manchester, NH |  | Dec 10 |
 | Buchanan County Health Center | [RN - Oelwein Clinic](https://nursingjobs.now/jobs/buchanan-county-health-center/rn-oelwein-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | Oelwein, IA | $26.55-$37.18/hr | Dec 7 |
-| Powers Health | [Occ Health Nurse - Clinic](https://nursingjobs.now/jobs/powers-health/occ-health-nurse-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | Gary, IN | $28.35-$41.73/hr | Dec 7 |
 | HaysMed | [Clinic RN](https://nursingjobs.now/jobs/haysmed/clinic-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Larned, KS | $26-$38/hr | Dec 4 |
 | Mercyhealth | [Registered Nurse, Gastroenterology Clinic](https://nursingjobs.now/jobs/mercyhealth/registered-nurse-gastroenterology-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | Janesville, WI | $33.78-$50.67/hr | Dec 4 |
 | University of Arkansas for Medical Sciences | [RN PRN - Medical Specialties Clinics](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-prn-medical-specialties-clinics?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR | $38/hr | Dec 4 |

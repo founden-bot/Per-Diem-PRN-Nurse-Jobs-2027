@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Concord Hospital, with the pay each 
 
 # Concord Hospital: per diem and PRN jobs (2027)
 
-**10 open per diem and PRN jobs at Concord Hospital, from its own job site. Updated Dec 30, 2026.** [Concord Hospital on NursingJobs.Now](https://nursingjobs.now/employers/concord-hospital?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**11 open per diem and PRN jobs at Concord Hospital, from its own job site. Updated Dec 31, 2026.** [Concord Hospital on NursingJobs.Now](https://nursingjobs.now/employers/concord-hospital?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Concord Endoscopy Center RN / Per Diem](https://nursingjobs.now/jobs/concord-hospital/concord-endoscopy-center-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, New Hampshire |  | Dec 29 |
 | [RN / Emergency Department / Per Diem](https://nursingjobs.now/jobs/concord-hospital/rn-emergency-department-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, New Hampshire |  | Dec 28 |
 | [Registered Nurse / 4 East/Telemetry Care Unit / Per Diem / Day](https://nursingjobs.now/jobs/concord-hospital/registered-nurse-4-east-telemetry-care-unit-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, New Hampshire |  | Dec 21 |
 | [LNA / Pre Surgical Testing / Per Diem](https://nursingjobs.now/jobs/concord-hospital/lna-pre-surgical-testing-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, New Hampshire |  | Dec 18 |

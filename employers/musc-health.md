@@ -5,14 +5,21 @@ description: "Open per diem and PRN jobs at MUSC Health, with the pay each posti
 
 # MUSC Health: per diem and PRN jobs (2027)
 
-**26 open per diem and PRN jobs at MUSC Health, from its own job site. Updated Dec 30, 2026.** [MUSC Health on NursingJobs.Now](https://nursingjobs.now/employers/musc-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**26 open per diem and PRN jobs at MUSC Health, from its own job site. Updated Dec 31, 2026.** [MUSC Health on NursingJobs.Now](https://nursingjobs.now/employers/musc-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [ED Tech II- PRN- Downtown](https://nursingjobs.now/jobs/musc-health/ed-tech-ii-prn-downtown?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, SC |  | Dec 30 |
+| [Patient Care Tech II - PRN Medsurg NE Days](https://nursingjobs.now/jobs/musc-health/patient-care-tech-ii-prn-medsurg-ne-days?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, SC |  | Dec 30 |
+| [Patient Care Technician II - Step Down ICU- PRN](https://nursingjobs.now/jobs/musc-health/patient-care-technician-ii-step-down-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, SC |  | Dec 30 |
+| [RN II - PRN PCU](https://nursingjobs.now/jobs/musc-health/rn-ii-prn-pcu?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, SC |  | Dec 30 |
+| [Registered Nurse - PRN 4H](https://nursingjobs.now/jobs/musc-health/registered-nurse-prn-4h?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, SC |  | Dec 30 |
+| [Registered Nurse II- Medsurg - NE PRN](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-medsurg-ne-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, SC |  | Dec 30 |
+| [Registered Nurse PRN 4T](https://nursingjobs.now/jobs/musc-health/registered-nurse-prn-4t?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, SC |  | Dec 30 |
 | [CRNA PRN / MUSC Health Lancaster Medical Center near Charlotte, NC / Lancaster, SC](https://nursingjobs.now/jobs/musc-health/crna-prn-musc-health-lancaster-medical-center-near-charlotte-nc-lancaster-sc?utm_source=github&utm_medium=per-diem-jobs-list) | Lancaster, SC and 1 more |  | Dec 29 |
 | [Certified Nurse Assistant (CNA) MUSC Mullins Nursing Center PRN](https://nursingjobs.now/jobs/musc-health/certified-nurse-assistant-cna-musc-mullins-nursing-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mullins, SC |  | Dec 29 |
 | [Registered Nurse II (PRN) - Pediatric Afterhours and Specialty Clinic (North Charleston)](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-prn-pediatric-afterhours-and-specialty-clinic-north-charleston?utm_source=github&utm_medium=per-diem-jobs-list) | North Charleston, SC |  | Dec 29 |
@@ -28,14 +35,7 @@ description: "Open per diem and PRN jobs at MUSC Health, with the pay each posti
 | [Patient Transporter - PRN Days](https://nursingjobs.now/jobs/musc-health/patient-transporter-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Camden, SC |  | Dec 22 |
 | [Registered Nurse (RN) MUSC Florence Inpatient Oncology PRN](https://nursingjobs.now/jobs/musc-health/registered-nurse-rn-musc-florence-inpatient-oncology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, SC |  | Dec 22 |
 | [Registered Nurse (RN) Operating Room (PRN)](https://nursingjobs.now/jobs/musc-health/registered-nurse-rn-operating-room-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Chester, SC |  | Dec 22 |
-| [Registered Nurse (RN) / PRN](https://nursingjobs.now/jobs/musc-health/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Chester, SC and 1 more |  | Dec 22 |
-| [Registered Nurse (RN) MUSC Florence Freestanding Emergency Department PRN](https://nursingjobs.now/jobs/musc-health/registered-nurse-rn-musc-florence-freestanding-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | SC |  | Dec 21 |
-| [Registered Nurse II -CICU (PRN) - Days](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-cicu-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, SC |  | Dec 21 |
-| [Registered Nurse II- PRN - CICU-](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-prn-cicu?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, SC |  | Dec 21 |
 | [Certified Nurse Midwife (PRN) – Murrells Inlet, SC](https://nursingjobs.now/jobs/musc-health/certified-nurse-midwife-prn-murrells-inlet-sc?utm_source=github&utm_medium=per-diem-jobs-list) | Murrells Inlet, SC and 1 more |  | Dec 18 |
 | [Emergency Department Technician MUSC Florence Emergency Room PRN](https://nursingjobs.now/jobs/musc-health/emergency-department-technician-musc-florence-emergency-room-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, SC |  | Dec 16 |
-| [Nurse Assistant MUSC Florence Orthopedics/Neurology Unit - PRN](https://nursingjobs.now/jobs/musc-health/nurse-assistant-musc-florence-orthopedics-neurology-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, SC |  | Dec 16 |
-| [RN Extern MUSC Florence Inpatient Oncology PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-musc-florence-inpatient-oncology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, SC |  | Dec 16 |
-| [Nurse Assistant (MICU) - PRN](https://nursingjobs.now/jobs/musc-health/nurse-assistant-micu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, SC |  | Dec 15 |
 | [Nurse Practitioner or Physician Assistant - Inpatient Hematology Oncology (PRN)](https://nursingjobs.now/jobs/musc-health/nurse-practitioner-or-physician-assistant-inpatient-hematology-oncology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Charleston, SC |  | Nov 20 |
 | [PRN Advanced Practice Provider (NP / PA) -Emergency Medicine - MUSC Catawba Region](https://nursingjobs.now/jobs/musc-health/prn-advanced-practice-provider-np-pa-emergency-medicine-musc-catawba-region?utm_source=github&utm_medium=per-diem-jobs-list) | Lancaster, SC and 3 more |  | Nov 20 |

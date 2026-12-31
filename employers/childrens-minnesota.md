@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Children's Minnesota, with the pay e
 
 # Children's Minnesota: per diem and PRN jobs (2027)
 
-**7 open per diem and PRN jobs at Children's Minnesota, from its own job site. Updated Dec 30, 2026.** [Children's Minnesota on NursingJobs.Now](https://nursingjobs.now/employers/childrens-minnesota?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**6 open per diem and PRN jobs at Children's Minnesota, from its own job site. Updated Dec 31, 2026.** [Children's Minnesota on NursingJobs.Now](https://nursingjobs.now/employers/childrens-minnesota?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -19,4 +19,3 @@ description: "Open per diem and PRN jobs at Children's Minnesota, with the pay e
 | [PNP - Casual](https://nursingjobs.now/jobs/childrens-minnesota/pnp-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Minneapolis, MN | $63.22-$76/hr | Dec 17 |
 | [Pediatric Nurse Practitioner PM&R - casual](https://nursingjobs.now/jobs/childrens-minnesota/pediatric-nurse-practitioner-pm-r-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Minneapolis, MN | $73.07/hr | Dec 17 |
 | [Per Diem RN - System Float - Vascular Access](https://nursingjobs.now/jobs/childrens-minnesota/per-diem-rn-system-float-vascular-access?utm_source=github&utm_medium=per-diem-jobs-list) | Minneapolis, MN | $57.83-$89.43/hr | Dec 17 |
-| [Per Diem Registered Nurse - ED](https://nursingjobs.now/jobs/childrens-minnesota/per-diem-registered-nurse-ed?utm_source=github&utm_medium=per-diem-jobs-list) | St. Paul, MN | $55.61-$85.99/hr | Dec 17 |

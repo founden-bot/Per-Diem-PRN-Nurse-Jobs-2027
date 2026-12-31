@@ -1,19 +1,26 @@
 ---
 title: "Per Diem (PRN) Nurse Practitioner (NP) Jobs (2027)"
-description: "134 open jobs whose title says nurse practitioner (NP), with the place and the pay each posting states. Updated every day."
+description: "132 open jobs whose title says nurse practitioner (NP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Nurse Practitioner (NP) Jobs (2027)
 
-**134 open jobs whose title names this work, in 44 states and Washington, DC. Updated Dec 30, 2026.**
+**132 open jobs whose title names this work, in 44 states and Washington, DC. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [Nurse practitioner (NP) pay, state by state](https://nursingjobs.now/salaries/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Premise Health | [Nurse Practitioner - PRN](https://nursingjobs.now/jobs/premise-health/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Huntsville, AL and 3 more |  | Dec 29 |
+| Geisinger | [Nurse Practitioner Newborn Services Flex Per Diem](https://nursingjobs.now/jobs/geisinger/nurse-practitioner-newborn-services-flex-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Scranton, PA |  | Dec 30 |
+| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Vance, AL and 25 more |  | Dec 30 |
+| PruittHealth | [PRN Nurse Practitioner Hospice and Palliative Care](https://nursingjobs.now/jobs/pruitthealth/prn-nurse-practitioner-hospice-and-palliative-care?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, SC |  | Dec 30 |
+| Sutter Health | [Rural Health Nurse Practitioner Per-Diem](https://nursingjobs.now/jobs/sutter-health/rural-health-nurse-practitioner-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Los Banos, CA | $160,037-$224,041/yr | Dec 30 |
+| UnitedHealth Group | [Nurse Pract - SCC - Per Diem: Lauren, Houston, and Washington Counties - GA](https://nursingjobs.now/jobs/unitedhealth-group/nurse-pract-scc-per-diem-lauren-houston-and-washington-counties-ga?utm_source=github&utm_medium=per-diem-jobs-list) | Dublin, GA | $53.00-$79.00/hr | Dec 30 |
+| UnitedHealth Group | [Nurse Practitioner Hospice PRN](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bloomfield Township, NJ and 2 more | $46-$76.27/hr | Dec 30 |
+| UnitedHealth Group | [Nurse Practitioner PRN](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Beaufort, SC and 2 more | $41.16-$69/hr | Dec 30 |
+| Premise Health | [Nurse Practitioner - PRN](https://nursingjobs.now/jobs/premise-health/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Andalusia, AL and 2 more |  | Dec 29 |
 | Texas Health Resources | [Nurse Practitioner, PRN](https://nursingjobs.now/jobs/texas-health-resources/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington, TX |  | Dec 29 |
 | The University of Kansas Health System | [ED APRN PRN](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/ed-aprn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Great Bend, KS |  | Dec 29 |
 | Deaconess Health System | [Nurse Practitioner Clinic - PRN](https://nursingjobs.now/jobs/deaconess-health-system/nurse-practitioner-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Anna, IL | $100,000-$150,000/yr | Dec 28 |
@@ -29,7 +36,6 @@ description: "134 open jobs whose title says nurse practitioner (NP), with the p
 | UnitedHealth Group | [Hospice Nurse Practitioner - PRN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, NC and 1 more | $46.00-$69.00/hr | Dec 24 |
 | Ascension Recovery Services | [Nurse Practitioner PRN](https://nursingjobs.now/jobs/ascension-recovery-services/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Pawnee, OK and 1 more |  | Dec 23 |
 | Erlanger Health | [Nurse Practitioner PRN-EWCH](https://nursingjobs.now/jobs/erlanger-health/nurse-practitioner-prn-ewch?utm_source=github&utm_medium=per-diem-jobs-list) | Murphy, NC |  | Dec 23 |
-| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Vance, AL and 24 more |  | Dec 23 |
 | Johns Hopkins Medicine | [Nurse Practitioner I - PRN - OCC HEALTH - Bethesda, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/nurse-practitioner-i-prn-occ-health-bethesda-md?utm_source=github&utm_medium=per-diem-jobs-list) | Bethesda, MD |  | Dec 22 |
 | Johns Hopkins Medicine | [Nurse Practitioner I - PRN - OCC HEALTH - Washington, DC](https://nursingjobs.now/jobs/johns-hopkins-medicine/nurse-practitioner-i-prn-occ-health-washington-dc?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, DC |  | Dec 22 |
 | Luminary Hospice | [Nurse Practitioner PRN](https://nursingjobs.now/jobs/luminary-hospice/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Akron, Ohio |  | Dec 22 |
@@ -63,7 +69,6 @@ description: "134 open jobs whose title says nurse practitioner (NP), with the p
 | CHRISTUS Health | [Nurse Practitioner/NP or Physician/PA - PRN - Corpus Christi, TX](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-np-or-physician-pa-prn-corpus-christi-tx?utm_source=github&utm_medium=per-diem-jobs-list) | Corpus Christi, TX |  | Dec 16 |
 | Elara Caring | [PRN Hospice Nurse Practitioner](https://nursingjobs.now/jobs/elara-caring/prn-hospice-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Terre Haute, IN and 1 more |  | Dec 16 |
 | Johns Hopkins Medicine | [CRNP - PRN - Cardiology - Bethesda, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/crnp-prn-cardiology-bethesda-md?utm_source=github&utm_medium=per-diem-jobs-list) | Bethesda, MD |  | Dec 16 |
-| UnitedHealth Group | [Nurse Practitioner Hospice PRN](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bloomfield Township, NJ and 1 more | $46-$69/hr | Dec 16 |
 | Adventist Health | [Nurse Practitioner - Trauma Center (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/nurse-practitioner-trauma-center-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | San Luis Obispo, CA | $56.89-$85.26/hr | Dec 15 |
 | CareMed | [PRN Wound Care Nurse Practitioner - Olympia, WA](https://nursingjobs.now/jobs/caremed/prn-wound-care-nurse-practitioner-olympia-wa?utm_source=github&utm_medium=per-diem-jobs-list) | Olympia, WA | $26,000-$52,000/yr | Dec 15 |
 | Beth Israel Lahey Health | [Urgent Care APP (NP, PA) (per-diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/urgent-care-app-np-pa-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Middleboro, MA | $54.70-$74.40/hr | Dec 14 |
@@ -81,7 +86,6 @@ description: "134 open jobs whose title says nurse practitioner (NP), with the p
 | Tucson Medical Center | [Nurse Practitioner - Urgent Care - TMCOne Rincon (Per Diem) - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/nurse-practitioner-urgent-care-tmcone-rincon-per-diem-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ |  | Dec 11 |
 | Tucson Medical Center | [Nurse Practitioner - Urgent Care - TMCOne Wyatt (Per Diem) - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/nurse-practitioner-urgent-care-tmcone-wyatt-per-diem-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ |  | Dec 11 |
 | UnitedHealth Group | [Nurse Practitioner - Per Diem - Prince William County, VA](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-per-diem-prince-william-county-va?utm_source=github&utm_medium=per-diem-jobs-list) | Fairfax, VA | $90.00-$115.00/hr | Dec 11 |
-| UnitedHealth Group | [Nurse Practitioner PRN](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Kingsport, TN and 1 more | $41.16-$69/hr | Dec 11 |
 | Universal Health Services | [Nurse Practitioner](https://nursingjobs.now/jobs/universal-health-services/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Anchorage, AK and 11 more |  | Dec 11 |
 | Atlantic Health | [Nurse Practitioner, Per Diem, Cardiac Stress Testing- Atlantic Health Hackettstown Medical Center & Newton Medical Center](https://nursingjobs.now/jobs/atlantic-health/nurse-practitioner-per-diem-cardiac-stress-testing-atlantic-health-hackettstown-medical?utm_source=github&utm_medium=per-diem-jobs-list) | Morristown, NJ | $61.18-$107.69/hr | Dec 10 |
 | Marathon Health | [Nurse Practitioner PRN](https://nursingjobs.now/jobs/marathon-health/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rock Spring, GA and 8 more | $55-$76/hr | Dec 10 |
@@ -134,7 +138,6 @@ description: "134 open jobs whose title says nurse practitioner (NP), with the p
 | Grady Health System | [Nurse Practitioner Pool - Stress Lab - PRN](https://nursingjobs.now/jobs/grady-health-system/nurse-practitioner-pool-stress-lab-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA |  | Nov 20 |
 | Elara Caring | [Hospice Nurse Practitioner PRN](https://nursingjobs.now/jobs/elara-caring/hospice-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Paris, TX |  | Nov 19 |
 | Memorial Healthcare System (South Florida) | [APRN - Inpatient - Adult Kidney Transplant - Per Diem - MRH](https://nursingjobs.now/jobs/memorial-healthcare-system/aprn-inpatient-adult-kidney-transplant-per-diem-mrh?utm_source=github&utm_medium=per-diem-jobs-list) | Hollywood, FL |  | Nov 19 |
-| Northwell Health | [Nurse Practitioner Per Diem](https://nursingjobs.now/jobs/northwell-health/nurse-practitioner-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Staten Island, NY | $121,200-$212,100/yr | Nov 19 |
 | Acadia Healthcare | [Nurse Practitioner - Substance Use Disorders](https://nursingjobs.now/jobs/acadia-healthcare/nurse-practitioner-substance-use-disorders?utm_source=github&utm_medium=per-diem-jobs-list) | Williamsburg, PA |  | Nov 18 |
 | Grady Health System | [Nurse Practitioner Pool - Mobile Integrated Health (MIH)](https://nursingjobs.now/jobs/grady-health-system/nurse-practitioner-pool-mobile-integrated-health-mih?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA |  | Nov 18 |
 | McLeod Health | [McLeod Loris Nursery Nurse Practitioner- PRN](https://nursingjobs.now/jobs/mcleod-health/mcleod-loris-nursery-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Loris, SC |  | Nov 18 |
@@ -142,8 +145,3 @@ description: "134 open jobs whose title says nurse practitioner (NP), with the p
 | Compassus | [Hospice Nurse Practitioner- PRN](https://nursingjobs.now/jobs/compassus/hospice-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Cushing, OK |  | Nov 17 |
 | UCLA Health | [Per Diem Nurse Practitioner - Stroke Team - Santa Monica](https://nursingjobs.now/jobs/ucla-health/per-diem-nurse-practitioner-stroke-team-santa-monica?utm_source=github&utm_medium=per-diem-jobs-list) | Santa Monica, CA | $98.95/hr | Nov 17 |
 | Valor Healthcare | [PRN Primary Care Nurse Practitioner](https://nursingjobs.now/jobs/valor-healthcare/prn-primary-care-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Columbus, MS |  | Nov 17 |
-| Advocate Health | [Nurse Practitioner- PRN Urgent Care- 3 Locations as needed](https://nursingjobs.now/jobs/advocate-health/nurse-practitioner-prn-urgent-care-3-locations-as-needed?utm_source=github&utm_medium=per-diem-jobs-list) | Macon, GA | $54.90-$82.35/hr | Nov 16 |
-| American Oncology Network | [Nurse Practitioner - PRN](https://nursingjobs.now/jobs/american-oncology-network/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | South Bend, IN | $92,500-$152,875/yr | Nov 16 |
-| Beth Israel Lahey Health | [OHS Nurse Practitioner (Per Diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/ohs-nurse-practitioner-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Needham, MA | $62.31-$84.74/hr | Nov 16 |
-| Mass General Brigham | [Nurse Practitioner- Infusion / PER DIEM / BWH,](https://nursingjobs.now/jobs/mass-general-brigham/nurse-practitioner-infusion-per-diem-bwh?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $50.70-$134.78/hr | Nov 16 |
-| WoundGen | [Nurse Practitioner](https://nursingjobs.now/jobs/woundgen/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Gary, IN | $800-$1,000/day | Nov 16 |

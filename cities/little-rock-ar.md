@@ -5,14 +5,15 @@ description: "16 open per diem and PRN jobs in Little Rock, Arkansas, with the p
 
 # Per Diem and PRN Nurse Jobs in Little Rock, AR (2027)
 
-**16 open per diem and PRN jobs in Little Rock, AR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Arkansas, with filters](https://nursingjobs.now/prn-jobs/arkansas?utm_source=github&utm_medium=per-diem-jobs-list).
+**16 open per diem and PRN jobs in Little Rock, AR, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Arkansas, with filters](https://nursingjobs.now/prn-jobs/arkansas?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Arkansas](../states/arkansas.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=AR&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Baptist Health (Arkansas) | [Patient Care Tech I](https://nursingjobs.now/jobs/baptist-health-arkansas/patient-care-tech-i?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | Baptist Health (Arkansas) | [Clinic Nurse LPN](https://nursingjobs.now/jobs/baptist-health-arkansas/clinic-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | University of Arkansas for Medical Sciences | [RN - Emergency Department IHA+ PRN](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-emergency-department-iha-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $75/hr | Dec 29 |
 | University of Arkansas for Medical Sciences | [RN PRN - Infusion B](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-prn-infusion-b?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
@@ -27,5 +28,4 @@ description: "16 open per diem and PRN jobs in Little Rock, Arkansas, with the p
 | Baptist Health (Arkansas) | [LPN PHC IHA](https://nursingjobs.now/jobs/baptist-health-arkansas/lpn-phc-iha?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 14 |
 | Arkansas Children's | [Patient Care Technician PRN, CVICU, (Preferred: RN nursing students currently enrolled in nursing program)](https://nursingjobs.now/jobs/arkansas-childrens/patient-care-technician-prn-cvicu-preferred-rn-nursing-students-currently-enrolled-in?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 11 |
 | University of Arkansas for Medical Sciences | [RN PRN - Medical Specialties Clinics](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-prn-medical-specialties-clinics?utm_source=github&utm_medium=per-diem-jobs-list) | $38/hr | Dec 4 |
-| University of Arkansas for Medical Sciences | [RN - Adult ICU, Med/Surg, Oncology - PRN](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-adult-icu-med-surg-oncology-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 30 |
 | Baptist Health (Arkansas) | [APRN - NE -Quick Care of Arkansas - Camden, AR](https://nursingjobs.now/jobs/baptist-health-arkansas/aprn-ne-quick-care-of-arkansas-camden-ar?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 23 |

@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Unity Health, with the pay each post
 
 # Unity Health: per diem and PRN jobs (2027)
 
-**11 open per diem and PRN jobs at Unity Health, from its own job site. Updated Dec 30, 2026.** [Unity Health on NursingJobs.Now](https://nursingjobs.now/employers/unity-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**12 open per diem and PRN jobs at Unity Health, from its own job site. Updated Dec 31, 2026.** [Unity Health on NursingJobs.Now](https://nursingjobs.now/employers/unity-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [In House Agency Nurse RN, PRN](https://nursingjobs.now/jobs/unity-health/in-house-agency-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Searcy, AR |  | Dec 30 |
 | [Nurse Intern L, 6p-6a, PRN, Float Pool](https://nursingjobs.now/jobs/unity-health/nurse-intern-l-6p-6a-prn-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) | AR |  | Dec 21 |
 | [Preadmission Nurse RN, PRN](https://nursingjobs.now/jobs/unity-health/preadmission-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Searcy, AR |  | Dec 21 |
 | [Licensed Practical Nurse LPN, 7p-7a, Float Pool, PRN](https://nursingjobs.now/jobs/unity-health/licensed-practical-nurse-lpn-7p-7a-float-pool-prn?utm_source=github&utm_medium=per-diem-jobs-list) | AR |  | Dec 11 |

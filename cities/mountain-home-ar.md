@@ -1,18 +1,19 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Mountain Home, AR (2027)"
-description: "10 open per diem and PRN jobs in Mountain Home, Arkansas, with the pay each posting states. Updated every day."
+description: "11 open per diem and PRN jobs in Mountain Home, Arkansas, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Mountain Home, AR (2027)
 
-**10 open per diem and PRN jobs in Mountain Home, AR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Arkansas, with filters](https://nursingjobs.now/prn-jobs/arkansas?utm_source=github&utm_medium=per-diem-jobs-list).
+**11 open per diem and PRN jobs in Mountain Home, AR, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Arkansas, with filters](https://nursingjobs.now/prn-jobs/arkansas?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Arkansas](../states/arkansas.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=AR&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Baxter Health | [Patient Care Tech (PCT) - 4 South Cardiac/Medical/Surgical Step Down](https://nursingjobs.now/jobs/baxter-health/patient-care-tech-pct-4-south-cardiac-medical-surgical-step-down?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | Baxter Health | [Registered Nurse (RN) Staff - Cardiopulmonary Procedures](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-cardiopulmonary-procedures?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 18 |
 | Baxter Health | [Registered Nurse (RN) Case Manager - Hospice of the Ozarks](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-case-manager-hospice-of-the-ozarks?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 16 |
 | Baxter Health | [Registered Nurse (RN) Staff - Baxter Health Pain Clinic](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-baxter-health-pain-clinic?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 16 |

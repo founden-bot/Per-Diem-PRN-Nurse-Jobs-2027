@@ -1,19 +1,24 @@
 ---
 title: "Per Diem (PRN) NICU Nurse Jobs (2027)"
-description: "23 open jobs whose title says NICU nurse, with the place and the pay each posting states. Updated every day."
+description: "29 open jobs whose title says NICU nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) NICU Nurse Jobs (2027)
 
-**23 open jobs whose title names this work, in 15 states and Washington, DC. Updated Dec 30, 2026.**
+**29 open jobs whose title names this work, in 18 states and Washington, DC. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [NICU nurse pay, state by state](https://nursingjobs.now/salaries/nicu-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Geisinger | [RN - Registered Nurse Per Diem - NEW NICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-per-diem-new-nicu?utm_source=github&utm_medium=per-diem-jobs-list) | Scranton, PA |  | Dec 28 |
+| AdventHealth | [RN Registered Nurse NICU PRN Nights Parker](https://nursingjobs.now/jobs/adventhealth/rn-registered-nurse-nicu-prn-nights-parker?utm_source=github&utm_medium=per-diem-jobs-list) | Parker, CO | $34.60-$59.83/hr | Dec 30 |
+| Concentric Healthcare Solutions | [NICU RN - Days (Per Diem)](https://nursingjobs.now/jobs/concentric-healthcare-solutions/nicu-rn-days-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Lynwood, CA |  | Dec 30 |
+| Concentric Healthcare Solutions | [Neonatal Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/neonatal-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Burbank, CA |  | Dec 30 |
+| Northwell Health | [Registered Nurse Casual (RN)- 3D/4E, Pediatrics/NICU-Neonatal Intensive Care Unit](https://nursingjobs.now/jobs/northwell-health/registered-nurse-casual-rn-3d-4e-pediatrics-nicu-neonatal-intensive-care-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Staten Island, NY | $64.73/hr | Dec 30 |
+| Stillwater Medical | [Registered Nurse, NICU](https://nursingjobs.now/jobs/stillwater-medical/registered-nurse-nicu?utm_source=github&utm_medium=per-diem-jobs-list) | Stillwater, OK |  | Dec 30 |
 | HonorHealth | [RN NICU PRN Days](https://nursingjobs.now/jobs/honorhealth/rn-nicu-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Scottsdale, AZ |  | Dec 28 |
 | HonorHealth | [RN NICU PRN Nights](https://nursingjobs.now/jobs/honorhealth/rn-nicu-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Scottsdale, AZ |  | Dec 28 |
 | Intermountain Health | [Registered Nurse NICU PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-nicu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Brighton, CO and 1 more | $37.45-$57.29/hr | Dec 28 |
@@ -35,4 +40,5 @@ description: "23 open jobs whose title says NICU nurse, with the place and the p
 | LifePoint Health | [Registered Nurse (RN) NICU PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-nicu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM |  | Dec 9 |
 | Baptist Health Montgomery | [Neonatal ICU RN PRN](https://nursingjobs.now/jobs/baptist-health-montgomery/neonatal-icu-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Montgomery, AL |  | Dec 8 |
 | St. Elizabeth Healthcare | [Registered Nurse (RN) - NICU](https://nursingjobs.now/jobs/st-elizabeth-healthcare/registered-nurse-rn-nicu?utm_source=github&utm_medium=per-diem-jobs-list) | Edgewood, Kentucky |  | Dec 8 |
+| FMOL Health | [Registered Nurse Critical Care, NICU (PRN Nights)](https://nursingjobs.now/jobs/fmol-health/registered-nurse-critical-care-nicu-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, LA |  | Dec 2 |
 | UofL Health | [RN, UofL Hospital, NICU, PRN, 7a-7p - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/rn-uofl-hospital-nicu-prn-7a-7p-louisville-ky?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Nov 24 |

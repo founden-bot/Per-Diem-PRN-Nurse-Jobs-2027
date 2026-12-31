@@ -1,24 +1,25 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in North Dakota (2027)"
-description: "21 open per diem and PRN jobs in North Dakota, at Sanford Health, Essentia Health, Universal Health Services and others, with the pay each posting states. Updated every day."
+description: "22 open per diem and PRN jobs in North Dakota, at Sanford Health, Essentia Health, Altru Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in North Dakota (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New per diem and PRN jobs in North Dakota by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=ND&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Fargo](../cities/fargo-nd.md) (6), [Grand Forks](../cities/grand-forks-nd.md) (5)
+By city: [Fargo](../cities/fargo-nd.md) (6), [Grand Forks](../cities/grand-forks-nd.md) (6)
 
 ## RNs and LPNs
 
-**14 open in North Dakota. Updated Dec 30, 2026.** The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
+**15 open in North Dakota. Updated Dec 31, 2026.** The 15 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sanford Health | [RN - Home Health - PRN](https://nursingjobs.now/jobs/sanford-health/rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mandan, ND and 2 more | $32-$48/hr | Dec 30 |
 | Sanford Health | [LPN - Grand Forks Family Medicine Clinic (PRN)](https://nursingjobs.now/jobs/sanford-health/lpn-grand-forks-family-medicine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Forks, ND and 1 more | $21.00-$29.50/hr | Dec 23 |
 | Sanford Health | [RN - Registered Nurse - PRN - St. Vincent's](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-prn-st-vincent-s?utm_source=github&utm_medium=per-diem-jobs-list) | ND | $33.50-$48.00/hr | Dec 22 |
 | Valor Healthcare | [PRN Licensed Practical Nurse Needed](https://nursingjobs.now/jobs/valor-healthcare/prn-licensed-practical-nurse-needed?utm_source=github&utm_medium=per-diem-jobs-list) | Williston, ND |  | Dec 17 |
@@ -32,21 +33,21 @@ By city: [Fargo](../cities/fargo-nd.md) (6), [Grand Forks](../cities/grand-forks
 | Universal Health Services | [Registered Nurse RN-PRN](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Forks, ND and 8 more |  | Dec 10 |
 | Sanford Health | [RN Procedures - CARE Clinic - PRN](https://nursingjobs.now/jobs/sanford-health/rn-procedures-care-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fargo, ND | $29.50-$44.50/hr | Dec 3 |
 | Essentia Health | [LPN or Medical Assistant - Casual/As Needed - Urgent Care - Fargo, ND](https://nursingjobs.now/jobs/essentia-health/lpn-or-medical-assistant-casual-as-needed-urgent-care-fargo-nd?utm_source=github&utm_medium=per-diem-jobs-list) | Fargo, ND |  | Nov 24 |
-| Sanford Health | [RN - Home Health - PRN](https://nursingjobs.now/jobs/sanford-health/rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mandan, ND and 3 more | $32-$48/hr | Nov 16 |
+| Altru Health System | [Registered Nurse (RN) - 7E Medical Surgical - Grand Forks, As Needed Shift](https://nursingjobs.now/jobs/altru-health-system/registered-nurse-rn-7e-medical-surgical-grand-forks-as-needed-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Forks, ND | $33.80-$50.69/hr | Nov 19 |
 
 ## Nursing assistants and technicians
 
-**3 open in North Dakota. Updated Dec 30, 2026.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
+**3 open in North Dakota. Updated Dec 31, 2026.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Sanford Health | [CNA - Certified Nursing Assistant - PRN - St. Vincent's](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn-st-vincent-s?utm_source=github&utm_medium=per-diem-jobs-list) | Bismarck, ND and 1 more | $19.50-$25.50/hr | Dec 29 |
-| Sanford Health | [CNA - Certified Nursing Assistant - PRN](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bottineau, ND and 5 more |  | Dec 28 |
+| Sanford Health | [CNA - Certified Nursing Assistant - PRN](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bottineau, ND and 4 more |  | Dec 23 |
 | Community Health Care | [PRN LPN/Clinical Nursing Assistant](https://nursingjobs.now/jobs/community-health-care/prn-lpn-clinical-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Grafton, ND |  | Dec 1 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**4 open in North Dakota. Updated Dec 30, 2026.** The 4 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
+**4 open in North Dakota. Updated Dec 31, 2026.** The 4 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

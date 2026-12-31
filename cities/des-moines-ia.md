@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Des Moines, IA (2027)"
-description: "6 open per diem and PRN jobs in Des Moines, Iowa, with the pay each posting states. Updated every day."
+description: "5 open per diem and PRN jobs in Des Moines, Iowa, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Des Moines, IA (2027)
 
-**6 open per diem and PRN jobs in Des Moines, IA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Iowa, with filters](https://nursingjobs.now/prn-jobs/iowa?utm_source=github&utm_medium=per-diem-jobs-list).
+**5 open per diem and PRN jobs in Des Moines, IA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Iowa, with filters](https://nursingjobs.now/prn-jobs/iowa?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Iowa](../states/iowa.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=IA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -18,4 +18,3 @@ description: "6 open per diem and PRN jobs in Des Moines, Iowa, with the pay eac
 | Village Caregiving | [PRN Registered Nurse (RN)](https://nursingjobs.now/jobs/village-caregiving/prn-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | $60/hr | Dec 14 |
 | Trinity Health | [Registered Nurse, RN, Float Pool, PRN](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-float-pool-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $48-$58/hr | Dec 3 |
 | Cassia | [Nurse (RN or LPN) PRN](https://nursingjobs.now/jobs/cassia/nurse-rn-or-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 25 |
-| Iowa Ortho | [PRN Rounding Nurse](https://nursingjobs.now/jobs/iowa-ortho/prn-rounding-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 16 |

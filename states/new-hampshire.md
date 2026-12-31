@@ -7,7 +7,7 @@ description: "92 open per diem and PRN jobs in New Hampshire, at SolutionHealth,
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New per diem and PRN jobs in New Hampshire by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=NH&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,19 +15,20 @@ By city: [Dover](../cities/dover-nh.md) (12), [Nashua](../cities/nashua-nh.md) (
 
 ## RNs and LPNs
 
-**62 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $40.38 and $46.48, with $46.00 in the middle. The 53 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-hampshire?utm_source=github&utm_medium=per-diem-jobs-list).
+**63 open in New Hampshire. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $40.38 and $46.48, with $46.00 in the middle. The 54 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-hampshire?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Covenant Health (New England) | [Lic Nursing Asst](https://nursingjobs.now/jobs/covenant-health-new-england/lic-nursing-asst?utm_source=github&utm_medium=per-diem-jobs-list) | Nashua, NH |  | Dec 30 |
 | Beth Israel Lahey Health | [Per Diem Nurse Case Manager](https://nursingjobs.now/jobs/beth-israel-lahey-health/per-diem-nurse-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Exeter, NH |  | Dec 29 |
 | Beth Israel Lahey Health | [Registered Nurse - Medical Oncology - Per Diem](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-medical-oncology-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Exeter, NH | $35.00-$63.15/hr | Dec 29 |
-| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, NH and 63 more | $34.95-$84.15/hr | Dec 29 |
+| Concord Hospital | [Concord Endoscopy Center RN / Per Diem](https://nursingjobs.now/jobs/concord-hospital/concord-endoscopy-center-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, New Hampshire |  | Dec 29 |
+| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, NH and 62 more | $34.95-$84.15/hr | Dec 29 |
 | Northeast Rehabilitation Hospital Network | [Registered Nurse](https://nursingjobs.now/jobs/northeast-rehabilitation-hospital-network/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Nashua, NH and 3 more |  | Dec 29 |
 | Concord Hospital | [RN / Emergency Department / Per Diem](https://nursingjobs.now/jobs/concord-hospital/rn-emergency-department-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, New Hampshire |  | Dec 28 |
-| Covenant Health (New England) | [Lic Nursing Asst](https://nursingjobs.now/jobs/covenant-health-new-england/lic-nursing-asst?utm_source=github&utm_medium=per-diem-jobs-list) | Nashua, NH |  | Dec 28 |
 | Mass General Brigham | [Registered Nurse - Per Diem Day Shift - Center for Pain Management - WDH](https://nursingjobs.now/jobs/mass-general-brigham/registered-nurse-per-diem-day-shift-center-for-pain-management-wdh?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, NH and 1 more | $38.71-$53.29/hr | Dec 28 |
 | Northeast Rehabilitation Hospital Network | [Registered Nurse or LPN](https://nursingjobs.now/jobs/northeast-rehabilitation-hospital-network/registered-nurse-or-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Salem, NH |  | Dec 28 |
-| Benchmark Senior Living | [Per Diem LPN](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, NH and 2 more |  | Dec 27 |
+| Benchmark Senior Living | [Per Diem LPN](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, NH and 1 more |  | Dec 27 |
 | Everleap Fertility | [Per Diem Surgical Center Nurse](https://nursingjobs.now/jobs/everleap-fertility/per-diem-surgical-center-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Bedford, NH and 2 more | $42.50-$54/hr | Dec 23 |
 | Covenant Health (New England) | [RN - Per Diem - Float Pool](https://nursingjobs.now/jobs/covenant-health-new-england/rn-per-diem-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Nashua, NH |  | Dec 22 |
 | SolutionHealth | [Registered Nurse - Cardiovascular Testing - Per Diem](https://nursingjobs.now/jobs/solutionhealth/registered-nurse-cardiovascular-testing-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Manchester, NH |  | Dec 22 |
@@ -65,7 +66,7 @@ By city: [Dover](../cities/dover-nh.md) (12), [Nashua](../cities/nashua-nh.md) (
 | Covenant Health (New England) | [Registered Nurse](https://nursingjobs.now/jobs/covenant-health-new-england/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Nashua, NH and 1 more |  | Dec 2 |
 | Concord Hospital | [RN / Pediatrics / Per Diem / Rotating](https://nursingjobs.now/jobs/concord-hospital/rn-pediatrics-per-diem-rotating?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, New Hampshire |  | Dec 1 |
 | Covenant Health (New England) | [Registered Nurse-Critical Care-PACU](https://nursingjobs.now/jobs/covenant-health-new-england/registered-nurse-critical-care-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Nashua, NH |  | Nov 25 |
-| Interim HealthCare - NH & Maine | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/interim-healthcare-nh-and-maine/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Lebanon, NH and 10 more |  | Nov 23 |
+| Interim HealthCare - NH & Maine | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/interim-healthcare-nh-and-maine/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Lebanon, NH and 9 more |  | Nov 23 |
 | Interim HealthCare - NH & Maine | [Registered Nurse (RN)](https://nursingjobs.now/jobs/interim-healthcare-nh-and-maine/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Lebanon, NH and 10 more |  | Nov 23 |
 | Mass General Brigham | [Registered Nurse - per diem - Interventional Radiology](https://nursingjobs.now/jobs/mass-general-brigham/registered-nurse-per-diem-interventional-radiology?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, NH | $38.71-$53.29/hr | Nov 23 |
 | Benchmark Senior Living | [LPN-Licensed Practical Nurse Per Diem](https://nursingjobs.now/jobs/benchmark-senior-living/lpn-licensed-practical-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Rye, NH and 2 more | $36-$44/hr | Nov 19 |
@@ -75,7 +76,7 @@ By city: [Dover](../cities/dover-nh.md) (12), [Nashua](../cities/nashua-nh.md) (
 
 ## Nursing assistants and technicians
 
-**29 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.96 and $26.47, with $23.25 in the middle. The 29 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-hampshire?utm_source=github&utm_medium=per-diem-jobs-list).
+**28 open in New Hampshire. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.94 and $26.37, with $22.50 in the middle. The 28 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-hampshire?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -107,11 +108,10 @@ By city: [Dover](../cities/dover-nh.md) (12), [Nashua](../cities/nashua-nh.md) (
 | Cheshire Medical Center | [Patient Transporter (Internal Transportation), Varied Shifts](https://nursingjobs.now/jobs/cheshire-medical-center/patient-transporter-internal-transportation-varied-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Keene, NH | $17.00-$23.35/hr | Nov 19 |
 | Cedar Healthcare Center - | [LNA Per Diem (PRN)](https://nursingjobs.now/jobs/cedar-healthcare-center/lna-per-diem-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Portsmouth, NH | $23-$30/hr | Nov 18 |
 | Concord Hospital | [LNA / ICU / Per Diem](https://nursingjobs.now/jobs/concord-hospital/lna-icu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, New Hampshire |  | Nov 17 |
-| Birch Healthcare Center | [Medication Nursing Assistant (MNA) (per diem)](https://nursingjobs.now/jobs/birch-healthcare-center/medication-nursing-assistant-mna-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NH | $25-$30/hr | Nov 16 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**1 open in New Hampshire. Updated Dec 30, 2026.** The 1 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-hampshire?utm_source=github&utm_medium=per-diem-jobs-list).
+**1 open in New Hampshire. Updated Dec 31, 2026.** The 1 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-hampshire?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

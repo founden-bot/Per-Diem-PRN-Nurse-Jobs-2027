@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at LCMC Health, with the pay each posti
 
 # LCMC Health: per diem and PRN jobs (2027)
 
-**14 open per diem and PRN jobs at LCMC Health, from its own job site. Updated Dec 30, 2026.** [LCMC Health on NursingJobs.Now](https://nursingjobs.now/employers/lcmc-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**13 open per diem and PRN jobs at LCMC Health, from its own job site. Updated Dec 31, 2026.** [LCMC Health on NursingJobs.Now](https://nursingjobs.now/employers/lcmc-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -26,4 +26,3 @@ description: "Open per diem and PRN jobs at LCMC Health, with the pay each posti
 | [RN Staff Nurse Acute Medicine PRN Days](https://nursingjobs.now/jobs/lcmc-health/rn-staff-nurse-acute-medicine-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | New Orleans, LA |  | Dec 18 |
 | [Registered Nurse - Same Day Surgery PRN](https://nursingjobs.now/jobs/lcmc-health/registered-nurse-same-day-surgery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, LA |  | Dec 18 |
 | [Registered Nurse RN PRN - Radiation Oncology](https://nursingjobs.now/jobs/lcmc-health/registered-nurse-rn-prn-radiation-oncology?utm_source=github&utm_medium=per-diem-jobs-list) | Metairie, LA |  | Dec 18 |
-| [Nurse Technician - ICU PRN](https://nursingjobs.now/jobs/lcmc-health/nurse-technician-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, LA |  | Nov 16 |

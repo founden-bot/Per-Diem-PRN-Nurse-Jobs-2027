@@ -5,14 +5,17 @@ description: "Open per diem and PRN jobs at Cross Country Healthcare, with the p
 
 # Cross Country Healthcare: per diem and PRN jobs (2027)
 
-**32 open per diem and PRN jobs at Cross Country Healthcare, from its own job site. Updated Dec 30, 2026.** [Cross Country Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**33 open per diem and PRN jobs at Cross Country Healthcare, from its own job site. Updated Dec 31, 2026.** [Cross Country Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Per Diem Certified Nurse Assistant - Long Term Care - Rochester, NY](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-certified-nurse-assistant-long-term-care-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY |  | Dec 30 |
+| [Per Diem Licensed Practical Nurse - Long Term Care - Clifton Park, NY](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-licensed-practical-nurse-long-term-care-clifton-park-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Clifton Park, NY |  | Dec 30 |
+| [Per Diem Registered Nurse - Intensive Care Unit - Palmetto Bay, FL](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-registered-nurse-intensive-care-unit-palmetto-bay-fl?utm_source=github&utm_medium=per-diem-jobs-list) | Palmetto Bay, FL |  | Dec 30 |
 | [Per Diem Certified Nurse Assistant - Long Term Care - Williston, OH](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-certified-nurse-assistant-long-term-care-williston-oh?utm_source=github&utm_medium=per-diem-jobs-list) | Williston, OH |  | Dec 29 |
 | [Per Diem Registered Nurse - Intensive Care Unit - Arcadia, CA](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-registered-nurse-intensive-care-unit-arcadia-ca?utm_source=github&utm_medium=per-diem-jobs-list) | Arcadia, CA |  | Dec 29 |
 | [Per Diem Registered Nurse - Intensive Care Unit - Los Angeles, CA](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-registered-nurse-intensive-care-unit-los-angeles-ca?utm_source=github&utm_medium=per-diem-jobs-list) | Los Angeles, CA |  | Dec 29 |
@@ -31,8 +34,6 @@ description: "Open per diem and PRN jobs at Cross Country Healthcare, with the p
 | [Per Diem Licensed Practical Nurse - Long Term Care - Niagara Falls, NY](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-licensed-practical-nurse-long-term-care-niagara-falls-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Niagara Falls, NY |  | Dec 22 |
 | [Per Diem Certified Nurse Assistant - Acute Care - Oklahoma City, OK](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-certified-nurse-assistant-acute-care-oklahoma-city-ok?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK |  | Dec 21 |
 | [Per Diem Certified Nurse Assistant - Long Term Care - Sanborn, NY](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-certified-nurse-assistant-long-term-care-sanborn-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Sanborn, NY |  | Dec 21 |
-| [Per Diem Licensed Practical Nurse - Long Term Care - Clifton Park, NY](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-licensed-practical-nurse-long-term-care-clifton-park-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Clifton Park, NY |  | Dec 21 |
-| [Per Diem Certified Nurse Assistant - Long Term Care - Rochester, NY](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-certified-nurse-assistant-long-term-care-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY |  | Dec 18 |
 | [Per Diem Certified Nurse Assistant - Long Term Care - Troy, NY](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-certified-nurse-assistant-long-term-care-troy-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Troy, NY |  | Dec 17 |
 | [Per Diem Certified Nurse Assistant - Long Term Care - Alliance, OH](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-certified-nurse-assistant-long-term-care-alliance-oh?utm_source=github&utm_medium=per-diem-jobs-list) | Alliance, OH |  | Dec 16 |
 | [Per Diem Certified Nurse Assistant - Long Term Care - Bucyrus, OH](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-certified-nurse-assistant-long-term-care-bucyrus-oh?utm_source=github&utm_medium=per-diem-jobs-list) | Bucyrus, OH |  | Dec 16 |

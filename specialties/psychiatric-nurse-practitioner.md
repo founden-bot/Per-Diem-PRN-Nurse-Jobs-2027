@@ -1,18 +1,20 @@
 ---
 title: "Per Diem (PRN) Psychiatric Nurse Practitioner (PMHNP) Jobs (2027)"
-description: "24 open jobs whose title says psychiatric nurse practitioner (PMHNP), with the place and the pay each posting states. Updated every day."
+description: "25 open jobs whose title says psychiatric nurse practitioner (PMHNP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Psychiatric Nurse Practitioner (PMHNP) Jobs (2027)
 
-**24 open jobs whose title names this work, in 16 states. Updated Dec 30, 2026.**
+**25 open jobs whose title names this work, in 17 states. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [Psychiatric nurse practitioner (PMHNP) pay, state by state](https://nursingjobs.now/salaries/psychiatric-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| VitalCore Health Strategies | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/vitalcore-health-strategies/psychiatric-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Colorado Springs, CO and 1 more |  | Dec 30 |
+| EvergreenHealth | [Inpatient Weekend Coverage Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/evergreenhealth/inpatient-weekend-coverage-psychiatric-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Kirkland, WA | $83.33/hr | Dec 29 |
 | NewYork-Presbyterian | [Nurse Practitioner - Occupational Health WHS - Westchester Behavioral Health, Hudson Valley Hospital and Westchester Hospital - Per Diem - Day Shift](https://nursingjobs.now/jobs/newyork-presbyterian/nurse-practitioner-occupational-health-whs-westchester-behavioral-health-hudson-valley?utm_source=github&utm_medium=per-diem-jobs-list) | Bronxville, NY | $102.7389/hr | Dec 23 |
 | Downtown Emergency Service Center | [Per Diem Psychiatric ARNP](https://nursingjobs.now/jobs/downtown-emergency-service-center/per-diem-psychiatric-arnp?utm_source=github&utm_medium=per-diem-jobs-list) | Seattle, WA | $91.47/hr | Dec 17 |
 | Merakey | [Psychiatric Mental Health Nurse Practitioner (PMHNP) - PRN](https://nursingjobs.now/jobs/merakey/psychiatric-mental-health-nurse-practitioner-pmhnp-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Philadelphia, PA |  | Dec 17 |
@@ -25,7 +27,6 @@ description: "24 open jobs whose title says psychiatric nurse practitioner (PMHN
 | Seven Counties Services | [Family Psychiatric and Mental Health Nurse Practitioner - Addictions Eval (PRN)](https://nursingjobs.now/jobs/seven-counties-services/family-psychiatric-and-mental-health-nurse-practitioner-addictions-eval-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, Kentucky |  | Dec 15 |
 | Cone Health | [Experienced PMHNP / PRN / Bridge to Health at The Resurgent](https://nursingjobs.now/jobs/cone-health/experienced-pmhnp-prn-bridge-to-health-at-the-resurgent?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 14 |
 | Mindoula Health | [PRN PMHNP-BC](https://nursingjobs.now/jobs/mindoula-health/prn-pmhnp-bc?utm_source=github&utm_medium=per-diem-jobs-list) | Clinton, MD | $625/day | Dec 11 |
-| NewYork-Presbyterian | [Family Nurse Practitioner – Inpatient Psychiatry Medical Services – Per-Diem](https://nursingjobs.now/jobs/newyork-presbyterian/family-nurse-practitioner-inpatient-psychiatry-medical-services-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | White Plains, NY | $102.73/hr | Dec 11 |
 | UnitedHealth Group | [Behavioral Health Nurse Practitioner (PMHNP) Provider - Per Diem Worcester](https://nursingjobs.now/jobs/unitedhealth-group/behavioral-health-nurse-practitioner-pmhnp-provider-per-diem-worcester?utm_source=github&utm_medium=per-diem-jobs-list) | Worcester, MA | $53.00-$79.00/hr | Dec 10 |
 | Recovery Centers of America | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/recovery-centers-of-america/psychiatric-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Indianapolis, IN and 1 more |  | Dec 9 |
 | UnitedHealth Group | [Psychiatric Nurse Practitioner ( Per Diem) Provo UT](https://nursingjobs.now/jobs/unitedhealth-group/psychiatric-nurse-practitioner-per-diem-provo-ut?utm_source=github&utm_medium=per-diem-jobs-list) | Provo, UT |  | Dec 5 |

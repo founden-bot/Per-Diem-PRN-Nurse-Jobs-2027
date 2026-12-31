@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in New Mexico (2027)"
-description: "67 open per diem and PRN jobs in New Mexico, at Presbyterian Healthcare Services, CorrHealth, Three Crosses Regional Hospital and others, with the pay each posting states. Updated every day."
+description: "68 open per diem and PRN jobs in New Mexico, at Presbyterian Healthcare Services, CorrHealth, LifePoint Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in New Mexico (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New per diem and PRN jobs in New Mexico by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=NM&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,23 +15,24 @@ By city: [Las Cruces](../cities/las-cruces-nm.md) (19), [Albuquerque](../cities/
 
 ## RNs and LPNs
 
-**59 open in New Mexico. Updated Dec 30, 2026.** The 57 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-mexico?utm_source=github&utm_medium=per-diem-jobs-list).
+**60 open in New Mexico. Updated Dec 31, 2026.** The 58 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-mexico?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Registered Nurse (RN) ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM and 33 more |  | Dec 29 |
+| LifePoint Health | [Registered Nurse (RN) Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM and 12 more |  | Dec 30 |
+| LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Los Alamos, NM and 27 more |  | Dec 30 |
+| LifePoint Health | [Registered Nurse (RN) - ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM and 34 more |  | Dec 30 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Santa Fe, NM and 41 more |  | Dec 30 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM and 17 more |  | Dec 30 |
+| LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Los Alamos, NM and 36 more |  | Dec 30 |
 | Addus HomeCare | [Registered Nurse PRN](https://nursingjobs.now/jobs/addus-homecare/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Belen, NM and 4 more |  | Dec 29 |
-| LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Los Alamos, NM and 28 more |  | Dec 28 |
-| LifePoint Health | [Registered Nurse - RN - Medical-Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Los Alamos, NM and 36 more |  | Dec 28 |
-| LifePoint Health | [Registered Nurse (RN) - Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM and 11 more |  | Dec 28 |
 | Presbyterian Healthcare Services | [RN](https://nursingjobs.now/jobs/presbyterian-healthcare-services/rn?utm_source=github&utm_medium=per-diem-jobs-list) | PMG, NM and 2 more |  | Dec 28 |
 | Presbyterian Healthcare Services | [RN - PRESNow 24/7 Urgent and Emergency Care](https://nursingjobs.now/jobs/presbyterian-healthcare-services/rn-presnow-24-7-urgent-and-emergency-care?utm_source=github&utm_medium=per-diem-jobs-list) | Coors, NM and 3 more |  | Dec 28 |
 | UNM Health | [RN - PER DIEM](https://nursingjobs.now/jobs/unm-health/rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Albuquerque, NM |  | Dec 28 |
 | Providence | [Acute Care RN - PRN - Surgery General](https://nursingjobs.now/jobs/providence/acute-care-rn-prn-surgery-general?utm_source=github&utm_medium=per-diem-jobs-list) | Hobbs, NM | $38.09-$59.13/hr | Dec 24 |
 | CorrHealth | [Registered Nurse - PRN - Roswell, NM](https://nursingjobs.now/jobs/corrhealth/registered-nurse-prn-roswell-nm?utm_source=github&utm_medium=per-diem-jobs-list) | Roswell, NM | $44-$47/hr | Dec 24 |
 | ScionHealth | [LPN-LVN Days PRN](https://nursingjobs.now/jobs/scionhealth/lpn-lvn-days-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Albuquerque, NM |  | Dec 23 |
-| LifePoint Health | [Registered Nurse(RN)PACU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Los Alamos, NM and 7 more |  | Dec 22 |
-| CHS (Community Health Systems) | [RN PreOp/PACU PRN ASC](https://nursingjobs.now/jobs/chs-community-health-systems/rn-preop-pacu-prn-asc?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM |  | Dec 22 |
+| LifePoint Health | [Registered Nurse(RN)PACU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Los Alamos, NM and 5 more |  | Dec 22 |
 | CHS (Community Health Systems) | [RN ICU PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Roswell, NM and 3 more |  | Dec 22 |
 | Three Crosses Regional Hospital | [Registered Nurse, ICU - (PRN Days)](https://nursingjobs.now/jobs/three-crosses-regional-hospital/registered-nurse-icu-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM |  | Dec 22 |
 | Presbyterian Healthcare Services | [RN - Emergency Department](https://nursingjobs.now/jobs/presbyterian-healthcare-services/rn-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | NM and 3 more |  | Dec 22 |
@@ -79,7 +80,7 @@ By city: [Las Cruces](../cities/las-cruces-nm.md) (19), [Albuquerque](../cities/
 
 ## Nursing assistants and technicians
 
-**3 open in New Mexico. Updated Dec 30, 2026.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-mexico?utm_source=github&utm_medium=per-diem-jobs-list).
+**3 open in New Mexico. Updated Dec 31, 2026.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-mexico?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -89,13 +90,13 @@ By city: [Las Cruces](../cities/las-cruces-nm.md) (19), [Albuquerque](../cities/
 
 ## Nurse practitioners, PAs and CRNAs
 
-**5 open in New Mexico. Updated Dec 30, 2026.** The 5 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-mexico?utm_source=github&utm_medium=per-diem-jobs-list).
+**5 open in New Mexico. Updated Dec 31, 2026.** The 5 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-mexico?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Rio Rancho, NM and 25 more |  | Dec 30 |
 | Addus HomeCare | [Nurse Practitioner- PRN](https://nursingjobs.now/jobs/addus-homecare/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM and 4 more |  | Dec 24 |
 | Medcor | [Family Nurse Practitioner or Physician Assistant - (PRN)](https://nursingjobs.now/jobs/medcor/family-nurse-practitioner-or-physician-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Albuquerque, NM and 4 more | $64-$83.05/hr | Dec 24 |
-| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Rio Rancho, NM and 24 more |  | Dec 23 |
 | Enhabit Home Health & Hospice | [Nurse Practitioner (NP) - Hospice - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/nurse-practitioner-np-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM and 10 more |  | Dec 4 |
 | Vituity | [Physician Assistant or Nurse Practitioner - Emergency Medicine - Gila Regional Medical Center](https://nursingjobs.now/jobs/vituity/physician-assistant-or-nurse-practitioner-emergency-medicine-gila-regional-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Silver City, NM |  | Nov 30 |
 

@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Atlantic Health, with the pay each p
 
 # Atlantic Health: per diem and PRN jobs (2027)
 
-**13 open per diem and PRN jobs at Atlantic Health, from its own job site. Updated Dec 30, 2026.** [Atlantic Health on NursingJobs.Now](https://nursingjobs.now/employers/atlantic-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**14 open per diem and PRN jobs at Atlantic Health, from its own job site. Updated Dec 31, 2026.** [Atlantic Health on NursingJobs.Now](https://nursingjobs.now/employers/atlantic-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Nursing Assistant Per Diem, Days 7a-7p, Kahn 4, Atlantic Health Morristown Medical Center 32028](https://nursingjobs.now/jobs/atlantic-health/nursing-assistant-per-diem-days-7a-7p-kahn-4-atlantic-health-morristown-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Morristown, NJ | $21.58/hr | Dec 30 |
 | [Mobility Technician: Per Diem: 1-2 weekdays & 1 wknd day per week; Atlantic Health Newton & Hackettstown Medical Centers](https://nursingjobs.now/jobs/atlantic-health/mobility-technician-per-diem-1-2-weekdays-1-wknd-day-per-week-atlantic-health-newton?utm_source=github&utm_medium=per-diem-jobs-list) | Newton, NJ | $20.83/hr | Dec 29 |
 | [Nursing Assistant - Per Diem, Varied 12 Hour Shifts, Gagnon 5 Non Invasive Cardiac, Atlantic Health Morristown Medical Center](https://nursingjobs.now/jobs/atlantic-health/nursing-assistant-per-diem-varied-12-hour-shifts-gagnon-5-non-invasive-cardiac-atlantic?utm_source=github&utm_medium=per-diem-jobs-list) | Morristown, NJ | $21.58/hr | Dec 29 |
 | [Patient Care Technician, Per Diem Varied Shift, Emergency Department, Hackettstown Medical Center](https://nursingjobs.now/jobs/atlantic-health/patient-care-technician-per-diem-varied-shift-emergency-department-hackettstown-medical?utm_source=github&utm_medium=per-diem-jobs-list) | Hackettstown, NJ | $22.07/hr | Dec 29 |

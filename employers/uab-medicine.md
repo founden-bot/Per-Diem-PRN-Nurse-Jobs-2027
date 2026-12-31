@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at UAB Medicine, with the pay each post
 
 # UAB Medicine: per diem and PRN jobs (2027)
 
-**11 open per diem and PRN jobs at UAB Medicine, from its own job site. Updated Dec 30, 2026.** [UAB Medicine on NursingJobs.Now](https://nursingjobs.now/employers/uab-medicine?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**12 open per diem and PRN jobs at UAB Medicine, from its own job site. Updated Dec 31, 2026.** [UAB Medicine on NursingJobs.Now](https://nursingjobs.now/employers/uab-medicine?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Nurse Practitioner or Physician Assistant - Emergency Department](https://nursingjobs.now/jobs/uab-medicine/nurse-practitioner-or-physician-assistant-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL |  | Dec 30 |
 | [RN - Registered Nurse - TKC Nuclear Cardiology - Flexi (886)](https://nursingjobs.now/jobs/uab-medicine/rn-registered-nurse-tkc-nuclear-cardiology-flexi-886?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL | $29.44-$47.10/hr | Dec 17 |
 | [Nurse Practitioner or Physician Assistant - Post Discharge Clinic](https://nursingjobs.now/jobs/uab-medicine/nurse-practitioner-or-physician-assistant-post-discharge-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL |  | Dec 15 |
 | [RN - Registered Nurse Utilization Management Specialist - Utilization Management - Flex/PRN (848)](https://nursingjobs.now/jobs/uab-medicine/rn-registered-nurse-utilization-management-specialist-utilization-management-flex-prn-848?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL | $29.25-$47.55/hr | Dec 11 |

@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Silverado, with the pay each posting
 
 # Silverado: per diem and PRN jobs (2027)
 
-**8 open per diem and PRN jobs at Silverado, from its own job site. Updated Dec 30, 2026.** [Silverado on NursingJobs.Now](https://nursingjobs.now/employers/silverado?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**7 open per diem and PRN jobs at Silverado, from its own job site. Updated Dec 31, 2026.** [Silverado on NursingJobs.Now](https://nursingjobs.now/employers/silverado?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -19,5 +19,4 @@ description: "Open per diem and PRN jobs at Silverado, with the pay each posting
 | [PRN Licensed Practical Nurse, LPN (Multiple Shifts Available)](https://nursingjobs.now/jobs/silverado/prn-licensed-practical-nurse-lpn-multiple-shifts-available?utm_source=github&utm_medium=per-diem-jobs-list) | Glendale, Wisconsin | $35-$42/hr | Dec 23 |
 | [PRN Licensed Practical Nurse, LPN (AM)](https://nursingjobs.now/jobs/silverado/prn-licensed-practical-nurse-lpn-am?utm_source=github&utm_medium=per-diem-jobs-list) | Franklin, Tennessee | $33-$36/hr | Dec 22 |
 | [PRN Licensed Practical Nurse, LPN (NOC)](https://nursingjobs.now/jobs/silverado/prn-licensed-practical-nurse-lpn-noc?utm_source=github&utm_medium=per-diem-jobs-list) | Franklin, Tennessee | $33-$36/hr | Dec 22 |
-| [PRN Licensed Vocational Nurse, LVN](https://nursingjobs.now/jobs/silverado/prn-licensed-vocational-nurse-lvn?utm_source=github&utm_medium=per-diem-jobs-list) | Alhambra, California | $30-$33/hr | Dec 19 |
 | [PRN Medication Technician (AM)](https://nursingjobs.now/jobs/silverado/prn-medication-technician-am?utm_source=github&utm_medium=per-diem-jobs-list) | Lee's Summit, Missouri | $24-$27/hr | Nov 30 |

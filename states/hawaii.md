@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Hawaii (2027)"
-description: "20 open per diem and PRN jobs in Hawaii, at Sanford Health, Adventist Health, CVS Health and others, with the pay each posting states. Updated every day."
+description: "17 open per diem and PRN jobs in Hawaii, at Adventist Health, Shriners Children's, Navian Hawaii and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Hawaii (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New per diem and PRN jobs in Hawaii by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=HI&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ By city: [Honolulu](../cities/honolulu-hi.md) (6)
 
 ## RNs and LPNs
 
-**8 open in Hawaii. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $55.06 and $63.03, with $59.82 in the middle. The 8 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/hawaii?utm_source=github&utm_medium=per-diem-jobs-list).
+**8 open in Hawaii. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $55.06 and $63.03, with $59.82 in the middle. The 8 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/hawaii?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -30,23 +30,20 @@ By city: [Honolulu](../cities/honolulu-hi.md) (6)
 
 ## Nursing assistants and technicians
 
-**9 open in Hawaii. Updated Dec 30, 2026.** The 9 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/hawaii?utm_source=github&utm_medium=per-diem-jobs-list).
+**6 open in Hawaii. Updated Dec 31, 2026.** The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/hawaii?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=per-diem-jobs-list) | Kailua-Kona, HI and 19 more |  | Dec 28 |
-| Sanford Health | [CNA - Certified Nursing Assistant - PRN](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Kaneohe, HI and 5 more |  | Dec 28 |
+| Sanford Health | [CNA - Certified Nursing Assistant - PRN](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Kaneohe, HI and 4 more |  | Dec 23 |
 | Aegis Therapies | [CNA Restorative - PRN](https://nursingjobs.now/jobs/aegis-therapies/cna-restorative-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Hilo, HI and 24 more |  | Dec 21 |
 | Always Best Care Senior Services | [Nurse Aide / CNA - Bathing Only ($30 per Visit) / Oahu](https://nursingjobs.now/jobs/always-best-care-senior-services/nurse-aide-cna-bathing-only-30-per-visit-oahu?utm_source=github&utm_medium=per-diem-jobs-list) | Honolulu, HI | $30/visit | Dec 16 |
 | Sanford Health | [CNA - Certified Nursing Assistant - PRN - SNF - Pohai Nani](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn-snf-pohai-nani?utm_source=github&utm_medium=per-diem-jobs-list) | Kaneohe, HI | $20.50-$30.75/hr | Dec 10 |
 | Adventist Health | [Unit Associate/Nursing Assistant/Monitor Technician Academy, Per Diem, Nights](https://nursingjobs.now/jobs/adventist-health/unit-associate-nursing-assistant-monitor-technician-academy-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Kailua, HI | $23.37-$30.49/hr | Dec 3 |
-| Aegis Therapies | [Restorative CNA - PRN](https://nursingjobs.now/jobs/aegis-therapies/restorative-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Waianae, HI and 10 more |  | Nov 16 |
-| Sanford Health | [CNA - Certified Nursing Assistant - PRN - AL - Pohai Nani](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn-al-pohai-nani?utm_source=github&utm_medium=per-diem-jobs-list) | Kaneohe, HI | $20.50-$30.75/hr | Nov 16 |
-| Sanford Health | [Nursing Assistant - PRN - SNF - Pohai Nani](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-prn-snf-pohai-nani?utm_source=github&utm_medium=per-diem-jobs-list) | Kaneohe, HI | $18.00-$27.50/hr | Nov 16 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**3 open in Hawaii. Updated Dec 30, 2026.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/hawaii?utm_source=github&utm_medium=per-diem-jobs-list).
+**3 open in Hawaii. Updated Dec 31, 2026.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/hawaii?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Deaconess Health System, with the pa
 
 # Deaconess Health System: per diem and PRN jobs (2027)
 
-**35 open per diem and PRN jobs at Deaconess Health System, from its own job site. Updated Dec 30, 2026.** [Deaconess Health System on NursingJobs.Now](https://nursingjobs.now/employers/deaconess-health-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**35 open per diem and PRN jobs at Deaconess Health System, from its own job site. Updated Dec 31, 2026.** [Deaconess Health System on NursingJobs.Now](https://nursingjobs.now/employers/deaconess-health-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -39,7 +39,7 @@ description: "Open per diem and PRN jobs at Deaconess Health System, with the pa
 | [PRN Registered Nurse - Medical Surgical (RN)](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-medical-surgical-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Hopkinsville, KY |  | Dec 19 |
 | [PRN Patient Care Technician - Med/Surg (PCT)](https://nursingjobs.now/jobs/deaconess-health-system/prn-patient-care-technician-med-surg-pct?utm_source=github&utm_medium=per-diem-jobs-list) | Hopkinsville, KY |  | Dec 18 |
 | [IL Patient Sitter - PRN](https://nursingjobs.now/jobs/deaconess-health-system/il-patient-sitter-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mount Vernon, IL and 1 more | $18.00-$27.00/hr | Dec 17 |
-| [LPN Opportunity for RN Students / PRN](https://nursingjobs.now/jobs/deaconess-health-system/lpn-opportunity-for-rn-students-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Anna, IL and 1 more | $23.00-$34.50/hr | Dec 17 |
+| [LPN Opportunity for RN Students / PRN](https://nursingjobs.now/jobs/deaconess-health-system/lpn-opportunity-for-rn-students-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Anna, IL | $23.00-$34.50/hr | Dec 17 |
 | [Registered Nurse - ICU PRN Nights](https://nursingjobs.now/jobs/deaconess-health-system/registered-nurse-icu-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Mount Vernon, IL | $35.00-$45.00/hr | Dec 17 |
 | [IL Nurse Assistant Certified CNA - Med/Surg - PRN Days](https://nursingjobs.now/jobs/deaconess-health-system/il-nurse-assistant-certified-cna-med-surg-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Mount Vernon, IL | $18.00-$27.00/hr | Dec 15 |
 | [IL Patient Sitter - PRN Nights](https://nursingjobs.now/jobs/deaconess-health-system/il-patient-sitter-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Mount Vernon, IL | $18.00-$27.00/hr | Dec 15 |

@@ -5,18 +5,17 @@ description: "Open per diem and PRN jobs at Covenant Health (New England), with 
 
 # Covenant Health (New England): per diem and PRN jobs (2027)
 
-**14 open per diem and PRN jobs at Covenant Health (New England), from its own job site. Updated Dec 30, 2026.** [Covenant Health (New England) on NursingJobs.Now](https://nursingjobs.now/employers/covenant-health-new-england?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**13 open per diem and PRN jobs at Covenant Health (New England), from its own job site. Updated Dec 31, 2026.** [Covenant Health (New England) on NursingJobs.Now](https://nursingjobs.now/employers/covenant-health-new-england?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Lic Nursing Asst](https://nursingjobs.now/jobs/covenant-health-new-england/lic-nursing-asst?utm_source=github&utm_medium=per-diem-jobs-list) | Nashua, NH |  | Dec 28 |
+| [Lic Nursing Asst](https://nursingjobs.now/jobs/covenant-health-new-england/lic-nursing-asst?utm_source=github&utm_medium=per-diem-jobs-list) | Nashua, NH |  | Dec 30 |
 | [Per Diem LNA](https://nursingjobs.now/jobs/covenant-health-new-england/per-diem-lna?utm_source=github&utm_medium=per-diem-jobs-list) | Nashua, NH |  | Dec 23 |
 | [RN - Per Diem - Float Pool](https://nursingjobs.now/jobs/covenant-health-new-england/rn-per-diem-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Nashua, NH |  | Dec 22 |
-| [CNA Per Diem](https://nursingjobs.now/jobs/covenant-health-new-england/cna-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Lewiston, ME |  | Dec 21 |
 | [Certified Nursing Assistant DYP](https://nursingjobs.now/jobs/covenant-health-new-england/certified-nursing-assistant-dyp?utm_source=github&utm_medium=per-diem-jobs-list) | Lewiston, ME |  | Dec 21 |
 | [LPN](https://nursingjobs.now/jobs/covenant-health-new-england/lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Milford, NH and 1 more |  | Dec 21 |
 | [Per diem IMC CNA days](https://nursingjobs.now/jobs/covenant-health-new-england/per-diem-imc-cna-days?utm_source=github&utm_medium=per-diem-jobs-list) | Lewiston, ME |  | Dec 17 |
