@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Mississippi (2027)"
-description: "111 open per diem and PRN jobs in Mississippi, at Baptist Memorial Health Care, University of Mississippi Medical Center, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
+description: "111 open per diem and PRN jobs in Mississippi, at Baptist Memorial Health Care, University of Mississippi Medical Center, Ochsner Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Mississippi (2027)
@@ -15,7 +15,7 @@ By city: [Jackson](../cities/jackson-ms.md) (24), [Meridian](../cities/meridian-
 
 ## RNs and LPNs
 
-**87 open in Mississippi. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $37.50 and $46.76, with $41.25 in the middle. The 77 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/mississippi?utm_source=github&utm_medium=per-diem-jobs-list).
+**87 open in Mississippi. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $37.50 and $46.76, with $41.25 in the middle. The 76 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/mississippi?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -23,7 +23,6 @@ By city: [Jackson](../cities/jackson-ms.md) (24), [Meridian](../cities/meridian-
 | Baptist Memorial Health Care | [RN-PRN II- Med/Surg- 6T](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg-6t?utm_source=github&utm_medium=per-diem-jobs-list) | Southaven, MS |  | Dec 14 |
 | Baptist Memorial Health Care | [RN-PRN II 3PT Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-3pt-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Columbus, MS |  | Dec 1 |
 | Baptist Memorial Health Care | [RN-PRN I OB/Med Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-i-ob-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | New Albany, MS |  | Nov 25 |
-| Baptist Memorial Health Care | [LPN-Expanded II PRN](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-expanded-ii-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Calhoun City, MS |  | Nov 16 |
 | Memorial Health System (Gulfport) | [Registered Nurse - Progressive Care Unit - Days - PRN](https://nursingjobs.now/jobs/memorial-health-system-gulfport/registered-nurse-progressive-care-unit-days-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gulfport, MS |  | Dec 29 |
 | LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Madison, MS and 21 more |  | Dec 29 |
 | FMOL Health | [Registered Nurse PRN Premium - Emergency Department](https://nursingjobs.now/jobs/fmol-health/registered-nurse-prn-premium-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson, MS |  | Dec 29 |

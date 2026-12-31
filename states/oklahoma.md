@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Oklahoma (2027)"
-description: "107 open per diem and PRN jobs in Oklahoma, at Nursa, Universal Health Services, Gifted Healthcare and others, with the pay each posting states. Updated every day."
+description: "107 open per diem and PRN jobs in Oklahoma, at Nursa, Mercy, Universal Health Services and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Oklahoma (2027)

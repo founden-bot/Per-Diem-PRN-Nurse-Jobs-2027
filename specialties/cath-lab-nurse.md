@@ -1,11 +1,11 @@
 ---
 title: "Per Diem (PRN) Cath Lab Nurse Jobs (2027)"
-description: "27 open jobs whose title says Cath lab nurse, with the place and the pay each posting states. Updated every day."
+description: "26 open jobs whose title says Cath lab nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Cath Lab Nurse Jobs (2027)
 
-**27 open jobs whose title names this work, in 25 states. Updated Dec 30, 2026.**
+**26 open jobs whose title names this work, in 24 states. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -14,7 +14,6 @@ description: "27 open jobs whose title says Cath lab nurse, with the place and t
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [RN - Interventional Radiology - PRN](https://nursingjobs.now/jobs/mercy/rn-interventional-radiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rogers, AR |  | Dec 10 |
-| Rochester Regional Health | [Registered Nurse - Cardiac EP Lab - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-ep-lab-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY | $40.94-$54.58/hr | Dec 3 |
 | Mass General Brigham | [Interventional Radiology/Nephrology Nurse - Per Diem- Faulkner](https://nursingjobs.now/jobs/mass-general-brigham/interventional-radiology-nephrology-nurse-per-diem-faulkner?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA and 1 more | $41.36-$100.00/hr | Dec 29 |
 | Northeast Georgia Health System | [Registered Nurse RN - Cardiac Cath Prep and Recovery - PRN](https://nursingjobs.now/jobs/northeast-georgia-health-system/registered-nurse-rn-cardiac-cath-prep-and-recovery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gainesville, GA and 1 more |  | Dec 29 |
 | LifePoint Health | [Registered Nurse (RN) - Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Havasu City, AZ and 11 more |  | Dec 28 |

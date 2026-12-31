@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Iowa (2027)"
-description: "112 open per diem and PRN jobs in Iowa, at Nursa, LifePoint Health, Trinity Health and others, with the pay each posting states. Updated every day."
+description: "112 open per diem and PRN jobs in Iowa, at Nursa, LifePoint Health, Great River Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Iowa (2027)

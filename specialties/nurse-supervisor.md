@@ -1,11 +1,11 @@
 ---
 title: "Per Diem (PRN) Nurse Supervisor Jobs (2027)"
-description: "41 open jobs whose title says Nurse supervisor, with the place and the pay each posting states. Updated every day."
+description: "42 open jobs whose title says Nurse supervisor, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Nurse Supervisor Jobs (2027)
 
-**41 open jobs whose title names this work, in 24 states and Washington, DC. Updated Dec 30, 2026.**
+**42 open jobs whose title names this work, in 24 states and Washington, DC. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -36,6 +36,7 @@ description: "41 open jobs whose title says Nurse supervisor, with the place and
 | Marshall Health Network | [Patient Care Supervisor-Registered Nurse PRN](https://nursingjobs.now/jobs/marshall-health-network/patient-care-supervisor-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Point Pleasant, WV |  | Dec 17 |
 | Nationwide Healthcare Services | [RN Supervisor](https://nursingjobs.now/jobs/nationwide-healthcare-services/rn-supervisor?utm_source=github&utm_medium=per-diem-jobs-list) | Media, PA | $50/hr | Dec 17 |
 | Piedmont Healthcare | [Nursing Admin Supervisor - PRN](https://nursingjobs.now/jobs/piedmont-healthcare/nursing-admin-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jasper, GA and 1 more |  | Dec 17 |
+| RiverSpring Licensed Home Care Services Agency | [Registered Nurse (RN) Supervisor – Multi-Setting Clinical Role](https://nursingjobs.now/jobs/riverspring-licensed-home-care-services-agency/registered-nurse-rn-supervisor-multi-setting-clinical-role?utm_source=github&utm_medium=per-diem-jobs-list) | Bronx, NY | $65/hr | Dec 17 |
 | TaraVista Behavioral Health | [Nursing Supervisor, Per diem](https://nursingjobs.now/jobs/taravista-behavioral-health/nursing-supervisor-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Devens, MA | $50.43-$62.68/hr | Dec 17 |
 | Beacon Health System | [House Supervisor RN, ALG Nsg Admin, PRN Evenings](https://nursingjobs.now/jobs/beacon-health-system/house-supervisor-rn-alg-nsg-admin-prn-evenings?utm_source=github&utm_medium=per-diem-jobs-list) | Allegan, MI |  | Dec 16 |
 | Trinity Health | [Nursing Supervisor PRN](https://nursingjobs.now/jobs/trinity-health/nursing-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Melrose Park, IL | $35.89-$62.91/hr | Dec 16 |

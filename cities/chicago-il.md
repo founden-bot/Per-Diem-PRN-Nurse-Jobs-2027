@@ -1,11 +1,11 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Chicago, IL (2027)"
-description: "28 open per diem and PRN jobs in Chicago, Illinois, with the pay each posting states. Updated every day."
+description: "27 open per diem and PRN jobs in Chicago, Illinois, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Chicago, IL (2027)
 
-**28 open per diem and PRN jobs in Chicago, IL, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Illinois, with filters](https://nursingjobs.now/prn-jobs/illinois?utm_source=github&utm_medium=per-diem-jobs-list).
+**27 open per diem and PRN jobs in Chicago, IL, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Illinois, with filters](https://nursingjobs.now/prn-jobs/illinois?utm_source=github&utm_medium=per-diem-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,7 +13,6 @@ description: "28 open per diem and PRN jobs in Chicago, Illinois, with the pay e
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Endeavor Health | [RN - Wound Care - Per Diem](https://nursingjobs.now/jobs/endeavor-health/rn-wound-care-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $37.25-$57.74/hr | Nov 24 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): Telemetry](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | $1,685-$2,735/wk | Dec 29 |
 | Shriners Children's | [Registered Nurse (RN) - Inpatient Services](https://nursingjobs.now/jobs/shriners-childrens/registered-nurse-rn-inpatient-services?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |

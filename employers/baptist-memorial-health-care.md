@@ -5,7 +5,7 @@ description: "Open per diem and PRN jobs at Baptist Memorial Health Care, with t
 
 # Baptist Memorial Health Care: per diem and PRN jobs (2027)
 
-**26 open per diem and PRN jobs at Baptist Memorial Health Care, from its own job site. Updated Dec 30, 2026.** [Baptist Memorial Health Care on NursingJobs.Now](https://nursingjobs.now/employers/baptist-memorial-health-care?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**25 open per diem and PRN jobs at Baptist Memorial Health Care, from its own job site. Updated Dec 30, 2026.** [Baptist Memorial Health Care on NursingJobs.Now](https://nursingjobs.now/employers/baptist-memorial-health-care?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -20,7 +20,6 @@ description: "Open per diem and PRN jobs at Baptist Memorial Health Care, with t
 | [RN-PRN II-Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Somerville, TN |  | Dec 4 |
 | [RN-PRN II 3PT Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-3pt-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Columbus, MS |  | Dec 1 |
 | [RN-PRN I OB/Med Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-i-ob-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | New Albany, MS |  | Nov 25 |
-| [LPN-Expanded II PRN](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-expanded-ii-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Calhoun City, MS |  | Nov 16 |
 | [Assistant-Patient Care PRN II](https://nursingjobs.now/jobs/baptist-memorial-health-care/assistant-patient-care-prn-ii?utm_source=github&utm_medium=per-diem-jobs-list) | Paragould, AR and 4 more |  | Dec 29 |
 | [BMH: Rankin- Registered Nurse-PRN II](https://nursingjobs.now/jobs/baptist-memorial-health-care/bmh-rankin-registered-nurse-prn-ii?utm_source=github&utm_medium=per-diem-jobs-list) | Brandon, MS |  | Dec 29 |
 | [BMH: Rankin-RN-PRN II - ED](https://nursingjobs.now/jobs/baptist-memorial-health-care/bmh-rankin-rn-prn-ii-ed?utm_source=github&utm_medium=per-diem-jobs-list) | Brandon, MS |  | Dec 28 |

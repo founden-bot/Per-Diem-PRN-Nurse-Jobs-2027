@@ -13,6 +13,7 @@ description: "77 open jobs whose title says OR nurse, with the place and the pay
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| The University of Kansas Health System | [PRN Registered Nurse (RN) - Surgical OR](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
 | ChristianaCare | [Registered Nurse (RN) Per Diem 60 Operating Room](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-per-diem-60-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, DE | $54.00/hr | Dec 11 |
 | AdventHealth | [OR RN Contract 40hrs](https://nursingjobs.now/jobs/adventhealth/or-rn-contract-40hrs?utm_source=github&utm_medium=per-diem-jobs-list) | Lenexa, KS and 1 more | $66.50/hr | Dec 29 |
 | Kootenai Health | [Circulating RN](https://nursingjobs.now/jobs/kootenai-health/circulating-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Coeur d'Alene, ID |  | Dec 29 |
@@ -48,7 +49,6 @@ description: "77 open jobs whose title says OR nurse, with the place and the pay
 | Baptist Health (Arkansas) | [RN Specialty Circulating Nurse](https://nursingjobs.now/jobs/baptist-health-arkansas/rn-specialty-circulating-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | El Dorado, AR and 2 more |  | Dec 21 |
 | Mass General Brigham | [Operating Room Nurse - Per Diem - Faulkner](https://nursingjobs.now/jobs/mass-general-brigham/operating-room-nurse-per-diem-faulkner?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $41.36-$100.00/hr | Dec 21 |
 | McLeod Health | [Staff Nurse (PRN) Operating Room - MHCF](https://nursingjobs.now/jobs/mcleod-health/staff-nurse-prn-operating-room-mhcf?utm_source=github&utm_medium=per-diem-jobs-list) | Myrtle Beach, SC |  | Dec 21 |
-| The University of Kansas Health System | [PRN Registered Nurse (RN) - Surgical OR](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
 | The University of Kansas Health System | [Registered Nurse - OR Circulator - PRN](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-or-circulator-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Great Bend, KS |  | Dec 20 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): OR](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-or?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS and 1 more | $2,978-$3,269/wk | Dec 18 |
 | Montrose Regional Health | [Registered Nurse (RN) - Surgical Services - PRN](https://nursingjobs.now/jobs/montrose-regional-health/registered-nurse-rn-surgical-services-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Montrose, CO | $35.12-$56.19/hr | Dec 18 |

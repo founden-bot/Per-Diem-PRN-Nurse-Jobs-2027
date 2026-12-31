@@ -5,7 +5,7 @@ description: "Open per diem and PRN jobs at Rochester Regional Health, with the 
 
 # Rochester Regional Health: per diem and PRN jobs (2027)
 
-**17 open per diem and PRN jobs at Rochester Regional Health, from its own job site. Updated Dec 30, 2026.** [Rochester Regional Health on NursingJobs.Now](https://nursingjobs.now/employers/rochester-regional-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**14 open per diem and PRN jobs at Rochester Regional Health, from its own job site. Updated Dec 30, 2026.** [Rochester Regional Health on NursingJobs.Now](https://nursingjobs.now/employers/rochester-regional-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,11 +13,8 @@ description: "Open per diem and PRN jobs at Rochester Regional Health, with the 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Registered Nurse - Acute General Medicine - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-acute-general-medicine-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY |  | Dec 27 |
-| [Registered Nurse - Cardiac ICU - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-icu-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY | $39.75-$54.58/hr | Dec 16 |
-| [Registered Nurse - Cardiac Evaluation Unit - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-evaluation-unit-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY | $39.82-$53.47/hr | Dec 6 |
-| [Registered Nurse - Cardiac EP Lab - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-ep-lab-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY | $40.94-$54.58/hr | Dec 3 |
 | [Licensed Practical Nurse (LPN) ElderOne, (Per Diem, varied) - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/licensed-practical-nurse-lpn-elderone-per-diem-varied-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY |  | Dec 27 |
+| [Registered Nurse - Acute General Medicine - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-acute-general-medicine-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY |  | Dec 27 |
 | [Registered Nurse - Per Diem - Emergency Department - Potsdam, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-per-diem-emergency-department-potsdam-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Potsdam, NY |  | Dec 27 |
 | [Emergency Department Assistant - Massena, NY](https://nursingjobs.now/jobs/rochester-regional-health/emergency-department-assistant-massena-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Massena, NY |  | Dec 22 |
 | [Licensed Practical Nurse - Acute General Medicine - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/licensed-practical-nurse-acute-general-medicine-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY |  | Dec 20 |

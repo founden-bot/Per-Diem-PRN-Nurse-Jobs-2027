@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Texas (2027)"
-description: "730 open per diem and PRN jobs in Texas, at Nursa, Baylor Scott & White Health, CHRISTUS Health and others, with the pay each posting states. Updated every day."
+description: "730 open per diem and PRN jobs in Texas, at Nursa, Baylor Scott & White Health, LifePoint Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Texas (2027)

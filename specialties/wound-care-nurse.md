@@ -1,11 +1,11 @@
 ---
 title: "Per Diem (PRN) Wound Nurse Jobs (2027)"
-description: "23 open jobs whose title says Wound nurse, with the place and the pay each posting states. Updated every day."
+description: "22 open jobs whose title says Wound nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Wound Nurse Jobs (2027)
 
-**23 open jobs whose title names this work, in 25 states. Updated Dec 30, 2026.**
+**22 open jobs whose title names this work, in 24 states. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -14,7 +14,6 @@ description: "23 open jobs whose title says Wound nurse, with the place and the 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [Registered Nurse (RN) - Wound Care Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-wound-care-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 16 |
-| Endeavor Health | [RN - Wound Care - Per Diem](https://nursingjobs.now/jobs/endeavor-health/rn-wound-care-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL | $37.25-$57.74/hr | Nov 24 |
 | Atlantic Health | [Registered Nurse - Per Diem, Days 8a-4p, Wound Care, Atlantic Health Overlook Medical Center](https://nursingjobs.now/jobs/atlantic-health/registered-nurse-per-diem-days-8a-4p-wound-care-atlantic-health-overlook-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Summit, NJ | $55.62/hr | Dec 29 |
 | Avita Health System | [RN - Wound Center](https://nursingjobs.now/jobs/avita-health-system/rn-wound-center?utm_source=github&utm_medium=per-diem-jobs-list) | Bucyrus, OH and 1 more |  | Dec 29 |
 | Mount Sinai Health System | [Clinical Nurse-Wound Care-WOCN-Mount Sinai Hospital-Per Diem/Days](https://nursingjobs.now/jobs/mount-sinai-health-system/clinical-nurse-wound-care-wocn-mount-sinai-hospital-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY |  | Dec 28 |

@@ -19,7 +19,6 @@ By city: [Charlotte](../cities/charlotte-nc.md) (13), [Greensboro](../cities/gre
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Registered Nurse (RN) ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Wilson, NC and 33 more |  | Dec 29 |
 | LifePoint Health | [Registered Nurse (RN) Float Pool](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Hickory, NC and 16 more |  | Dec 29 |
 | LifePoint Health | [Registered Nurse (RN), Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Raleigh, NC and 36 more |  | Dec 29 |
 | LifePoint Health | [Registered Nurse - RN - Medical-Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Hickory, NC and 36 more |  | Dec 28 |
@@ -29,6 +28,7 @@ By city: [Charlotte](../cities/charlotte-nc.md) (13), [Greensboro](../cities/gre
 | LifePoint Health | [Registered Nurse (RN) - Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Apex, NC and 43 more |  | Dec 30 |
 | Catawba Valley Health System | [Registered Nurse Labor and Delivery / Birthing Center / PRN / Nights / 7p-7a](https://nursingjobs.now/jobs/catawba-valley-health-system/registered-nurse-labor-and-delivery-birthing-center-prn-nights-7p-7a?utm_source=github&utm_medium=per-diem-jobs-list) | Hickory, NC |  | Dec 29 |
 | Duke Health | [RN CDU - PRN](https://nursingjobs.now/jobs/duke-health/rn-cdu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Durham, NC |  | Dec 29 |
+| LifePoint Health | [Registered Nurse (RN) ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Wilson, NC and 33 more |  | Dec 29 |
 | Cone Health | [Nursing Secretary](https://nursingjobs.now/jobs/cone-health/nursing-secretary?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 29 |
 | Advocate Health | [Registered Nurse (RN) - Med/Surg PRN Days](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-med-surg-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Wadesboro, NC | $38.20-$57.30/hr | Dec 29 |
 | Cone Health | [RN Per Diem](https://nursingjobs.now/jobs/cone-health/rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 29 |

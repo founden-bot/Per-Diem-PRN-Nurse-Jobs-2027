@@ -1,11 +1,11 @@
 ---
 title: "Per Diem (PRN) Oncology Nurse Jobs (2027)"
-description: "39 open jobs whose title says Oncology nurse, with the place and the pay each posting states. Updated every day."
+description: "40 open jobs whose title says Oncology nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Oncology Nurse Jobs (2027)
 
-**39 open jobs whose title names this work, in 23 states. Updated Dec 30, 2026.**
+**40 open jobs whose title names this work, in 23 states. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -44,6 +44,7 @@ description: "39 open jobs whose title says Oncology nurse, with the place and t
 | Baptist Memorial Health Care | [RN-Oncology (PRN)](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-oncology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Columbus, MS |  | Dec 17 |
 | Emory Healthcare | [Inpatient Oncology RN (PRN/Nights)](https://nursingjobs.now/jobs/emory-healthcare/inpatient-oncology-rn-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA | $43.00/hr | Dec 17 |
 | Henry Ford Health | [Registered Nurse- Radiation Oncology- Contingent](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-radiation-oncology-contingent?utm_source=github&utm_medium=per-diem-jobs-list) | West Bloomfield Township, MI |  | Dec 17 |
+| Brown University Health | [SAH Oncology Registered Nurse, per diem - Fall River, MA](https://nursingjobs.now/jobs/brown-university-health/sah-oncology-registered-nurse-per-diem-fall-river-ma?utm_source=github&utm_medium=per-diem-jobs-list) | Fall River, MA | $35.70-$71.40/hr | Dec 16 |
 | Cone Health | [RN Cancer Center Alamance Per Diem](https://nursingjobs.now/jobs/cone-health/rn-cancer-center-alamance-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, NC |  | Dec 16 |
 | UK King's Daughters | [Registered Nurse - Oncology Unit (PRN)](https://nursingjobs.now/jobs/uk-kings-daughters/registered-nurse-oncology-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | UKKD, KY |  | Dec 14 |
 | UofL Health | [RN Clinician, Brown Cancer Center all locations, PRN - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/rn-clinician-brown-cancer-center-all-locations-prn-louisville-ky?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 13 |

@@ -13,8 +13,8 @@ description: "Open per diem and PRN jobs at One Medical, with the pay each posti
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Per Diem Primary Care Nurse Practitioner or Physician Assistant (Casual Employee)](https://nursingjobs.now/jobs/one-medical/per-diem-primary-care-nurse-practitioner-or-physician-assistant-casual-employee?utm_source=github&utm_medium=per-diem-jobs-list) | Berkeley, CA and 5 more |  | Dec 28 |
 | [Per Diem Family Nurse Practitioner or Physician Assistant (Casual Employee)](https://nursingjobs.now/jobs/one-medical/per-diem-family-nurse-practitioner-or-physician-assistant-casual-employee?utm_source=github&utm_medium=per-diem-jobs-list) | San Francisco, CA and 4 more |  | Dec 28 |
+| [Per Diem Primary Care Nurse Practitioner or Physician Assistant (Casual Employee)](https://nursingjobs.now/jobs/one-medical/per-diem-primary-care-nurse-practitioner-or-physician-assistant-casual-employee?utm_source=github&utm_medium=per-diem-jobs-list) | Berkeley, CA and 5 more |  | Dec 28 |
 | [Per Diem Family Nurse Practitioner or Physician Assistant (Casual Employee) - Mill Valley](https://nursingjobs.now/jobs/one-medical/per-diem-family-nurse-practitioner-or-physician-assistant-casual-employee-mill-valley?utm_source=github&utm_medium=per-diem-jobs-list) | Mill Valley, CA |  | Dec 28 |
 | [Per Diem Family Nurse Practitioner or Physician Assistant (Casual Employee) - San Mateo](https://nursingjobs.now/jobs/one-medical/per-diem-family-nurse-practitioner-or-physician-assistant-casual-employee-san-mateo?utm_source=github&utm_medium=per-diem-jobs-list) | San Mateo, CA |  | Dec 28 |
 | [Per Diem Nurse Practitioner or Physician Assistant (Casual Employee)](https://nursingjobs.now/jobs/one-medical/per-diem-nurse-practitioner-or-physician-assistant-casual-employee?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA |  | Dec 8 |

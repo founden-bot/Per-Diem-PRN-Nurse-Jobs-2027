@@ -5,7 +5,7 @@ description: "Open per diem and PRN jobs at Endeavor Health, with the pay each p
 
 # Endeavor Health: per diem and PRN jobs (2027)
 
-**14 open per diem and PRN jobs at Endeavor Health, from its own job site. Updated Dec 30, 2026.** [Endeavor Health on NursingJobs.Now](https://nursingjobs.now/employers/endeavor-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**13 open per diem and PRN jobs at Endeavor Health, from its own job site. Updated Dec 30, 2026.** [Endeavor Health on NursingJobs.Now](https://nursingjobs.now/employers/endeavor-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,7 +13,6 @@ description: "Open per diem and PRN jobs at Endeavor Health, with the pay each p
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [RN - Wound Care - Per Diem](https://nursingjobs.now/jobs/endeavor-health/rn-wound-care-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL | $37.25-$57.74/hr | Nov 24 |
 | [Registered Nurse - Per Diem Level 1 - 5EN Medical Surgical Unit- Nights](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-per-diem-level-1-5en-medical-surgical-unit-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington Heights, IL | $37.25-$57.74/hr | Nov 18 |
 | [Patient Care Technician Unit Secretary - Peds Picu - Nights - Per Diem](https://nursingjobs.now/jobs/endeavor-health/patient-care-technician-unit-secretary-peds-picu-nights-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Naperville, IL | $19.71-$28.58/hr | Dec 28 |
 | [PCT - Central Resource Team - Per Diem](https://nursingjobs.now/jobs/endeavor-health/pct-central-resource-team-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Naperville, IL | $19.71-$28.58/hr | Dec 22 |

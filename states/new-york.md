@@ -11,7 +11,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New per diem and PRN jobs in New York by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=NY&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [New York](../cities/new-york-ny.md) (21), [Southampton](../cities/southampton-ny.md) (15), [Rochester](../cities/rochester-ny.md) (11), [Albany](../cities/albany-ny.md) (8), [Binghamton](../cities/binghamton-ny.md) (6), [Brooklyn](../cities/brooklyn-ny.md) (6), [Cortland](../cities/cortland-ny.md) (5)
+By city: [New York](../cities/new-york-ny.md) (21), [Southampton](../cities/southampton-ny.md) (15), [Albany](../cities/albany-ny.md) (8), [Rochester](../cities/rochester-ny.md) (8), [Binghamton](../cities/binghamton-ny.md) (6), [Brooklyn](../cities/brooklyn-ny.md) (6), [Bronx](../cities/bronx-ny.md) (5), [Cortland](../cities/cortland-ny.md) (5)
 
 ## RNs and LPNs
 
@@ -19,10 +19,6 @@ By city: [New York](../cities/new-york-ny.md) (21), [Southampton](../cities/sout
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Rochester Regional Health | [Registered Nurse - Acute General Medicine - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-acute-general-medicine-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY |  | Dec 27 |
-| Rochester Regional Health | [Registered Nurse - Cardiac ICU - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-icu-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY | $39.75-$54.58/hr | Dec 16 |
-| Rochester Regional Health | [Registered Nurse - Cardiac Evaluation Unit - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-evaluation-unit-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY | $39.82-$53.47/hr | Dec 6 |
-| Rochester Regional Health | [Registered Nurse - Cardiac EP Lab - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-ep-lab-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY | $40.94-$54.58/hr | Dec 3 |
 | Oswego Health | [LPN - Center for Orthopedics, Per Diem](https://nursingjobs.now/jobs/oswego-health/lpn-center-for-orthopedics-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Fulton, NY | $23.72-$27.90/hr | Dec 30 |
 | NYU Langone Health | [Per Diem Lactation Specialist (RN)](https://nursingjobs.now/jobs/nyu-langone-health/per-diem-lactation-specialist-rn?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY | $60/hr | Dec 29 |
 | Northwell Health | [Registered Nurse Casual (RN) - Operating Room](https://nursingjobs.now/jobs/northwell-health/registered-nurse-casual-rn-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Staten Island, NY | $64.73/hr | Dec 29 |
@@ -47,6 +43,7 @@ By city: [New York](../cities/new-york-ny.md) (21), [Southampton](../cities/sout
 | Stony Brook Southampton Hospital | [Registered Nurse - East Hampton Emergency Department Per Diem](https://nursingjobs.now/jobs/stony-brook-southampton-hospital/registered-nurse-east-hampton-emergency-department-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | NY |  | Dec 27 |
 | The Grand Rehabilitation and Nursing at Mohawk Valley | [RN Supervisor](https://nursingjobs.now/jobs/the-grand-rehabilitation-and-nursing-at-mohawk-valley/rn-supervisor?utm_source=github&utm_medium=per-diem-jobs-list) | Ilion, NY | $48-$53/hr | Dec 27 |
 | Rochester Regional Health | [Licensed Practical Nurse (LPN) ElderOne, (Per Diem, varied) - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/licensed-practical-nurse-lpn-elderone-per-diem-varied-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY |  | Dec 27 |
+| Rochester Regional Health | [Registered Nurse - Acute General Medicine - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-acute-general-medicine-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY |  | Dec 27 |
 | Rochester Regional Health | [Registered Nurse - Per Diem - Emergency Department - Potsdam, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-per-diem-emergency-department-potsdam-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Potsdam, NY |  | Dec 27 |
 | Stony Brook Southampton Hospital | [LPN - Center for Prenatal Care (Per Diem)](https://nursingjobs.now/jobs/stony-brook-southampton-hospital/lpn-center-for-prenatal-care-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | NY |  | Dec 26 |
 | Stony Brook Southampton Hospital | [LPN - East Hampton Emergency Department - Per Diem](https://nursingjobs.now/jobs/stony-brook-southampton-hospital/lpn-east-hampton-emergency-department-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | NY |  | Dec 26 |
@@ -99,6 +96,9 @@ By city: [New York](../cities/new-york-ny.md) (21), [Southampton](../cities/sout
 | Medcor | [EMT, Paramedic, or LPN (PRN)](https://nursingjobs.now/jobs/medcor/emt-paramedic-or-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Amsterdam, NY and 5 more |  | Dec 17 |
 | Northwell Health | [Registered Nurse, ICU - Per Diem/Contracts - FlexStaff](https://nursingjobs.now/jobs/northwell-health/registered-nurse-icu-per-diem-contracts-flexstaff?utm_source=github&utm_medium=per-diem-jobs-list) | Mount Kisco, NY | $52-$90/hr | Dec 17 |
 | UniversaCare | [IV Home Infusion Nurse](https://nursingjobs.now/jobs/universacare/iv-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Ossining, NY and 14 more | $50-$55/hr | Dec 17 |
+| RiverSpring Licensed Home Care Services Agency | [Licensed Practical Nurse (LPN) Supervisor – Multi-Setting Clinical Role](https://nursingjobs.now/jobs/riverspring-licensed-home-care-services-agency/licensed-practical-nurse-lpn-supervisor-multi-setting-clinical-role?utm_source=github&utm_medium=per-diem-jobs-list) | Bronx, NY | $47/hr | Dec 17 |
+| RiverSpring Licensed Home Care Services Agency | [Registered Nurse (RN) Supervisor – Multi-Setting Clinical Role](https://nursingjobs.now/jobs/riverspring-licensed-home-care-services-agency/registered-nurse-rn-supervisor-multi-setting-clinical-role?utm_source=github&utm_medium=per-diem-jobs-list) | Bronx, NY | $65/hr | Dec 17 |
+| Renalliance Group | [Per Diem Nurse](https://nursingjobs.now/jobs/renalliance-group/per-diem-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Glen Cove, NY | $46-$52/hr | Dec 17 |
 
 ## Nursing assistants and technicians
 

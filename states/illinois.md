@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Illinois (2027)"
-description: "239 open per diem and PRN jobs in Illinois, at Sinai Chicago, Endeavor Health, Northwestern Medicine and others, with the pay each posting states. Updated every day."
+description: "239 open per diem and PRN jobs in Illinois, at Northwestern Medicine, Sinai Chicago, Endeavor Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Illinois (2027)
@@ -11,7 +11,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New per diem and PRN jobs in Illinois by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=IL&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Chicago](../cities/chicago-il.md) (28), [Quincy](../cities/quincy-il.md) (9), [Arlington Heights](../cities/arlington-heights-il.md) (7), [Rockford](../cities/rockford-il.md) (5)
+By city: [Chicago](../cities/chicago-il.md) (27), [Quincy](../cities/quincy-il.md) (9), [Arlington Heights](../cities/arlington-heights-il.md) (7), [Rockford](../cities/rockford-il.md) (5)
 
 ## RNs and LPNs
 
@@ -19,8 +19,8 @@ By city: [Chicago](../cities/chicago-il.md) (28), [Quincy](../cities/quincy-il.m
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Endeavor Health | [RN - Wound Care - Per Diem](https://nursingjobs.now/jobs/endeavor-health/rn-wound-care-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL | $37.25-$57.74/hr | Nov 24 |
 | Endeavor Health | [Registered Nurse - Per Diem Level 1 - 5EN Medical Surgical Unit- Nights](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-per-diem-level-1-5en-medical-surgical-unit-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington Heights, IL | $37.25-$57.74/hr | Nov 18 |
+| Hospital Sisters Health System | [PRN SANE Registered Nurse (RN), Emergency Department](https://nursingjobs.now/jobs/hospital-sisters-health-system/prn-sane-registered-nurse-rn-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, IL | $34.00-$51.00/hr | Nov 16 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): Telemetry](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL and 11 more | $1,685-$2,735/wk | Dec 29 |
 | LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Edwardsville, IL and 21 more |  | Dec 29 |
 | Ignite Medical Resorts | [Registered Nurse PT/PRN](https://nursingjobs.now/jobs/ignite-medical-resorts/registered-nurse-pt-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lisle, IL | $35-$45/hr | Dec 29 |

@@ -1,11 +1,11 @@
 ---
 title: "Per Diem (PRN) ER Nurse Jobs (2027)"
-description: "155 open jobs whose title says ER nurse, with the place and the pay each posting states. Updated every day."
+description: "156 open jobs whose title says ER nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) ER Nurse Jobs (2027)
 
-**155 open jobs whose title names this work, in 44 states and Washington, DC. Updated Dec 30, 2026.**
+**156 open jobs whose title names this work, in 44 states and Washington, DC. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -19,6 +19,7 @@ description: "155 open jobs whose title says ER nurse, with the place and the pa
 | Geisinger | [RN - Registered Nurse Per Diem - Emergency Department](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-per-diem-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Lewistown, PA and 3 more |  | Dec 9 |
 | Mercy | [Registered Nurse -PRN-Mercy Aurora ER](https://nursingjobs.now/jobs/mercy/registered-nurse-prn-mercy-aurora-er?utm_source=github&utm_medium=per-diem-jobs-list) | Aurora, MO |  | Nov 25 |
 | Mercy | [Registered Nurse - PRN ER Aurora](https://nursingjobs.now/jobs/mercy/registered-nurse-prn-er-aurora?utm_source=github&utm_medium=per-diem-jobs-list) | Aurora, MO |  | Nov 20 |
+| Hospital Sisters Health System | [PRN SANE Registered Nurse (RN), Emergency Department](https://nursingjobs.now/jobs/hospital-sisters-health-system/prn-sane-registered-nurse-rn-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, IL | $34.00-$51.00/hr | Nov 16 |
 | AdventHealth | [RN Pediatric Emergency Department PRN Evening Shift](https://nursingjobs.now/jobs/adventhealth/rn-pediatric-emergency-department-prn-evening-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Ocala, FL | $46.20/hr | Dec 29 |
 | Avita Health System | [RN - Emergency Department](https://nursingjobs.now/jobs/avita-health-system/rn-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Ontario, OH and 1 more |  | Dec 29 |
 | Baptist Health (Jacksonville) | [Registered Nurse, Emergency Department, Admission & Patient Throughput, PRN, Mid-Shift, Baptist South](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-emergency-department-admission-patient-throughput-prn-mid-shift-baptist?utm_source=github&utm_medium=per-diem-jobs-list) | Jacksonville, FL |  | Dec 29 |
@@ -162,4 +163,3 @@ description: "155 open jobs whose title says ER nurse, with the place and the pa
 | AdventHealth | [Registered Nurse Emergency Department -PRN - Shawnee Mission](https://nursingjobs.now/jobs/adventhealth/registered-nurse-emergency-department-prn-shawnee-mission?utm_source=github&utm_medium=per-diem-jobs-list) | Shawnee Mission, KS | $32.83-$61.05/hr | Nov 25 |
 | GBMC HealthCare | [Emergency Department Registered Nurse 2 - Supplemental Tier A PRN 1p-1a](https://nursingjobs.now/jobs/gbmc-healthcare/emergency-department-registered-nurse-2-supplemental-tier-a-prn-1p-1a?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD | $32.18-$49.46/hr | Nov 25 |
 | GBMC HealthCare | [Emergency Department Registered Nurse 2 - Supplemental Tier A PRN 7a-7p](https://nursingjobs.now/jobs/gbmc-healthcare/emergency-department-registered-nurse-2-supplemental-tier-a-prn-7a-7p?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD | $32.18-$49.46/hr | Nov 25 |
-| GBMC HealthCare | [Emergency Department Registered Nurse 2 - Supplemental Tier A PRN 7p-7a](https://nursingjobs.now/jobs/gbmc-healthcare/emergency-department-registered-nurse-2-supplemental-tier-a-prn-7p-7a?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD | $32.18-$49.46/hr | Nov 25 |

@@ -20,6 +20,7 @@ By city: [Evansville](../cities/evansville-in.md) (10), [Fort Wayne](../cities/f
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | IU Health | [Registered Nurse - Radiation Oncology - Ambulatory - PRN Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-radiation-oncology-ambulatory-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Bloomington, IN |  | Dec 29 |
+| IU Health | [Registered Nurse - Ambulatory Procedural - OP Infusion - Paoli - PRN Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-op-infusion-paoli-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Paoli, IN |  | Dec 15 |
 | IU Health | [Registered Nurse - Outpatient Infusion (PRN)](https://nursingjobs.now/jobs/iu-health/registered-nurse-outpatient-infusion-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bloomington, IN |  | Dec 3 |
 | IU Health | [RN Educator - Med-Surg (PRN)](https://nursingjobs.now/jobs/iu-health/rn-educator-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, IN |  | Nov 24 |
 | LifePoint Health | [Registered Nurse (RN) - Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Brownsburg, IN and 43 more |  | Dec 30 |
@@ -78,7 +79,6 @@ By city: [Evansville](../cities/evansville-in.md) (10), [Fort Wayne](../cities/f
 | CommonSpirit Health | [LPN Home Health](https://nursingjobs.now/jobs/commonspirit-health/lpn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Richmond, IN and 6 more | $24.27-$38/hr | Dec 16 |
 | Enhabit Home Health & Hospice | [Registered Nurse (RN) - Hospice - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/registered-nurse-rn-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Evansville, IN and 36 more |  | Dec 16 |
 | Metro Infectious Disease Consultants | [Infusion Registered Nurse (PRN)](https://nursingjobs.now/jobs/metro-infectious-disease-consultants/infusion-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, IN and 1 more | $50-$60/hr | Dec 16 |
-| IU Health | [Registered Nurse - Ambulatory Procedural - OP Infusion - Paoli - PRN Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-op-infusion-paoli-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Paoli, IN |  | Dec 15 |
 | CommonSpirit Health | [RN Home Health](https://nursingjobs.now/jobs/commonspirit-health/rn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Indianapolis, IN and 17 more | $35.01-$74.67/hr | Dec 15 |
 | Goshen Health | [Medical Assistant/ LPN](https://nursingjobs.now/jobs/goshen-health/medical-assistant-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Goshen, IN and 1 more |  | Dec 15 |
 | Goshen Health | [Registered Nurse, Float](https://nursingjobs.now/jobs/goshen-health/registered-nurse-float?utm_source=github&utm_medium=per-diem-jobs-list) | Goshen, IN |  | Dec 15 |

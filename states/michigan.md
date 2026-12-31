@@ -140,10 +140,10 @@ By city: [Grand Rapids](../cities/grand-rapids-mi.md) (6), [Adrian](../cities/ad
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| VitalCore Health Strategies | [Nurse Practitioner or Physician Assistant](https://nursingjobs.now/jobs/vitalcore-health-strategies/nurse-practitioner-or-physician-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | St. Joseph, MI and 1 more |  | Dec 21 |
 | Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Battle Creek, MI and 24 more |  | Dec 23 |
 | Munson Healthcare | [Neonatal Nurse Practitioner (NNP)-PRN](https://nursingjobs.now/jobs/munson-healthcare/neonatal-nurse-practitioner-nnp-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Traverse City, Michigan |  | Dec 22 |
 | Marathon Health | [PRN NP](https://nursingjobs.now/jobs/marathon-health/prn-np?utm_source=github&utm_medium=per-diem-jobs-list) | Novi, MI and 9 more | $52-$91/hr | Dec 22 |
+| VitalCore Health Strategies | [Nurse Practitioner or Physician Assistant](https://nursingjobs.now/jobs/vitalcore-health-strategies/nurse-practitioner-or-physician-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | St. Joseph, MI and 1 more |  | Dec 21 |
 | LMMC | [Nurse Practitioner (PRN)](https://nursingjobs.now/jobs/lmmc/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Flint, MI |  | Dec 17 |
 | Corewell Health | [Physician Assistant/Nurse Practitioner (B) PRN, Cardiology - Trenton](https://nursingjobs.now/jobs/corewell-health/physician-assistant-nurse-practitioner-b-prn-cardiology-trenton?utm_source=github&utm_medium=per-diem-jobs-list) | Trenton, MI |  | Dec 17 |
 | Corewell Health | [Nurse Practitioner/Physician Assistant PRN (B), Neurosurgery - Dearborn](https://nursingjobs.now/jobs/corewell-health/nurse-practitioner-physician-assistant-prn-b-neurosurgery-dearborn?utm_source=github&utm_medium=per-diem-jobs-list) | Dearborn, MI |  | Dec 15 |

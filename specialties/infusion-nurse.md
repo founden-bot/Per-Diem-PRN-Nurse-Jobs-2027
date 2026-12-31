@@ -13,6 +13,7 @@ description: "53 open jobs whose title says Infusion nurse, with the place and t
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| IU Health | [Registered Nurse - Ambulatory Procedural - OP Infusion - Paoli - PRN Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-op-infusion-paoli-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Paoli, IN |  | Dec 15 |
 | IU Health | [Registered Nurse - Outpatient Infusion (PRN)](https://nursingjobs.now/jobs/iu-health/registered-nurse-outpatient-infusion-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bloomington, IN |  | Dec 3 |
 | IVX Health | [PRN Infusion Registered Nurse (RN)](https://nursingjobs.now/jobs/ivx-health/prn-infusion-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Lowell, AR and 6 more |  | Dec 29 |
 | Iterative Health | [Infusion RN - Rochester, NY - Per Diem](https://nursingjobs.now/jobs/iterative-health/infusion-rn-rochester-ny-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, New York | $35-$48/hr | Dec 29 |
@@ -49,7 +50,6 @@ description: "53 open jobs whose title says Infusion nurse, with the place and t
 | Option Care Health | [Infusion Nurse - Per Diem - Grand Rapids](https://nursingjobs.now/jobs/option-care-health/infusion-nurse-per-diem-grand-rapids?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Rapids, MI | $36.89-$61.49/hr | Dec 16 |
 | Soleo Health | [Infusion Nurse - Home Infusion - Per Diem](https://nursingjobs.now/jobs/soleo-health/infusion-nurse-home-infusion-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Parker, CO and 1 more |  | Dec 16 |
 | Brattleboro Memorial Hospital | [Registered Nurse / Infusion / Per Diem](https://nursingjobs.now/jobs/brattleboro-memorial-hospital/registered-nurse-infusion-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Brattleboro, VT | $39.93-$69.52/hr | Dec 15 |
-| IU Health | [Registered Nurse - Ambulatory Procedural - OP Infusion - Paoli - PRN Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-op-infusion-paoli-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Paoli, IN |  | Dec 15 |
 | MaineGeneral Health | [Infusion Clinic Registered Nurse (RN) - Waterville, per diem](https://nursingjobs.now/jobs/mainegeneral-health/infusion-clinic-registered-nurse-rn-waterville-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Waterville, ME |  | Dec 15 |
 | Ochsner Health | [RN- Infusion Clinic- BRACC Cancer Center- PRN](https://nursingjobs.now/jobs/ochsner-health/rn-infusion-clinic-bracc-cancer-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, LA |  | Dec 15 |
 | Avera Health | [Registered Nurse (RN) / MCK OP Hospital Infusion / PRN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-mck-op-hospital-infusion-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $31.50-$47.25/hr | Dec 14 |

@@ -1,11 +1,11 @@
 ---
 title: "Per Diem (PRN) ICU Nurse Jobs (2027)"
-description: "79 open jobs whose title says ICU nurse, with the place and the pay each posting states. Updated every day."
+description: "78 open jobs whose title says ICU nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) ICU Nurse Jobs (2027)
 
-**79 open jobs whose title names this work, in 38 states and Washington, DC. Updated Dec 30, 2026.**
+**78 open jobs whose title names this work, in 38 states and Washington, DC. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -14,7 +14,6 @@ description: "79 open jobs whose title says ICU nurse, with the place and the pa
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [Registered Nurse - ICU (PRN)](https://nursingjobs.now/jobs/mercy/registered-nurse-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rogers, AR |  | Dec 29 |
-| Rochester Regional Health | [Registered Nurse - Cardiac ICU - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-icu-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY | $39.75-$54.58/hr | Dec 16 |
 | Geisinger | [RN - Registered Nurse Per Diem - ICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-per-diem-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Lewistown, PA |  | Dec 3 |
 | AdventHealth | [RN ICU Nights Contract $70/hr 36hrs](https://nursingjobs.now/jobs/adventhealth/rn-icu-nights-contract-70-hr-36hrs?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS | $70/hr | Dec 29 |
 | CHS (Community Health Systems) | [Registered Nurse Critical Care PRN](https://nursingjobs.now/jobs/chs-community-health-systems/registered-nurse-critical-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Statesboro, GA |  | Dec 29 |

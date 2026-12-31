@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in New Mexico (2027)"
-description: "67 open per diem and PRN jobs in New Mexico, at Presbyterian Healthcare Services, CorrHealth, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "67 open per diem and PRN jobs in New Mexico, at Presbyterian Healthcare Services, CorrHealth, Three Crosses Regional Hospital and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in New Mexico (2027)

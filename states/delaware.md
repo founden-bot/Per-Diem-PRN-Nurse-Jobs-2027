@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Delaware (2027)"
-description: "28 open per diem and PRN jobs in Delaware, at Bayhealth, Universal Health Services, ChristianaCare and others, with the pay each posting states. Updated every day."
+description: "28 open per diem and PRN jobs in Delaware, at Bayhealth, Universal Health Services, Nemours Children's Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Delaware (2027)
@@ -19,10 +19,10 @@ By city: [Dover](../cities/dover-de.md) (9), [Newark](../cities/newark-de.md) (6
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| VitalCore Health Strategies | [Registered Nurse (RN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Georgetown, DE and 41 more |  | Dec 23 |
 | ChristianaCare | [Registered Nurse (RN) Per Diem 60 Operating Room](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-per-diem-60-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, DE | $54.00/hr | Dec 11 |
 | ChristianaCare | [Registered Nurse - Per Diem - Med/Surg OVERNIGHT](https://nursingjobs.now/jobs/christianacare/registered-nurse-per-diem-med-surg-overnight?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, DE | $54/hr | Dec 7 |
 | Bayhealth | [Collegiate Nurse Care Technician](https://nursingjobs.now/jobs/bayhealth/collegiate-nurse-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Milford, DE and 1 more |  | Dec 29 |
+| VitalCore Health Strategies | [Registered Nurse (RN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Georgetown, DE and 41 more |  | Dec 23 |
 | Nemours Children's Health | [Registered Nurse Per Diem-Staffing Resource Pool](https://nursingjobs.now/jobs/nemours/registered-nurse-per-diem-staffing-resource-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Wilmington, DE |  | Dec 23 |
 | Trinity Health | [Registered Nurse (RN) - Per Diem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Wilmington, DE and 2 more |  | Dec 22 |
 | Addus HomeCare | [PRN Home Care Registered Nurse](https://nursingjobs.now/jobs/addus-homecare/prn-home-care-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, DE and 1 more |  | Dec 17 |

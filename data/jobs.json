@@ -5251,22 +5251,6 @@
    "url": "https://nursingjobs.now/jobs/elara-caring/licensed-practical-nurse-psych-visits-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Registered Nurse (RN)",
-   "employer": "VitalCore Health Strategies",
-   "where": "Georgetown, DE and 41 more",
-   "states": [
-    "DE",
-    "FL",
-    "MI",
-    "MS",
-    "NC",
-    "TN",
-    "VA"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Registered Nurse (RN) Per Diem 60 Operating Room",
    "employer": "ChristianaCare",
    "where": "Newark, DE",
@@ -5299,6 +5283,22 @@
    ],
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/bayhealth/collegiate-nurse-care-technician?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (RN)",
+   "employer": "VitalCore Health Strategies",
+   "where": "Georgetown, DE and 41 more",
+   "states": [
+    "DE",
+    "FL",
+    "MI",
+    "MS",
+    "NC",
+    "TN",
+    "VA"
+   ],
+   "posted_on": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse Per Diem-Staffing Resource Pool",
@@ -7376,18 +7376,6 @@
    "url": "https://nursingjobs.now/jobs/minidoka-memorial-hospital/cma-lpn-rn-rural-health-clinic-days-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "RN - Wound Care - Per Diem",
-   "employer": "Endeavor Health",
-   "where": "Chicago, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$37.25–$57.74/hr",
-   "specialty": "Wound nurse",
-   "posted_on": "2026-11-24",
-   "url": "https://nursingjobs.now/jobs/endeavor-health/rn-wound-care-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Registered Nurse - Per Diem Level 1 - 5EN Medical Surgical Unit- Nights",
    "employer": "Endeavor Health",
    "where": "Arlington Heights, IL",
@@ -7398,6 +7386,18 @@
    "specialty": "Med-surg nurse",
    "posted_on": "2026-11-18",
    "url": "https://nursingjobs.now/jobs/endeavor-health/registered-nurse-per-diem-level-1-5en-medical-surgical-unit-nights?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "PRN SANE Registered Nurse (RN), Emergency Department",
+   "employer": "Hospital Sisters Health System",
+   "where": "Springfield, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$34.00–$51.00/hr",
+   "specialty": "ER nurse",
+   "posted_on": "2026-11-16",
+   "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/prn-sane-registered-nurse-rn-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse PT/PRN",
@@ -8238,6 +8238,17 @@
    "url": "https://nursingjobs.now/jobs/iu-health/registered-nurse-radiation-oncology-ambulatory-prn-days?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Registered Nurse - Ambulatory Procedural - OP Infusion - Paoli - PRN Days",
+   "employer": "IU Health",
+   "where": "Paoli, IN",
+   "states": [
+    "IN"
+   ],
+   "specialty": "Infusion nurse",
+   "posted_on": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-op-infusion-paoli-prn-days?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Registered Nurse - Outpatient Infusion (PRN)",
    "employer": "IU Health",
    "where": "Bloomington, IN",
@@ -8697,17 +8708,6 @@
    "specialty": "Infusion nurse",
    "posted_on": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/metro-infectious-disease-consultants/infusion-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Ambulatory Procedural - OP Infusion - Paoli - PRN Days",
-   "employer": "IU Health",
-   "where": "Paoli, IN",
-   "states": [
-    "IN"
-   ],
-   "specialty": "Infusion nurse",
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-op-infusion-paoli-prn-days?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Medical Assistant/ LPN",
@@ -9739,7 +9739,6 @@
    "where": "Olathe, KS and 23 more",
    "states": [
     "KS",
-    "MA",
     "MS",
     "UT",
     "WI"
@@ -13318,6 +13317,18 @@
    "url": "https://nursingjobs.now/jobs/tufts-medicine/registered-nurse-rn-wound-center?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "SAH Oncology Registered Nurse, per diem - Fall River, MA",
+   "employer": "Brown University Health",
+   "where": "Fall River, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$35.70–$71.40/hr",
+   "specialty": "Oncology nurse",
+   "posted_on": "2026-12-16",
+   "url": "https://nursingjobs.now/jobs/brown-university-health/sah-oncology-registered-nurse-per-diem-fall-river-ma?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Home Health Registered Nurse - PRN",
    "employer": "Compassus",
    "where": "Tawas City, MI and 4 more",
@@ -14551,17 +14562,6 @@
    "url": "https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-i-ob-med-surg?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "LPN-Expanded II PRN",
-   "employer": "Baptist Memorial Health Care",
-   "where": "Calhoun City, MS",
-   "states": [
-    "MS"
-   ],
-   "specialty": "LPN",
-   "posted_on": "2026-11-16",
-   "url": "https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-expanded-ii-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Registered Nurse - Progressive Care Unit - Days - PRN",
    "employer": "Memorial Health System (Gulfport)",
    "where": "Gulfport, MS",
@@ -15190,6 +15190,17 @@
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "PRN Registered Nurse (RN) - Surgical OR",
+   "employer": "The University of Kansas Health System",
+   "where": "Liberty, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "OR nurse",
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Registered Nurse-PRN- Mercy St. Francis ER",
    "employer": "Mercy",
    "where": "Mountain View, MO",
@@ -15673,17 +15684,6 @@
    "specialty": "ICU nurse",
    "posted_on": "2026-12-20",
    "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "PRN Registered Nurse (RN) - Surgical OR",
-   "employer": "The University of Kansas Health System",
-   "where": "Liberty, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "OR nurse",
-   "posted_on": "2026-12-20",
-   "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse - Neuro 800 West Tower South - PRN - Night Shift",
@@ -18490,51 +18490,6 @@
    "url": "https://nursingjobs.now/jobs/three-crosses-regional-hospital/house-supervisor-prn-days-nights?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Registered Nurse - Acute General Medicine - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "posted_on": "2026-12-27",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-acute-general-medicine-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Cardiac ICU - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$39.75–$54.58/hr",
-   "specialty": "ICU nurse",
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-icu-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Cardiac Evaluation Unit - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$39.82–$53.47/hr",
-   "posted_on": "2026-12-06",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-evaluation-unit-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Cardiac EP Lab - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$40.94–$54.58/hr",
-   "specialty": "Cath lab nurse",
-   "posted_on": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-ep-lab-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "LPN - Center for Orthopedics, Per Diem",
    "employer": "Oswego Health",
    "where": "Fulton, NY",
@@ -18762,6 +18717,16 @@
    "specialty": "LPN",
    "posted_on": "2026-12-27",
    "url": "https://nursingjobs.now/jobs/rochester-regional-health/licensed-practical-nurse-lpn-elderone-per-diem-varied-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Acute General Medicine - Rochester, NY",
+   "employer": "Rochester Regional Health",
+   "where": "Rochester, NY",
+   "states": [
+    "NY"
+   ],
+   "posted_on": "2026-12-27",
+   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-acute-general-medicine-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse - Per Diem - Emergency Department - Potsdam, NY",
@@ -19313,6 +19278,41 @@
    "specialty": "Infusion nurse",
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/universacare/iv-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Licensed Practical Nurse (LPN) Supervisor – Multi-Setting Clinical Role",
+   "employer": "RiverSpring Licensed Home Care Services Agency",
+   "where": "Bronx, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$47/hr",
+   "specialty": "LPN",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/riverspring-licensed-home-care-services-agency/licensed-practical-nurse-lpn-supervisor-multi-setting-clinical-role?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (RN) Supervisor – Multi-Setting Clinical Role",
+   "employer": "RiverSpring Licensed Home Care Services Agency",
+   "where": "Bronx, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$65/hr",
+   "specialty": "Nurse supervisor",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/riverspring-licensed-home-care-services-agency/registered-nurse-rn-supervisor-multi-setting-clinical-role?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Nurse",
+   "employer": "Renalliance Group",
+   "where": "Glen Cove, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$46–$52/hr",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/renalliance-group/per-diem-nurse?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "RN LTC Per Diem Annie Penn Nursing Center",
@@ -42850,6 +42850,19 @@
    "url": "https://nursingjobs.now/jobs/one-medical/per-diem-primary-care-nurse-practitioner-or-physician-assistant-casual-employee?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem Family Nurse Practitioner or Physician Assistant (Casual Employee)",
+   "employer": "One Medical",
+   "where": "San Francisco, CA and 4 more",
+   "states": [
+    "CA",
+    "CT",
+    "MA"
+   ],
+   "specialty": "APP",
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/one-medical/per-diem-family-nurse-practitioner-or-physician-assistant-casual-employee?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Advanced Practice Provider – Inpatient Diabetes Services (Per diem) - Monterey, CA",
    "employer": "Montage Health",
    "where": "Monterey, CA",
@@ -42882,19 +42895,6 @@
    "specialty": "APP",
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/one-medical/per-diem-family-nurse-practitioner-or-physician-assistant-casual-employee-mill-valley?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Family Nurse Practitioner or Physician Assistant (Casual Employee)",
-   "employer": "One Medical",
-   "where": "San Francisco, CA and 4 more",
-   "states": [
-    "CA",
-    "CT",
-    "MA"
-   ],
-   "specialty": "APP",
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/one-medical/per-diem-family-nurse-practitioner-or-physician-assistant-casual-employee?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Certified Nurse Midwife - Napa (Per Diem)",
@@ -45275,17 +45275,6 @@
    "url": "https://nursingjobs.now/jobs/mass-general-brigham/nurse-practitioner-infusion-per-diem-bwh?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Nurse Practitioner or Physician Assistant",
-   "employer": "VitalCore Health Strategies",
-   "where": "St. Joseph, MI and 1 more",
-   "states": [
-    "MI"
-   ],
-   "specialty": "APP",
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/vitalcore-health-strategies/nurse-practitioner-or-physician-assistant?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Neonatal Nurse Practitioner (NNP)-PRN",
    "employer": "Munson Healthcare",
    "where": "Traverse City, Michigan",
@@ -45295,6 +45284,17 @@
    "specialty": "NNP",
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/munson-healthcare/neonatal-nurse-practitioner-nnp-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner or Physician Assistant",
+   "employer": "VitalCore Health Strategies",
+   "where": "St. Joseph, MI and 1 more",
+   "states": [
+    "MI"
+   ],
+   "specialty": "APP",
+   "posted_on": "2026-12-21",
+   "url": "https://nursingjobs.now/jobs/vitalcore-health-strategies/nurse-practitioner-or-physician-assistant?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Nurse Practitioner (PRN)",

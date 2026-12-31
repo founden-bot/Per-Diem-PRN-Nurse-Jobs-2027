@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Missouri (2027)"
-description: "231 open per diem and PRN jobs in Missouri, at Mercy, Nursa, MU Health Care and others, with the pay each posting states. Updated every day."
+description: "231 open per diem and PRN jobs in Missouri, at Mercy, Nursa, Citizens Memorial and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Missouri (2027)
@@ -22,6 +22,7 @@ By city: [St. Louis](../cities/st-louis-mo.md) (26), [Independence](../cities/in
 | Mercy | [RN - Pre-OP/Post-OP - PRN - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-pre-op-post-op-prn-mercy-jefferson?utm_source=github&utm_medium=per-diem-jobs-list) | Festus, MO |  | Dec 28 |
 | Mercy | [RN - Co-Worker Health (PRN Days)](https://nursingjobs.now/jobs/mercy/rn-co-worker-health-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 23 |
 | Mercy | [Registered Nurse (RN) - Pain Management & Spine Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 22 |
+| The University of Kansas Health System | [PRN Registered Nurse (RN) - Surgical OR](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
 | Mercy | [Registered Nurse-PRN- Mercy St. Francis ER](https://nursingjobs.now/jobs/mercy/registered-nurse-prn-mercy-st-francis-er?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain View, MO |  | Dec 17 |
 | Mercy | [Registered Nurse (RN) - Wound Care Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-wound-care-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 16 |
 | Mercy | [Registered Nurse -Washington Pain Therapy Clinic- PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-washington-pain-therapy-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, MO |  | Dec 15 |
@@ -85,7 +86,6 @@ By city: [St. Louis](../cities/st-louis-mo.md) (26), [Independence](../cities/in
 | North Kansas City Hospital | [RN (PRN-Level 1) - Oncology](https://nursingjobs.now/jobs/north-kansas-city-hospital/rn-prn-level-1-oncology?utm_source=github&utm_medium=per-diem-jobs-list) | North Kansas City, MO |  | Dec 21 |
 | The University of Kansas Health System | [PRN Registered Nurse- Emergency Department](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
 | The University of Kansas Health System | [PRN Registered Nurse- ICU](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
-| The University of Kansas Health System | [PRN Registered Nurse (RN) - Surgical OR](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
 | CoxHealth | [Registered Nurse - Neuro 800 West Tower South - PRN - Night Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-neuro-800-west-tower-south-prn-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO |  | Dec 19 |
 | BAYADA Home Health Care | [Registered Nurse, Per Diem Weekends, Home Health](https://nursingjobs.now/jobs/bayada/registered-nurse-per-diem-weekends-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO and 1 more |  | Dec 18 |
 | BAYADA Home Health Care | [Registered Nurse (RN), Per Diem, Hospice](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-per-diem-hospice?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO |  | Dec 18 |

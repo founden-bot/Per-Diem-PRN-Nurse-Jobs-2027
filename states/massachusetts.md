@@ -19,7 +19,6 @@ By city: [Boston](../cities/boston-ma.md) (35), [Worcester](../cities/worcester-
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| VitalCore Health Strategies | [Registered Nurse](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Framingham, MA and 23 more |  | Dec 16 |
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Littleton, MA and 135 more |  | Dec 29 |
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Scituate, MA and 139 more |  | Dec 29 |
 | Life Care Centers of America | [RN Registered Nurse FT/PT/PRN](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse-ft-pt-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Attleboro, MA | $35-$45.50/hr | Dec 29 |
@@ -99,6 +98,7 @@ By city: [Boston](../cities/boston-ma.md) (35), [Worcester](../cities/worcester-
 | Active Day | [Per Diem RN](https://nursingjobs.now/jobs/active-day/per-diem-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Lawrence, MA |  | Dec 17 |
 | Baystate Health | [Nurse Manager - Contingent Staffing](https://nursingjobs.now/jobs/baystate-health/nurse-manager-contingent-staffing?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, Massachusetts | $130,977-$178,048/yr | Dec 17 |
 | Tufts Medicine | [Registered Nurse, RN - Wound Center](https://nursingjobs.now/jobs/tufts-medicine/registered-nurse-rn-wound-center?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $43.01-$70.95/hr | Dec 17 |
+| Brown University Health | [SAH Oncology Registered Nurse, per diem - Fall River, MA](https://nursingjobs.now/jobs/brown-university-health/sah-oncology-registered-nurse-per-diem-fall-river-ma?utm_source=github&utm_medium=per-diem-jobs-list) | Fall River, MA | $35.70-$71.40/hr | Dec 16 |
 
 ## Nursing assistants and technicians
 
