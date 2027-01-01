@@ -1,11 +1,11 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in St. Louis, MO (2027)"
-description: "24 open per diem and PRN jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
+description: "25 open per diem and PRN jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in St. Louis, MO (2027)
 
-**24 open per diem and PRN jobs in St. Louis, MO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
+**25 open per diem and PRN jobs in St. Louis, MO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -13,6 +13,11 @@ description: "24 open per diem and PRN jobs in St. Louis, Missouri, with the pay
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Mercy | [RN - Co-Worker Health (PRN Days)](https://nursingjobs.now/jobs/mercy/rn-co-worker-health-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
+| Mercy | [Registered Nurse (RN) - Pain Management & Spine Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
+| Mercy | [Registered Nurse (RN) - Wound Care Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-wound-care-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 16 |
+| Mercy | [LPN, Ortho, PRN](https://nursingjobs.now/jobs/mercy/lpn-ortho-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 2 |
+| Mercy | [RN- Cardiac Tele- PRN](https://nursingjobs.now/jobs/mercy/rn-cardiac-tele-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 1 |
 | Concentric Healthcare Solutions | [CNA - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/cna-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
@@ -21,16 +26,12 @@ description: "24 open per diem and PRN jobs in St. Louis, Missouri, with the pay
 | Moments Hospice | [PRN Registered Nurse](https://nursingjobs.now/jobs/moments-hospice/prn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | $75,000-$90,000/yr | Dec 28 |
 | Shriners Children's | [Registered Nurse (RN) - Inpatient Services](https://nursingjobs.now/jobs/shriners-childrens/registered-nurse-rn-inpatient-services?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | Enliven Home Infusion Specialists Colorado | [Home Infusion Registered Nurse (RN)](https://nursingjobs.now/jobs/enliven-home-infusion-specialists-colorado/home-infusion-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | $50-$55/hr | Dec 26 |
-| Mercy | [RN - Co-Worker Health (PRN Days)](https://nursingjobs.now/jobs/mercy/rn-co-worker-health-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
 | LifePoint Health | [Restorative Aide, PRN](https://nursingjobs.now/jobs/lifepoint-health/restorative-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
-| Mercy | [Registered Nurse (RN) - Pain Management & Spine Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
 | LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 20 |
 | Shriners Children's | [Advanced Practice Provider - Nurse Practitioner or Physician Assistant](https://nursingjobs.now/jobs/shriners-childrens/advanced-practice-provider-nurse-practitioner-or-physician-assistant?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 18 |
 | Aging Well Health Care | [Caregiver / CNA / PRN On Call Shifts Ballwin Ellisville West County](https://nursingjobs.now/jobs/aging-well-health-care/caregiver-cna-prn-on-call-shifts-ballwin-ellisville-west-county?utm_source=github&utm_medium=per-diem-jobs-list) | $17-$20/hr | Dec 17 |
 | Mia Aesthetics Services | [Registered Nurse - PRN](https://nursingjobs.now/jobs/mia-aesthetics-services/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $24.86 per hour - St. Louis, MO](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-24-86-per-hour-st?utm_source=github&utm_medium=per-diem-jobs-list) | $24.86/hr | Dec 17 |
-| Mercy | [Registered Nurse (RN) - Wound Care Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-wound-care-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 16 |
-| BJC HealthCare | [Clinical Nurse - Pediatric After Hours Convenient Care, PRN](https://nursingjobs.now/jobs/bjc-healthcare/clinical-nurse-pediatric-after-hours-convenient-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $32-$48.28/hr | Dec 15 |
 | Bethesda Health Group | [Certified Nursing Assistant (CNA) / Casual Part Time /6:45a - 3:15p /32hrs/pp](https://nursingjobs.now/jobs/bethesda-health-group/certified-nursing-assistant-cna-casual-part-time-6-45a-3-15p-32hrs-pp?utm_source=github&utm_medium=per-diem-jobs-list) | $16.54-$25.97/hr | Dec 14 |
 | Marathon Health | [PRN Nurse Practitioner](https://nursingjobs.now/jobs/marathon-health/prn-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | $52-$77/hr | Dec 11 |
 | AccentCare | [Certified Nursing Assistant / CNA, Hospice (PRN)](https://nursingjobs.now/jobs/accentcare/certified-nursing-assistant-cna-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $19.00-$23.00/hr | Dec 9 |

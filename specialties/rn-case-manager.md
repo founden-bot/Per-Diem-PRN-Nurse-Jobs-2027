@@ -13,11 +13,11 @@ description: "45 open jobs whose title says RN case manager, with the place and 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [Care Manager RN - Per Diem - Day](https://nursingjobs.now/jobs/providence/care-manager-rn-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Petaluma, CA and 2 more | $57.28-$101/hr | Dec 30 |
 | AdventHealth | [RN Care Manager PRN](https://nursingjobs.now/jobs/adventhealth/rn-care-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Tavares, FL | $33.08-$58.04/hr | Dec 30 |
 | Intermountain Health | [RN Care Manager PRN](https://nursingjobs.now/jobs/intermountain-health/rn-care-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, CO and 4 more | $36.92-$62.17/hr | Dec 30 |
 | Kaiser Permanente | [RN Case Manager, Oncology (Per Diem, Days)](https://nursingjobs.now/jobs/kaiser-permanente/rn-case-manager-oncology-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR | $56.74-$84.16/hr | Dec 30 |
 | LifePoint Health | [RN Case Manager Behavioral Health - PRN](https://nursingjobs.now/jobs/lifepoint-health/rn-case-manager-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Danville, VA |  | Dec 30 |
-| Providence | [Care Manager RN - Per Diem - Day](https://nursingjobs.now/jobs/providence/care-manager-rn-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Petaluma, CA and 2 more | $57.28-$101/hr | Dec 30 |
 | UMass Memorial Health | [RN, Case Manager, Per Diem](https://nursingjobs.now/jobs/umass-memorial-health/rn-case-manager-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Southbridge, MA | $42.96-$77.32/hr | Dec 30 |
 | UnitedHealth Group | [Case Manager RN - Per Diem, Supporting ProHealth Care WI](https://nursingjobs.now/jobs/unitedhealth-group/case-manager-rn-per-diem-supporting-prohealth-care-wi?utm_source=github&utm_medium=per-diem-jobs-list) | Waukesha, WI | $29-$52/hr | Dec 30 |
 | Beth Israel Lahey Health | [Per Diem Nurse Case Manager](https://nursingjobs.now/jobs/beth-israel-lahey-health/per-diem-nurse-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Exeter, NH |  | Dec 29 |

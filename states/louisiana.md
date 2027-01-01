@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Louisiana (2027)"
-description: "161 open per diem and PRN jobs in Louisiana, at FMOL Health, LCMC Health, Ochsner Health and others, with the pay each posting states. Updated every day."
+description: "161 open per diem and PRN jobs in Louisiana, at FMOL Health, Ochsner Health, LCMC Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Louisiana (2027)

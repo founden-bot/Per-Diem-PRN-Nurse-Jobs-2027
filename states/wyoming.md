@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Wyoming (2027)"
-description: "21 open per diem and PRN jobs in Wyoming, at Life Care Centers of America, Campbell County Health, Concentric Healthcare Solutions and others, with the pay each posting states. Updated every day."
+description: "21 open per diem and PRN jobs in Wyoming, at Life Care Centers of America, Campbell County Health, Village Caregiving and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Wyoming (2027)

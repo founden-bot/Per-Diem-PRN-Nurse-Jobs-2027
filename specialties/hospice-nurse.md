@@ -1,11 +1,11 @@
 ---
 title: "Per Diem (PRN) Hospice Nurse Jobs (2027)"
-description: "69 open jobs whose title says Hospice nurse, with the place and the pay each posting states. Updated every day."
+description: "70 open jobs whose title says Hospice nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Hospice Nurse Jobs (2027)
 
-**69 open jobs whose title names this work, in 38 states. Updated Dec 31, 2026.**
+**70 open jobs whose title names this work, in 38 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -58,6 +58,7 @@ description: "69 open jobs whose title says Hospice nurse, with the place and th
 | UnitedHealth Group | [Hospice Registered Nurse-PRN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, LA and 3 more | $21.70-$53.15/hr | Dec 18 |
 | UnitedHealth Group | [Weekend RN PRN Hospice](https://nursingjobs.now/jobs/unitedhealth-group/weekend-rn-prn-hospice?utm_source=github&utm_medium=per-diem-jobs-list) | Springdale, AR | $37.40-$56.10/hr | Dec 18 |
 | Addus HomeCare | [Hospice RN PRN](https://nursingjobs.now/jobs/addus-homecare/hospice-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Richmond, VA |  | Dec 17 |
+| Carteret Health Care | [RN Home Health/Hospice Case Manager](https://nursingjobs.now/jobs/carteret-health-care/rn-home-health-hospice-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Morehead City, NC |  | Dec 17 |
 | Compassus | [PRN Hospice RN Case Manager](https://nursingjobs.now/jobs/compassus/prn-hospice-rn-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Cass City, MI |  | Dec 17 |
 | Duke Health | [Registered Nurse (RN) Hospice, PRN](https://nursingjobs.now/jobs/duke-health/registered-nurse-rn-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Durham, NC |  | Dec 17 |
 | LifeCare Home Health | [PRN On-Call Registered Nurse (RN) – Hospice](https://nursingjobs.now/jobs/lifecare-home-health/prn-on-call-registered-nurse-rn-hospice?utm_source=github&utm_medium=per-diem-jobs-list) | Carrollton, GA |  | Dec 17 |

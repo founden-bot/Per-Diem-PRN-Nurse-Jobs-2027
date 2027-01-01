@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in California (2027)"
-description: "575 open per diem and PRN jobs in California, at Nursa, Adventist Health, PIH Health and others, with the pay each posting states. Updated every day."
+description: "575 open per diem and PRN jobs in California, at Nursa, PIH Health, Adventist Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in California (2027)
@@ -19,8 +19,12 @@ By city: [Los Angeles](../cities/los-angeles-ca.md) (24), [Downey](../cities/dow
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [Care Manager RN - Per Diem - Day](https://nursingjobs.now/jobs/providence/care-manager-rn-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Petaluma, CA and 2 more | $57.28-$101/hr | Dec 30 |
+| Providence | [RN - Med Surg Per-diem Night](https://nursingjobs.now/jobs/providence/rn-med-surg-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list) | Santa Rosa, CA | $74.82-$102.83/hr | Dec 29 |
 | Ro Health | [Registered Nurse (RN) Pediatric School Nurse - Per Diem](https://nursingjobs.now/jobs/ro-health/registered-nurse-rn-pediatric-school-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Chula Vista, CA | $35-$39/hr | Dec 23 |
 | Maxim Healthcare Services | [LVN Homecare – Lemoore Weekend Per Diem](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-homecare-lemoore-weekend-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Lemoore, CA | $35/hr | Dec 22 |
+| Providence | [RN - Float Pool - Per Diem Day](https://nursingjobs.now/jobs/providence/rn-float-pool-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Apple Valley, CA and 1 more | $56.25-$95/hr | Dec 17 |
+| Providence | [RN - Emergency- Per Diem- Night](https://nursingjobs.now/jobs/providence/rn-emergency-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list) | Apple Valley, CA | $56.34-$85.55/hr | Dec 16 |
 | Merakey | [Licensed Vocational Nurse](https://nursingjobs.now/jobs/merakey/licensed-vocational-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Sheridan, CA and 1 more |  | Dec 31 |
 | NorthBay Health | [Clinical Nurse II - VCVH 1 West Acute Care (Per Diem, Evening)](https://nursingjobs.now/jobs/northbay-health/clinical-nurse-ii-vcvh-1-west-acute-care-per-diem-evening?utm_source=github&utm_medium=per-diem-jobs-list) | Vacaville, CA | $87.68-$105.73/hr | Dec 31 |
 | Adventist Health | [RN - Outpatient Surgery (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-outpatient-surgery-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bakersfield, CA | $49.60-$73.64/hr | Dec 31 |
@@ -48,7 +52,6 @@ By city: [Los Angeles](../cities/los-angeles-ca.md) (24), [Downey](../cities/dow
 | Concentric Healthcare Solutions | [NICU RN - Days (Per Diem)](https://nursingjobs.now/jobs/concentric-healthcare-solutions/nicu-rn-days-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Lynwood, CA |  | Dec 30 |
 | Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Baldwin Park, CA and 33 more |  | Dec 30 |
 | TLC Nursing Associates | [Per Diem ER Registered Nurse - Torrance, CA](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-er-registered-nurse-torrance-ca?utm_source=github&utm_medium=per-diem-jobs-list) | Torrance, CA | $90/hr | Dec 30 |
-| Providence | [Care Manager RN - Per Diem - Day](https://nursingjobs.now/jobs/providence/care-manager-rn-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Petaluma, CA and 2 more | $57.28-$101/hr | Dec 30 |
 | RestorixHealth | [Registered Nurse (RN) ICU - PRN](https://nursingjobs.now/jobs/restorixhealth/registered-nurse-rn-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Los Angeles, CA |  | Dec 30 |
 | Kaiser Permanente | [Staff RN - Hospital Y5 - MS Oncology - Per Diem Nights](https://nursingjobs.now/jobs/kaiser-permanente/staff-rn-hospital-y5-ms-oncology-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Downey, CA | $71.63-$98.28/hr | Dec 30 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $35.50 per hour - Sacramento, CA](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-35-50-per-hour-sacramento-ca?utm_source=github&utm_medium=per-diem-jobs-list) | Sacramento, CA | $35.50/hr | Dec 30 |
@@ -60,7 +63,6 @@ By city: [Los Angeles](../cities/los-angeles-ca.md) (24), [Downey](../cities/dow
 | Shriners Children's | [Registered Nurse (RN), Outpatient Clinic - Pre Diem](https://nursingjobs.now/jobs/shriners-childrens/registered-nurse-rn-outpatient-clinic-pre-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Pasadena, CA | $49.03-$69.22/hr | Dec 30 |
 | Sutter Health | [Ambulatory Services Nurse II - Circulator Per Diem](https://nursingjobs.now/jobs/sutter-health/ambulatory-services-nurse-ii-circulator-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Santa Barbara, CA | $60.20-$87.29/hr | Dec 30 |
 | UCLA Health | [Per Diem RN - Pediatric Critical Care Transport - Westwood](https://nursingjobs.now/jobs/ucla-health/per-diem-rn-pediatric-critical-care-transport-westwood?utm_source=github&utm_medium=per-diem-jobs-list) | Los Angeles, CA | $96.74/hr | Dec 29 |
-| Providence | [RN - Med Surg Per-diem Night](https://nursingjobs.now/jobs/providence/rn-med-surg-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list) | Santa Rosa, CA | $74.82-$102.83/hr | Dec 29 |
 | Adventist Health | [RN - Labor and Delivery (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-labor-and-delivery-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bakersfield, CA | $49.60-$73.64/hr | Dec 29 |
 | Cross Country Healthcare | [Per Diem Registered Nurse - Intensive Care Unit - Arcadia, CA](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-registered-nurse-intensive-care-unit-arcadia-ca?utm_source=github&utm_medium=per-diem-jobs-list) | Arcadia, CA |  | Dec 29 |
 | Cross Country Healthcare | [Per Diem Registered Nurse - Intensive Care Unit - Los Angeles, CA](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-registered-nurse-intensive-care-unit-los-angeles-ca?utm_source=github&utm_medium=per-diem-jobs-list) | Los Angeles, CA |  | Dec 29 |
@@ -97,8 +99,6 @@ By city: [Los Angeles](../cities/los-angeles-ca.md) (24), [Downey](../cities/dow
 | PIH Health | [RN House Supervisor, Nursing Administration, Per diem, 7pm-7:30am](https://nursingjobs.now/jobs/pih-health/rn-house-supervisor-nursing-administration-per-diem-7pm-7-30am?utm_source=github&utm_medium=per-diem-jobs-list) | Whittier, CA |  | Dec 23 |
 | Cross Country Healthcare | [Per Diem Registered Nurse - Emergency Room - Glendale, CA](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-registered-nurse-emergency-room-glendale-ca?utm_source=github&utm_medium=per-diem-jobs-list) | Glendale, CA |  | Dec 23 |
 | PACS Group | [LVN- PRN](https://nursingjobs.now/jobs/pacs-group/lvn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Walnut Creek, CA and 3 more |  | Dec 23 |
-| Rady Children's Health | [Registered Nurse (RN) Breaker - CVICU (Per Diem - Days - 8hrs)](https://nursingjobs.now/jobs/rady-childrens-health/registered-nurse-rn-breaker-cvicu-per-diem-days-8hrs?utm_source=github&utm_medium=per-diem-jobs-list) | Orange, CA | $73.44-$77.52/hr | Dec 23 |
-| Rady Children's Health | [Registered Nurse (RN) - Cardiovascular ICU (Per Diem - Nights)](https://nursingjobs.now/jobs/rady-childrens-health/registered-nurse-rn-cardiovascular-icu-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Orange, CA | $73.44-$77.52/hr | Dec 23 |
 
 ## Nursing assistants and technicians
 
@@ -106,6 +106,7 @@ By city: [Los Angeles](../cities/los-angeles-ca.md) (24), [Downey](../cities/dow
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [Nursing Assistant Student - Orthopedic - Per Diem - Night](https://nursingjobs.now/jobs/providence/nursing-assistant-student-orthopedic-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list) | Santa Monica, CA | $24/hr | Dec 20 |
 | Adventist Health | [Patient Care Technician, Variable Shift, Per Diem](https://nursingjobs.now/jobs/adventist-health/patient-care-technician-variable-shift-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Willits, CA | $25-$29.56/hr | Dec 31 |
 | Adventist Health | [ED Technician, Per Diem, Variable Shift](https://nursingjobs.now/jobs/adventist-health/ed-technician-per-diem-variable-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Simi Valley, CA and 1 more | $25-$31.36/hr | Dec 30 |
 | Concentric Healthcare Solutions | [CNA - Acute Care](https://nursingjobs.now/jobs/concentric-healthcare-solutions/cna-acute-care?utm_source=github&utm_medium=per-diem-jobs-list) | Upland, CA |  | Dec 30 |
@@ -133,7 +134,6 @@ By city: [Los Angeles](../cities/los-angeles-ca.md) (24), [Downey](../cities/dow
 | Adventist Health | [Certified Nursing Assistant, Per Diem, Day Shift](https://nursingjobs.now/jobs/adventist-health/certified-nursing-assistant-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Sonora, CA | $25-$29.56/hr | Dec 22 |
 | UCLA Health | [Patient Transport Technician (Per Diem) - West Valley](https://nursingjobs.now/jobs/ucla-health/patient-transport-technician-per-diem-west-valley?utm_source=github&utm_medium=per-diem-jobs-list) | Los Angeles, CA | $29.44/hr | Dec 21 |
 | Keck Medicine of USC | [Emergency Room Technician - Emergency Room - Per Diem 12 Hour Night Shift (Union)](https://nursingjobs.now/jobs/keck-medicine-of-usc/emergency-room-technician-emergency-room-per-diem-12-hour-night-shift-union?utm_source=github&utm_medium=per-diem-jobs-list) | Glendale, CA |  | Dec 21 |
-| Providence | [Nursing Assistant Student - Orthopedic - Per Diem - Night](https://nursingjobs.now/jobs/providence/nursing-assistant-student-orthopedic-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list) | Santa Monica, CA | $24/hr | Dec 20 |
 | Alameda Health System | [AHD Certified Nursing Assistant - PB](https://nursingjobs.now/jobs/alameda-health-system/ahd-certified-nursing-assistant-pb?utm_source=github&utm_medium=per-diem-jobs-list) | Alameda, CA | $30.62-$40.78/hr | Dec 17 |
 | Adventist Health | [ED Technician, Variable Shift, Per Diem](https://nursingjobs.now/jobs/adventist-health/ed-technician-variable-shift-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Ukiah, CA | $25.13-$32.30/hr | Dec 16 |
 | NorthBay Health | [Certified Nurse Assistant - NBMC 1800 Acute Care (Per Diem, Evening)](https://nursingjobs.now/jobs/northbay-health/certified-nurse-assistant-nbmc-1800-acute-care-per-diem-evening?utm_source=github&utm_medium=per-diem-jobs-list) | Fairfield, CA | $28.65-$34.85/hr | Dec 16 |

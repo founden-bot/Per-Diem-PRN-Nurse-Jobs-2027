@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Washington (2027)"
-description: "229 open per diem and PRN jobs in Washington, at Nursa, LifePoint Health, Journey Nursing Services and others, with the pay each posting states. Updated every day."
+description: "229 open per diem and PRN jobs in Washington, at Nursa, LifePoint Health, CVS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Washington (2027)

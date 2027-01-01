@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Utah (2027)"
-description: "187 open per diem and PRN jobs in Utah, at Nursa, Intermountain Health, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "187 open per diem and PRN jobs in Utah, at Nursa, Intermountain Health, CVS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Utah (2027)

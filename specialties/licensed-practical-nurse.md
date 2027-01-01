@@ -1,11 +1,11 @@
 ---
 title: "Per Diem (PRN) Licensed Practical Nurse (LPN) Jobs (2027)"
-description: "450 open jobs whose title says licensed practical nurse (LPN), with the place and the pay each posting states. Updated every day."
+description: "451 open jobs whose title says licensed practical nurse (LPN), with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Licensed Practical Nurse (LPN) Jobs (2027)
 
-**450 open jobs whose title names this work, in 49 states. Updated Dec 31, 2026.**
+**451 open jobs whose title names this work, in 49 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -17,6 +17,9 @@ description: "450 open jobs whose title says licensed practical nurse (LPN), wit
 | Maxim Healthcare Services | [LVN Homecare – Lemoore Weekend Per Diem](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-homecare-lemoore-weekend-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Lemoore, CA | $35/hr | Dec 22 |
 | UnitedHealth Group | [LPN Per Diem - Marthaville](https://nursingjobs.now/jobs/unitedhealth-group/lpn-per-diem-marthaville?utm_source=github&utm_medium=per-diem-jobs-list) | Marthaville, LA | $22.90-$34.35/hr | Dec 18 |
 | Sanford Health | [LPN - Licensed Practical Nurse - PRN - Woodland](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-prn-woodland?utm_source=github&utm_medium=per-diem-jobs-list) | Brainerd, MN | $29.00-$36.00/hr | Dec 16 |
+| Mercy | [LPN, Ortho, PRN](https://nursingjobs.now/jobs/mercy/lpn-ortho-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 2 |
+| Providence | [LPN - Long Term Care Per Diem - Seward](https://nursingjobs.now/jobs/providence/lpn-long-term-care-per-diem-seward?utm_source=github&utm_medium=per-diem-jobs-list) | Seward, AK | $32.58-$49.84/hr | Nov 18 |
+| Mercy | [LPN - PRN, Days, Primary Care Clinic](https://nursingjobs.now/jobs/mercy/lpn-prn-days-primary-care-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | Cape Girardeau, MO |  | Nov 17 |
 | Merakey | [Licensed Vocational Nurse](https://nursingjobs.now/jobs/merakey/licensed-vocational-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Sheridan, CA and 1 more |  | Dec 31 |
 | Acadia Healthcare | [LPN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Anchorage, AK and 21 more |  | Dec 30 |
 | Baptist Health (Arkansas) | [LPN](https://nursingjobs.now/jobs/baptist-health-arkansas/lpn?utm_source=github&utm_medium=per-diem-jobs-list) | El Dorado, AR and 2 more |  | Dec 30 |
@@ -160,6 +163,3 @@ description: "450 open jobs whose title says licensed practical nurse (LPN), wit
 | Symbii Home Health | [Licensed Practical Nurse (LPN) Weekends PRN/Part Time / Symbii Home Health & Hospice / Pocatello, ID](https://nursingjobs.now/jobs/symbii-home-health/licensed-practical-nurse-lpn-weekends-prn-part-time-symbii-home-health-hospice-pocatello?utm_source=github&utm_medium=per-diem-jobs-list) | Chubbuck, ID |  | Dec 29 |
 | TerraBella Senior Living | [LPN needed PRN for Luxury Senior Community in Brentwood. $2500 sign on - Brentwood, TN](https://nursingjobs.now/jobs/terrabella-senior-living/lpn-needed-prn-for-luxury-senior-community-in-brentwood-2500-sign-on-brentwood-tn?utm_source=github&utm_medium=per-diem-jobs-list) | Brentwood, TN | $39/hr | Dec 29 |
 | The Waters of Memphis | [LPN Licensed Practical Nurse PRN](https://nursingjobs.now/jobs/the-waters-of-memphis/lpn-licensed-practical-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN |  | Dec 29 |
-| Trinity Health | [Contingent Home care LPN-revisit nurse](https://nursingjobs.now/jobs/trinity-health/contingent-home-care-lpn-revisit-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Watkinsville, GA |  | Dec 29 |
-| University of Mississippi Medical Center | [Fetal Center LPN - PRN](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/fetal-center-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson, MS |  | Dec 29 |
-| White River Health | [Licensed Practical Nurse-Clinic](https://nursingjobs.now/jobs/white-river-health/licensed-practical-nurse-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | AR and 1 more |  | Dec 29 |

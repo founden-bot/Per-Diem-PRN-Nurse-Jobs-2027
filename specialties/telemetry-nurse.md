@@ -1,11 +1,11 @@
 ---
 title: "Per Diem (PRN) Tele Nurse Jobs (2027)"
-description: "55 open jobs whose title says Tele nurse, with the place and the pay each posting states. Updated every day."
+description: "57 open jobs whose title says Tele nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Tele Nurse Jobs (2027)
 
-**55 open jobs whose title names this work, in 25 states. Updated Dec 31, 2026.**
+**57 open jobs whose title names this work, in 25 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -14,7 +14,9 @@ description: "55 open jobs whose title says Tele nurse, with the place and the p
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Geisinger | [RN - Registered Nurse Per Diem - Advanced Acute Care Teaching Telemetry Unit](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-per-diem-advanced-acute-care-teaching-telemetry-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Wilkes-Barre, PA |  | Dec 16 |
+| Mercy | [Registered Nurse - Med Tele (PRN, Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-med-tele-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Cape Girardeau, MO |  | Dec 11 |
 | Geisinger | [RN- Registered Nurse Per Diem- Progressive Care Unit](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-per-diem-progressive-care-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Wilkes-Barre, PA |  | Dec 10 |
+| Mercy | [RN- Cardiac Tele- PRN](https://nursingjobs.now/jobs/mercy/rn-cardiac-tele-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 1 |
 | Baylor Scott & White Health | [RN Neuro PCU Seasonal Days](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-neuro-pcu-seasonal-days?utm_source=github&utm_medium=per-diem-jobs-list) | Grapevine, TX |  | Dec 30 |
 | Baylor Scott & White Health | [RN Neuro PCU Seasonal Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-neuro-pcu-seasonal-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Grapevine, TX |  | Dec 30 |
 | Concentric Healthcare Solutions | [CHMC - RN Tele /MS Float - Per Diem - Day](https://nursingjobs.now/jobs/concentric-healthcare-solutions/chmc-rn-tele-ms-float-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Inglewood, CA |  | Dec 30 |

@@ -19,13 +19,11 @@ By city: [Charlotte](../cities/charlotte-nc.md) (14), [Greensboro](../cities/gre
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Registered Nurse (RN) Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Hickory, NC and 12 more |  | Dec 30 |
-| LifePoint Health | [Registered Nurse (RN) Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Raleigh, NC and 35 more |  | Dec 30 |
-| LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Hickory, NC and 36 more |  | Dec 30 |
-| LifePoint Health | [Registered Nurse (RN) Float Pool](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Hickory, NC and 16 more |  | Dec 29 |
 | UnitedHealth Group | [Hospice Registered Nurse-PRN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bolivia, NC and 3 more | $21.70-$53.15/hr | Dec 18 |
 | Cone Health | [RN LTC Per Diem Annie Penn Nursing Center](https://nursingjobs.now/jobs/cone-health/rn-ltc-per-diem-annie-penn-nursing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Reidsville, NC |  | Dec 16 |
 | LifePoint Health | [Registered Nurse, Medical-Surgical (2nd Medical)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-medical-surgical-2nd-medical?utm_source=github&utm_medium=per-diem-jobs-list) | Rutherfordton, NC |  | Nov 19 |
+| LifePoint Health | [Registered Nurse (RN) Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Hickory, NC and 12 more |  | Dec 30 |
+| LifePoint Health | [Registered Nurse (RN) Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Raleigh, NC and 35 more |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) House Supervisor PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-house-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wilson, NC and 5 more |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Apex, NC and 42 more |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Louisburg, NC and 27 more |  | Dec 30 |
@@ -38,6 +36,7 @@ By city: [Charlotte](../cities/charlotte-nc.md) (14), [Greensboro](../cities/gre
 | Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | High Point, NC and 41 more |  | Dec 30 |
 | Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, NC and 17 more |  | Dec 30 |
 | VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Charlotte, NC and 32 more |  | Dec 30 |
+| LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Hickory, NC and 36 more |  | Dec 30 |
 | Acadia Healthcare | [LPN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Pinehurst, NC and 21 more |  | Dec 30 |
 | Cone Health | [Urgent Care Greensboro PRN RN](https://nursingjobs.now/jobs/cone-health/urgent-care-greensboro-prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 30 |
 | Favorite Healthcare Staffing | [Licensed Practical Nurse - Charlotte, NC](https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-charlotte-nc?utm_source=github&utm_medium=per-diem-jobs-list) | Charlotte, NC | $37-$38/hr | Dec 30 |
@@ -46,6 +45,7 @@ By city: [Charlotte](../cities/charlotte-nc.md) (14), [Greensboro](../cities/gre
 | Saber Health Group | [Licensed Practical Nurse LPN](https://nursingjobs.now/jobs/saber-health-group/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Dunn, NC and 182 more |  | Dec 30 |
 | Catawba Valley Health System | [Registered Nurse Labor and Delivery / Birthing Center / PRN / Nights / 7p-7a](https://nursingjobs.now/jobs/catawba-valley-health-system/registered-nurse-labor-and-delivery-birthing-center-prn-nights-7p-7a?utm_source=github&utm_medium=per-diem-jobs-list) | Hickory, NC |  | Dec 29 |
 | Duke Health | [RN CDU - PRN](https://nursingjobs.now/jobs/duke-health/rn-cdu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Durham, NC |  | Dec 29 |
+| LifePoint Health | [Registered Nurse (RN) Float Pool](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Hickory, NC and 16 more |  | Dec 29 |
 | Cone Health | [Nursing Secretary](https://nursingjobs.now/jobs/cone-health/nursing-secretary?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 29 |
 | Advocate Health | [Registered Nurse (RN) - Med/Surg PRN Days](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-med-surg-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Wadesboro, NC | $38.20-$57.30/hr | Dec 29 |
 | BAART Programs | [Dispensing Nurse - LPN](https://nursingjobs.now/jobs/baart-programs/dispensing-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Durham, NC and 5 more |  | Dec 29 |
@@ -85,7 +85,6 @@ By city: [Charlotte](../cities/charlotte-nc.md) (14), [Greensboro](../cities/gre
 | Humana | [Home Health Licensed Practical Nurse PRN](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lillington, NC and 17 more | $47,700-$87,600/yr | Dec 21 |
 | Liberty Healthcare Management | [Hospice Licensed Practical Nurse](https://nursingjobs.now/jobs/liberty-healthcare-management/hospice-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Southern Pines, NC and 3 more |  | Dec 21 |
 | Liberty Healthcare Management | [Registered Nurse - Three Rivers Health and Rehabilitation Center](https://nursingjobs.now/jobs/liberty-healthcare-management/registered-nurse-three-rivers-health-and-rehabilitation-center?utm_source=github&utm_medium=per-diem-jobs-list) | Windsor, NC |  | Dec 21 |
-| LifePoint Health | [Registered Nurse (RN) Float Pool- PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sylva, NC and 4 more |  | Dec 18 |
 | BAYADA Home Health Care | [Registered Nurse, Per Diem, Hospice](https://nursingjobs.now/jobs/bayada/registered-nurse-per-diem-hospice?utm_source=github&utm_medium=per-diem-jobs-list) | Salisbury, NC |  | Dec 18 |
 | Advocate Health | [Registered Nurse (RN) - Endoscopy PRN](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-endoscopy-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Charlotte, NC | $38.20-$57.30/hr | Dec 18 |
 | Eden Rehabilitation and Healthcare | [LPN Licensed Practical Nurse PRN](https://nursingjobs.now/jobs/eden-rehabilitation-and-healthcare/lpn-licensed-practical-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Eden, NC | $26-$33/hr | Dec 18 |
@@ -99,6 +98,7 @@ By city: [Charlotte](../cities/charlotte-nc.md) (14), [Greensboro](../cities/gre
 | Novant Health | [Registered Nurse - PRN Labor and Delivery](https://nursingjobs.now/jobs/novant-health/registered-nurse-prn-labor-and-delivery?utm_source=github&utm_medium=per-diem-jobs-list) | Charlotte, NC |  | Dec 17 |
 | AdventHealth | [Seasonal RN - Emergency Department](https://nursingjobs.now/jobs/adventhealth/seasonal-rn-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Hendersonville, NC | $55/hr | Dec 17 |
 | Cone Health | [Registered Nurse- Per Diem Days](https://nursingjobs.now/jobs/cone-health/registered-nurse-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, NC |  | Dec 17 |
+| Carteret Health Care | [RN Home Health/Hospice Case Manager](https://nursingjobs.now/jobs/carteret-health-care/rn-home-health-hospice-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Morehead City, NC |  | Dec 17 |
 
 ## Nursing assistants and technicians
 

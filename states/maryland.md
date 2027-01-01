@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Maryland (2027)"
-description: "113 open per diem and PRN jobs in Maryland, at University of Maryland Medical System, GBMC HealthCare, WVU Medicine and others, with the pay each posting states. Updated every day."
+description: "113 open per diem and PRN jobs in Maryland, at University of Maryland Medical System, GBMC HealthCare, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Maryland (2027)

@@ -35,6 +35,7 @@ https://founden-bot.github.io/Per-Diem-PRN-Nurse-Jobs-2027/cities/burlington-nc.
 https://founden-bot.github.io/Per-Diem-PRN-Nurse-Jobs-2027/cities/butte-mt.html
 https://founden-bot.github.io/Per-Diem-PRN-Nurse-Jobs-2027/cities/cambridge-ma.html
 https://founden-bot.github.io/Per-Diem-PRN-Nurse-Jobs-2027/cities/camden-nj.html
+https://founden-bot.github.io/Per-Diem-PRN-Nurse-Jobs-2027/cities/cape-girardeau-mo.html
 https://founden-bot.github.io/Per-Diem-PRN-Nurse-Jobs-2027/cities/chandler-az.html
 https://founden-bot.github.io/Per-Diem-PRN-Nurse-Jobs-2027/cities/charleston-sc.html
 https://founden-bot.github.io/Per-Diem-PRN-Nurse-Jobs-2027/cities/charlotte-nc.html
@@ -324,7 +325,6 @@ https://founden-bot.github.io/Per-Diem-PRN-Nurse-Jobs-2027/employers/favorite-st
 https://founden-bot.github.io/Per-Diem-PRN-Nurse-Jobs-2027/employers/felician-sisters-of-north-america.html
 https://founden-bot.github.io/Per-Diem-PRN-Nurse-Jobs-2027/employers/fmol-health.html
 https://founden-bot.github.io/Per-Diem-PRN-Nurse-Jobs-2027/employers/forrest-general-hospital.html
-https://founden-bot.github.io/Per-Diem-PRN-Nurse-Jobs-2027/employers/freeman-health-system.html
 https://founden-bot.github.io/Per-Diem-PRN-Nurse-Jobs-2027/employers/gbmc-healthcare.html
 https://founden-bot.github.io/Per-Diem-PRN-Nurse-Jobs-2027/employers/geisinger.html
 https://founden-bot.github.io/Per-Diem-PRN-Nurse-Jobs-2027/employers/gohealth-urgent-care.html

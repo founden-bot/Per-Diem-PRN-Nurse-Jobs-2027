@@ -19,7 +19,9 @@ By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (33), [Tulsa](../cities/
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [RN – Emergency Department (ED) – GIG/PRN / $40/Hr + Shift Incentives](https://nursingjobs.now/jobs/mercy/rn-emergency-department-ed-gig-prn-40-hr-shift-incentives?utm_source=github&utm_medium=per-diem-jobs-list) | Ada, OK | $40/hr | Dec 29 |
 | UnitedHealth Group | [RN Hospice PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Tulsa, OK | $75,620-$113,430/yr | Dec 23 |
+| Mercy | [Registered Nurse - OB Emergency Department / PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-ob-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK |  | Dec 4 |
 | LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK and 42 more |  | Dec 30 |
 | Health Advocates Network | [RN - Dialysis](https://nursingjobs.now/jobs/health-advocates-network/rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK and 5 more |  | Dec 30 |
 | Concentric Healthcare Solutions | [Per Diem - RN - Progressive Care (PCU) (Days) Norman, OK](https://nursingjobs.now/jobs/concentric-healthcare-solutions/per-diem-rn-progressive-care-pcu-days-norman-ok?utm_source=github&utm_medium=per-diem-jobs-list) | Norman, OK |  | Dec 30 |
@@ -29,7 +31,6 @@ By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (33), [Tulsa](../cities/
 | LifePoint Health | [Registered Nurse (RN) Float Pool](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK and 16 more |  | Dec 29 |
 | Cross Country Healthcare | [Per Diem Registered Nurse - Medical Surgical - Oklahoma City, OK](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-registered-nurse-medical-surgical-oklahoma-city-ok?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK |  | Dec 29 |
 | Elara Caring | [PRN LPN Home Health](https://nursingjobs.now/jobs/elara-caring/prn-lpn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK and 3 more |  | Dec 29 |
-| Mercy | [RN – Emergency Department (ED) – GIG/PRN / $40/Hr + Shift Incentives](https://nursingjobs.now/jobs/mercy/rn-emergency-department-ed-gig-prn-40-hr-shift-incentives?utm_source=github&utm_medium=per-diem-jobs-list) | Ada, OK | $40/hr | Dec 29 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Assisted Living, Memory Care $29.61 per hour - Oklahoma City, OK](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-assisted-living-memory-care-29-61-per-hour-oklahoma?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK | $29.61/hr | Dec 29 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Assisted Living, Memory Care $32.87 per hour - Oklahoma City, OK](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-assisted-living-memory-care-32-87-per-hour-oklahoma?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK | $32.87/hr | Dec 29 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - LTACH $50.71 per hour - Oklahoma City Central Oklahoma City, OK](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-ltach-50-71-per-hour-oklahoma-city-central-oklahoma?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City Central Oklahoma City, OK | $50.71/hr | Dec 29 |
@@ -76,7 +77,6 @@ By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (33), [Tulsa](../cities/
 | Universal Health Services | [LPN- Acute Rehab-PRN-Varried Shifts](https://nursingjobs.now/jobs/universal-health-services/lpn-acute-rehab-prn-varried-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Enid, OK |  | Dec 4 |
 | INTEGRIS Health | [RN PRN - IMC Stepdown](https://nursingjobs.now/jobs/integris-health/rn-prn-imc-stepdown?utm_source=github&utm_medium=per-diem-jobs-list) | Yukon, OK and 1 more |  | Dec 4 |
 | Mercy | [Registered Nurse - Labor & Birth / Nights, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-labor-birth-nights-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK |  | Dec 4 |
-| Mercy | [Registered Nurse - OB Emergency Department / PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-ob-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK |  | Dec 4 |
 | RestorixHealth | [Wound Care Nurse - RN - Floater -PRN](https://nursingjobs.now/jobs/restorixhealth/wound-care-nurse-rn-floater-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Shattuck, OK and 4 more |  | Dec 2 |
 | Option Care Health | [Infusion RN - Per Diem - OKC](https://nursingjobs.now/jobs/option-care-health/infusion-rn-per-diem-okc?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK | $34.95-$58.25/hr | Dec 1 |
 | Stillwater Medical | [Registered Nurse, ICU](https://nursingjobs.now/jobs/stillwater-medical/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Stillwater, OK |  | Dec 1 |
@@ -124,10 +124,10 @@ By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (33), [Tulsa](../cities/
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [(PRN) Physician Assistant or Nurse Practitioner - Emergency Medicine - Oklahoma City](https://nursingjobs.now/jobs/mercy/prn-physician-assistant-or-nurse-practitioner-emergency-medicine-oklahoma-city?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK |  | Dec 4 |
 | Ascension Recovery Services | [Nurse Practitioner PRN](https://nursingjobs.now/jobs/ascension-recovery-services/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Pawnee, OK and 1 more |  | Dec 23 |
 | SynergenX Health Holdings | [Family Nurse Practitioner or Physician Assistant PRN](https://nursingjobs.now/jobs/synergenx-health-holdings/family-nurse-practitioner-or-physician-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Edmond, OK and 1 more |  | Dec 21 |
 | Integrity Care Group | [PMHNP PRN- Nursing Home Setting](https://nursingjobs.now/jobs/integrity-care-group/pmhnp-prn-nursing-home-setting?utm_source=github&utm_medium=per-diem-jobs-list) | Oakley, OK and 3 more |  | Dec 4 |
-| Mercy | [(PRN) Physician Assistant or Nurse Practitioner - Emergency Medicine - Oklahoma City](https://nursingjobs.now/jobs/mercy/prn-physician-assistant-or-nurse-practitioner-emergency-medicine-oklahoma-city?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK |  | Dec 4 |
 | Ardent Health | [PRN Hepato-Pancreato-Biliary Surgery / Colorectal Nurse Practitioner in Tulsa, OK](https://nursingjobs.now/jobs/ardent-health/prn-hepato-pancreato-biliary-surgery-colorectal-nurse-practitioner-in-tulsa-ok?utm_source=github&utm_medium=per-diem-jobs-list) | Tulsa, OK |  | Dec 2 |
 | Compassus | [Hospice Nurse Practitioner- PRN](https://nursingjobs.now/jobs/compassus/hospice-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Cushing, OK |  | Nov 17 |
 | INTEGRIS Health | [PMHNP - PRN - Arcadia Trails Center for Addiction Recovery - Edmond, OK](https://nursingjobs.now/jobs/integris-health/pmhnp-prn-arcadia-trails-center-for-addiction-recovery-edmond-ok?utm_source=github&utm_medium=per-diem-jobs-list) | Edmond, OK |  | Nov 16 |

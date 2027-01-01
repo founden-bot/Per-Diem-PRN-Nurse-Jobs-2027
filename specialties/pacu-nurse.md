@@ -13,6 +13,7 @@ description: "55 open jobs whose title says PACU nurse, with the place and the p
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [RN - Pre-OP/Post-OP - PRN - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-pre-op-post-op-prn-mercy-jefferson?utm_source=github&utm_medium=per-diem-jobs-list) | Festus, MO |  | Dec 28 |
 | Baptist Memorial Health Care | [RN-PRN II-5 North- Pre/Post Op](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-5-north-pre-post-op?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN |  | Dec 30 |
 | Beth Israel Lahey Health | [Registered Nurse (PACU, Per Diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-pacu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Milton, MA and 2 more | $36-$95.37/hr | Dec 30 |
 | Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Gadsden, AL and 22 more |  | Dec 30 |
@@ -28,7 +29,6 @@ description: "55 open jobs whose title says PACU nurse, with the place and the p
 | Hudson Regional Health | [RN-Same Day Surgery (Per Diem II, Varied shift)](https://nursingjobs.now/jobs/hudson-regional-health/rn-same-day-surgery-per-diem-ii-varied-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bayonne, NJ | $62.13-$84.04/hr | Dec 29 |
 | Ochsner LSU Health System of North Louisiana | [RN - Day Surgery - St. Mary - PRN](https://nursingjobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/rn-day-surgery-st-mary-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Shreveport, Louisiana |  | Dec 29 |
 | LifePoint Health | [Registered Nurse (RN) PACU PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pacu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Versailles, KY and 2 more |  | Dec 28 |
-| Mercy | [RN - Pre-OP/Post-OP - PRN - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-pre-op-post-op-prn-mercy-jefferson?utm_source=github&utm_medium=per-diem-jobs-list) | Festus, MO |  | Dec 28 |
 | Methodist Health System (Dallas) | [Registered Nurse - PACU - PRN Tier 2](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-pacu-prn-tier-2?utm_source=github&utm_medium=per-diem-jobs-list) | Dallas, Texas |  | Dec 28 |
 | Saint Luke's Health System | [Registered Nurse - PreOp/PACU PRN](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-preop-pacu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO |  | Dec 28 |
 | AdventHealth | [Registered Nurse Same Day Surgery](https://nursingjobs.now/jobs/adventhealth/registered-nurse-same-day-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | La Grange, IL and 2 more | $33.94-$57.08/hr | Dec 27 |

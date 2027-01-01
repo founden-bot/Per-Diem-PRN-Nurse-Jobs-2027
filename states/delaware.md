@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Delaware (2027)"
-description: "27 open per diem and PRN jobs in Delaware, at Bayhealth, Universal Health Services, Nemours Children's Health and others, with the pay each posting states. Updated every day."
+description: "27 open per diem and PRN jobs in Delaware, at Bayhealth, ChristianaCare, Nemours Children's Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Delaware (2027)

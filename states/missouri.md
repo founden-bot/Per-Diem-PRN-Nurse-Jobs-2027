@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Missouri (2027)"
-description: "219 open per diem and PRN jobs in Missouri, at Nursa, Mercy, MU Health Care and others, with the pay each posting states. Updated every day."
+description: "219 open per diem and PRN jobs in Missouri, at Mercy, Nursa, MU Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Missouri (2027)
@@ -11,7 +11,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New per diem and PRN jobs in Missouri by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MO&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [St. Louis](../cities/st-louis-mo.md) (24), [Independence](../cities/independence-mo.md) (15), [Springfield](../cities/springfield-mo.md) (12), [Kansas City](../cities/kansas-city-mo.md) (10), [Bolivar](../cities/bolivar-mo.md) (5), [Columbia](../cities/columbia-mo.md) (5), [Liberty](../cities/liberty-mo.md) (5)
+By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/independence-mo.md) (14), [Kansas City](../cities/kansas-city-mo.md) (10), [Springfield](../cities/springfield-mo.md) (10), [Bolivar](../cities/bolivar-mo.md) (5), [Cape Girardeau](../cities/cape-girardeau-mo.md) (5), [Columbia](../cities/columbia-mo.md) (5), [Liberty](../cities/liberty-mo.md) (5)
 
 ## RNs and LPNs
 
@@ -19,7 +19,22 @@ By city: [St. Louis](../cities/st-louis-mo.md) (24), [Independence](../cities/in
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [RN - Pre-OP/Post-OP - PRN - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-pre-op-post-op-prn-mercy-jefferson?utm_source=github&utm_medium=per-diem-jobs-list) | Festus, MO |  | Dec 28 |
+| Mercy | [RN - Co-Worker Health (PRN Days)](https://nursingjobs.now/jobs/mercy/rn-co-worker-health-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 23 |
+| Mercy | [Registered Nurse (RN) - Pain Management & Spine Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 22 |
 | The University of Kansas Health System | [PRN Registered Nurse (RN) - Surgical OR](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
+| Mercy | [Registered Nurse-PRN- Mercy St. Francis ER](https://nursingjobs.now/jobs/mercy/registered-nurse-prn-mercy-st-francis-er?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain View, MO |  | Dec 17 |
+| Mercy | [Registered Nurse (RN) - Wound Care Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-wound-care-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 16 |
+| Mercy | [Registered Nurse -Washington Pain Therapy Clinic- PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-washington-pain-therapy-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, MO |  | Dec 15 |
+| Mercy | [Registered Nurse - Med Tele (PRN, Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-med-tele-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Cape Girardeau, MO |  | Dec 11 |
+| Mercy | [RN - PRN, Night/Evenings, Stoddard ED](https://nursingjobs.now/jobs/mercy/rn-prn-night-evenings-stoddard-ed?utm_source=github&utm_medium=per-diem-jobs-list) | Cape Girardeau, MO |  | Dec 11 |
+| Mercy | [LPN, Ortho, PRN](https://nursingjobs.now/jobs/mercy/lpn-ortho-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 2 |
+| Mercy | [RN- Cardiac Tele- PRN](https://nursingjobs.now/jobs/mercy/rn-cardiac-tele-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 1 |
+| Mercy | [Registered Nurse -PRN-Mercy Aurora ER](https://nursingjobs.now/jobs/mercy/registered-nurse-prn-mercy-aurora-er?utm_source=github&utm_medium=per-diem-jobs-list) | Aurora, MO |  | Nov 25 |
+| Mercy | [Registered Nurse (PRN)](https://nursingjobs.now/jobs/mercy/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Joplin, MO |  | Nov 24 |
+| Mercy | [RN - Cardiac Rehab - PRN - Days](https://nursingjobs.now/jobs/mercy/rn-cardiac-rehab-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, MO |  | Nov 23 |
+| Mercy | [Registered Nurse - PRN ER Aurora](https://nursingjobs.now/jobs/mercy/registered-nurse-prn-er-aurora?utm_source=github&utm_medium=per-diem-jobs-list) | Aurora, MO |  | Nov 20 |
+| Mercy | [LPN - PRN, Days, Primary Care Clinic](https://nursingjobs.now/jobs/mercy/lpn-prn-days-primary-care-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | Cape Girardeau, MO |  | Nov 17 |
 | LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO and 42 more |  | Dec 30 |
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Brookfield, MO and 137 more |  | Dec 30 |
 | MU Health Care | [RN - Maternal Newborn PRN](https://nursingjobs.now/jobs/mu-health-care/rn-maternal-newborn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, MO | $36.40/hr | Dec 30 |
@@ -35,7 +50,6 @@ By city: [St. Louis](../cities/st-louis-mo.md) (24), [Independence](../cities/in
 | Moments Hospice | [PRN Registered Nurse](https://nursingjobs.now/jobs/moments-hospice/prn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 1 more | $75,000-$90,000/yr | Dec 28 |
 | CoxHealth | [Clinic RN - PRN - Cardiac Rehab Branson](https://nursingjobs.now/jobs/coxhealth/clinic-rn-prn-cardiac-rehab-branson?utm_source=github&utm_medium=per-diem-jobs-list) | Branson West, MO |  | Dec 28 |
 | CVS Health | [Cardiopulmonary Patient Educator-Per Diem-Registered Nurse](https://nursingjobs.now/jobs/cvs-health/cardiopulmonary-patient-educator-per-diem-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO and 2 more | $26.01-$62.32/hr | Dec 28 |
-| Mercy | [RN - Pre-OP/Post-OP - PRN - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-pre-op-post-op-prn-mercy-jefferson?utm_source=github&utm_medium=per-diem-jobs-list) | Festus, MO |  | Dec 28 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $37.00 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-37-00-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Independence, MO | $37/hr | Dec 28 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $39.96 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-39-96-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Independence, MO | $39.96/hr | Dec 28 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $41.07 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-41-07-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Independence, MO | $41.07/hr | Dec 28 |
@@ -53,12 +67,10 @@ By city: [St. Louis](../cities/st-louis-mo.md) (24), [Independence](../cities/in
 | LifePoint Health | [Registered Nurse (RN) Rehabilitation PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO and 8 more |  | Dec 23 |
 | CHS (Community Health Systems) | [RN Behavioral Health PRN Nights](https://nursingjobs.now/jobs/chs-community-health-systems/rn-behavioral-health-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Poplar Bluff, MO and 1 more |  | Dec 23 |
 | Elara Caring | [Registered Nurse RN Home Health PRN](https://nursingjobs.now/jobs/elara-caring/registered-nurse-rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Ozark, MO and 4 more |  | Dec 23 |
-| Mercy | [RN - Co-Worker Health (PRN Days)](https://nursingjobs.now/jobs/mercy/rn-co-worker-health-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 23 |
 | Saint Francis Healthcare System | [Registered Nurse (RN) - Level III NICU](https://nursingjobs.now/jobs/saint-francis-healthcare-system/registered-nurse-rn-level-iii-nicu?utm_source=github&utm_medium=per-diem-jobs-list) | Cape Girardeau, MO |  | Dec 23 |
 | MU Health Care | [PRN Registered Nurse (RN) – Keene St. Medical Center Urgent Care – Columbia, MO](https://nursingjobs.now/jobs/mu-health-care/prn-registered-nurse-rn-keene-st-medical-center-urgent-care-columbia-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, MO | $33.75/hr | Dec 22 |
 | Luminary Hospice | [PRN Registered Nurse Case Manager](https://nursingjobs.now/jobs/luminary-hospice/prn-registered-nurse-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO and 7 more |  | Dec 22 |
 | Blessing Hospital | [Clinic Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/blessing-hospital/clinic-licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Hannibal, MO and 2 more | $22.32-$33.48/hr | Dec 22 |
-| Mercy | [Registered Nurse (RN) - Pain Management & Spine Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 22 |
 | University Health (Kansas City) | [PRN Medical Assistant (MA) or Licensed Practical Nurse (LPN)- Clinic Orthopedic](https://nursingjobs.now/jobs/university-health-kansas-city/prn-medical-assistant-ma-or-licensed-practical-nurse-lpn-clinic-orthopedic?utm_source=github&utm_medium=per-diem-jobs-list) | MO |  | Dec 22 |
 | University Health (Kansas City) | [PRN Registered Nurse (RN) - Cardiac Cath lab](https://nursingjobs.now/jobs/university-health-kansas-city/prn-registered-nurse-rn-cardiac-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO |  | Dec 22 |
 | Senior Helpers | [Registered Nurse](https://nursingjobs.now/jobs/senior-helpers/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Lee's Summit, MO and 8 more |  | Dec 21 |
@@ -84,21 +96,9 @@ By city: [St. Louis](../cities/st-louis-mo.md) (24), [Independence](../cities/in
 | Citizens Memorial | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/citizens-memorial/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Stockton, MO and 2 more |  | Dec 17 |
 | Crown Care Center | [PRN LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/crown-care-center/prn-lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Harrisonville, MO |  | Dec 17 |
 | Mercy | [House Supervisor - PRN](https://nursingjobs.now/jobs/mercy/house-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Perryville, MO |  | Dec 17 |
-| Mercy | [Registered Nurse-PRN- Mercy St. Francis ER](https://nursingjobs.now/jobs/mercy/registered-nurse-prn-mercy-st-francis-er?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain View, MO |  | Dec 17 |
 | North Kansas City Hospital | [RN](https://nursingjobs.now/jobs/north-kansas-city-hospital/rn?utm_source=github&utm_medium=per-diem-jobs-list) | North Kansas City, MO |  | Dec 17 |
 | Ozarks Healthcare | [RN- OPS/GI](https://nursingjobs.now/jobs/ozarks-healthcare/rn-ops-gi?utm_source=github&utm_medium=per-diem-jobs-list) | West Plains, MO |  | Dec 17 |
 | BJC HealthCare | [Telemetry (RN) (PRN)](https://nursingjobs.now/jobs/bjc-healthcare/telemetry-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Farmington, MO | $32-$48.28/hr | Dec 16 |
-| Western Missouri Medical Center | [Medical Aesthetics RN (PRN)](https://nursingjobs.now/jobs/western-missouri-medical-center/medical-aesthetics-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Warrensburg, MO |  | Dec 16 |
-| VitalCore Health Strategies | [Registered Nurse](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | St. Charles, MO and 23 more |  | Dec 16 |
-| Elara Caring | [PRN Home Health Registered Nurse](https://nursingjobs.now/jobs/elara-caring/prn-home-health-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Independence, MO and 4 more |  | Dec 16 |
-| Enhabit Home Health & Hospice | [Registered Nurse (RN) - Hospice - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/registered-nurse-rn-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lee's Summit, MO and 36 more |  | Dec 16 |
-| Freeman Health System | [LPN-New Directions (PRN)](https://nursingjobs.now/jobs/freeman-health-system/lpn-new-directions-prn?utm_source=github&utm_medium=per-diem-jobs-list) | OC New Directions, MO |  | Dec 16 |
-| Freeman Health System | [RN / PACU - OR Main / Freeman Springdale / PRN](https://nursingjobs.now/jobs/freeman-health-system/rn-pacu-or-main-freeman-springdale-prn?utm_source=github&utm_medium=per-diem-jobs-list) | MO |  | Dec 16 |
-| Mercy | [Registered Nurse (RN) - Wound Care Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-wound-care-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 16 |
-| Perimeter Healthcare | [Registered Nurse RN-FT& PRN](https://nursingjobs.now/jobs/perimeter-healthcare/registered-nurse-rn-ft-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO |  | Dec 16 |
-| BJC HealthCare | [Clinical Nurse - Pediatric After Hours Convenient Care, PRN](https://nursingjobs.now/jobs/bjc-healthcare/clinical-nurse-pediatric-after-hours-convenient-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO | $32-$48.28/hr | Dec 15 |
-| LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation - PRN](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO and 1 more |  | Dec 15 |
-| BAYADA Home Health Care | [PRN/Part Time RN - Registered Nurse](https://nursingjobs.now/jobs/bayada/prn-part-time-rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Branson, MO |  | Dec 15 |
 
 ## Nursing assistants and technicians
 
@@ -155,8 +155,8 @@ By city: [St. Louis](../cities/st-louis-mo.md) (24), [Independence](../cities/in
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| VitalCore Health Strategies | [PA / NP / APRN](https://nursingjobs.now/jobs/vitalcore-health-strategies/pa-np-aprn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Charles, MO and 2 more |  | Dec 30 |
 | Mercy | [PRN Nurse Anesthetist - Mercy Hospital Perry, Perryville, MO](https://nursingjobs.now/jobs/mercy/prn-nurse-anesthetist-mercy-hospital-perry-perryville-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Perryville, MO |  | Dec 28 |
+| VitalCore Health Strategies | [PA / NP / APRN](https://nursingjobs.now/jobs/vitalcore-health-strategies/pa-np-aprn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Charles, MO and 2 more |  | Dec 30 |
 | Shriners Children's | [Advanced Practice Provider - Nurse Practitioner or Physician Assistant](https://nursingjobs.now/jobs/shriners-childrens/advanced-practice-provider-nurse-practitioner-or-physician-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 5 more |  | Dec 18 |
 | Citizens Memorial | [Nurse Practitioner or Physician Assistant / PRN / Bolivar](https://nursingjobs.now/jobs/citizens-memorial/nurse-practitioner-or-physician-assistant-prn-bolivar?utm_source=github&utm_medium=per-diem-jobs-list) | Bolivar, MO |  | Dec 17 |
 | Saint Luke's Health System | [Anesthetist PRN](https://nursingjobs.now/jobs/saint-lukes-health-system/anesthetist-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO and 1 more |  | Dec 17 |

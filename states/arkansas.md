@@ -19,6 +19,8 @@ By city: [Little Rock](../cities/little-rock-ar.md) (16), [Mountain Home](../cit
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [Registered Nurse - ICU (PRN)](https://nursingjobs.now/jobs/mercy/registered-nurse-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rogers, AR |  | Dec 29 |
+| Mercy | [RN - Interventional Radiology - PRN](https://nursingjobs.now/jobs/mercy/rn-interventional-radiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rogers, AR |  | Dec 10 |
 | LifePoint Health | [Registered Nurse (RN) Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Russellville, AR and 12 more |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Benton, AR and 35 more |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Smith, AR and 42 more |  | Dec 30 |
@@ -37,7 +39,6 @@ By city: [Little Rock](../cities/little-rock-ar.md) (16), [Mountain Home](../cit
 | White River Health | [Licensed Practical Nurse-Clinic](https://nursingjobs.now/jobs/white-river-health/licensed-practical-nurse-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | AR and 1 more |  | Dec 29 |
 | Baptist Health (Arkansas) | [Clinic Nurse LPN](https://nursingjobs.now/jobs/baptist-health-arkansas/clinic-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR and 3 more |  | Dec 29 |
 | Baptist Health (Arkansas) | [RN Specialty Labor and Delivery](https://nursingjobs.now/jobs/baptist-health-arkansas/rn-specialty-labor-and-delivery?utm_source=github&utm_medium=per-diem-jobs-list) | Monticello, AR and 2 more |  | Dec 29 |
-| Mercy | [Registered Nurse - ICU (PRN)](https://nursingjobs.now/jobs/mercy/registered-nurse-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rogers, AR |  | Dec 29 |
 | University of Arkansas for Medical Sciences | [RN - Emergency Department IHA+ PRN](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-emergency-department-iha-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR | $75/hr | Dec 29 |
 | University of Arkansas for Medical Sciences | [RN PRN - Infusion B](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-prn-infusion-b?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR |  | Dec 29 |
 | StoneBridge Senior Living | [LPN-PRN](https://nursingjobs.now/jobs/stonebridge-senior-living/lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Conway, AR |  | Dec 28 |
@@ -78,7 +79,6 @@ By city: [Little Rock](../cities/little-rock-ar.md) (16), [Mountain Home](../cit
 | Saint Bernards Medical Center | [RN - Med/Surg - CROSSRIDGE](https://nursingjobs.now/jobs/saint-bernards-medical-center/rn-med-surg-crossridge?utm_source=github&utm_medium=per-diem-jobs-list) | Wynne, AR |  | Dec 11 |
 | University of Arkansas for Medical Sciences | [RN PRN Pre-Op/PACU (UAMS Health Benton/Bryant)](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-prn-pre-op-pacu-uams-health-benton-bryant?utm_source=github&utm_medium=per-diem-jobs-list) | AR and 1 more |  | Dec 11 |
 | Baxter Health | [Registered Nurse (RN) Staff - Surgery](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 10 |
-| Mercy | [RN - Interventional Radiology - PRN](https://nursingjobs.now/jobs/mercy/rn-interventional-radiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rogers, AR |  | Dec 10 |
 | Baxter Health | [Registered Nurse (RN) Staff - 3 West Medical](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-3-west-medical?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 9 |
 | Baxter Health | [Registered Nurse (RN) Staff - 4 South Cardiac/Medical/Surgical Step Down](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-4-south-cardiac-medical-surgical-step-down?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 9 |
 | Baxter Health | [Registered Nurse (RN) Staff - Women's & Newborn Care Center](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-women-s-newborn-care-center?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 9 |

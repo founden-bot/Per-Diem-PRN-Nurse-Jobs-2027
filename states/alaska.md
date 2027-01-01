@@ -19,7 +19,9 @@ By city: [Anchorage](../cities/anchorage-ak.md) (10)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [RN - Long Term Care Per Diem - Kodiak](https://nursingjobs.now/jobs/providence/rn-long-term-care-per-diem-kodiak?utm_source=github&utm_medium=per-diem-jobs-list) | Kodiak, AK | $47.36-$71.04/hr | Dec 2 |
 | Providence | [RN - Long Term Care Per Diem - Seward](https://nursingjobs.now/jobs/providence/rn-long-term-care-per-diem-seward?utm_source=github&utm_medium=per-diem-jobs-list) | Seward, AK | $43.82-$68.03/hr | Nov 18 |
+| Providence | [LPN - Long Term Care Per Diem - Seward](https://nursingjobs.now/jobs/providence/lpn-long-term-care-per-diem-seward?utm_source=github&utm_medium=per-diem-jobs-list) | Seward, AK | $32.58-$49.84/hr | Nov 18 |
 | CHS (Community Health Systems) | [RN Forensic PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-forensic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Palmer, AK |  | Dec 30 |
 | Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Ketchikan, AK and 22 more |  | Dec 30 |
 | Acadia Healthcare | [LPN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Anchorage, AK and 21 more |  | Dec 30 |
@@ -29,10 +31,8 @@ By city: [Anchorage](../cities/anchorage-ak.md) (10)
 | Alaska Native Tribal Health Consortium | [Registered Nurse II - Mother & Baby - PRN](https://nursingjobs.now/jobs/alaska-native-tribal-health-consortium/registered-nurse-ii-mother-baby-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Anchorage, AK |  | Dec 21 |
 | Alaska Native Tribal Health Consortium | [Registered Nurse II - PICU - PRN](https://nursingjobs.now/jobs/alaska-native-tribal-health-consortium/registered-nurse-ii-picu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Anchorage, AK |  | Dec 21 |
 | Central Peninsula Hospital | [RN - Obstetrics](https://nursingjobs.now/jobs/central-peninsula-hospital/rn-obstetrics?utm_source=github&utm_medium=per-diem-jobs-list) | Soldotna, AK |  | Dec 14 |
-| Providence | [RN - Long Term Care Per Diem - Kodiak](https://nursingjobs.now/jobs/providence/rn-long-term-care-per-diem-kodiak?utm_source=github&utm_medium=per-diem-jobs-list) | Kodiak, AK | $47.36-$71.04/hr | Dec 2 |
 | Central Peninsula Hospital | [LPN - LTC](https://nursingjobs.now/jobs/central-peninsula-hospital/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Soldotna, AK |  | Dec 1 |
 | Central Peninsula Hospital | [RN - LTC Heritage Place](https://nursingjobs.now/jobs/central-peninsula-hospital/rn-ltc-heritage-place?utm_source=github&utm_medium=per-diem-jobs-list) | Soldotna, AK |  | Dec 1 |
-| Providence | [LPN - Long Term Care Per Diem - Seward](https://nursingjobs.now/jobs/providence/lpn-long-term-care-per-diem-seward?utm_source=github&utm_medium=per-diem-jobs-list) | Seward, AK | $32.58-$49.84/hr | Nov 18 |
 
 ## Nursing assistants and technicians
 

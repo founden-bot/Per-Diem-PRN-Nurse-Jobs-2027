@@ -13,6 +13,7 @@ description: "82 open jobs whose title says Med-surg nurse, with the place and t
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [RN - Med Surg Per-diem Night](https://nursingjobs.now/jobs/providence/rn-med-surg-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list) | Santa Rosa, CA | $74.82-$102.83/hr | Dec 29 |
 | ChristianaCare | [Registered Nurse - Per Diem - Med/Surg](https://nursingjobs.now/jobs/christianacare/registered-nurse-per-diem-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Elkton, MD | $52/hr | Dec 21 |
 | ChristianaCare | [Registered Nurse - Per Diem - Med/Surg OVERNIGHT](https://nursingjobs.now/jobs/christianacare/registered-nurse-per-diem-med-surg-overnight?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, DE | $54/hr | Dec 7 |
 | LifePoint Health | [Registered Nurse, Medical-Surgical (2nd Medical)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-medical-surgical-2nd-medical?utm_source=github&utm_medium=per-diem-jobs-list) | Rutherfordton, NC |  | Nov 19 |
@@ -40,7 +41,6 @@ description: "82 open jobs whose title says Med-surg nurse, with the place and t
 | Cross Country Healthcare | [Per Diem Registered Nurse - Medical Surgical - Oklahoma City, OK](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-registered-nurse-medical-surgical-oklahoma-city-ok?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK |  | Dec 29 |
 | Jackson Health System | [Registered Nurse, Medical Surgical, Per Diem, Nights](https://nursingjobs.now/jobs/jackson-health-system/registered-nurse-medical-surgical-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Miami, FL |  | Dec 29 |
 | Nursa | [Per Diem Registered Nurse RN - Medical Surgical $56.70 per hour - Oxford, OH](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-medical-surgical-56-70-per-hour-oxford-oh?utm_source=github&utm_medium=per-diem-jobs-list) | Oxford, OH | $56.70/hr | Dec 29 |
-| Providence | [RN - Med Surg Per-diem Night](https://nursingjobs.now/jobs/providence/rn-med-surg-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list) | Santa Rosa, CA | $74.82-$102.83/hr | Dec 29 |
 | Riverside Health | [Registered Nurse Med Surg Medical 1 (4 West) PRN C-Nights](https://nursingjobs.now/jobs/riverside-health/registered-nurse-med-surg-medical-1-4-west-prn-c-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Newport News, Virginia | $33.00-$66.00/hr | Dec 29 |
 | Saratoga Hospital | [Registered Nurse - Medical Surgical Oncology](https://nursingjobs.now/jobs/saratoga-hospital/registered-nurse-medical-surgical-oncology?utm_source=github&utm_medium=per-diem-jobs-list) | Saratoga Springs, NY | $38.00-$60.00/hr | Dec 29 |
 | University of Mississippi Medical Center | [UMMC Greenwood-Med/Surg-RN I-PRN-Community Hospitals](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/ummc-greenwood-med-surg-rn-i-prn-community-hospitals?utm_source=github&utm_medium=per-diem-jobs-list) | Greenwood, MS |  | Dec 29 |

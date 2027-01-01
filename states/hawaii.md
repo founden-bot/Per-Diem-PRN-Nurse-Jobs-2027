@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Hawaii (2027)"
-description: "17 open per diem and PRN jobs in Hawaii, at Adventist Health, Shriners Children's, Navian Hawaii and others, with the pay each posting states. Updated every day."
+description: "17 open per diem and PRN jobs in Hawaii, at Adventist Health, CVS Health, Shriners Children's and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Hawaii (2027)

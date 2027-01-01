@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in District of Columbia (2027)"
-description: "22 open per diem and PRN jobs in District of Columbia, at Universal Health Services, Children's National Hospital, Capital Caring Health and others, with the pay each posting states. Updated every day."
+description: "22 open per diem and PRN jobs in District of Columbia, at Universal Health Services, Children's National Hospital, Community Bridges and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in District of Columbia (2027)

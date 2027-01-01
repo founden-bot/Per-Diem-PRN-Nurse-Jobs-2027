@@ -13,8 +13,8 @@ description: "47 open jobs whose title says CRNA, with the place and the pay eac
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| MUSC Health | [CRNA PRN / MUSC Health Lancaster Medical Center near Charlotte, NC / Lancaster, SC](https://nursingjobs.now/jobs/musc-health/crna-prn-musc-health-lancaster-medical-center-near-charlotte-nc-lancaster-sc?utm_source=github&utm_medium=per-diem-jobs-list) | Lancaster, SC and 1 more |  | Dec 29 |
 | Mercy | [PRN Nurse Anesthetist - Mercy Hospital Perry, Perryville, MO](https://nursingjobs.now/jobs/mercy/prn-nurse-anesthetist-mercy-hospital-perry-perryville-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Perryville, MO |  | Dec 28 |
+| MUSC Health | [CRNA PRN / MUSC Health Lancaster Medical Center near Charlotte, NC / Lancaster, SC](https://nursingjobs.now/jobs/musc-health/crna-prn-musc-health-lancaster-medical-center-near-charlotte-nc-lancaster-sc?utm_source=github&utm_medium=per-diem-jobs-list) | Lancaster, SC and 1 more |  | Dec 29 |
 | Kirby Medical Center | [Certified Registered Nurse Anesthetist-PRN](https://nursingjobs.now/jobs/kirby-medical-center/certified-registered-nurse-anesthetist-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Monticello, IL | $129-$160/hr | Dec 23 |
 | Penn State Health | [CRNA (Per Diem) - Ortho Sports Med & Imaging](https://nursingjobs.now/jobs/penn-state-health/crna-per-diem-ortho-sports-med-imaging?utm_source=github&utm_medium=per-diem-jobs-list) | Lancaster, PA |  | Dec 23 |
 | UPMC | [CRNA - Senior, Casual, UPMC Memorial](https://nursingjobs.now/jobs/upmc/crna-senior-casual-upmc-memorial?utm_source=github&utm_medium=per-diem-jobs-list) | York, PA | $149.96-$217.43/hr | Dec 23 |

@@ -13,6 +13,8 @@ description: "33 open per diem and PRN jobs in Oklahoma City, Oklahoma, with the
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Mercy | [(PRN) Physician Assistant or Nurse Practitioner - Emergency Medicine - Oklahoma City](https://nursingjobs.now/jobs/mercy/prn-physician-assistant-or-nurse-practitioner-emergency-medicine-oklahoma-city?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 4 |
+| Mercy | [Registered Nurse - OB Emergency Department / PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-ob-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 4 |
 | Health Advocates Network | [RN - Dialysis](https://nursingjobs.now/jobs/health-advocates-network/rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | LifePoint Health | [Nurse Technician](https://nursingjobs.now/jobs/lifepoint-health/nurse-technician?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
@@ -41,8 +43,6 @@ description: "33 open per diem and PRN jobs in Oklahoma City, Oklahoma, with the
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): Rehab](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-rehab?utm_source=github&utm_medium=per-diem-jobs-list) | $1,986-$2,582/wk | Dec 18 |
 | INTEGRIS Health | [RN - Hospice PRN Nights](https://nursingjobs.now/jobs/integris-health/rn-hospice-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 14 |
 | UnitedHealth Group | [PRN Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/prn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | $29-$79/hr | Dec 14 |
-| Mercy | [(PRN) Physician Assistant or Nurse Practitioner - Emergency Medicine - Oklahoma City](https://nursingjobs.now/jobs/mercy/prn-physician-assistant-or-nurse-practitioner-emergency-medicine-oklahoma-city?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 4 |
 | Mercy | [Registered Nurse - Labor & Birth / Nights, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-labor-birth-nights-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 4 |
-| Mercy | [Registered Nurse - OB Emergency Department / PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-ob-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 4 |
 | SYNERGY HomeCare (Oklahoma City, OK) | [PRN Sitter](https://nursingjobs.now/jobs/synergy-homecare-oklahoma-city-ok/prn-sitter?utm_source=github&utm_medium=per-diem-jobs-list) | $14-$15/hr | Dec 2 |
 | Option Care Health | [Infusion RN - Per Diem - OKC](https://nursingjobs.now/jobs/option-care-health/infusion-rn-per-diem-okc?utm_source=github&utm_medium=per-diem-jobs-list) | $34.95-$58.25/hr | Dec 1 |

@@ -13,10 +13,10 @@ description: "49 open jobs whose title says Psych nurse, with the place and the 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Registered Nurse (RN) Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Gilbert, AZ and 35 more |  | Dec 30 |
 | Concentric Healthcare Solutions | [Behavioral Psychology Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/behavioral-psychology-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Los Angeles, CA and 1 more |  | Dec 30 |
 | Corewell Health | [RN Behavioral Health PRN](https://nursingjobs.now/jobs/corewell-health/rn-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Joseph, MI |  | Dec 30 |
 | FMOL Health | [Registered Nurse PRN- St. Clare Mental Health](https://nursingjobs.now/jobs/fmol-health/registered-nurse-prn-st-clare-mental-health?utm_source=github&utm_medium=per-diem-jobs-list) | Baton Rouge, LA |  | Dec 30 |
+| LifePoint Health | [Registered Nurse (RN) Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Gilbert, AZ and 35 more |  | Dec 30 |
 | LifePoint Health | [Registered Nurse, Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, IN and 5 more |  | Dec 30 |
 | Onvida Health | [Registered Nurse II / Behavioral Health / PRN / Day Shift / - Yuma, AZ](https://nursingjobs.now/jobs/onvida-health/registered-nurse-ii-behavioral-health-prn-day-shift-yuma-az?utm_source=github&utm_medium=per-diem-jobs-list) | Yuma, AZ |  | Dec 30 |
 | Guthrie | [Registered Nurse - Psych Services - Per Diem](https://nursingjobs.now/jobs/guthrie/registered-nurse-psych-services-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Cortland, NY | $39.00-$54.12/hr | Dec 29 |

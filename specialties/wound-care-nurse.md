@@ -13,6 +13,7 @@ description: "20 open jobs whose title says Wound nurse, with the place and the 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [Registered Nurse (RN) - Wound Care Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-wound-care-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 16 |
 | RestorixHealth | [Wound Care Nurse - RN - PRN](https://nursingjobs.now/jobs/restorixhealth/wound-care-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, AR and 8 more |  | Dec 30 |
 | Sanford Health | [RN - Registered Nurse - Wound Healing Clinic - PRN](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-wound-healing-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $32.00-$48.00/hr | Dec 30 |
 | Atlantic Health | [Registered Nurse - Per Diem, Days 8a-4p, Wound Care, Atlantic Health Overlook Medical Center](https://nursingjobs.now/jobs/atlantic-health/registered-nurse-per-diem-days-8a-4p-wound-care-atlantic-health-overlook-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Summit, NJ | $55.62/hr | Dec 29 |
@@ -25,7 +26,6 @@ description: "20 open jobs whose title says Wound nurse, with the place and the 
 | Healogics | [Wound Care Nurse PRN](https://nursingjobs.now/jobs/healogics/wound-care-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Henderson, NV |  | Dec 22 |
 | Mercy Health (Ohio and Kentucky) | [Registered Nurse (RN) - Outpatient Wound Care - Paducah Medical Pavilion - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/registered-nurse-rn-outpatient-wound-care-paducah-medical-pavilion-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Paducah, KY |  | Dec 22 |
 | Intermountain Health | [Registered Nurse Inpatient Wound Care PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-inpatient-wound-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, CO | $37.45-$57.29/hr | Dec 17 |
-| Mercy | [Registered Nurse (RN) - Wound Care Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-wound-care-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 16 |
 | Avera Health | [Registered Nurse (RN) / Wound Care / PRN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-wound-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $29.50-$44.25/hr | Dec 15 |
 | Nebraska Methodist Health System | [Registered Nurse - Wound Care - PRN/Casual - Days](https://nursingjobs.now/jobs/nebraska-methodist-health-system/registered-nurse-wound-care-prn-casual-days?utm_source=github&utm_medium=per-diem-jobs-list) | Omaha, NE |  | Dec 10 |
 | FMOL Health | [Registered Nurse - PRN Premium - Wound Care](https://nursingjobs.now/jobs/fmol-health/registered-nurse-prn-premium-wound-care?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson, MS |  | Dec 8 |

@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Rhode Island (2027)"
-description: "23 open per diem and PRN jobs in Rhode Island, at Brown University Health, Benchmark Senior Living, Care New England and others, with the pay each posting states. Updated every day."
+description: "23 open per diem and PRN jobs in Rhode Island, at Brown University Health, Marquis Health Consulting Services, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Rhode Island (2027)

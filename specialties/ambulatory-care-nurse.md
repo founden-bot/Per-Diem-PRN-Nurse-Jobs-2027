@@ -1,11 +1,11 @@
 ---
 title: "Per Diem (PRN) Clinic RN Jobs (2027)"
-description: "62 open jobs whose title says Clinic RN, with the place and the pay each posting states. Updated every day."
+description: "63 open jobs whose title says Clinic RN, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Clinic RN Jobs (2027)
 
-**62 open jobs whose title names this work, in 31 states. Updated Dec 31, 2026.**
+**63 open jobs whose title names this work, in 31 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -13,6 +13,8 @@ description: "62 open jobs whose title says Clinic RN, with the place and the pa
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [Registered Nurse (RN) - Pain Management & Spine Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 22 |
+| Mercy | [Registered Nurse -Washington Pain Therapy Clinic- PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-washington-pain-therapy-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, MO |  | Dec 15 |
 | Providence | [Clinic RN - PER DIEM Heart and Vascular Swedish Edmonds](https://nursingjobs.now/jobs/providence/clinic-rn-per-diem-heart-and-vascular-swedish-edmonds?utm_source=github&utm_medium=per-diem-jobs-list) | Edmonds, WA | $43.82-$68.03/hr | Nov 26 |
 | Adventist Health | [RN - Outpatient Surgery (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-outpatient-surgery-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bakersfield, CA | $49.60-$73.64/hr | Dec 31 |
 | Morris Hospital | [Clinic Registered Nurse](https://nursingjobs.now/jobs/morris-hospital/clinic-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Morris, IL and 1 more | $30.86-$46.29/hr | Dec 31 |
@@ -40,7 +42,6 @@ description: "62 open jobs whose title says Clinic RN, with the place and the pa
 | RWJBarnabas Health | [Registered Nurse (RN) Ambulatory Surgical Center Per Diem Day](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-ambulatory-surgical-center-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Jersey City, NJ | $47.85-$67.04/hr | Dec 23 |
 | Gotham Per Diem | [CLINICS RN - New York, NY](https://nursingjobs.now/jobs/gotham-per-diem/clinics-rn-new-york-ny?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY | $59.70-$61.88/hr | Dec 22 |
 | MU Health Care | [PRN Registered Nurse (RN) – Keene St. Medical Center Urgent Care – Columbia, MO](https://nursingjobs.now/jobs/mu-health-care/prn-registered-nurse-rn-keene-st-medical-center-urgent-care-columbia-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, MO | $33.75/hr | Dec 22 |
-| Mercy | [Registered Nurse (RN) - Pain Management & Spine Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 22 |
 | St. Elizabeth Healthcare | [RN Coumadin Clinic - Medication Management](https://nursingjobs.now/jobs/st-elizabeth-healthcare/rn-coumadin-clinic-medication-management?utm_source=github&utm_medium=per-diem-jobs-list) | Edgewood, Kentucky and 1 more |  | Dec 22 |
 | Campbell County Health | [RN Outpatient Care](https://nursingjobs.now/jobs/campbell-county-health/rn-outpatient-care?utm_source=github&utm_medium=per-diem-jobs-list) | Gillette, WY |  | Dec 21 |
 | Deaconess Health System | [Clinic Office Assistant; RN, LPN, CMA/RMA (PRN)](https://nursingjobs.now/jobs/deaconess-health-system/clinic-office-assistant-rn-lpn-cma-rma-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Princeton, IN | $19.52-$27.33/hr | Dec 20 |

@@ -824,7 +824,6 @@
     "IL",
     "IN",
     "MS",
-    "MO",
     "NM",
     "SC",
     "UT",
@@ -1180,6 +1179,17 @@
    "url": "https://nursingjobs.now/jobs/phoenix-senior-living/prn-as-needed-wellness-nurse?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "RN - Long Term Care Per Diem - Kodiak",
+   "employer": "Providence",
+   "where": "Kodiak, AK",
+   "states": [
+    "AK"
+   ],
+   "pay": "$47.36–$71.04/hr",
+   "posted_on": "2026-12-02",
+   "url": "https://nursingjobs.now/jobs/providence/rn-long-term-care-per-diem-kodiak?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "RN - Long Term Care Per Diem - Seward",
    "employer": "Providence",
    "where": "Seward, AK",
@@ -1189,6 +1199,18 @@
    "pay": "$43.82–$68.03/hr",
    "posted_on": "2026-11-18",
    "url": "https://nursingjobs.now/jobs/providence/rn-long-term-care-per-diem-seward?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "LPN - Long Term Care Per Diem - Seward",
+   "employer": "Providence",
+   "where": "Seward, AK",
+   "states": [
+    "AK"
+   ],
+   "pay": "$32.58–$49.84/hr",
+   "specialty": "LPN",
+   "posted_on": "2026-11-18",
+   "url": "https://nursingjobs.now/jobs/providence/lpn-long-term-care-per-diem-seward?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "RN Forensic PRN",
@@ -1286,17 +1308,6 @@
    "url": "https://nursingjobs.now/jobs/central-peninsula-hospital/rn-obstetrics?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "RN - Long Term Care Per Diem - Kodiak",
-   "employer": "Providence",
-   "where": "Kodiak, AK",
-   "states": [
-    "AK"
-   ],
-   "pay": "$47.36–$71.04/hr",
-   "posted_on": "2026-12-02",
-   "url": "https://nursingjobs.now/jobs/providence/rn-long-term-care-per-diem-kodiak?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "LPN - LTC",
    "employer": "Central Peninsula Hospital",
    "where": "Soldotna, AK",
@@ -1316,41 +1327,6 @@
    ],
    "posted_on": "2026-12-01",
    "url": "https://nursingjobs.now/jobs/central-peninsula-hospital/rn-ltc-heritage-place?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "LPN - Long Term Care Per Diem - Seward",
-   "employer": "Providence",
-   "where": "Seward, AK",
-   "states": [
-    "AK"
-   ],
-   "pay": "$32.58–$49.84/hr",
-   "specialty": "LPN",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/providence/lpn-long-term-care-per-diem-seward?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse (RN) Behavioral Health",
-   "employer": "LifePoint Health",
-   "where": "Gilbert, AZ and 35 more",
-   "states": [
-    "AZ",
-    "AR",
-    "CO",
-    "FL",
-    "KS",
-    "MA",
-    "NC",
-    "OH",
-    "TN",
-    "TX",
-    "UT",
-    "VA",
-    "WA"
-   ],
-   "specialty": "Psych nurse",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse (RN) Float Pool",
@@ -1389,6 +1365,29 @@
    "specialty": "Cath lab nurse",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (RN) Behavioral Health",
+   "employer": "LifePoint Health",
+   "where": "Gilbert, AZ and 35 more",
+   "states": [
+    "AZ",
+    "AR",
+    "CO",
+    "FL",
+    "KS",
+    "MA",
+    "NC",
+    "OH",
+    "TN",
+    "TX",
+    "UT",
+    "VA",
+    "WA"
+   ],
+   "specialty": "Psych nurse",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "LPN Licensed Practical Nurse",
@@ -2202,6 +2201,28 @@
    "url": "https://nursingjobs.now/jobs/honorhealth/rn-cvor-prn-network-float-pool?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Registered Nurse - ICU (PRN)",
+   "employer": "Mercy",
+   "where": "Rogers, AR",
+   "states": [
+    "AR"
+   ],
+   "specialty": "ICU nurse",
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "RN - Interventional Radiology - PRN",
+   "employer": "Mercy",
+   "where": "Rogers, AR",
+   "states": [
+    "AR"
+   ],
+   "specialty": "Cath lab nurse",
+   "posted_on": "2026-12-10",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-interventional-radiology-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Registered Nurse (RN) Dialysis",
    "employer": "LifePoint Health",
    "where": "Russellville, AR and 1 more",
@@ -2319,17 +2340,6 @@
    "specialty": "L&D nurse",
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/baptist-health-arkansas/rn-specialty-labor-and-delivery?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - ICU (PRN)",
-   "employer": "Mercy",
-   "where": "Rogers, AR",
-   "states": [
-    "AR"
-   ],
-   "specialty": "ICU nurse",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "RN - Emergency Department IHA+ PRN",
@@ -2755,17 +2765,6 @@
    "url": "https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-surgery?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "RN - Interventional Radiology - PRN",
-   "employer": "Mercy",
-   "where": "Rogers, AR",
-   "states": [
-    "AR"
-   ],
-   "specialty": "Cath lab nurse",
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/mercy/rn-interventional-radiology-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Registered Nurse (RN) Staff - 3 West Medical",
    "employer": "Baxter Health",
    "where": "Mountain Home, AR",
@@ -2918,6 +2917,30 @@
    "url": "https://nursingjobs.now/jobs/saint-bernards-medical-center/rn-med-surg-frmc?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Care Manager RN - Per Diem - Day",
+   "employer": "Providence",
+   "where": "Petaluma, CA and 2 more",
+   "states": [
+    "CA"
+   ],
+   "pay": "$57.28–$101/hr",
+   "specialty": "RN case manager",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/providence/care-manager-rn-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "RN - Med Surg Per-diem Night",
+   "employer": "Providence",
+   "where": "Santa Rosa, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$74.82–$102.83/hr",
+   "specialty": "Med-surg nurse",
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/providence/rn-med-surg-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Registered Nurse (RN) Pediatric School Nurse - Per Diem",
    "employer": "Ro Health",
    "where": "Chula Vista, CA",
@@ -2940,6 +2963,29 @@
    "specialty": "LPN",
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-homecare-lemoore-weekend-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "RN - Float Pool - Per Diem Day",
+   "employer": "Providence",
+   "where": "Apple Valley, CA and 1 more",
+   "states": [
+    "CA"
+   ],
+   "pay": "$56.25–$95/hr",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/providence/rn-float-pool-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "RN - Emergency- Per Diem- Night",
+   "employer": "Providence",
+   "where": "Apple Valley, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$56.34–$85.55/hr",
+   "specialty": "ER nurse",
+   "posted_on": "2026-12-16",
+   "url": "https://nursingjobs.now/jobs/providence/rn-emergency-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Licensed Vocational Nurse",
@@ -3238,18 +3284,6 @@
    "url": "https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-er-registered-nurse-torrance-ca?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Care Manager RN - Per Diem - Day",
-   "employer": "Providence",
-   "where": "Petaluma, CA and 2 more",
-   "states": [
-    "CA"
-   ],
-   "pay": "$57.28–$101/hr",
-   "specialty": "RN case manager",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/providence/care-manager-rn-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Registered Nurse (RN) ICU - PRN",
    "employer": "RestorixHealth",
    "where": "Los Angeles, CA",
@@ -3379,18 +3413,6 @@
    "specialty": "Flight nurse",
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/ucla-health/per-diem-rn-pediatric-critical-care-transport-westwood?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "RN - Med Surg Per-diem Night",
-   "employer": "Providence",
-   "where": "Santa Rosa, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$74.82–$102.83/hr",
-   "specialty": "Med-surg nurse",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/providence/rn-med-surg-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "RN - Labor and Delivery (Per Diem, Day Shift)",
@@ -3819,30 +3841,6 @@
    "specialty": "LPN",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/pacs-group/lvn-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse (RN) Breaker - CVICU (Per Diem - Days - 8hrs)",
-   "employer": "Rady Children's Health",
-   "where": "Orange, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$73.44–$77.52/hr",
-   "specialty": "ICU nurse",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/rady-childrens-health/registered-nurse-rn-breaker-cvicu-per-diem-days-8hrs?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse (RN) - Cardiovascular ICU (Per Diem - Nights)",
-   "employer": "Rady Children's Health",
-   "where": "Orange, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$73.44–$77.52/hr",
-   "specialty": "ICU nurse",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/rady-childrens-health/registered-nurse-rn-cardiovascular-icu-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "RN Registered Nurse",
@@ -9883,7 +9881,6 @@
    "states": [
     "KS",
     "MS",
-    "MO",
     "UT",
     "WI"
    ],
@@ -9906,8 +9903,7 @@
    "employer": "Elara Caring",
    "where": "Manhattan, KS and 4 more",
    "states": [
-    "KS",
-    "MO"
+    "KS"
    ],
    "specialty": "Home health RN",
    "posted_on": "2026-12-16",
@@ -15156,6 +15152,38 @@
    "url": "https://nursingjobs.now/jobs/valor-healthcare/licensed-practical-nurse-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "RN - Pre-OP/Post-OP - PRN - Mercy Jefferson",
+   "employer": "Mercy",
+   "where": "Festus, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "PACU nurse",
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-pre-op-post-op-prn-mercy-jefferson?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "RN - Co-Worker Health (PRN Days)",
+   "employer": "Mercy",
+   "where": "St. Louis, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-co-worker-health-prn-days?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (RN) - Pain Management & Spine Clinic, PRN",
+   "employer": "Mercy",
+   "where": "St. Louis, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "Clinic RN",
+   "posted_on": "2026-12-22",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "PRN Registered Nurse (RN) - Surgical OR",
    "employer": "The University of Kansas Health System",
    "where": "Liberty, MO",
@@ -15165,6 +15193,136 @@
    "specialty": "OR nurse",
    "posted_on": "2026-12-20",
    "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse-PRN- Mercy St. Francis ER",
+   "employer": "Mercy",
+   "where": "Mountain View, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "ER nurse",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-prn-mercy-st-francis-er?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (RN) - Wound Care Clinic, PRN",
+   "employer": "Mercy",
+   "where": "St. Louis, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "Wound nurse",
+   "posted_on": "2026-12-16",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-rn-wound-care-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse -Washington Pain Therapy Clinic- PRN",
+   "employer": "Mercy",
+   "where": "Washington, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "Clinic RN",
+   "posted_on": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-washington-pain-therapy-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Med Tele (PRN, Nights)",
+   "employer": "Mercy",
+   "where": "Cape Girardeau, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "Tele nurse",
+   "posted_on": "2026-12-11",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-med-tele-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "RN - PRN, Night/Evenings, Stoddard ED",
+   "employer": "Mercy",
+   "where": "Cape Girardeau, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "ER nurse",
+   "posted_on": "2026-12-11",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-prn-night-evenings-stoddard-ed?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "LPN, Ortho, PRN",
+   "employer": "Mercy",
+   "where": "St. Louis, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "LPN",
+   "posted_on": "2026-12-02",
+   "url": "https://nursingjobs.now/jobs/mercy/lpn-ortho-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "RN- Cardiac Tele- PRN",
+   "employer": "Mercy",
+   "where": "St. Louis, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "Tele nurse",
+   "posted_on": "2026-12-01",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-cardiac-tele-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse -PRN-Mercy Aurora ER",
+   "employer": "Mercy",
+   "where": "Aurora, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "ER nurse",
+   "posted_on": "2026-11-25",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-prn-mercy-aurora-er?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (PRN)",
+   "employer": "Mercy",
+   "where": "Joplin, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-11-24",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "RN - Cardiac Rehab - PRN - Days",
+   "employer": "Mercy",
+   "where": "Washington, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-11-23",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-cardiac-rehab-prn-days?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - PRN ER Aurora",
+   "employer": "Mercy",
+   "where": "Aurora, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "ER nurse",
+   "posted_on": "2026-11-20",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-prn-er-aurora?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "LPN - PRN, Days, Primary Care Clinic",
+   "employer": "Mercy",
+   "where": "Cape Girardeau, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "LPN",
+   "posted_on": "2026-11-17",
+   "url": "https://nursingjobs.now/jobs/mercy/lpn-prn-days-primary-care-clinic?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "RN - Maternal Newborn PRN",
@@ -15231,17 +15389,6 @@
    "specialty": "Clinic RN",
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/coxhealth/clinic-rn-prn-cardiac-rehab-branson?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "RN - Pre-OP/Post-OP - PRN - Mercy Jefferson",
-   "employer": "Mercy",
-   "where": "Festus, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "PACU nurse",
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/mercy/rn-pre-op-post-op-prn-mercy-jefferson?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing $37.00 per hour - Independence, MO",
@@ -15393,16 +15540,6 @@
    "url": "https://nursingjobs.now/jobs/chs-community-health-systems/rn-behavioral-health-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "RN - Co-Worker Health (PRN Days)",
-   "employer": "Mercy",
-   "where": "St. Louis, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/mercy/rn-co-worker-health-prn-days?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Registered Nurse (RN) - Level III NICU",
    "employer": "Saint Francis Healthcare System",
    "where": "Cape Girardeau, MO",
@@ -15424,17 +15561,6 @@
    "specialty": "Clinic RN",
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/mu-health-care/prn-registered-nurse-rn-keene-st-medical-center-urgent-care-columbia-mo?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse (RN) - Pain Management & Spine Clinic, PRN",
-   "employer": "Mercy",
-   "where": "St. Louis, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "Clinic RN",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "PRN Medical Assistant (MA) or Licensed Practical Nurse (LPN)- Clinic Orthopedic",
@@ -15645,17 +15771,6 @@
    "url": "https://nursingjobs.now/jobs/mercy/house-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Registered Nurse-PRN- Mercy St. Francis ER",
-   "employer": "Mercy",
-   "where": "Mountain View, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "ER nurse",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-prn-mercy-st-francis-er?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "RN",
    "employer": "North Kansas City Hospital",
    "where": "North Kansas City, MO",
@@ -15687,92 +15802,6 @@
    "specialty": "Tele nurse",
    "posted_on": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/bjc-healthcare/telemetry-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Medical Aesthetics RN (PRN)",
-   "employer": "Western Missouri Medical Center",
-   "where": "Warrensburg, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/western-missouri-medical-center/medical-aesthetics-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "LPN-New Directions (PRN)",
-   "employer": "Freeman Health System",
-   "where": "OC New Directions, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "LPN",
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/freeman-health-system/lpn-new-directions-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "RN | PACU - OR Main | Freeman Springdale | PRN",
-   "employer": "Freeman Health System",
-   "where": "MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/freeman-health-system/rn-pacu-or-main-freeman-springdale-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse (RN) - Wound Care Clinic, PRN",
-   "employer": "Mercy",
-   "where": "St. Louis, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "Wound nurse",
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-rn-wound-care-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse RN-FT& PRN",
-   "employer": "Perimeter Healthcare",
-   "where": "Springfield, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/perimeter-healthcare/registered-nurse-rn-ft-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Clinical Nurse - Pediatric After Hours Convenient Care, PRN",
-   "employer": "BJC HealthCare",
-   "where": "St. Louis, MO",
-   "states": [
-    "MO"
-   ],
-   "pay": "$32–$48.28/hr",
-   "specialty": "Peds nurse",
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/bjc-healthcare/clinical-nurse-pediatric-after-hours-convenient-care-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Licensed Practical Nurse (LPN) Rehabilitation - PRN",
-   "employer": "LifePoint Health",
-   "where": "Springfield, MO and 1 more",
-   "states": [
-    "MO",
-    "WI"
-   ],
-   "specialty": "LPN",
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "PRN/Part Time RN - Registered Nurse",
-   "employer": "BAYADA Home Health Care",
-   "where": "Branson, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/bayada/prn-part-time-rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse Endoscopy PRN",
@@ -19626,18 +19655,6 @@
    "url": "https://nursingjobs.now/jobs/liberty-healthcare-management/registered-nurse-three-rivers-health-and-rehabilitation-center?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Registered Nurse (RN) Float Pool- PRN",
-   "employer": "LifePoint Health",
-   "where": "Sylva, NC and 4 more",
-   "states": [
-    "NC",
-    "OK",
-    "VA"
-   ],
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Registered Nurse, Per Diem, Hospice",
    "employer": "BAYADA Home Health Care",
    "where": "Salisbury, NC",
@@ -19779,6 +19796,17 @@
    ],
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/cone-health/registered-nurse-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "RN Home Health/Hospice Case Manager",
+   "employer": "Carteret Health Care",
+   "where": "Morehead City, NC",
+   "states": [
+    "NC"
+   ],
+   "specialty": "Hospice nurse",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/carteret-health-care/rn-home-health-hospice-case-manager?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "RN - Registered Nurse - PRN - St. Vincent's",
@@ -20471,6 +20499,18 @@
    "url": "https://nursingjobs.now/jobs/cleveland-clinic/prn-rn-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "RN – Emergency Department (ED) – GIG/PRN | $40/Hr + Shift Incentives",
+   "employer": "Mercy",
+   "where": "Ada, OK",
+   "states": [
+    "OK"
+   ],
+   "pay": "$40/hr",
+   "specialty": "ER nurse",
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-emergency-department-ed-gig-prn-40-hr-shift-incentives?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "RN Hospice PRN",
    "employer": "UnitedHealth Group",
    "where": "Tulsa, OK",
@@ -20481,6 +20521,16 @@
    "specialty": "Hospice nurse",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - OB Emergency Department / PRN",
+   "employer": "Mercy",
+   "where": "Oklahoma City, OK",
+   "states": [
+    "OK"
+   ],
+   "posted_on": "2026-12-04",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-ob-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Per Diem - RN - Progressive Care (PCU) (Days) Norman, OK",
@@ -20537,18 +20587,6 @@
    "specialty": "Med-surg nurse",
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-registered-nurse-medical-surgical-oklahoma-city-ok?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "RN – Emergency Department (ED) – GIG/PRN | $40/Hr + Shift Incentives",
-   "employer": "Mercy",
-   "where": "Ada, OK",
-   "states": [
-    "OK"
-   ],
-   "pay": "$40/hr",
-   "specialty": "ER nurse",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/mercy/rn-emergency-department-ed-gig-prn-40-hr-shift-incentives?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Per Diem Licensed Practical Nurse LPN - Assisted Living, Memory Care $29.61 per hour - Oklahoma City, OK",
@@ -20732,6 +20770,17 @@
    "specialty": "Hospice nurse",
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/ennoble-care/per-diem-hospice-rn-tulsa-ok?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (RN) Float Pool- PRN",
+   "employer": "LifePoint Health",
+   "where": "Oklahoma City, OK and 4 more",
+   "states": [
+    "OK",
+    "VA"
+   ],
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse - 4544 (PRN - Night)",
@@ -20928,16 +20977,6 @@
    "specialty": "L&D nurse",
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-labor-birth-nights-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - OB Emergency Department / PRN",
-   "employer": "Mercy",
-   "where": "Oklahoma City, OK",
-   "states": [
-    "OK"
-   ],
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-ob-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Infusion RN - Per Diem - OKC",
@@ -26143,6 +26182,17 @@
    "url": "https://nursingjobs.now/jobs/summit-bhc/prn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Licensed Practical Nurse (LPN) Rehabilitation - PRN",
+   "employer": "LifePoint Health",
+   "where": "Howard, WI and 1 more",
+   "states": [
+    "WI"
+   ],
+   "specialty": "LPN",
+   "posted_on": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Emergency Room RN (PRN, Float)",
    "employer": "Nutex Health",
    "where": "Milwaukee, WI",
@@ -27268,6 +27318,17 @@
    "url": "https://nursingjobs.now/jobs/unity-health/nurse-intern-r-float-pool-prn-6a-6p?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Nursing Assistant Student - Orthopedic - Per Diem - Night",
+   "employer": "Providence",
+   "where": "Santa Monica, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$24/hr",
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/providence/nursing-assistant-student-orthopedic-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Patient Care Technician, Variable Shift, Per Diem",
    "employer": "Adventist Health",
    "where": "Willits, CA",
@@ -27581,17 +27642,6 @@
    "specialty": "ER tech",
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/keck-medicine-of-usc/emergency-room-technician-emergency-room-per-diem-12-hour-night-shift-union?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Nursing Assistant Student - Orthopedic - Per Diem - Night",
-   "employer": "Providence",
-   "where": "Santa Monica, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$24/hr",
-   "posted_on": "2026-12-20",
-   "url": "https://nursingjobs.now/jobs/providence/nursing-assistant-student-orthopedic-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "AHD Certified Nursing Assistant - PB",
@@ -46879,6 +46929,17 @@
    "url": "https://nursingjobs.now/jobs/hometown-urgent-care/advanced-practice-provider-np-pa-prn-pt-ft?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "(PRN) Physician Assistant or Nurse Practitioner - Emergency Medicine - Oklahoma City",
+   "employer": "Mercy",
+   "where": "Oklahoma City, OK",
+   "states": [
+    "OK"
+   ],
+   "specialty": "APP",
+   "posted_on": "2026-12-04",
+   "url": "https://nursingjobs.now/jobs/mercy/prn-physician-assistant-or-nurse-practitioner-emergency-medicine-oklahoma-city?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Nurse Practitioner PRN",
    "employer": "Ascension Recovery Services",
    "where": "Pawnee, OK and 1 more",
@@ -46889,17 +46950,6 @@
    "specialty": "NP",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/ascension-recovery-services/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "(PRN) Physician Assistant or Nurse Practitioner - Emergency Medicine - Oklahoma City",
-   "employer": "Mercy",
-   "where": "Oklahoma City, OK",
-   "states": [
-    "OK"
-   ],
-   "specialty": "APP",
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/mercy/prn-physician-assistant-or-nurse-practitioner-emergency-medicine-oklahoma-city?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "PRN Hepato-Pancreato-Biliary Surgery / Colorectal Nurse Practitioner in Tulsa, OK",

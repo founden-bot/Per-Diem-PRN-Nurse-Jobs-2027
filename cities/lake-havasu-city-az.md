@@ -13,9 +13,9 @@ description: "6 open per diem and PRN jobs in Lake Havasu City, Arizona, with th
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) Float Pool](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
+| LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | El Rio Health | [Registered Nurse - Per Diem - SDC (Elk Ridge) - Grand Canyon SDC - Family Medicine](https://nursingjobs.now/jobs/el-rio-health/registered-nurse-per-diem-sdc-elk-ridge-grand-canyon-sdc-family-medicine?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 18 |
 | LifePoint Health | [Registered Nurse (RN), Case Manager (PRN)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-case-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 16 |

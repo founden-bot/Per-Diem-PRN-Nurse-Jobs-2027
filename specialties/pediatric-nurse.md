@@ -1,11 +1,11 @@
 ---
 title: "Per Diem (PRN) Peds Nurse Jobs (2027)"
-description: "14 open jobs whose title says Peds nurse, with the place and the pay each posting states. Updated every day."
+description: "13 open jobs whose title says Peds nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Peds Nurse Jobs (2027)
 
-**14 open jobs whose title names this work, in 10 states and Washington, DC. Updated Dec 31, 2026.**
+**13 open jobs whose title names this work, in 9 states and Washington, DC. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -24,6 +24,5 @@ description: "14 open jobs whose title says Peds nurse, with the place and the p
 | Children's Wisconsin | [Pediatric Floor Nurse - PRN Day/Night Rotating Children's Neenah](https://nursingjobs.now/jobs/childrens-wisconsin/pediatric-floor-nurse-prn-day-night-rotating-children-s-neenah?utm_source=github&utm_medium=per-diem-jobs-list) | Neenah, WI |  | Dec 17 |
 | Lone Peak Dental Group | [Registered Nurse – PRN / Pediatric Dental Office](https://nursingjobs.now/jobs/lone-peak-dental-group/registered-nurse-prn-pediatric-dental-office?utm_source=github&utm_medium=per-diem-jobs-list) | Cartersville, GA |  | Dec 17 |
 | Johns Hopkins Medicine | [Registered Nurse II PRN- Bloomberg 10 South, Pediatrics - Baltimore, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/registered-nurse-ii-prn-bloomberg-10-south-pediatrics-baltimore-md?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD |  | Dec 16 |
-| BJC HealthCare | [Clinical Nurse - Pediatric After Hours Convenient Care, PRN](https://nursingjobs.now/jobs/bjc-healthcare/clinical-nurse-pediatric-after-hours-convenient-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO | $32-$48.28/hr | Dec 15 |
 | Sanford Health | [RN Inpatient - Pediatrics - PRN](https://nursingjobs.now/jobs/sanford-health/rn-inpatient-pediatrics-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Marshfield, WI | $35.00-$48.00/hr | Dec 4 |
 | Concord Hospital | [RN / Pediatrics / Per Diem / Rotating](https://nursingjobs.now/jobs/concord-hospital/rn-pediatrics-per-diem-rotating?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, New Hampshire |  | Dec 1 |

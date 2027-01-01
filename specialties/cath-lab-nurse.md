@@ -13,6 +13,7 @@ description: "29 open jobs whose title says Cath lab nurse, with the place and t
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [RN - Interventional Radiology - PRN](https://nursingjobs.now/jobs/mercy/rn-interventional-radiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rogers, AR |  | Dec 10 |
 | Concentric Healthcare Solutions | [Per Diem - Registered Nurse (RN) - Cath Lab / Interventional Radiology (IR) (Days) Mattoon, IL](https://nursingjobs.now/jobs/concentric-healthcare-solutions/per-diem-registered-nurse-rn-cath-lab-interventional-radiology-ir-days-mattoon-il?utm_source=github&utm_medium=per-diem-jobs-list) | Mattoon, IL |  | Dec 30 |
 | Cookeville Regional Medical Center | [Registered Nurse- Cath Lab](https://nursingjobs.now/jobs/cookeville-regional-medical-center/registered-nurse-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Cookeville, TN |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Havasu City, AZ and 12 more |  | Dec 30 |
@@ -36,7 +37,6 @@ description: "29 open jobs whose title says Cath lab nurse, with the place and t
 | ScionHealth | [RN, Cath Lab, PRN](https://nursingjobs.now/jobs/scionhealth/rn-cath-lab-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Logan, WV |  | Dec 15 |
 | Med Center Health | [RN, Cath Lab (Saturday Team; $50/hr)](https://nursingjobs.now/jobs/med-center-health/rn-cath-lab-saturday-team-50-hr?utm_source=github&utm_medium=per-diem-jobs-list) | Bowling Green, KY | $22.84-$34.26/hr | Dec 14 |
 | Roper St. Francis Healthcare | [Registered Nurse (RN) or Invasive Cardiovascular Technologist (RCIS) - Cardiac Catheterization Lab - Roper Hospital - PRN](https://nursingjobs.now/jobs/roper-st-francis-healthcare/registered-nurse-rn-or-invasive-cardiovascular-technologist-rcis-cardiac-catheterization?utm_source=github&utm_medium=per-diem-jobs-list) | Charleston, SC |  | Dec 14 |
-| Mercy | [RN - Interventional Radiology - PRN](https://nursingjobs.now/jobs/mercy/rn-interventional-radiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rogers, AR |  | Dec 10 |
 | LifePoint Health | [Registered Nurse (RN) - Catheterization Laboratory (Cath Lab) PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-catheterization-laboratory-cath-lab-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Missoula, MT |  | Dec 9 |
 | Mass General Brigham | [Registered Nurse - Per Diem Day Shift - Interventional Radiology - WDH](https://nursingjobs.now/jobs/mass-general-brigham/registered-nurse-per-diem-day-shift-interventional-radiology-wdh?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, NH | $38.71-$53.29/hr | Dec 9 |
 | Stormont Vail Health | [Specialty Registered Nurse - Cath Lab/IR - PRN](https://nursingjobs.now/jobs/stormont-vail-health/specialty-registered-nurse-cath-lab-ir-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Topeka, KS |  | Dec 9 |

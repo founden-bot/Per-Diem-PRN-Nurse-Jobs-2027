@@ -1,11 +1,11 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Independence, MO (2027)"
-description: "15 open per diem and PRN jobs in Independence, Missouri, with the pay each posting states. Updated every day."
+description: "14 open per diem and PRN jobs in Independence, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Independence, MO (2027)
 
-**15 open per diem and PRN jobs in Independence, MO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
+**14 open per diem and PRN jobs in Independence, MO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -27,4 +27,3 @@ description: "15 open per diem and PRN jobs in Independence, Missouri, with the 
 | Nursa | [Per Diem Registered Nurse RN - Skilled Nursing $56.50 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-56-50-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | $56.50/hr | Dec 28 |
 | Brightli | [LPN or RN (PRN) - Behavioral Crisis Center](https://nursingjobs.now/jobs/brightli/lpn-or-rn-prn-behavioral-crisis-center?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 21 |
 | Elara Caring | [Hospice RN PRN](https://nursingjobs.now/jobs/elara-caring/hospice-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 21 |
-| Elara Caring | [PRN Home Health Registered Nurse](https://nursingjobs.now/jobs/elara-caring/prn-home-health-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 16 |

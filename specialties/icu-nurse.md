@@ -1,11 +1,11 @@
 ---
 title: "Per Diem (PRN) ICU Nurse Jobs (2027)"
-description: "84 open jobs whose title says ICU nurse, with the place and the pay each posting states. Updated every day."
+description: "82 open jobs whose title says ICU nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) ICU Nurse Jobs (2027)
 
-**84 open jobs whose title names this work, in 40 states. Updated Dec 31, 2026.**
+**82 open jobs whose title names this work, in 40 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -13,6 +13,7 @@ description: "84 open jobs whose title says ICU nurse, with the place and the pa
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [Registered Nurse - ICU (PRN)](https://nursingjobs.now/jobs/mercy/registered-nurse-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rogers, AR |  | Dec 29 |
 | Geisinger | [RN - Registered Nurse Per Diem - ICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-per-diem-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Lewistown, PA |  | Dec 3 |
 | AdventHealth | [StaffFlex 13 weeks contract RN ICU Nights $70/hr. 36hrs per week](https://nursingjobs.now/jobs/adventhealth/staffflex-13-weeks-contract-rn-icu-nights-70-hr-36hrs-per-week?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS |  | Dec 30 |
 | Baptist Health (Jacksonville) | [Registered Nurse, BSN, ICU, Flex Pool, PRN, Baptist Jacksonville](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-bsn-icu-flex-pool-prn-baptist-jacksonville?utm_source=github&utm_medium=per-diem-jobs-list) | Jacksonville, FL |  | Dec 30 |
@@ -40,7 +41,6 @@ description: "84 open jobs whose title says ICU nurse, with the place and the pa
 | Cross Country Healthcare | [Per Diem Registered Nurse - Intensive Care Unit - Los Angeles, CA](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-registered-nurse-intensive-care-unit-los-angeles-ca?utm_source=github&utm_medium=per-diem-jobs-list) | Los Angeles, CA |  | Dec 29 |
 | Cross Country Healthcare | [Per Diem Registered Nurse - Intensive Care Unit - North Miami Beach, FL](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-registered-nurse-intensive-care-unit-north-miami-beach-fl?utm_source=github&utm_medium=per-diem-jobs-list) | North Miami Beach, FL |  | Dec 29 |
 | Hawaii Health Systems | [Per Diem Nurse-Intensive Care Unit](https://nursingjobs.now/jobs/hawaii-health-systems/per-diem-nurse-intensive-care-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Big Island, HI |  | Dec 29 |
-| Mercy | [Registered Nurse - ICU (PRN)](https://nursingjobs.now/jobs/mercy/registered-nurse-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rogers, AR |  | Dec 29 |
 | ScionHealth | [ICU RN PRN Nights](https://nursingjobs.now/jobs/scionhealth/icu-rn-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Webster, TX |  | Dec 29 |
 | UMass Memorial Health | [Registered Nurse, CCU , Memorial, Per Diem](https://nursingjobs.now/jobs/umass-memorial-health/registered-nurse-ccu-memorial-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Worcester, MA | $52.50-$57.50/hr | Dec 29 |
 | AdventHealth | [Neuro ICU RN Contract Assignment - 36 hrs./wk. - Nights - $63/hr.](https://nursingjobs.now/jobs/adventhealth/neuro-icu-rn-contract-assignment-36-hrs-wk-nights-63-hr?utm_source=github&utm_medium=per-diem-jobs-list) | Daytona Beach, FL | $63/hr | Dec 28 |
@@ -57,8 +57,6 @@ description: "84 open jobs whose title says ICU nurse, with the place and the pa
 | RWJBarnabas Health | [Registered Nurse (RN) Float Critical Care Per Diem Night](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-float-critical-care-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, NJ | $49.28-$67.04/hr | Dec 24 |
 | Denver Health | [Registered Nurse - Peds/PICU - PRN](https://nursingjobs.now/jobs/denver-health/registered-nurse-peds-picu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO | $36.00-$57.77/hr | Dec 23 |
 | PIH Health | [Registered Nurse (RN), ICU/CCU, Per diem - 7:00 PM - 7:30 AM](https://nursingjobs.now/jobs/pih-health/registered-nurse-rn-icu-ccu-per-diem-7-00-pm-7-30-am?utm_source=github&utm_medium=per-diem-jobs-list) | Downey, CA |  | Dec 23 |
-| Rady Children's Health | [Registered Nurse (RN) - Cardiovascular ICU (Per Diem - Nights)](https://nursingjobs.now/jobs/rady-childrens-health/registered-nurse-rn-cardiovascular-icu-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Orange, CA | $73.44-$77.52/hr | Dec 23 |
-| Rady Children's Health | [Registered Nurse (RN) Breaker - CVICU (Per Diem - Days - 8hrs)](https://nursingjobs.now/jobs/rady-childrens-health/registered-nurse-rn-breaker-cvicu-per-diem-days-8hrs?utm_source=github&utm_medium=per-diem-jobs-list) | Orange, CA | $73.44-$77.52/hr | Dec 23 |
 | Spartanburg Regional Healthcare System | [Registered Nurse (RN) - PRN MB ICU](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-prn-mb-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Spartanburg, SC |  | Dec 23 |
 | Baptist Health (Arkansas) | [RN Specialty Critical Care](https://nursingjobs.now/jobs/baptist-health-arkansas/rn-specialty-critical-care?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR and 3 more |  | Dec 22 |
 | CHS (Community Health Systems) | [RN ICU PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson, MS and 3 more |  | Dec 22 |
