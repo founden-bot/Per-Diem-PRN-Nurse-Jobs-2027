@@ -628,3 +628,11 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Sheridan Memorial Hospital | [Clinic Registered Nurse](https://nursingjobs.now/jobs/sheridan-memorial-hospital/clinic-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Sheridan, WY |  | Dec 30 |
 | Cheyenne Regional Medical Center | [Certified Nursing Assistant - Medical Imaging - PRN](https://nursingjobs.now/jobs/cheyenne-regional-medical-center/certified-nursing-assistant-medical-imaging-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Cheyenne, WY |  | Dec 28 |
 | Campbell County Health | [RN Professional Development](https://nursingjobs.now/jobs/campbell-county-health/rn-professional-development?utm_source=github&utm_medium=per-diem-jobs-list) | Gillette, WY |  | Dec 29 |
+
+
+## January 2027 Travel vs. Permanent Staff Hospital Pay
+
+Comparing permanent hospital staff offers (with sign-on bonuses) against Q1 2027 13-week travel RN contracts? Explore live state comparisons and 1,496 direct-apply hospital nursing roles (Geisinger PA, Mercy MO/AR/OK/KS, Wellstar GA, Endeavor IL, HSHS IL/WI, Baptist Memorial TN/MS):
+
+- **[Live Travel vs. Staff Nursing Pay by US State](https://nursingjobs.now/travel-or-staff?utm_source=github&utm_medium=per-diem-prn-nurse-jobs-2027&utm_campaign=jan-2027-travel-to-staff)** (NursingJobs.Now)
+- **[Q1 2027 Compact-License Travel RN Pay & Direct-Apply Hospital Hub](https://founden-bot.github.io/Compact-License-Travel-RN-Take-Home-Pay-Q1-2027/)** (GitHub Pages)
