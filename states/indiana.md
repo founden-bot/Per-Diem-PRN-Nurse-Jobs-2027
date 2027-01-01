@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Indiana (2027)"
-description: "167 open per diem and PRN jobs in Indiana, at Deaconess Health System, Quality Correctional Care, Union Health and others, with the pay each posting states. Updated every day."
+description: "167 open per diem and PRN jobs in Indiana, at Deaconess Health System, CHS (Community Health Systems), IU Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Indiana (2027)

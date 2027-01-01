@@ -13,8 +13,8 @@ description: "Open per diem and PRN jobs at Ballad Health, with the pay each pos
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [CNA/Nursing Assistant/Nurse Intern](https://nursingjobs.now/jobs/ballad-health/cna-nursing-assistant-nurse-intern?utm_source=github&utm_medium=per-diem-jobs-list) | Kingsport, TN and 7 more |  | Dec 31 |
 | [Registered Nurse](https://nursingjobs.now/jobs/ballad-health/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Johnson City, TN and 13 more |  | Dec 31 |
+| [CNA/Nursing Assistant/Nurse Intern](https://nursingjobs.now/jobs/ballad-health/cna-nursing-assistant-nurse-intern?utm_source=github&utm_medium=per-diem-jobs-list) | Kingsport, TN and 7 more |  | Dec 31 |
 | [LPN/CMA/RMA-Physician Practice](https://nursingjobs.now/jobs/ballad-health/lpn-cma-rma-physician-practice?utm_source=github&utm_medium=per-diem-jobs-list) | Johnson City, TN and 7 more |  | Dec 23 |
 | [Transporter](https://nursingjobs.now/jobs/ballad-health/transporter?utm_source=github&utm_medium=per-diem-jobs-list) | Greeneville, TN and 4 more |  | Dec 22 |
 | [Registered Nurse/Licensed Practical Nurse](https://nursingjobs.now/jobs/ballad-health/registered-nurse-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Bristol, TN and 2 more |  | Dec 21 |

@@ -5,7 +5,7 @@ description: "Open per diem and PRN jobs at Monarch Communities, with the pay ea
 
 # Monarch Communities: per diem and PRN jobs (2027)
 
-**17 open per diem and PRN jobs at Monarch Communities, from its own job site. Updated Jan 1, 2027.** [Monarch Communities on NursingJobs.Now](https://nursingjobs.now/employers/monarch-communities?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**18 open per diem and PRN jobs at Monarch Communities, from its own job site. Updated Jan 1, 2027.** [Monarch Communities on NursingJobs.Now](https://nursingjobs.now/employers/monarch-communities?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -20,6 +20,7 @@ description: "Open per diem and PRN jobs at Monarch Communities, with the pay ea
 | [CMA Certified Medication Aide - PER DIEM](https://nursingjobs.now/jobs/monarch-communities/cma-certified-medication-aide-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson Township, New Jersey | $25-$26/hr | Dec 23 |
 | [Care Manager (CNA/CHHA) Per-Diem](https://nursingjobs.now/jobs/monarch-communities/care-manager-cna-chha-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson Township, New Jersey and 5 more | $19-$23/hr | Dec 23 |
 | [Care Manager (CNA/CHHA) PT/ Per Diem all shifts](https://nursingjobs.now/jobs/monarch-communities/care-manager-cna-chha-pt-per-diem-all-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Livingston Township, New Jersey | $20-$22/hr | Dec 22 |
+| [Wellness Nurse (LPN) Part time/ Perdiem](https://nursingjobs.now/jobs/monarch-communities/wellness-nurse-lpn-part-time-perdiem?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson Township, New Jersey | $35-$37/hr | Dec 22 |
 | [Care Manager (CNA) Per-Diem - 1st & 2nd shifts](https://nursingjobs.now/jobs/monarch-communities/care-manager-cna-per-diem-1st-2nd-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Litchfield, Connecticut | $22-$23/hr | Dec 21 |
 | [Caregiver (HHA/CNA)- Part Time & Per Diem](https://nursingjobs.now/jobs/monarch-communities/caregiver-hha-cna-part-time-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Watchung, NJ and 1 more | $20-$23/hr | Dec 21 |
 | [Med Tech- Part Time & Per Diem](https://nursingjobs.now/jobs/monarch-communities/med-tech-part-time-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Watchung, New Jersey | $22-$24/hr | Dec 21 |

@@ -1,11 +1,11 @@
 ---
 title: "Per Diem (PRN) Licensed Practical Nurse (LPN) Jobs (2027)"
-description: "450 open jobs whose title says licensed practical nurse (LPN), with the place and the pay each posting states. Updated every day."
+description: "451 open jobs whose title says licensed practical nurse (LPN), with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Licensed Practical Nurse (LPN) Jobs (2027)
 
-**450 open jobs whose title names this work, in 49 states. Updated Jan 1, 2027.**
+**451 open jobs whose title names this work, in 49 states. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 

@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in North Dakota (2027)"
-description: "22 open per diem and PRN jobs in North Dakota, at Sanford Health, Essentia Health, Universal Health Services and others, with the pay each posting states. Updated every day."
+description: "22 open per diem and PRN jobs in North Dakota, at Sanford Health, Essentia Health, Altru Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in North Dakota (2027)

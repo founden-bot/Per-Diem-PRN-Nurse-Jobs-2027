@@ -19,6 +19,7 @@ By city: [Richmond](../cities/richmond-va.md) (15), [Fredericksburg](../cities/f
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Ballad Health | [Registered Nurse](https://nursingjobs.now/jobs/ballad-health/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Norton, VA and 13 more |  | Dec 31 |
 | UnitedHealth Group | [Registered Nurse Per Diem Hospice](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-per-diem-hospice?utm_source=github&utm_medium=per-diem-jobs-list) | Chesapeake, VA | $75,620-$113,430/yr | Dec 31 |
 | Health Advocates Network | [RN - Corrections](https://nursingjobs.now/jobs/health-advocates-network/rn-corrections?utm_source=github&utm_medium=per-diem-jobs-list) | Burkeville, VA and 29 more |  | Jan 1 |
 | Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Martinsville, VA and 61 more |  | Jan 1 |
@@ -30,7 +31,6 @@ By city: [Richmond](../cities/richmond-va.md) (15), [Fredericksburg](../cities/f
 | LifePoint Health | [Registered Nurse (RN) Surgery](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | Wytheville, VA and 8 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN)Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Danville, VA and 35 more |  | Dec 31 |
 | American Oncology Network | [PRN Infusion Registered Nurse](https://nursingjobs.now/jobs/american-oncology-network/prn-infusion-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Lansdowne, VA | $35.38-$51.32/hr | Dec 31 |
-| Ballad Health | [Registered Nurse](https://nursingjobs.now/jobs/ballad-health/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Norton, VA and 13 more |  | Dec 31 |
 | Bon Secours | [Registered Nurse (RN) - Pulmonary Stepdown - Maryview Medical Center - PRN](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-pulmonary-stepdown-maryview-medical-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Portsmouth, VA | $34.33-$54.93/hr | Dec 31 |
 | Humana | [Home Health Licensed Practical Nurse, Per Diem](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Richmond, VA and 7 more | $53,000-$73,000/yr | Dec 31 |
 | Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Narrows, VA and 63 more | $34.95-$84.15/hr | Dec 31 |

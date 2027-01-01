@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in South Carolina (2027)"
-description: "267 open per diem and PRN jobs in South Carolina, at MUSC Health, Spartanburg Regional Healthcare System, Nursa and others, with the pay each posting states. Updated every day."
+description: "267 open per diem and PRN jobs in South Carolina, at MUSC Health, Nursa, Spartanburg Regional Healthcare System and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in South Carolina (2027)

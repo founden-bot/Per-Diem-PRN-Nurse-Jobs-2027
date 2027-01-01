@@ -19,7 +19,6 @@ By city: [Baltimore](../cities/baltimore-md.md) (24), [Oakland](../cities/oaklan
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| ChristianaCare | [Registered Nurse - Per Diem - Med/Surg](https://nursingjobs.now/jobs/christianacare/registered-nurse-per-diem-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Elkton, MD | $52/hr | Dec 21 |
 | Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Clinton, MD and 61 more |  | Jan 1 |
 | Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Clinton, MD and 24 more |  | Jan 1 |
 | Recovery Centers of America | [Licensed Practical Nurse](https://nursingjobs.now/jobs/recovery-centers-of-america/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Waldorf, MD and 1 more |  | Dec 31 |
@@ -51,6 +50,7 @@ By city: [Baltimore](../cities/baltimore-md.md) (24), [Oakland](../cities/oaklan
 | University of Maryland Medical System | [PAM RN PRN Unit Based Tier IV- Cardiac Step Down](https://nursingjobs.now/jobs/university-of-maryland-medical-system/pam-rn-prn-unit-based-tier-iv-cardiac-step-down?utm_source=github&utm_medium=per-diem-jobs-list) | Towson, MD |  | Dec 22 |
 | TLC Nursing Associates | [Per Diem LTC Registered Nurse - Cambridge, MD](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-ltc-registered-nurse-cambridge-md?utm_source=github&utm_medium=per-diem-jobs-list) | Cambridge, MD | $66/hr | Dec 21 |
 | Sevita | [Registered Nurse (Per Diem) (Russian Speaking)](https://nursingjobs.now/jobs/sevita/registered-nurse-per-diem-russian-speaking?utm_source=github&utm_medium=per-diem-jobs-list) | Gaithersburg, MD |  | Dec 21 |
+| ChristianaCare | [Registered Nurse - Per Diem - Med/Surg](https://nursingjobs.now/jobs/christianacare/registered-nurse-per-diem-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Elkton, MD | $52/hr | Dec 21 |
 | HomeCentris | [Registered Nurse](https://nursingjobs.now/jobs/homecentris/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Owings Mills, MD and 1 more | $70-$125/hr | Dec 18 |
 | University of Maryland Medical System | [Clinical Nurse II (RN), Case Manager - UMMS Staffing Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-rn-case-manager-umms-staffing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD |  | Dec 18 |
 | University of Maryland Medical System | [Clinical Nurse II (RN), ICU - UMMS Staffing Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-rn-icu-umms-staffing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD |  | Dec 18 |

@@ -21,6 +21,7 @@ By city: [Chattanooga](../cities/chattanooga-tn.md) (22), [Nashville](../cities/
 |---|---|---|---|---|
 | LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Athens, TN and 37 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN)Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Gallatin, TN and 35 more |  | Dec 31 |
+| Ballad Health | [Registered Nurse](https://nursingjobs.now/jobs/ballad-health/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Johnson City, TN and 13 more |  | Dec 31 |
 | UnitedHealth Group | [RN Hospice Nurse PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Kingsport, TN and 1 more | $36.35-$63.15/hr | Dec 30 |
 | Baptist Memorial Health Care | [RN-PRN II-3 North - Med Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-3-north-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN |  | Dec 28 |
 | Baptist Memorial Health Care | [RN-PRN II 3 South Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-3-south-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN |  | Dec 22 |
@@ -35,7 +36,6 @@ By city: [Chattanooga](../cities/chattanooga-tn.md) (22), [Nashville](../cities/
 | LifePoint Health | [Registered Nurse (RN), ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Athens, TN and 33 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) Stress/Interventional Radiology](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-stress-interventional-radiology?utm_source=github&utm_medium=per-diem-jobs-list) | Gallatin, TN |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) Surgery](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | Carthage, TN and 8 more |  | Dec 31 |
-| Ballad Health | [Registered Nurse](https://nursingjobs.now/jobs/ballad-health/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Johnson City, TN and 13 more |  | Dec 31 |
 | Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN and 63 more | $34.95-$84.15/hr | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Gallatin, TN and 12 more |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) House Supervisor PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-house-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Winchester, TN and 5 more |  | Dec 30 |

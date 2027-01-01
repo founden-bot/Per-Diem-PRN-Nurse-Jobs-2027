@@ -5,7 +5,7 @@ description: "Open per diem and PRN jobs at RWJBarnabas Health, with the pay eac
 
 # RWJBarnabas Health: per diem and PRN jobs (2027)
 
-**22 open per diem and PRN jobs at RWJBarnabas Health, from its own job site. Updated Jan 1, 2027.** [RWJBarnabas Health on NursingJobs.Now](https://nursingjobs.now/employers/rwjbarnabas-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**21 open per diem and PRN jobs at RWJBarnabas Health, from its own job site. Updated Jan 1, 2027.** [RWJBarnabas Health on NursingJobs.Now](https://nursingjobs.now/employers/rwjbarnabas-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "Open per diem and PRN jobs at RWJBarnabas Health, with the pay eac
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Registered Nurse (RN) Pediatric Unit Per Diem Day](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-pediatric-unit-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, NJ | $49.28-$67.04/hr | Dec 23 |
 | [Per Diem Registered Nurse (RN). Labor & Delivery](https://nursingjobs.now/jobs/rwjbarnabas-health/per-diem-registered-nurse-rn-labor-delivery?utm_source=github&utm_medium=per-diem-jobs-list) | Elizabeth, NJ and 1 more | $46.90-$67.04/hr | Dec 30 |
 | [Transplant Clinical Coordinator (Registered Nurse), Per Diem, Day](https://nursingjobs.now/jobs/rwjbarnabas-health/transplant-clinical-coordinator-registered-nurse-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Livingston Township, NJ | $56.68-$70.13/hr | Dec 29 |
 | [Registered Nurse (RN) - Med Surg](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Somerville, NJ | $46.90-$63.44/hr | Dec 28 |
@@ -25,7 +24,7 @@ description: "Open per diem and PRN jobs at RWJBarnabas Health, with the pay eac
 | [Per Diem Lactation Consultant Registered Nurse, OB Support Center](https://nursingjobs.now/jobs/rwjbarnabas-health/per-diem-lactation-consultant-registered-nurse-ob-support-center?utm_source=github&utm_medium=per-diem-jobs-list) | Livingston Township, NJ | $52.96-$68.84/hr | Dec 23 |
 | [Registered Nurse (RN) Labor and Delivery Per Diem Night](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-labor-and-delivery-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list) | Jersey City, NJ and 1 more | $47.62-$67.04/hr | Dec 23 |
 | [Registered Nurse (RN) Pediatric Intensive Care Unit Per Diem Day](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-pediatric-intensive-care-unit-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, NJ | $49.28-$67.04/hr | Dec 23 |
-| [Registered Nurse (RN) Women's Health Mother/Baby Unit Per Diem Day](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-women-s-health-mother-baby-unit-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, NJ | $49.28-$67.04/hr | Dec 23 |
+| [Registered Nurse (RN) Pediatric Unit Per Diem Day](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-pediatric-unit-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, NJ | $49.28-$67.04/hr | Dec 23 |
 | [ED Technician](https://nursingjobs.now/jobs/rwjbarnabas-health/ed-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Toms River Township, NJ and 2 more | $21.04-$26.19/hr | Dec 22 |
 | [Advance Practice Provider - PD Day Neuro CBMC](https://nursingjobs.now/jobs/rwjbarnabas-health/advance-practice-provider-pd-day-neuro-cbmc?utm_source=github&utm_medium=per-diem-jobs-list) | West Orange Township, NJ | $57.69-$93.41/hr | Dec 15 |
 | [Certified Nursing Assistant (Per Diem Evening CNA) Long Term Care](https://nursingjobs.now/jobs/rwjbarnabas-health/certified-nursing-assistant-per-diem-evening-cna-long-term-care?utm_source=github&utm_medium=per-diem-jobs-list) | Mountainside, NJ and 1 more | $25.24/hr | Dec 9 |

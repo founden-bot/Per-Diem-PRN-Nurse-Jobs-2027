@@ -11,7 +11,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New per diem and PRN jobs in New York by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=NY&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [New York](../cities/new-york-ny.md) (19), [Southampton](../cities/southampton-ny.md) (15), [Rochester](../cities/rochester-ny.md) (8), [Saratoga Springs](../cities/saratoga-springs-ny.md) (8), [Albany](../cities/albany-ny.md) (7), [Binghamton](../cities/binghamton-ny.md) (5), [Bronx](../cities/bronx-ny.md) (5), [Buffalo](../cities/buffalo-ny.md) (5)
+By city: [New York](../cities/new-york-ny.md) (19), [Southampton](../cities/southampton-ny.md) (15), [Saratoga Springs](../cities/saratoga-springs-ny.md) (8), [Albany](../cities/albany-ny.md) (7), [Rochester](../cities/rochester-ny.md) (7), [Binghamton](../cities/binghamton-ny.md) (5), [Bronx](../cities/bronx-ny.md) (5), [Buffalo](../cities/buffalo-ny.md) (5)
 
 ## RNs and LPNs
 
@@ -19,8 +19,6 @@ By city: [New York](../cities/new-york-ny.md) (19), [Southampton](../cities/sout
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Rochester Regional Health | [Registered Nurse - Acute General Medicine - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-acute-general-medicine-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY |  | Dec 27 |
-| Rochester Regional Health | [Registered Nurse - Cardiac ICU - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-icu-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY | $39.75-$54.58/hr | Dec 16 |
 | Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Saratoga Springs, NY and 35 more |  | Jan 1 |
 | Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Buffalo, NY and 61 more |  | Jan 1 |
 | Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Albany, NY and 34 more |  | Jan 1 |
@@ -76,6 +74,7 @@ By city: [New York](../cities/new-york-ny.md) (19), [Southampton](../cities/sout
 | Stony Brook Southampton Hospital | [Registered Nurse - East Hampton Emergency Department Per Diem](https://nursingjobs.now/jobs/stony-brook-southampton-hospital/registered-nurse-east-hampton-emergency-department-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | NY |  | Dec 27 |
 | The Grand Rehabilitation and Nursing at Mohawk Valley | [RN Supervisor](https://nursingjobs.now/jobs/the-grand-rehabilitation-and-nursing-at-mohawk-valley/rn-supervisor?utm_source=github&utm_medium=per-diem-jobs-list) | Ilion, NY | $48-$53/hr | Dec 27 |
 | Rochester Regional Health | [Licensed Practical Nurse (LPN) ElderOne, (Per Diem, varied) - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/licensed-practical-nurse-lpn-elderone-per-diem-varied-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY |  | Dec 27 |
+| Rochester Regional Health | [Registered Nurse - Acute General Medicine - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-acute-general-medicine-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY |  | Dec 27 |
 | Rochester Regional Health | [Registered Nurse - Per Diem - Emergency Department - Potsdam, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-per-diem-emergency-department-potsdam-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Potsdam, NY |  | Dec 27 |
 | Stony Brook Southampton Hospital | [LPN - Center for Prenatal Care (Per Diem)](https://nursingjobs.now/jobs/stony-brook-southampton-hospital/lpn-center-for-prenatal-care-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | NY |  | Dec 26 |
 | Stony Brook Southampton Hospital | [LPN - East Hampton Emergency Department - Per Diem](https://nursingjobs.now/jobs/stony-brook-southampton-hospital/lpn-east-hampton-emergency-department-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | NY |  | Dec 26 |
@@ -99,6 +98,7 @@ By city: [New York](../cities/new-york-ny.md) (19), [Southampton](../cities/sout
 | Cross Country Healthcare | [Per Diem Licensed Practical Nurse - Long Term Care - Williamsville, NY](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-licensed-practical-nurse-long-term-care-williamsville-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Williamsville, NY |  | Dec 23 |
 | Proactive MD | [Registered Nurse (RN), (PRN)](https://nursingjobs.now/jobs/proactive-md/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY and 1 more |  | Dec 23 |
 | Trinity Health | [RN - Per diem- Albany Memorial Hospital Emergency Department](https://nursingjobs.now/jobs/trinity-health/rn-per-diem-albany-memorial-hospital-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Albany, NY | $36.50-$49.95/hr | Dec 23 |
+| Guthrie | [RN Registered Nurse - ICU - Per Diem](https://nursingjobs.now/jobs/guthrie/rn-registered-nurse-icu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Cortland, NY and 1 more | $40.00-$54.12/hr | Dec 22 |
 
 ## Nursing assistants and technicians
 

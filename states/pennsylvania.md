@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Pennsylvania (2027)"
-description: "465 open per diem and PRN jobs in Pennsylvania, at Jefferson Health, UPMC, Penn State Health and others, with the pay each posting states. Updated every day."
+description: "465 open per diem and PRN jobs in Pennsylvania, at Jefferson Health, Penn State Health, UPMC and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Pennsylvania (2027)

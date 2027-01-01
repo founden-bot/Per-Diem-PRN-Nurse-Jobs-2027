@@ -14,7 +14,6 @@ description: "35 open jobs whose title says Nurse supervisor, with the place and
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Wellstar Health System | [House Supervisor (RN) - PRN Days](https://nursingjobs.now/jobs/wellstar-health-system/house-supervisor-rn-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Roswell, GA |  | Dec 15 |
-| ThedaCare | [RN House Supervisor - PRN](https://nursingjobs.now/jobs/thedacare/rn-house-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Neenah, WI and 1 more |  | Dec 2 |
 | LifePoint Health | [Registered Nurse (RN) House Supervisor PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-house-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Somerset, KY and 5 more |  | Dec 30 |
 | Bon Secours | [Registered Nurse (RN) - Nursing Supervisor - St. Francis Medical Center - PRN](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-nursing-supervisor-st-francis-medical-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Midlothian, VA | $43.49-$69.58/hr | Dec 29 |
 | Civita Care Center at Long Ridge | [(RN) Nursing Supervisor](https://nursingjobs.now/jobs/civita-care-center-at-long-ridge/rn-nursing-supervisor?utm_source=github&utm_medium=per-diem-jobs-list) | Stamford, CT | $50-$53/hr | Dec 29 |
@@ -45,6 +44,7 @@ description: "35 open jobs whose title says Nurse supervisor, with the place and
 | Down East Community Hospital | [Nursing Supervisor-PRN](https://nursingjobs.now/jobs/down-east-community-hospital/nursing-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Machias, ME |  | Dec 3 |
 | Great River Health | [Supervisor-House, Hourly / PRN / Nursing Administration](https://nursingjobs.now/jobs/great-river-health/supervisor-house-hourly-prn-nursing-administration?utm_source=github&utm_medium=per-diem-jobs-list) | West Burlington, Iowa and 1 more | $43.30/hr | Dec 3 |
 | Brown University Health | [Nursing Supervisor, Per Diem - East Providence, RI](https://nursingjobs.now/jobs/brown-university-health/nursing-supervisor-per-diem-east-providence-ri?utm_source=github&utm_medium=per-diem-jobs-list) | East Providence, RI | $43.43-$86.87/hr | Dec 2 |
+| ThedaCare | [RN House Supervisor - PRN](https://nursingjobs.now/jobs/thedacare/rn-house-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Neenah, WI and 1 more |  | Dec 2 |
 | Northeastern Vermont Regional Hospital | [Registered Nurse Hospital Supervisor](https://nursingjobs.now/jobs/northeastern-vermont-regional-hospital/registered-nurse-hospital-supervisor?utm_source=github&utm_medium=per-diem-jobs-list) | St. Johnsbury, VT | $43.78-$65.67/hr | Nov 25 |
 | Universal Health Services | [Registered Nurse Supervisor (RN) (PRN)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-supervisor-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Flowood, MS |  | Nov 24 |
 | Masonicare | [RN Nursing Supervisor (PER DIEM)](https://nursingjobs.now/jobs/masonicare/rn-nursing-supervisor-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Wallingford, CT | $37.98-$52/hr | Nov 22 |

@@ -5,7 +5,7 @@ description: "Open per diem and PRN jobs at Rochester Regional Health, with the 
 
 # Rochester Regional Health: per diem and PRN jobs (2027)
 
-**13 open per diem and PRN jobs at Rochester Regional Health, from its own job site. Updated Jan 1, 2027.** [Rochester Regional Health on NursingJobs.Now](https://nursingjobs.now/employers/rochester-regional-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**12 open per diem and PRN jobs at Rochester Regional Health, from its own job site. Updated Jan 1, 2027.** [Rochester Regional Health on NursingJobs.Now](https://nursingjobs.now/employers/rochester-regional-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,12 +13,11 @@ description: "Open per diem and PRN jobs at Rochester Regional Health, with the 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Registered Nurse - Acute General Medicine - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-acute-general-medicine-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY |  | Dec 27 |
-| [Registered Nurse - Cardiac ICU - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-icu-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY | $39.75-$54.58/hr | Dec 16 |
 | [Licensed Practical Nurse - Acute General Medicine - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/licensed-practical-nurse-acute-general-medicine-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY |  | Dec 30 |
 | [Clinic LPN- Massena, NY - Massena, NY](https://nursingjobs.now/jobs/rochester-regional-health/clinic-lpn-massena-ny-massena-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Massena, NY |  | Dec 29 |
 | [Registered Nurse (RN), Community Health Nurse (Per Diem, Days)) - Newark, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-rn-community-health-nurse-per-diem-days-newark-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, NY |  | Dec 29 |
 | [Licensed Practical Nurse (LPN) ElderOne, (Per Diem, varied) - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/licensed-practical-nurse-lpn-elderone-per-diem-varied-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY |  | Dec 27 |
+| [Registered Nurse - Acute General Medicine - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-acute-general-medicine-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY |  | Dec 27 |
 | [Registered Nurse - Per Diem - Emergency Department - Potsdam, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-per-diem-emergency-department-potsdam-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Potsdam, NY |  | Dec 27 |
 | [Certified Nursing Assistant (CNA) (Per Diem) - Clifton Springs, NY](https://nursingjobs.now/jobs/rochester-regional-health/certified-nursing-assistant-cna-per-diem-clifton-springs-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Clifton Springs, NY | $20.00-$22.00/hr | Dec 15 |
 | [Certified Nursing Assistant (CNA), DeMay (PRN, All Shifts) - Newark, NY](https://nursingjobs.now/jobs/rochester-regional-health/certified-nursing-assistant-cna-demay-prn-all-shifts-newark-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, NY | $20.00-$22.00/hr | Dec 14 |

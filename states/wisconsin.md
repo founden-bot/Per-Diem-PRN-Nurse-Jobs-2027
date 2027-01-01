@@ -20,7 +20,6 @@ By city: [Janesville](../cities/janesville-wi.md) (9), [Milwaukee](../cities/mil
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Advocate Health | [Home Health Registered Nurse PRN](https://nursingjobs.now/jobs/advocate-health/home-health-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, WI | $35.50-$53.25/hr | Dec 11 |
-| ThedaCare | [RN House Supervisor - PRN](https://nursingjobs.now/jobs/thedacare/rn-house-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Neenah, WI and 1 more |  | Dec 2 |
 | Health Advocates Network | [RN - Corrections](https://nursingjobs.now/jobs/health-advocates-network/rn-corrections?utm_source=github&utm_medium=per-diem-jobs-list) | Madison, WI and 29 more |  | Jan 1 |
 | Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Milwaukee, WI and 24 more |  | Jan 1 |
 | Favorite Healthcare Staffing | [Registered Nurse - West Bend, WI](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-west-bend-wi?utm_source=github&utm_medium=per-diem-jobs-list) | West Bend, WI | $46/hr | Dec 31 |
@@ -69,6 +68,7 @@ By city: [Janesville](../cities/janesville-wi.md) (9), [Milwaukee](../cities/mil
 | Miravida Living | [PRN Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/miravida-living/prn-licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Oshkosh, WI | $35/hr | Dec 2 |
 | Miravida Living | [PRN Registered Nurse (RN)](https://nursingjobs.now/jobs/miravida-living/prn-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Oshkosh, WI | $45/hr | Dec 2 |
 | Marathon Health | [PRN Medical Assistant or LPN Elmbrook](https://nursingjobs.now/jobs/marathon-health/prn-medical-assistant-or-lpn-elmbrook?utm_source=github&utm_medium=per-diem-jobs-list) | Brookfield, WI | $21.00-$26.00/hr | Dec 2 |
+| ThedaCare | [RN House Supervisor - PRN](https://nursingjobs.now/jobs/thedacare/rn-house-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Neenah, WI and 1 more |  | Dec 2 |
 | ThedaCare | [Family Birth Care RN – Variable/PRN](https://nursingjobs.now/jobs/thedacare/family-birth-care-rn-variable-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Shawano, WI |  | Dec 1 |
 | ThedaCare | [ED RN - Casual Hours](https://nursingjobs.now/jobs/thedacare/ed-rn-casual-hours?utm_source=github&utm_medium=per-diem-jobs-list) | Appleton, WI |  | Nov 29 |
 | Mile Bluff Medical Center | [Registered Nurse (RN) - MED/SURG/eICU](https://nursingjobs.now/jobs/mile-bluff-medical-center/registered-nurse-rn-med-surg-eicu?utm_source=github&utm_medium=per-diem-jobs-list) | Mauston, WI |  | Nov 25 |

@@ -1,6 +1,6 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in New Jersey (2027)"
-description: "393 open per diem and PRN jobs in New Jersey, at RWJBarnabas Health, Virtua Health, Nursa and others, with the pay each posting states. Updated every day."
+description: "393 open per diem and PRN jobs in New Jersey, at RWJBarnabas Health, Virtua Health, Atlantic Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in New Jersey (2027)
@@ -11,7 +11,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New per diem and PRN jobs in New Jersey by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=NJ&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Mount Holly Township](../cities/mount-holly-township-nj.md) (9), [Voorhees Township](../cities/voorhees-township-nj.md) (7), [Morristown](../cities/morristown-nj.md) (6), [Newark](../cities/newark-nj.md) (6), [Park Ridge](../cities/park-ridge-nj.md) (6), [Basking Ridge](../cities/basking-ridge-nj.md) (5), [Camden](../cities/camden-nj.md) (5), [Summit](../cities/summit-nj.md) (5)
+By city: [Mount Holly Township](../cities/mount-holly-township-nj.md) (9), [Voorhees Township](../cities/voorhees-township-nj.md) (7), [Morristown](../cities/morristown-nj.md) (6), [Park Ridge](../cities/park-ridge-nj.md) (6), [Basking Ridge](../cities/basking-ridge-nj.md) (5), [Camden](../cities/camden-nj.md) (5), [Newark](../cities/newark-nj.md) (5), [Summit](../cities/summit-nj.md) (5)
 
 ## RNs and LPNs
 
@@ -20,7 +20,6 @@ By city: [Mount Holly Township](../cities/mount-holly-township-nj.md) (9), [Voor
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [RN Hospice Nurse PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, NJ and 1 more | $36.35-$63.15/hr | Dec 30 |
-| RWJBarnabas Health | [Registered Nurse (RN) Pediatric Unit Per Diem Day](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-pediatric-unit-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, NJ | $49.28-$67.04/hr | Dec 23 |
 | UnitedHealth Group | [Registered Nurse Hospice PRN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Hackensack, NJ | $91,540-$137,310/yr | Dec 16 |
 | Health Advocates Network | [RN - Corrections](https://nursingjobs.now/jobs/health-advocates-network/rn-corrections?utm_source=github&utm_medium=per-diem-jobs-list) | Camden, NJ and 29 more |  | Jan 1 |
 | Atlantic Health | [Registered Nurse Per Diem Varying Hours ED Atlantic Health Overlook Medical Center](https://nursingjobs.now/jobs/atlantic-health/registered-nurse-per-diem-varying-hours-ed-atlantic-health-overlook-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Summit, NJ | $55.62/hr | Dec 31 |
@@ -82,7 +81,7 @@ By city: [Mount Holly Township](../cities/mount-holly-township-nj.md) (9), [Voor
 | RWJBarnabas Health | [Per Diem Lactation Consultant Registered Nurse, OB Support Center](https://nursingjobs.now/jobs/rwjbarnabas-health/per-diem-lactation-consultant-registered-nurse-ob-support-center?utm_source=github&utm_medium=per-diem-jobs-list) | Livingston Township, NJ | $52.96-$68.84/hr | Dec 23 |
 | RWJBarnabas Health | [Registered Nurse (RN) Labor and Delivery Per Diem Night](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-labor-and-delivery-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list) | Jersey City, NJ and 1 more | $47.62-$67.04/hr | Dec 23 |
 | RWJBarnabas Health | [Registered Nurse (RN) Pediatric Intensive Care Unit Per Diem Day](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-pediatric-intensive-care-unit-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, NJ | $49.28-$67.04/hr | Dec 23 |
-| RWJBarnabas Health | [Registered Nurse (RN) Women's Health Mother/Baby Unit Per Diem Day](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-women-s-health-mother-baby-unit-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, NJ | $49.28-$67.04/hr | Dec 23 |
+| RWJBarnabas Health | [Registered Nurse (RN) Pediatric Unit Per Diem Day](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-pediatric-unit-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, NJ | $49.28-$67.04/hr | Dec 23 |
 | TLC Nursing Associates | [Per Diem Long Term Care Licensed Practical Nurse - Ocean View, NJ](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-long-term-care-licensed-practical-nurse-ocean-view-nj?utm_source=github&utm_medium=per-diem-jobs-list) | Ocean View, NJ | $53-$56/hr | Dec 23 |
 | TLC Nursing Associates | [Per Diem Long Term Care Licensed Practical Nurse - Cherry Hill, NJ](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-long-term-care-licensed-practical-nurse-cherry-hill-nj?utm_source=github&utm_medium=per-diem-jobs-list) | Cherry Hill Township, NJ | $54/hr | Dec 23 |
 | TLC Nursing Associates | [Per Diem Long Term Care Licensed Practical Nurse - Carneys Point, NJ](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-long-term-care-licensed-practical-nurse-carneys-point-nj?utm_source=github&utm_medium=per-diem-jobs-list) | Carneys Point Township, NJ | $51/hr | Dec 23 |
@@ -99,6 +98,7 @@ By city: [Mount Holly Township](../cities/mount-holly-township-nj.md) (9), [Voor
 | VNA Health Group | [Registered Nurse Homecare Per Diem](https://nursingjobs.now/jobs/vna-health-group/registered-nurse-homecare-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Rahway, NJ and 1 more | $42-$50/hr | Dec 23 |
 | St. Joseph's Health | [Per Diem Registered Nurse - Stepdown ICU Department](https://nursingjobs.now/jobs/st-josephs-health/per-diem-registered-nurse-stepdown-icu-department?utm_source=github&utm_medium=per-diem-jobs-list) | Paterson, NJ |  | Dec 22 |
 | Recovery Centers of America | [Registered Nurse](https://nursingjobs.now/jobs/recovery-centers-of-america/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | South Amboy, NJ and 7 more |  | Dec 22 |
+| Monarch Communities | [Wellness Nurse (LPN) Part time/ Perdiem](https://nursingjobs.now/jobs/monarch-communities/wellness-nurse-lpn-part-time-perdiem?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson Township, New Jersey | $35-$37/hr | Dec 22 |
 
 ## Nursing assistants and technicians
 

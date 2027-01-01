@@ -11,6 +11,7 @@ This script only lays them out, and writes nothing when the file looks broken, s
 THE FRONT PAGE ENDS AT 90,000 CHARACTERS. An AI assistant reads the first 100,000 of a page and no more, so a longer one
 hides its own end from the people asking (29 Dec 2026). The state pages hold every row.
 """
+import calendar
 import datetime as dt
 import json
 import os
@@ -18,6 +19,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
+from collections import Counter
 
 SITE = "https://nursingjobs.now"
 OWNER = "founden-bot"
@@ -54,6 +56,8 @@ LISTS = {
         "before": "LPN and LVN are the same license under two names. It has to be valid where the patients are: a compact (multistate) license covers the compact states. Read the posting for the shift, IV certification and the experience it asks for.",
         "alert": "alert=licensed-practical-nurse%2Frole", "wages": ("What LPNs and LVNs earn, state by state", "/salaries/licensed-practical-nurse"),
         "guides": [
+            ("2027 LPN travel pay, hospital wages and bonuses", "/2027/lpn-travel-and-staff-pay-2027"),
+            ("Travel contract or staff job: what each pays", "/travel-or-staff"),
             ("Hospitals that hire LPNs", "/hospitals-hiring-lpns"),
             ("Agencies with travel contracts for LPNs", "/lpn-travel-agencies"),
             ("Free NCLEX-PN practice test, every answer explained", "/nclex-pn-practice-test"),
@@ -68,6 +72,8 @@ LISTS = {
         "before": "What a nurse practitioner may do without a doctor's agreement differs from state to state, and so does the license: the nurse license compact covers your RN license, never the NP one. Many postings ask for a board certification (FNP, PMHNP, AGACNP) and a DEA registration, so read which.",
         "alert": "alert=nurse-practitioner%2Frole", "wages": ("What nurse practitioners earn, state by state", "/salaries/nurse-practitioner"),
         "guides": [
+            ("CRNA jobs and locum anesthesia hourly pay ($175/hr median)", "/locum-crna-jobs"),
+            ("CRNA posted hourly pay by state", "/occupations/crna"),
             ("Fellowships for new nurse practitioners", "/nurse-practitioner-and-pa-fellowships"),
             ("Travel contract or staff job: what each pays a nurse practitioner", "/travel-or-staff/nurse-practitioners"),
             ("Sign-on bonuses compared, with what you pay back if you leave", "/sign-on-bonus-comparison"),
@@ -81,6 +87,7 @@ LISTS = {
         "before": "A CNA certificate is kept on one state's nurse aide registry, and most states let you move it to theirs. Many hospitals hire patient care technicians who are in nursing school or train them on the job, so read what the posting asks for.",
         "alert": "kind=nursing-assistants", "wages": ("What nursing assistants earn, state by state", "/salaries/certified-nursing-assistant"),
         "guides": [
+            ("2027 CNA and healthcare minimum wage raises by state (including CA SB 525)", "/nursing-minimum-wage-2027"),
             ("No certificate yet? Employers that train you and pay you meanwhile", "/paid-training-healthcare-jobs/nursing-assistants"),
             ("Hospitals that hire nursing assistants", "/hospitals-hiring-cnas"),
             ("How to get your CNA certificate, state by state", "/cna-certification-by-state"),
@@ -113,6 +120,7 @@ LISTS = {
         "before": "A weekly figure is the gross an agency posts: taxable hourly pay plus money for housing and meals, which is tax-free only for a nurse who keeps and pays for a home elsewhere. Compare contracts by what an hour worked pays, since $2,600 for 48 hours is less an hour than $2,200 for 36.",
         "alert": "alert=travel", "wages": ("What travel nurses earn, state by state", "/travel-nurse-pay"),
         "guides": [
+            ("Travel contract vs. permanent hospital staff pay by state", "/travel-or-staff"),
             ("Is this offer fair? Check it against its state and specialty", "/travel-nurse-offer-check"),
             ("Travel nurse agencies compared", "/travel-nurse-agencies"),
             ("What the housing and meal money can be, by place", "/travel-nurse-stipends"),
@@ -124,6 +132,7 @@ LISTS = {
 }
 OTHERS = [
     ("rn", None), ("np", None), ("travel-jobs", None), ("per-diem", None), ("lpn", None), ("cna", None),
+    (None, ("Travel vs. staff hospital wages across all 5 licenses (RN, LPN, NP, CRNA, CNA)", "Travel-to-Staff-Nurse-Jobs-2027")),
     (None, ("Nurse sign-on bonuses, with the amount and how long you must stay", "Nurse-Sign-On-Bonuses-by-State-2027")),
     (None, ("New grad nurse jobs and residencies", "2027-New-Grad-Nurse-Jobs")), (None, ("Nurse externships and student nurse jobs", "Summer-2027-Nurse-Externships")),
     (None, ("Paid RN training programs (Periop 101, ICU, ER)", "RN-Specialty-Training-Programs-2027")), (None, ("Paid CNA training", "Paid-CNA-Training-by-State-2027")), (None, ("Remote nursing jobs", "Remote-Nursing-Jobs")), (None, ("Nurse hiring events and job fairs", "Nurse-Hiring-Events")),
@@ -211,6 +220,83 @@ def main():
         base, _, section = (url if url.startswith("http") else SITE + url).partition("#")
         return f"{base}{'&' if '?' in base else '?'}utm_source=github&utm_medium={me['tag']}{'#' + section if section else ''}"
 
+    def tagged(url, campaign):
+        return link(url + ("&" if "?" in url else "?") + "utm_campaign=" + campaign)
+
+    def schedule_table():
+        """Use the date finder's own group counts and pay, never the sample of jobs below."""
+        if kind not in ("rn", "lpn", "travel-jobs"):
+            return []
+        rows = [r for r in doc.get("travel_schedules", []) if r["day"] >= doc["read"]]
+        if not rows:
+            return []
+        # The site orders each license by number of openings. Keep the table short
+        # and show the actual dates in calendar order, including smaller LPN groups.
+        choices = [item for license in ("rn", "lpn") for item in [r for r in rows if r["license"] == license][:6]]
+        table = ["## Compare travel contracts with the same weekly hours", "",
+                 "The busiest schedules in the start date search, including jobs outside this list. Open a date to choose a state or shift and save a contract.", "",
+                 "| First day | License | Hours a week | Open contracts | Median weekly package |",
+                 "|---|---|---:|---:|---:|"]
+        for r in sorted(choices, key=lambda x: (x["day"], x["license"], x["hours"])):
+            url = tagged(r["url"], "travel-hours") + "#results"
+            when = day(r["day"], year=True)
+            sources = "agency" if r["agencies"] == 1 else "agencies"
+            package = f"{r['weekly']} ({r['rates']} rates, {r['agencies']} {sources})" if r.get("weekly") else ""
+            label = r["license"].upper()
+            table.append(f"| [{when}]({url}) | {label} | {r['hours']} | {r['count']:,} | {package} |")
+        return [*table, "", "Each agency, job title and weekly rate counts once. Ranges count at their midpoint. Blank cells mean too few rates. Packages may include stipends. Check each start and the onboarding deadline with the agency.", ""]
+
+    def local_schedules(state):
+        examples = [r for r in doc.get("state_schedules", []) if r["state"] == state and r["day"] >= doc["read"]]
+        if not examples:
+            return []
+        result = ["## Travel contracts by start date", ""] if travel else ["One schedule from these dates", ""]
+        for r in examples:
+            count = r["count"]
+            label = f"{count:,} {r['license'].upper()} contract" + ("s" if count != 1 else "")
+            when = day(r["day"], year=True)
+            url = tagged(r["url"], "travel-hours") + "#results"
+            median = f" · Median package {r['weekly']}/week across {r['rates']} distinct rates" if r.get("weekly") else ""
+            result.append(f"- [{label} starting {when} at {r['hours']} hours a week]({url}){median}")
+        return [*result, ""]
+
+    def travel_dates(state=None):
+        if kind not in ("rn", "lpn"):
+            return []
+        license_name = "RN" if kind == "rn" else "LPN and LVN"
+        windows = [w for w in doc.get("travel_windows", []) if w.get("state") == state and w["to"] >= doc["read"]]
+        if not windows:
+            if state or "travel_windows" in doc:
+                return []
+            finder = tagged("/nursing-jobs-by-start-date?type=travel&license=" + kind, "license-starts")
+            return [f"[Find travel {license_name} contracts by start date]({finder})", ""]
+        heading = f"## Travel {license_name} starts" + (" in " + state if state else "")
+        result = [heading, "", "Choose a first day of work. Confirm the onboarding deadline with the agency.", ""]
+        for window in windows[:4]:
+            start, end = max(window["from"], doc["read"]), window["to"]
+            dates = day(end, year=True) if start == end else f"{day(start)} to {day(end, year=True)}"
+            count = window["count"]
+            label = f"{count:,} contract" + ("s" if count != 1 else "")
+            result.append(f"- [{dates}]({tagged(window['url'], 'license-starts')}) · {label}")
+        return [*result, ""]
+
+    def remote_projects():
+        if kind not in ("rn", "lpn", "np"):
+            return []
+        projects = doc.get("projects") or []
+        hub = tagged("/remote-clinical-ai-jobs", "us-clinical-openings")
+        if not projects:
+            return [f"[Check remote clinical AI projects by nursing license]({hub})", ""]
+        result = ["## Remote clinical AI projects", "",
+                  "Open to US applicants. Check each listing for required experience, state restrictions and hours.", ""]
+        for project in projects:
+            name = text(project["title"])
+            company = text(project["platform"])
+            url = tagged(project["url"], "us-clinical-openings")
+            pay = text(project["pay"]) or "Rate not listed"
+            result.append(f"- [{name}]({url}) · {company} · {pay}")
+        return [*result, "", f"[Compare the posted rates and estimate income for your hours]({hub})", ""]
+
     # One state holds one entry per group (nursing assistants and patient care technicians are two).
     states, jobs = {}, {}
     for g in doc["groups"]:
@@ -274,7 +360,9 @@ def main():
 
     for s in ordered:
         many, said = sum(g["open"] for g in s["groups"]), []
-        biggest = sorted({j["employer"] for g in s["groups"] for j in g["jobs"]}, key=lambda n: -sum(j["employer"] == n for g in s["groups"] for j in g["jobs"]))
+        # A tie must not change the page description with Python's set order.
+        counts = Counter(j["employer"] for g in s["groups"] for j in g["jobs"])
+        biggest = sorted(counts, key=lambda name: (-counts[name], name))
         for g in s["groups"]:
             if len(s["groups"]) > 1:
                 said += [f"## {g['label']}", ""]
@@ -289,7 +377,7 @@ def main():
         if its:
             said = ["By city: " + ", ".join(its), "", *said]
         page(f"states/{s['slug']}.md", f"{me['short']} in {s['name']} (2027)", f"{many:,} open {me['what']} in {s['name']}, at {names(biggest, 3)}, with the pay each posting states. Updated every day.",
-             [order, "", note, "", f"{alert} · {back} · [Other states](../README.md#by-state)", "", *said])
+             [order, "", note, "", f"{alert} · {back} · [Other states](../README.md#by-state)", "", *travel_dates(s["code"]), *local_schedules(s["code"]), *said])
     of_code = {s["code"]: s for s in ordered}
     for (key, t, code), some in cities:
         s = of_code[code]
@@ -314,20 +402,43 @@ def main():
              [f"**{len(some)} open jobs whose title names this work, in {across([c for j in some for c in j['states']])}. Updated {read}.**", "", note, "",
               f"[{capital(name)} pay, state by state]({link('/travel-nurse-pay' if travel else '/salaries/' + key)}) · {back} · [Other specialties](../README.md#by-specialty)", "", *near, *rows(first(some))])
     month = lambda m: f"{MONTHS[int(m[5:7]) - 1]} {m[:4]}"
+    # The state feed is a sample. The live start directory checks exact dates,
+    # licenses and posting IDs against agency inventory on every visit.
+    def start_ranges(m, some):
+        first = dt.date.fromisoformat(m + "-01")
+        last = calendar.monthrange(first.year, first.month)[1]
+        dates = sorted({j["contract"]["start"] for j in some})
+        lines = []
+        for lo, hi in [(1, 15), (16, last)]:
+            begin = max(doc["read"], first.replace(day=lo).isoformat())
+            end = first.replace(day=hi).isoformat()
+            if not any(begin <= d <= end for d in dates):
+                continue
+            url = f"/nursing-jobs-by-start-date?type=travel&from={begin}&to={end}&utm_campaign=contract-starts"
+            label = day(begin, year=True) if begin == end else f"{day(begin)} to {day(end, year=True)}"
+            lines.append(f"- **{label}** · [RN contracts]({link(url + '&license=rn')}) · [LPN and LVN contracts]({link(url + '&license=lpn')})")
+        return lines
+
     for m, some in starts:
         page(f"starts/{slug(month(m))}.md", f"Travel Nurse Jobs Starting {month(m)}", f"{len(some)} open travel nurse contracts that start in {month(m)}, with weekly pay, weeks and hours. Updated every day.",
-             [f"**{len(some)} open contracts whose posting says they start in {month(m)}. Updated {read}.**", "", note, "", f"{back} · [Other start months](../README.md#by-start-month)", "",
+             [f"**{len(some)} open contracts in this list with a stated {month(m)} start. Updated {read}.**", "",
+              "Check current RN and LPN openings by first day of work. Confirm the credentialing deadline with the recruiter.", "",
+              *start_ranges(m, some), "", note, "", f"{back} · [Other start months](../README.md#by-start-month)", "",
               *rows(sorted(some, key=lambda j: (j["contract"]["start"], j["employer"], j["title"]))[:PAGE_ROWS])])
 
+    date_links = [line for m, some in starts for line in start_ranges(m, some)] if travel else []
+    by_date = ["## When can you start?", "",
+               "Choose a range to see agency openings by first day of work. You can narrow the dates, state and specialty on the next page.", "",
+               *date_links, ""] if date_links else []
     paid = sum(1 for j in everyone if j["pay"])
     readme = [
         f"# {me['title']}", "", me["intro"], "",
         f"**{total:,} open {me['what']} in {across([s['code'] for s in ordered])}. Updated {read}.** This list holds {len(everyone):,} of them, {paid:,} with the pay in the posting: open your state for its jobs.", "",
         f"[NursingJobs.Now]({link('/')}) reads the {'agencies' + chr(39) if travel else 'employers' + chr(39)} own job sites every night, and this list follows once a day. A job leaves it when the {boss} takes it down.", "",
-        f"> {note}", "", me["before"], "",
+        *schedule_table(), *by_date, f"> {note}", "", me["before"], "",
         "Jump to: " + ", ".join(["[by state](#by-state)"] + (["[by city](#by-city)"] if cities else []) + (["[by specialty](#by-specialty)"] if specialties else []) + (["[by start month](#by-start-month)"] if starts else [])
                                 + [f"[by {boss}](#by-{boss})", "[jobs](#jobs)"]), "",
-        "## By state", "",
+        *travel_dates(), *remote_projects(), "## By state", "",
     ]
     two = [g["name"] for g in doc["groups"]] if len(doc["groups"]) > 1 and not travel else None
     of = lambda s, g: next((x for x in s["groups"] if x["group"] == g["group"]), None)
