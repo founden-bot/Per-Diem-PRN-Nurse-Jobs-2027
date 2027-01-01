@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Baltimore, MD (2027)"
-description: "25 open per diem and PRN jobs in Baltimore, Maryland, with the pay each posting states. Updated every day."
+description: "24 open per diem and PRN jobs in Baltimore, Maryland, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Baltimore, MD (2027)
 
-**25 open per diem and PRN jobs in Baltimore, MD, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Maryland, with filters](https://nursingjobs.now/prn-jobs/maryland?utm_source=github&utm_medium=per-diem-jobs-list).
+**24 open per diem and PRN jobs in Baltimore, MD, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Maryland, with filters](https://nursingjobs.now/prn-jobs/maryland?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Maryland](../states/maryland.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MD&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -24,7 +24,6 @@ description: "25 open per diem and PRN jobs in Baltimore, Maryland, with the pay
 | University of Maryland Medical System | [Student Nurse, Neurotrauma IMC](https://nursingjobs.now/jobs/university-of-maryland-medical-system/student-nurse-neurotrauma-imc?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 14 |
 | GBMC HealthCare | [Employee Health Nurse (PRN)](https://nursingjobs.now/jobs/gbmc-healthcare/employee-health-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $32.18-$49.46/hr | Dec 11 |
 | GBMC HealthCare | [General Operating Room Registered Nurse 2 PRN](https://nursingjobs.now/jobs/gbmc-healthcare/general-operating-room-registered-nurse-2-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $32.18-$49.46/hr | Dec 10 |
-| University of Maryland Medical System | [Student Nurse, Cardiac Surgery ICU 2028 Graduate](https://nursingjobs.now/jobs/university-of-maryland-medical-system/student-nurse-cardiac-surgery-icu-2028-graduate?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 7 |
 | GBMC HealthCare | [Nursing Student Pediatric Emergency and Inpatient Department (PRN)](https://nursingjobs.now/jobs/gbmc-healthcare/nursing-student-pediatric-emergency-and-inpatient-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $16.57-$23.67/hr | Dec 4 |
 | GBMC HealthCare | [RN Outpatient Infusion and Cancer Center - PRN](https://nursingjobs.now/jobs/gbmc-healthcare/rn-outpatient-infusion-and-cancer-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $39.80-$66.26/hr | Dec 2 |
 | University of Maryland Medical System | [Nurse Practitioner S - Oncology](https://nursingjobs.now/jobs/university-of-maryland-medical-system/nurse-practitioner-s-oncology?utm_source=github&utm_medium=per-diem-jobs-list) | $75.00-$85.00/hr | Dec 2 |

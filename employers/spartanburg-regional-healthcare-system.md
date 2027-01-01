@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Spartanburg Regional Healthcare Syst
 
 # Spartanburg Regional Healthcare System: per diem and PRN jobs (2027)
 
-**20 open per diem and PRN jobs at Spartanburg Regional Healthcare System, from its own job site. Updated Dec 31, 2026.** [Spartanburg Regional Healthcare System on NursingJobs.Now](https://nursingjobs.now/employers/spartanburg-regional-healthcare-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**20 open per diem and PRN jobs at Spartanburg Regional Healthcare System, from its own job site. Updated Jan 1, 2027.** [Spartanburg Regional Healthcare System on NursingJobs.Now](https://nursingjobs.now/employers/spartanburg-regional-healthcare-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -32,4 +32,4 @@ description: "Open per diem and PRN jobs at Spartanburg Regional Healthcare Syst
 | [Patient Transporter (PRN)-SMC](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/patient-transporter-prn-smc?utm_source=github&utm_medium=per-diem-jobs-list) | Spartanburg, SC |  | Dec 17 |
 | [Emergency Services Technician (EST) PRN- CMC Medical Center](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/emergency-services-technician-est-prn-cmc-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Gaffney, SC |  | Dec 16 |
 | [Patient Care Associate (PCA)-PRN Restorative Care (Nights)](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/patient-care-associate-pca-prn-restorative-care-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Spartanburg, SC |  | Dec 9 |
-| [Emergency Service Technician-CMC Medical Center](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/emergency-service-technician-cmc-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Gaffney, SC |  | Dec 1 |
+| [Patient Care Associate-Neuro Trauma-PRN days](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/patient-care-associate-neuro-trauma-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Spartanburg, SC |  | Nov 24 |

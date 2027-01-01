@@ -1,13 +1,13 @@
 ---
 title: "Per Diem (PRN) Nurse Midwife (CNM) Jobs (2027)"
-description: "18 open jobs whose title says nurse midwife (CNM), with the place and the pay each posting states. Updated every day."
+description: "16 open jobs whose title says nurse midwife (CNM), with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Nurse Midwife (CNM) Jobs (2027)
 
-**18 open jobs whose title names this work, in 15 states. Updated Dec 31, 2026.**
+**16 open jobs whose title names this work, in 12 states. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Nurse midwife (CNM) pay, state by state](https://nursingjobs.now/salaries/nurse-midwife?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -15,7 +15,6 @@ description: "18 open jobs whose title says nurse midwife (CNM), with the place 
 |---|---|---|---|---|
 | CentraCare | [Certified Nurse Midwife Laborist – Casual- St. Cloud, MN](https://nursingjobs.now/jobs/centracare/certified-nurse-midwife-laborist-casual-st-cloud-mn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Cloud, MN | $61.05-$94.02/hr | Dec 30 |
 | Oula | [Per Diem Certified Midwife (CM/ CNM)](https://nursingjobs.now/jobs/oula/per-diem-certified-midwife-cm-cnm?utm_source=github&utm_medium=per-diem-jobs-list) | Yonkers, New York and 1 more | $85-$96.50/hr | Dec 30 |
-| NorthBay Health | [Certified Nurse Midwife - Napa (Per Diem)](https://nursingjobs.now/jobs/northbay-health/certified-nurse-midwife-napa-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Napa, CA | $95.87-$116.54/hr | Dec 28 |
 | Mass General Brigham | [Midwife- Per Diem](https://nursingjobs.now/jobs/mass-general-brigham/midwife-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Oak Bluffs, MA | $91.48/hr | Dec 22 |
 | MUSC Health | [Certified Nurse Midwife (PRN) – Murrells Inlet, SC](https://nursingjobs.now/jobs/musc-health/certified-nurse-midwife-prn-murrells-inlet-sc?utm_source=github&utm_medium=per-diem-jobs-list) | Murrells Inlet, SC and 1 more |  | Dec 18 |
 | Brattleboro Memorial Hospital | [Certified Nurse Midwife / Four Seasons OB/GYN & Midwifery / Per Diem](https://nursingjobs.now/jobs/brattleboro-memorial-hospital/certified-nurse-midwife-four-seasons-ob-gyn-midwifery-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Brattleboro, VT |  | Dec 15 |
@@ -30,4 +29,3 @@ description: "18 open jobs whose title says nurse midwife (CNM), with the place 
 | Novant Health | [Nurse Midwife - NE PRN Only](https://nursingjobs.now/jobs/novant-health/nurse-midwife-ne-prn-only?utm_source=github&utm_medium=per-diem-jobs-list) | Wilmington, NC |  | Dec 1 |
 | Vancouver Clinic | [Certified Nurse Midwife - Per Diem](https://nursingjobs.now/jobs/vancouver-clinic/certified-nurse-midwife-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Vancouver, WA |  | Nov 30 |
 | Intermountain Health | [Advanced Practice Provider PRN Certified Nurse Midwife](https://nursingjobs.now/jobs/intermountain-health/advanced-practice-provider-prn-certified-nurse-midwife?utm_source=github&utm_medium=per-diem-jobs-list) | Sandy, UT | $64.01-$81.79/hr | Nov 19 |
-| Diana Health | [Certified Nurse Midwife (CNM) - (PRN)](https://nursingjobs.now/jobs/diana-health/certified-nurse-midwife-cnm-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Walton Beach, FL and 4 more |  | Nov 16 |

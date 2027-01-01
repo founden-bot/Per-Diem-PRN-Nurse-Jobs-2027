@@ -5,16 +5,19 @@ description: "Open per diem and PRN jobs at Baptist Health South Florida, with t
 
 # Baptist Health South Florida: per diem and PRN jobs (2027)
 
-**14 open per diem and PRN jobs at Baptist Health South Florida, from its own job site. Updated Dec 31, 2026.** [Baptist Health South Florida on NursingJobs.Now](https://nursingjobs.now/employers/baptist-health-south-florida?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**17 open per diem and PRN jobs at Baptist Health South Florida, from its own job site. Updated Jan 1, 2027.** [Baptist Health South Florida on NursingJobs.Now](https://nursingjobs.now/employers/baptist-health-south-florida?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Pool Registered Nurse - PACU, BH Surgery Center @ Plantation, Per Diem, 08A-4:30P](https://nursingjobs.now/jobs/baptist-health-south-florida/pool-registered-nurse-pacu-bh-surgery-center-plantation-per-diem-08a-4-30p?utm_source=github&utm_medium=per-diem-jobs-list) | Plantation, FL | $47.00/hr | Dec 31 |
+| [Pool Registered Nurse Seasonal Contract, UCC - Coral Springs, Per Diem, 08:30A-9P](https://nursingjobs.now/jobs/baptist-health-south-florida/pool-registered-nurse-seasonal-contract-ucc-coral-springs-per-diem-08-30a-9p?utm_source=github&utm_medium=per-diem-jobs-list) | Coral Springs, FL | $62/hr | Dec 30 |
 | [Pool Registered Nurse Seasonal Contract, UCC - Doral, Per Diem, 8:30A-9P](https://nursingjobs.now/jobs/baptist-health-south-florida/pool-registered-nurse-seasonal-contract-ucc-doral-per-diem-8-30a-9p?utm_source=github&utm_medium=per-diem-jobs-list) | Doral, FL | $62/hr | Dec 30 |
 | [Pool Registered Nurse Seasonal Contract, UCC - Miami Lakes, Per Diem, 8:30A-9P](https://nursingjobs.now/jobs/baptist-health-south-florida/pool-registered-nurse-seasonal-contract-ucc-miami-lakes-per-diem-8-30a-9p?utm_source=github&utm_medium=per-diem-jobs-list) | Miami Lakes, FL | $62/hr | Dec 30 |
+| [Registered Nurse Seasonal Contract, Clinical Medical, Bethesda East, Per Diem, 7P-7:30A, Specialty Non-Procedural](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-seasonal-contract-clinical-medical-bethesda-east-per-diem-7p-7-30a?utm_source=github&utm_medium=per-diem-jobs-list) | Boynton Beach, FL | $64.00/hr | Dec 30 |
 | [Tier 2 Registered Nurse Seasonal Contract, Labor & Delivery, Bethesda East, Per Diem, 7A-7:30P, Specialized](https://nursingjobs.now/jobs/baptist-health-south-florida/tier-2-registered-nurse-seasonal-contract-labor-delivery-bethesda-east-per-diem-7a-7-30p?utm_source=github&utm_medium=per-diem-jobs-list) | Boynton Beach, FL |  | Dec 30 |
 | [Pool Registered Nurse, Cardiovascular Step Down, Per Diem, 6:30A-7:00P, Sub-Specialty Procedural](https://nursingjobs.now/jobs/baptist-health-south-florida/pool-registered-nurse-cardiovascular-step-down-per-diem-6-30a-7-00p-sub-specialty?utm_source=github&utm_medium=per-diem-jobs-list) | Boca Raton, FL | $47.00/hr | Dec 29 |
 | [Registered Nurse Seasonal Contract, Med Surg Oncology, Per Diem, 6:30P-7A, Sub-Specialty Procedural](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-seasonal-contract-med-surg-oncology-per-diem-6-30p-7a-sub-specialty?utm_source=github&utm_medium=per-diem-jobs-list) | Boca Raton, FL | $65.00/hr | Dec 29 |

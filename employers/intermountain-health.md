@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Intermountain Health, with the pay e
 
 # Intermountain Health: per diem and PRN jobs (2027)
 
-**31 open per diem and PRN jobs at Intermountain Health, from its own job site. Updated Dec 31, 2026.** [Intermountain Health on NursingJobs.Now](https://nursingjobs.now/employers/intermountain-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**31 open per diem and PRN jobs at Intermountain Health, from its own job site. Updated Jan 1, 2027.** [Intermountain Health on NursingJobs.Now](https://nursingjobs.now/employers/intermountain-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 

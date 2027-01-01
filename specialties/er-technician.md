@@ -1,29 +1,31 @@
 ---
 title: "Per Diem (PRN) ER Tech Jobs (2027)"
-description: "57 open jobs whose title says ER tech, with the place and the pay each posting states. Updated every day."
+description: "59 open jobs whose title says ER tech, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) ER Tech Jobs (2027)
 
-**57 open jobs whose title names this work, in 25 states. Updated Dec 31, 2026.**
+**59 open jobs whose title names this work, in 25 states. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [ER tech pay, state by state](https://nursingjobs.now/salaries/er-technician?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Beth Israel Lahey Health | [ED TECH - Per diem evening shifts](https://nursingjobs.now/jobs/beth-israel-lahey-health/ed-tech-per-diem-evening-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Newburyport, MA | $19.50-$26.24/hr | Dec 31 |
+| Broward Health | [Emergency Room Technician](https://nursingjobs.now/jobs/broward-health/emergency-room-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Lauderdale, FL and 2 more |  | Dec 31 |
+| Forrest General Hospital | [ER TECH](https://nursingjobs.now/jobs/forrest-general-hospital/er-tech?utm_source=github&utm_medium=per-diem-jobs-list) | Hattiesburg, MS and 1 more |  | Dec 31 |
 | Adventist Health | [ED Technician, Per Diem, Variable Shift](https://nursingjobs.now/jobs/adventist-health/ed-technician-per-diem-variable-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Simi Valley, CA and 1 more | $25-$31.36/hr | Dec 30 |
 | Baptist Health (Kentucky) | [ER Tech - PRN, Days](https://nursingjobs.now/jobs/baptist-health-kentucky/er-tech-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 30 |
 | CHS (Community Health Systems) | [ER Tech PRN Nights](https://nursingjobs.now/jobs/chs-community-health-systems/er-tech-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL |  | Dec 30 |
 | EvergreenHealth Monroe | [ED Tech/Health Unit Coordinator-Per Diem](https://nursingjobs.now/jobs/evergreenhealth-monroe/ed-tech-health-unit-coordinator-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Monroe, WA | $30.05-$44.61/hr | Dec 30 |
-| MUSC Health | [ED Tech II- PRN- Downtown](https://nursingjobs.now/jobs/musc-health/ed-tech-ii-prn-downtown?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, SC |  | Dec 30 |
 | NewYork-Presbyterian | [Emergency Department Technician – Hudson Valley - Per Diem - Mid Shift](https://nursingjobs.now/jobs/newyork-presbyterian/emergency-department-technician-hudson-valley-per-diem-mid-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Cortlandt Manor, NY | $34.00/hr | Dec 30 |
+| Overlake Medical Center | [Emergency Department Technician - Per Diem/Days](https://nursingjobs.now/jobs/overlake-medical-center/emergency-department-technician-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Bellevue, WA | $25.95-$38.38/hr | Dec 30 |
 | Trinity Health | [ED Tech - PRN](https://nursingjobs.now/jobs/trinity-health/ed-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Athens, GA |  | Dec 30 |
 | Ally Medical Management | [PRN ER TECH Mid-Shift](https://nursingjobs.now/jobs/ally-medical-management/prn-er-tech-mid-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Cedar Park, TX |  | Dec 29 |
 | McLeod Health | [Emergency Department Tech, PRN, Clarendon](https://nursingjobs.now/jobs/mcleod-health/emergency-department-tech-prn-clarendon?utm_source=github&utm_medium=per-diem-jobs-list) | Manning, SC |  | Dec 29 |
 | Saratoga Hospital | [Emergency Department Technician](https://nursingjobs.now/jobs/saratoga-hospital/emergency-department-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Saratoga Springs, NY | $18.80-$30.44/hr | Dec 29 |
-| Broward Health | [Emergency Room Technician](https://nursingjobs.now/jobs/broward-health/emergency-room-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Lauderdale, FL and 2 more |  | Dec 23 |
 | MUSC Health | [Emergency Room Tech MUSC Florence Emergency and Urgent Care - PRN](https://nursingjobs.now/jobs/musc-health/emergency-room-tech-musc-florence-emergency-and-urgent-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | SC |  | Dec 23 |
 | MUSC Health | [Emergency Room Tech MUSC Florence Freestanding Emergency Room - PRN](https://nursingjobs.now/jobs/musc-health/emergency-room-tech-musc-florence-freestanding-emergency-room-prn?utm_source=github&utm_medium=per-diem-jobs-list) | SC |  | Dec 23 |
 | Trinity Health | [ER Tech Newton Iowa PRN](https://nursingjobs.now/jobs/trinity-health/er-tech-newton-iowa-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Newton, IA |  | Dec 23 |
@@ -40,7 +42,7 @@ description: "57 open jobs whose title says ER tech, with the place and the pay 
 | Keck Medicine of USC | [Emergency Room Technician - Emergency Room - Per Diem 12 Hour Night Shift (Union)](https://nursingjobs.now/jobs/keck-medicine-of-usc/emergency-room-technician-emergency-room-per-diem-12-hour-night-shift-union?utm_source=github&utm_medium=per-diem-jobs-list) | Glendale, CA |  | Dec 21 |
 | Ally Medical Management | [PRN ER Tech](https://nursingjobs.now/jobs/ally-medical-management/prn-er-tech?utm_source=github&utm_medium=per-diem-jobs-list) | Austin, TX |  | Dec 18 |
 | Mercy Health (Ohio and Kentucky) | [ED Tech Advanced - Emergency Department (ED) - West Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/ed-tech-advanced-emergency-department-ed-west-hospital-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Green Township, OH |  | Dec 18 |
-| Beth Israel Lahey Health | [ED Tech (Per Diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/ed-tech-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Needham, MA and 1 more | $19.50-$26.24/hr | Dec 17 |
+| ProCare USA | [Per diem EMT - ER Tech - Apple Valley, CA](https://nursingjobs.now/jobs/procare-usa/per-diem-emt-er-tech-apple-valley-ca?utm_source=github&utm_medium=per-diem-jobs-list) | Apple Valley, CA | $32.64/hr | Dec 18 |
 | Emory Healthcare | [Emergency Department Technician](https://nursingjobs.now/jobs/emory-healthcare/emergency-department-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA and 1 more | $21.88/hr | Dec 17 |
 | Marshall Health Network | [ER Tech - Emergency Department (Casual) - 6230](https://nursingjobs.now/jobs/marshall-health-network/er-tech-emergency-department-casual-6230?utm_source=github&utm_medium=per-diem-jobs-list) | Huntington, WV |  | Dec 17 |
 | Adventist Health | [ED Technician, Variable Shift, Per Diem](https://nursingjobs.now/jobs/adventist-health/ed-technician-variable-shift-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Ukiah, CA | $25.13-$32.30/hr | Dec 16 |
@@ -54,7 +56,7 @@ description: "57 open jobs whose title says ER tech, with the place and the pay 
 | UF Health | [ED Technician (Paramedic) / UF Health Leesburg Emergency Department / PRN Nights](https://nursingjobs.now/jobs/uf-health/ed-technician-paramedic-uf-health-leesburg-emergency-department-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Leesburg, FL |  | Dec 15 |
 | Baptist Health South Florida | [Pool ED Tech, Emergency Department, Bethesda East, Per Diem, 7P-7:30A](https://nursingjobs.now/jobs/baptist-health-south-florida/pool-ed-tech-emergency-department-bethesda-east-per-diem-7p-7-30a?utm_source=github&utm_medium=per-diem-jobs-list) | Boynton Beach, FL | $24.00/hr | Dec 11 |
 | CHRISTUS Health | [Emergency Department Technician - ECC Emergency Care - Alexandria, LA](https://nursingjobs.now/jobs/christus-health/emergency-department-technician-ecc-emergency-care-alexandria-la?utm_source=github&utm_medium=per-diem-jobs-list) | Alexandria, LA |  | Dec 11 |
-| Forrest General Hospital | [ER TECH](https://nursingjobs.now/jobs/forrest-general-hospital/er-tech?utm_source=github&utm_medium=per-diem-jobs-list) | Hattiesburg, MS and 1 more |  | Dec 11 |
+| Mercy Health (Ohio and Kentucky) | [ED Tech - Austintown Medical Center - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/ed-tech-austintown-medical-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Austintown Township, OH |  | Dec 11 |
 | Montage Health | [Emergency Services Tech (Per Diem) - Monterey, CA](https://nursingjobs.now/jobs/montage-health/emergency-services-tech-per-diem-monterey-ca?utm_source=github&utm_medium=per-diem-jobs-list) | Monterey, CA | $35.64-$47.69/hr | Dec 11 |
 | Universal Health Services | [SENIOR ER TECH, Per Diem](https://nursingjobs.now/jobs/universal-health-services/senior-er-tech-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Reno, NV | $21.15-$30.14/hr | Dec 11 |
 | Cheshire Medical Center | [Emergency Department Technician - Emergency Department, per diem](https://nursingjobs.now/jobs/cheshire-medical-center/emergency-department-technician-emergency-department-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Keene, NH | $21.19-$32.85/hr | Dec 10 |

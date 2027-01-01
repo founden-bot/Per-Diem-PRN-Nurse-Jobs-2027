@@ -5,17 +5,17 @@ description: "Open per diem and PRN jobs at Avera Health, with the pay each post
 
 # Avera Health: per diem and PRN jobs (2027)
 
-**31 open per diem and PRN jobs at Avera Health, from its own job site. Updated Dec 31, 2026.** [Avera Health on NursingJobs.Now](https://nursingjobs.now/employers/avera-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**31 open per diem and PRN jobs at Avera Health, from its own job site. Updated Jan 1, 2027.** [Avera Health on NursingJobs.Now](https://nursingjobs.now/employers/avera-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Transportation Associate / PRN](https://nursingjobs.now/jobs/avera-health/transportation-associate-prn?utm_source=github&utm_medium=per-diem-jobs-list) | O'Neill, NE and 1 more | $17.75-$21.75/hr | Dec 31 |
 | [Patient Care Technician (PCT) / Neuro / PRN](https://nursingjobs.now/jobs/avera-health/patient-care-technician-pct-neuro-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $18.25-$23.75/hr | Dec 29 |
 | [Registered Nurse (RN) / ARR PRN - MedSurg](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-arr-prn-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Rock Rapids, IA | $33.00-$49.50/hr | Dec 29 |
-| [Transportation Associate / PRN](https://nursingjobs.now/jobs/avera-health/transportation-associate-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Creighton, NE | $17.75-$21.75/hr | Dec 29 |
 | [Patient Care Technician (PCT) / Short Stay 3 Medical / PRN](https://nursingjobs.now/jobs/avera-health/patient-care-technician-pct-short-stay-3-medical-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $18.25-$23.75/hr | Dec 28 |
 | [Patient Care Technician / Orthopedic Trauma / PRN](https://nursingjobs.now/jobs/avera-health/patient-care-technician-orthopedic-trauma-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $18.25-$23.75/hr | Dec 28 |
 | [Registered Nurse (RN) / Surgery PRN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-surgery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | O'Neill, NE and 1 more | $31.50-$49.50/hr | Dec 28 |

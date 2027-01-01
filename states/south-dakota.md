@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in South Dakota (2027)"
-description: "82 open per diem and PRN jobs in South Dakota, at Avera Health, Sanford Health, CVS Health and others, with the pay each posting states. Updated every day."
+description: "79 open per diem and PRN jobs in South Dakota, at Avera Health, Sanford Health, CVS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in South Dakota (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New per diem and PRN jobs in South Dakota by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=SD&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,14 +15,12 @@ By city: [Sioux Falls](../cities/sioux-falls-sd.md) (20)
 
 ## RNs and LPNs
 
-**56 open in South Dakota. Updated Dec 31, 2026.** The 25 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/south-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
+**53 open in South Dakota. Updated Jan 1, 2027.** The 25 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/south-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Sanford Health | [RN - Home Health - PRN](https://nursingjobs.now/jobs/sanford-health/rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD and 2 more | $32-$48/hr | Dec 30 |
-| Sanford Health | [RN - Registered Nurse - Wound Healing Clinic - PRN](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-wound-healing-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $32.00-$48.00/hr | Dec 30 |
 | Avera Health | [Registered Nurse (RN) / Surgery PRN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-surgery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD and 1 more | $31.50-$49.50/hr | Dec 28 |
-| Sanford Health | [RN - Registered Nurse - PRN Days](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Miller, SD and 1 more | $32.00-$48.00/hr | Dec 28 |
 | Peaceful Pines Senior Living - Rapid City | [PRN On-Call RN/LPN - Rapid City, SD](https://nursingjobs.now/jobs/peaceful-pines-senior-living-rapid-city/prn-on-call-rn-lpn-rapid-city-sd?utm_source=github&utm_medium=per-diem-jobs-list) | Rapid City, SD |  | Dec 23 |
 | Sanford Health | [LPN - Licensed Practical Nurse - PRN - LTC](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-prn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Vermillion, SD | $24.75-$36.00/hr | Dec 21 |
 | Sanford Health | [RN - Registered Nurse - PRN - LTC](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-prn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Vermillion, SD | $33.00-$48.00/hr | Dec 21 |
@@ -44,10 +42,12 @@ By city: [Sioux Falls](../cities/sioux-falls-sd.md) (20)
 | Avera Health | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Behavioral Health Urgent Care PRN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-behavioral-health-urgent-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $25.00-$49.50/hr | Dec 2 |
 | Sanford Health | [Registered Nurse - RN - Urogynecology Clinic - PRN](https://nursingjobs.now/jobs/sanford-health/registered-nurse-rn-urogynecology-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $29.50-$44.50/hr | Nov 25 |
 | Village Caregiving | [PRN RN](https://nursingjobs.now/jobs/village-caregiving/prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD |  | Nov 23 |
+| Sanford Health | [LPN or Medical Assistant - Canton Clinic - PRN](https://nursingjobs.now/jobs/sanford-health/lpn-or-medical-assistant-canton-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Canton, SD | $19.00-$29.50/hr | Nov 20 |
+| Sanford Health | [RN - PRN - Luther Manor](https://nursingjobs.now/jobs/sanford-health/rn-prn-luther-manor?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $34.00-$48.00/hr | Nov 19 |
 
 ## Nursing assistants and technicians
 
-**16 open in South Dakota. Updated Dec 31, 2026.** The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/south-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
+**16 open in South Dakota. Updated Jan 1, 2027.** The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/south-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -68,7 +68,7 @@ By city: [Sioux Falls](../cities/sioux-falls-sd.md) (20)
 
 ## Nurse practitioners, PAs and CRNAs
 
-**10 open in South Dakota. Updated Dec 31, 2026.** The 10 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/south-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
+**10 open in South Dakota. Updated Jan 1, 2027.** The 10 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/south-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

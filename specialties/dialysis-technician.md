@@ -5,15 +5,15 @@ description: "16 open jobs whose title says Dialysis tech, with the place and th
 
 # Per Diem (PRN) Dialysis Tech Jobs (2027)
 
-**16 open jobs whose title names this work, in 13 states. Updated Dec 31, 2026.**
+**16 open jobs whose title names this work, in 13 states. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Dialysis tech pay, state by state](https://nursingjobs.now/salaries/dialysis-technician?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Innovative Renal Care | [Certified Clinical Hemodialysis Technician](https://nursingjobs.now/jobs/innovative-renal-care/certified-clinical-hemodialysis-technician?utm_source=github&utm_medium=per-diem-jobs-list) | St. Petersburg, FL and 5 more | $19-$30/hr | Dec 29 |
+| Innovative Renal Care | [Certified Clinical Hemodialysis Technician](https://nursingjobs.now/jobs/innovative-renal-care/certified-clinical-hemodialysis-technician?utm_source=github&utm_medium=per-diem-jobs-list) | St. Petersburg, FL and 4 more | $19-$30/hr | Dec 29 |
 | LCMC Health | [Dialysis Tech PRN](https://nursingjobs.now/jobs/lcmc-health/dialysis-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) | New Orleans, LA |  | Dec 23 |
 | PIH Health | [Dialysis Patient Care Technician, Acute Dialysis, Per diem, 8am-8:30pm](https://nursingjobs.now/jobs/pih-health/dialysis-patient-care-technician-acute-dialysis-per-diem-8am-8-30pm?utm_source=github&utm_medium=per-diem-jobs-list) | Whittier, CA |  | Dec 23 |
 | Sinai Chicago | [HCH Hemodialysis Tech Registry](https://nursingjobs.now/jobs/sinai-chicago/hch-hemodialysis-tech-registry?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL | $22/hr | Dec 21 |

@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Northeast Georgia Health System, wit
 
 # Northeast Georgia Health System: per diem and PRN jobs (2027)
 
-**10 open per diem and PRN jobs at Northeast Georgia Health System, from its own job site. Updated Dec 31, 2026.** [Northeast Georgia Health System on NursingJobs.Now](https://nursingjobs.now/employers/northeast-georgia-health-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**9 open per diem and PRN jobs at Northeast Georgia Health System, from its own job site. Updated Jan 1, 2027.** [Northeast Georgia Health System on NursingJobs.Now](https://nursingjobs.now/employers/northeast-georgia-health-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -15,7 +15,6 @@ description: "Open per diem and PRN jobs at Northeast Georgia Health System, wit
 |---|---|---|---|
 | [CNA - Hospice - PRN With Weekend Availability - Inpatient and InHome](https://nursingjobs.now/jobs/northeast-georgia-health-system/cna-hospice-prn-with-weekend-availability-inpatient-and-inhome?utm_source=github&utm_medium=per-diem-jobs-list) | GA and 1 more |  | Dec 30 |
 | [Registered Nurse - Medical Acute Care - PRN](https://nursingjobs.now/jobs/northeast-georgia-health-system/registered-nurse-medical-acute-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gainesville, GA |  | Dec 30 |
-| [Registered Nurse - RN - Braselton ICU/CCU - PRN A](https://nursingjobs.now/jobs/northeast-georgia-health-system/registered-nurse-rn-braselton-icu-ccu-prn-a?utm_source=github&utm_medium=per-diem-jobs-list) | Braselton, GA |  | Dec 30 |
 | [Registered Nurse - (RN) - Behavior Health - PRN](https://nursingjobs.now/jobs/northeast-georgia-health-system/registered-nurse-rn-behavior-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gainesville, GA |  | Dec 29 |
 | [Registered Nurse RN - Cardiac Cath Prep and Recovery - PRN](https://nursingjobs.now/jobs/northeast-georgia-health-system/registered-nurse-rn-cardiac-cath-prep-and-recovery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gainesville, GA and 1 more |  | Dec 29 |
 | [Registered Nurse RN - Emergency Department ED - Flexible PRN plans - Up to $52/hour](https://nursingjobs.now/jobs/northeast-georgia-health-system/registered-nurse-rn-emergency-department-ed-flexible-prn-plans-up-to-52-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Winder, GA |  | Dec 28 |

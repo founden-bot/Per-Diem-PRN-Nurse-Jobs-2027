@@ -5,9 +5,9 @@ description: "7 open per diem and PRN jobs in Florence, South Carolina, with the
 
 # Per Diem and PRN Nurse Jobs in Florence, SC (2027)
 
-**7 open per diem and PRN jobs in Florence, SC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in South Carolina, with filters](https://nursingjobs.now/prn-jobs/south-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
+**7 open per diem and PRN jobs in Florence, SC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in South Carolina, with filters](https://nursingjobs.now/prn-jobs/south-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in South Carolina](../states/south-carolina.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=SC&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -16,7 +16,7 @@ description: "7 open per diem and PRN jobs in Florence, South Carolina, with the
 | Concentric Healthcare Solutions | [Medical-Surgical Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/medical-surgical-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | MUSC Health | [Nurse Assistant MUSC Florence Medical Unit - PRN](https://nursingjobs.now/jobs/musc-health/nurse-assistant-musc-florence-medical-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
 | McLeod Health | [Nurse Extern - Intermediate Intensive Care Unit (INCU) - PRN](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-intermediate-intensive-care-unit-incu-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
-| MUSC Health | [Registered Nurse (RN) MUSC Florence Inpatient Oncology PRN](https://nursingjobs.now/jobs/musc-health/registered-nurse-rn-musc-florence-inpatient-oncology-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
 | McLeod Health | [Physician Office - LPN - PRN Pool](https://nursingjobs.now/jobs/mcleod-health/physician-office-lpn-prn-pool?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
 | Malone Healthcare | [Registered Nurse - 4565 (PRN - Day)](https://nursingjobs.now/jobs/malone-healthcare/registered-nurse-4565-prn-day?utm_source=github&utm_medium=per-diem-jobs-list) | $1,566/wk | Dec 18 |
 | MUSC Health | [Emergency Department Technician MUSC Florence Emergency Room PRN](https://nursingjobs.now/jobs/musc-health/emergency-department-technician-musc-florence-emergency-room-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 16 |
+| MUSC Health | [Nurse Assistant MUSC Florence Orthopedics/Neurology Unit - PRN](https://nursingjobs.now/jobs/musc-health/nurse-assistant-musc-florence-orthopedics-neurology-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 16 |

@@ -1,24 +1,23 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Dallas, TX (2027)"
-description: "9 open per diem and PRN jobs in Dallas, Texas, with the pay each posting states. Updated every day."
+description: "8 open per diem and PRN jobs in Dallas, Texas, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Dallas, TX (2027)
 
-**9 open per diem and PRN jobs in Dallas, TX, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Texas, with filters](https://nursingjobs.now/prn-jobs/texas?utm_source=github&utm_medium=per-diem-jobs-list).
+**8 open per diem and PRN jobs in Dallas, TX, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Texas, with filters](https://nursingjobs.now/prn-jobs/texas?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Texas](../states/texas.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=TX&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Health Advocates Network | [RN - Dialysis](https://nursingjobs.now/jobs/health-advocates-network/rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 1 |
+| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 1 |
+| Luminary Hospice | [PRN Registered Nurse Case Manager](https://nursingjobs.now/jobs/luminary-hospice/prn-registered-nurse-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 31 |
 | LifePoint Health | [Nurse Technician](https://nursingjobs.now/jobs/lifepoint-health/nurse-technician?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | UT Southwestern Medical Center | [Registered Nurse Inpatient Psychiatry PRN Days](https://nursingjobs.now/jobs/ut-southwestern-medical-center/registered-nurse-inpatient-psychiatry-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | UT Southwestern Medical Center | [Advanced Practice Provider, PRN Oncology](https://nursingjobs.now/jobs/ut-southwestern-medical-center/advanced-practice-provider-prn-oncology?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
 | UT Southwestern Medical Center | [Certified Registered Nurse Anesthetist (CRNA) – PRN](https://nursingjobs.now/jobs/ut-southwestern-medical-center/certified-registered-nurse-anesthetist-crna-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
-| UT Southwestern Medical Center | [Home Health RN Field Case Manager PRN](https://nursingjobs.now/jobs/ut-southwestern-medical-center/home-health-rn-field-case-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
-| UT Southwestern Medical Center | [Oncology RN - Neuro Oncology Clinic - PRN](https://nursingjobs.now/jobs/ut-southwestern-medical-center/oncology-rn-neuro-oncology-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
-| UT Southwestern Medical Center | [RN Acute Surgical PRN](https://nursingjobs.now/jobs/ut-southwestern-medical-center/rn-acute-surgical-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
-| UT Southwestern Medical Center | [RN Imaging Outpatient IR - PRN](https://nursingjobs.now/jobs/ut-southwestern-medical-center/rn-imaging-outpatient-ir-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
 | PM Pediatric Care | [Pediatric Urgent Care Advanced Practice Provider / Per-Diem](https://nursingjobs.now/jobs/pm-pediatric-care/pediatric-urgent-care-advanced-practice-provider-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $65-$100/hr | Dec 4 |

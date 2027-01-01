@@ -5,15 +5,14 @@ description: "Open per diem and PRN jobs at LCMC Health, with the pay each posti
 
 # LCMC Health: per diem and PRN jobs (2027)
 
-**13 open per diem and PRN jobs at LCMC Health, from its own job site. Updated Dec 31, 2026.** [LCMC Health on NursingJobs.Now](https://nursingjobs.now/employers/lcmc-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**12 open per diem and PRN jobs at LCMC Health, from its own job site. Updated Jan 1, 2027.** [LCMC Health on NursingJobs.Now](https://nursingjobs.now/employers/lcmc-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [PCT Spinal Cord Injury Rehab PRN](https://nursingjobs.now/jobs/lcmc-health/pct-spinal-cord-injury-rehab-prn?utm_source=github&utm_medium=per-diem-jobs-list) | New Orleans, LA |  | Dec 29 |
 | [RN Labor & Delivery PRN Nights](https://nursingjobs.now/jobs/lcmc-health/rn-labor-delivery-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | New Orleans, LA |  | Dec 29 |
 | [RN Transitional Recovery Unit PRN Days](https://nursingjobs.now/jobs/lcmc-health/rn-transitional-recovery-unit-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | New Orleans, LA |  | Dec 28 |
 | [Dialysis Tech PRN](https://nursingjobs.now/jobs/lcmc-health/dialysis-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) | New Orleans, LA |  | Dec 23 |

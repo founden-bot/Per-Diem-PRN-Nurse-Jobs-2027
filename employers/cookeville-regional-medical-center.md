@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Cookeville Regional Medical Center, 
 
 # Cookeville Regional Medical Center: per diem and PRN jobs (2027)
 
-**7 open per diem and PRN jobs at Cookeville Regional Medical Center, from its own job site. Updated Dec 31, 2026.** [Cookeville Regional Medical Center on NursingJobs.Now](https://nursingjobs.now/employers/cookeville-regional-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**8 open per diem and PRN jobs at Cookeville Regional Medical Center, from its own job site. Updated Jan 1, 2027.** [Cookeville Regional Medical Center on NursingJobs.Now](https://nursingjobs.now/employers/cookeville-regional-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Sitter- Nursing Administration](https://nursingjobs.now/jobs/cookeville-regional-medical-center/sitter-nursing-administration?utm_source=github&utm_medium=per-diem-jobs-list) | Cookeville, TN |  | Dec 31 |
 | [Registered Nurse- Cath Lab](https://nursingjobs.now/jobs/cookeville-regional-medical-center/registered-nurse-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Cookeville, TN |  | Dec 30 |
 | [Registered Nurse- Emergency Department](https://nursingjobs.now/jobs/cookeville-regional-medical-center/registered-nurse-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Cookeville, TN |  | Dec 22 |
 | [Registered Nurse- Same Day Surgery](https://nursingjobs.now/jobs/cookeville-regional-medical-center/registered-nurse-same-day-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | Cookeville, TN |  | Dec 21 |

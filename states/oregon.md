@@ -1,32 +1,34 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Oregon (2027)"
-description: "229 open per diem and PRN jobs in Oregon, at Nursa, UnitedHealth Group, PACS Group and others, with the pay each posting states. Updated every day."
+description: "173 open per diem and PRN jobs in Oregon, at Nursa, PACS Group, Adventist Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Oregon (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New per diem and PRN jobs in Oregon by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=OR&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Portland](../cities/portland-or.md) (25), [Keizer](../cities/keizer-or.md) (6), [McMinnville](../cities/mcminnville-or.md) (5), [Tigard](../cities/tigard-or.md) (5)
+By city: [Portland](../cities/portland-or.md) (26), [Keizer](../cities/keizer-or.md) (6), [McMinnville](../cities/mcminnville-or.md) (5)
 
 ## RNs and LPNs
 
-**115 open in Oregon. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $51.52 and $63.21, with $55.45 in the middle. The 52 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/oregon?utm_source=github&utm_medium=per-diem-jobs-list).
+**95 open in Oregon. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $50.87 and $63.21, with $57.56 in the middle. The 54 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/oregon?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR and 61 more |  | Jan 1 |
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Hermiston, OR and 24 more |  | Jan 1 |
+| LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | McMinnville, OR and 37 more |  | Dec 31 |
+| LifePoint Health | [Registered Nurse (RN), ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | McMinnville, OR and 33 more |  | Dec 31 |
+| Adventist Health | [RN, Obstetrics Acute (Per Diem, Variable Shift)](https://nursingjobs.now/jobs/adventist-health/rn-obstetrics-acute-per-diem-variable-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Tillamook, OR and 1 more | $49.60-$73.67/hr | Dec 31 |
+| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Pendleton, OR and 63 more | $34.95-$84.15/hr | Dec 31 |
 | Interim HealthCare of Central Oregon | [Registered Nurse (RN)](https://nursingjobs.now/jobs/interim-healthcare-of-central-oregon/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Corvallis, OR and 1 more | $55-$60/hr | Dec 30 |
 | Interim HealthCare of Eugene, OR | [Registered Nurse (RN)](https://nursingjobs.now/jobs/interim-healthcare-of-eugene-or/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Corvallis, OR and 1 more | $55-$60/hr | Dec 30 |
 | Interim HealthCare of Central Oregon | [- Registered Nurse (RN) - Work-Life Balance](https://nursingjobs.now/jobs/interim-healthcare-of-central-oregon/registered-nurse-rn-work-life-balance?utm_source=github&utm_medium=per-diem-jobs-list) | Bend, OR | $60/hr | Dec 30 |
-| LifePoint Health | [Registered Nurse (RN) - ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | McMinnville, OR and 34 more |  | Dec 30 |
-| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Hermiston, OR and 22 more |  | Dec 30 |
-| Concentric Healthcare Solutions | [Labor and Delivery Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/labor-and-delivery-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Seaside, OR and 2 more |  | Dec 30 |
 | Concentric Healthcare Solutions | [Telemetry Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/telemetry-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR and 4 more |  | Dec 30 |
-| LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | McMinnville, OR and 36 more |  | Dec 30 |
 | Community Bridges | [LPN (POOL / PRN)](https://nursingjobs.now/jobs/community-bridges/lpn-pool-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR | $40.80/hr | Dec 30 |
 | Kaiser Permanente | [RN Case Manager, Oncology (Per Diem, Days)](https://nursingjobs.now/jobs/kaiser-permanente/rn-case-manager-oncology-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR | $56.74-$84.16/hr | Dec 30 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $47.99 per hour - Keizer, OR](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-47-99-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Keizer, OR | $47.99/hr | Dec 30 |
@@ -36,19 +38,18 @@ By city: [Portland](../cities/portland-or.md) (25), [Keizer](../cities/keizer-or
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $53.75 per hour - Keizer, OR](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-53-75-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Keizer, OR | $53.75/hr | Dec 30 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $63.59 per hour - Keizer, OR](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-63-59-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Keizer, OR | $63.59/hr | Dec 30 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $50.40 per hour - Tigard, OR](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-50-40-per-hour-tigard-or?utm_source=github&utm_medium=per-diem-jobs-list) | Tigard, OR | $50.40/hr | Dec 30 |
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $51.52 per hour - Tigard, OR](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-51-52-per-hour-tigard-or?utm_source=github&utm_medium=per-diem-jobs-list) | Tigard, OR | $51.52/hr | Dec 30 |
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $51.82 per hour - Tigard, OR](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-51-82-per-hour-tigard-or?utm_source=github&utm_medium=per-diem-jobs-list) | Tigard, OR | $51.82/hr | Dec 30 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $57.52 per hour - Tigard, OR](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-57-52-per-hour-tigard-or?utm_source=github&utm_medium=per-diem-jobs-list) | Tigard, OR | $57.52/hr | Dec 30 |
-| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Pendleton, OR and 62 more | $34.95-$84.15/hr | Dec 29 |
+| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $59.99 per hour - Portland, OR](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-59-99-per-hour-portland-or?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR | $59.99/hr | Dec 30 |
+| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing, Acute Care $48.80 per hour - Portland Powellhurst-Gilbert, OR](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-acute-care-48-80-per-hour-portland?utm_source=github&utm_medium=per-diem-jobs-list) | Portland Powellhurst-Gilbert, OR | $48.80/hr | Dec 30 |
 | PACS Group | [LPN-PRN](https://nursingjobs.now/jobs/pacs-group/lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR and 12 more |  | Dec 29 |
 | PACS Group | [Registered Nurse-PRN](https://nursingjobs.now/jobs/pacs-group/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Forest Grove, OR and 5 more |  | Dec 29 |
 | Shriners Children's | [Pediatric RN, Surgical Services](https://nursingjobs.now/jobs/shriners-childrens/pediatric-rn-surgical-services?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR and 1 more |  | Dec 29 |
 | Cascadia Healthcare | [Registered Nurse- ON CALL/PRN](https://nursingjobs.now/jobs/cascadia-healthcare/registered-nurse-on-call-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR |  | Dec 25 |
 | Cascadia Healthcare | [Registered Nurse-Per Diem](https://nursingjobs.now/jobs/cascadia-healthcare/registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Salem, OR |  | Dec 23 |
 | Samaritan Health Services | [Registered Nurse (RN) - Ambulatory Infusion](https://nursingjobs.now/jobs/samaritan-health-services/registered-nurse-rn-ambulatory-infusion?utm_source=github&utm_medium=per-diem-jobs-list) | Lincoln City, OR | $54.94-$84.36/hr | Dec 23 |
-| Samaritan Health Services | [Registered Nurse (RN) - Emergency](https://nursingjobs.now/jobs/samaritan-health-services/registered-nurse-rn-emergency?utm_source=github&utm_medium=per-diem-jobs-list) | Corvallis, OR and 3 more | $54.94-$85.29/hr | Dec 23 |
 | Adventist Health | [RN, Care Manager (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-care-manager-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR and 4 more | $45.75-$78.87/hr | Dec 22 |
 | PACS Group | [PRN LVN/LPN](https://nursingjobs.now/jobs/pacs-group/prn-lvn-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Pendleton, OR and 1 more |  | Dec 20 |
+| ProCare USA | [Per diem ED RN - Newberg, OR](https://nursingjobs.now/jobs/procare-usa/per-diem-ed-rn-newberg-or?utm_source=github&utm_medium=per-diem-jobs-list) | Newberg, OR | $56.79/hr | Dec 19 |
 | Science 37 | [Per Diem Clinical Research Nurse - Home Visits](https://nursingjobs.now/jobs/science-37/per-diem-clinical-research-nurse-home-visits?utm_source=github&utm_medium=per-diem-jobs-list) | Salem, OR and 55 more | $50-$55/hr | Dec 18 |
 | Chapters Health System | [Per Diem Licensed Practical Nurse / LPN - Hospice](https://nursingjobs.now/jobs/chapters-health-system/per-diem-licensed-practical-nurse-lpn-hospice?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR |  | Dec 18 |
 | Adventist Health | [RN, Emergency (Per Diem, Night Shift)](https://nursingjobs.now/jobs/adventist-health/rn-emergency-per-diem-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR and 3 more | $49.60-$79.40/hr | Dec 17 |
@@ -62,6 +63,7 @@ By city: [Portland](../cities/portland-or.md) (25), [Keizer](../cities/keizer-or
 | UnitedHealth Group | [Registered Nurse Home Health PRN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Medford, OR and 1 more | $35.85-$53.75/hr | Dec 11 |
 | Samaritan Health Services | [Registered Nurse (RN) - Med Surg](https://nursingjobs.now/jobs/samaritan-health-services/registered-nurse-rn-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Albany, OR and 1 more | $55.53-$85.29/hr | Dec 10 |
 | Trinity Health | [RN Emergency Department - PRN](https://nursingjobs.now/jobs/trinity-health/rn-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Baker City, OR and 1 more |  | Dec 10 |
+| Samaritan Health Services | [Registered Nurse (RN) - Emergency](https://nursingjobs.now/jobs/samaritan-health-services/registered-nurse-rn-emergency?utm_source=github&utm_medium=per-diem-jobs-list) | Newport, OR and 3 more | $54.94-$85.29/hr | Dec 8 |
 | Adventist Health | [RN (ONA) Medical ICU, Per Diem, Variable](https://nursingjobs.now/jobs/adventist-health/rn-ona-medical-icu-per-diem-variable?utm_source=github&utm_medium=per-diem-jobs-list) | The Dalles, OR | $53.01-$78.20/hr | Dec 4 |
 | Healogics | [Registered Nurse PRN - $4,000 sign-on bonus](https://nursingjobs.now/jobs/healogics/registered-nurse-prn-4-000-sign-on-bonus?utm_source=github&utm_medium=per-diem-jobs-list) | McMinnville, OR | $41.98-$52.90/hr | Dec 4 |
 | UnitedHealth Group | [Hospice RN Nurse - PRN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Roseburg, OR | $53-$55/hr | Dec 3 |
@@ -74,26 +76,27 @@ By city: [Portland](../cities/portland-or.md) (25), [Keizer](../cities/keizer-or
 
 ## Nursing assistants and technicians
 
-**106 open in Oregon. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $27.15 and $31.78, with $28.43 in the middle. The 28 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/oregon?utm_source=github&utm_medium=per-diem-jobs-list).
+**70 open in Oregon. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $26.77 and $29.22, with $28.17 in the middle. The 29 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/oregon?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Cascadia Healthcare | [Skilled Nursing Certified Nursing Assistant (CNA) - PRN](https://nursingjobs.now/jobs/cascadia-healthcare/skilled-nursing-certified-nursing-assistant-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Oswego, OR | $24.80-$30.80/hr | Dec 31 |
 | Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Coos Bay, OR and 141 more |  | Dec 31 |
-| LifePoint Health | [Certified Nurse Aide CNA](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | McMinnville, OR and 30 more |  | Dec 30 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $25.25 per hour - St. Helens, OR](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-25-25-per-hour-st-helens-or?utm_source=github&utm_medium=per-diem-jobs-list) | St. Helens, OR | $25.25/hr | Dec 31 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $25.61 per hour - Klamath Falls, OR](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-25-61-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Klamath Falls, OR | $25.61/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $27.91 per hour - Klamath Falls, OR](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-27-91-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Klamath Falls, OR | $27.91/hr | Dec 30 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $32.01 per hour - Klamath Falls, OR](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-32-01-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Klamath Falls, OR and 1 more | $32.01/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $33.01 per hour - Hood River, OR](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-33-01-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Hood River, OR | $33.01/hr | Dec 30 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $32.01 per hour - Portland, OR](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-32-01-per-hour-portland-or?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR | $32.01/hr | Dec 30 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $27.15 per hour - Gresham, OR](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-27-15-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Gresham, OR | $27.15/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $28.17 per hour - Gresham, OR](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-28-17-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Gresham, OR | $28.17/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $28.84 per hour - Gresham, OR](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-28-84-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Gresham, OR | $28.84/hr | Dec 30 |
 | Samaritan Health Services | [CNA](https://nursingjobs.now/jobs/samaritan-health-services/cna?utm_source=github&utm_medium=per-diem-jobs-list) | Lebanon, OR | $23.31-$34.24/hr | Dec 30 |
 | Life Care Centers of America | [Certified Medication Aide (CMA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-medication-aide-cma?utm_source=github&utm_medium=per-diem-jobs-list) | Coos Bay, OR and 7 more |  | Dec 29 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $25.61 per hour - Albany, OR](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-25-61-per-hour-albany-or?utm_source=github&utm_medium=per-diem-jobs-list) | Albany, OR | $25.61/hr | Dec 29 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $32.85 per hour - Beaverton, OR](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-32-85-per-hour-beaverton-or?utm_source=github&utm_medium=per-diem-jobs-list) | Beaverton, OR | $32.85/hr | Dec 29 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $28.68 per hour - Clackamas, OR](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-28-68-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Clackamas, OR | $28.68/hr | Dec 29 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $32.85 per hour - Salem, OR](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-32-85-per-hour-salem?utm_source=github&utm_medium=per-diem-jobs-list) | Salem, OR | $32.85/hr | Dec 29 |
 | PACS Group | [CNA PRN](https://nursingjobs.now/jobs/pacs-group/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR and 17 more |  | Dec 29 |
 | Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=per-diem-jobs-list) | McMinnville, OR and 19 more |  | Dec 28 |
+| LifePoint Health | [Certified Nurse Aide CNA](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | McMinnville, OR and 31 more |  | Dec 20 |
 | Chapters Health System | [Per Diem Hospice Aide - CNA](https://nursingjobs.now/jobs/chapters-health-system/per-diem-hospice-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR |  | Dec 18 |
 | Mt Tabor Health & Rehabilitation | [Certified Nursing Assistant](https://nursingjobs.now/jobs/mt-tabor-health-and-rehabilitation/certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR | $22.50-$27/hr | Dec 17 |
 | The Goodman Group | [Certified Medication Aide (PRN)](https://nursingjobs.now/jobs/the-goodman-group/certified-medication-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR |  | Dec 17 |
@@ -109,16 +112,16 @@ By city: [Portland](../cities/portland-or.md) (25), [Keizer](../cities/keizer-or
 
 ## Nurse practitioners, PAs and CRNAs
 
-**8 open in Oregon. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $66.00 and $79.23, with $69.77 in the middle. The 8 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/oregon?utm_source=github&utm_medium=per-diem-jobs-list).
+**8 open in Oregon. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $66.00 and $79.23, with $69.77 in the middle. The 8 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/oregon?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| CVS Health | [In-Home Nurse Practitioner or Physician Assistant Per Diem - Eugene](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-eugene?utm_source=github&utm_medium=per-diem-jobs-list) | OR | $41.85-$90.13/hr | Dec 31 |
 | Medcor | [Family Nurse Practitioner or Physician Assistant - (PRN)](https://nursingjobs.now/jobs/medcor/family-nurse-practitioner-or-physician-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Independence, OR and 4 more | $64-$83.05/hr | Dec 24 |
 | Shriners Children's | [Advanced Practice Provider - Nurse Practitioner or Physician Assistant](https://nursingjobs.now/jobs/shriners-childrens/advanced-practice-provider-nurse-practitioner-or-physician-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Redmond, OR and 5 more |  | Dec 18 |
 | UnitedHealth Group | [NP or PA - Per Diem - Optum, Skilled Nursing Facilities - Lane Co., OR](https://nursingjobs.now/jobs/unitedhealth-group/np-or-pa-per-diem-optum-skilled-nursing-facilities-lane-co-or?utm_source=github&utm_medium=per-diem-jobs-list) | Eugene, OR | $53.00-$79.00/hr | Dec 18 |
 | OHSU | [Clinical Associate - Unity PES/Inpatient Per Diem APP](https://nursingjobs.now/jobs/ohsu/clinical-associate-unity-pes-inpatient-per-diem-app?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR |  | Dec 17 |
 | OHSU | [Per Diem APP Clinical Associate](https://nursingjobs.now/jobs/ohsu/per-diem-app-clinical-associate?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR | $82.60-$110.07/hr | Dec 17 |
-| CVS Health | [In-Home Nurse Practitioner or Physician Assistant Per Diem - Eugene](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-eugene?utm_source=github&utm_medium=per-diem-jobs-list) | OR | $41.85-$90.13/hr | Dec 17 |
 | Vituity | [Physician Assistant/Nurse Practitioner - Emergency Medicine - Per Diem - Mercy Medical Center Roseburg](https://nursingjobs.now/jobs/vituity/physician-assistant-nurse-practitioner-emergency-medicine-per-diem-mercy-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Roseburg, OR |  | Dec 14 |
 | UnitedHealth Group | [PRN Nurse Practitioner - Hospice](https://nursingjobs.now/jobs/unitedhealth-group/prn-nurse-practitioner-hospice?utm_source=github&utm_medium=per-diem-jobs-list) | Baker City, OR |  | Dec 3 |
 

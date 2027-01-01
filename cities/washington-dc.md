@@ -1,18 +1,20 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Washington, DC (2027)"
-description: "19 open per diem and PRN jobs in Washington, District of Columbia, with the pay each posting states. Updated every day."
+description: "21 open per diem and PRN jobs in Washington, District of Columbia, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Washington, DC (2027)
 
-**19 open per diem and PRN jobs in Washington, DC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in District of Columbia, with filters](https://nursingjobs.now/prn-jobs/district-of-columbia?utm_source=github&utm_medium=per-diem-jobs-list).
+**21 open per diem and PRN jobs in Washington, DC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in District of Columbia, with filters](https://nursingjobs.now/prn-jobs/district-of-columbia?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in District of Columbia](../states/district-of-columbia.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=DC&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 31 |
+| Innovative Renal Care | [Registered Nurse](https://nursingjobs.now/jobs/innovative-renal-care/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | Children's National Hospital | [Radiology Registered Nurse II - PRN](https://nursingjobs.now/jobs/childrens-national-hospital/radiology-registered-nurse-ii-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $41.69-$60.18/hr | Dec 22 |
 | Johns Hopkins Medicine | [Nurse Practitioner I - PRN - OCC HEALTH - Washington, DC](https://nursingjobs.now/jobs/johns-hopkins-medicine/nurse-practitioner-i-prn-occ-health-washington-dc?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
 | Children's National Hospital | [Patient Care Technician - Hematology/Oncology - PRN (as needed)](https://nursingjobs.now/jobs/childrens-national-hospital/patient-care-technician-hematology-oncology-prn-as-needed?utm_source=github&utm_medium=per-diem-jobs-list) | $21.37-$42.22/hr | Dec 21 |

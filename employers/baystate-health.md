@@ -5,15 +5,14 @@ description: "Open per diem and PRN jobs at Baystate Health, with the pay each p
 
 # Baystate Health: per diem and PRN jobs (2027)
 
-**6 open per diem and PRN jobs at Baystate Health, from its own job site. Updated Dec 31, 2026.** [Baystate Health on NursingJobs.Now](https://nursingjobs.now/employers/baystate-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**5 open per diem and PRN jobs at Baystate Health, from its own job site. Updated Jan 1, 2027.** [Baystate Health on NursingJobs.Now](https://nursingjobs.now/employers/baystate-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [RN Practice Westfield Primary Care - Per Diem](https://nursingjobs.now/jobs/baystate-health/rn-practice-westfield-primary-care-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Westfield, Massachusetts | $35.00-$62.85/hr | Dec 30 |
 | [RN, Cardiac Surgery - Per Diem](https://nursingjobs.now/jobs/baystate-health/rn-cardiac-surgery-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, Massachusetts | $35.00-$62.85/hr | Dec 30 |
 | [ED Technician Per Diem](https://nursingjobs.now/jobs/baystate-health/ed-technician-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, Massachusetts | $19.29-$25.87/hr | Dec 22 |
 | [Registered Nurse Clinical Supervisor- Per Diem](https://nursingjobs.now/jobs/baystate-health/registered-nurse-clinical-supervisor-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Westfield, Massachusetts | $42.00-$68.00/hr | Dec 22 |

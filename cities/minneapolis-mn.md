@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Minneapolis, MN (2027)"
-description: "15 open per diem and PRN jobs in Minneapolis, Minnesota, with the pay each posting states. Updated every day."
+description: "14 open per diem and PRN jobs in Minneapolis, Minnesota, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Minneapolis, MN (2027)
 
-**15 open per diem and PRN jobs in Minneapolis, MN, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Minnesota, with filters](https://nursingjobs.now/prn-jobs/minnesota?utm_source=github&utm_medium=per-diem-jobs-list).
+**14 open per diem and PRN jobs in Minneapolis, MN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Minnesota, with filters](https://nursingjobs.now/prn-jobs/minnesota?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Minnesota](../states/minnesota.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MN&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -23,7 +23,6 @@ description: "15 open per diem and PRN jobs in Minneapolis, Minnesota, with the 
 | Hennepin Healthcare | [Staff Nurse (RN) - Jail Health Services Casual](https://nursingjobs.now/jobs/hennepin-healthcare/staff-nurse-rn-jail-health-services-casual?utm_source=github&utm_medium=per-diem-jobs-list) | $36.70-$69.38/hr | Dec 17 |
 | Hennepin Healthcare | [Staff Nurse RN (Casual) - Kidney Center](https://nursingjobs.now/jobs/hennepin-healthcare/staff-nurse-rn-casual-kidney-center?utm_source=github&utm_medium=per-diem-jobs-list) | $36.70-$69.38/hr | Dec 17 |
 | M Physicians | [Nurse Practitioner or Physician Assistant - Vascular Surgery - Casual](https://nursingjobs.now/jobs/m-physicians/nurse-practitioner-or-physician-assistant-vascular-surgery-casual?utm_source=github&utm_medium=per-diem-jobs-list) | $80/hr | Nov 23 |
-| M Physicians | [Pediatric Nurse Practitioner or Physician Assistant – Pediatric Cardiac Cath lab - Casual](https://nursingjobs.now/jobs/m-physicians/pediatric-nurse-practitioner-or-physician-assistant-pediatric-cardiac-cath-lab-casual?utm_source=github&utm_medium=per-diem-jobs-list) | $80/hr | Nov 19 |
 | Team Select Home Care | [Licensed Practical Nurse (LPN) – Pediatric & Adult Home Health / Private Duty Nursing](https://nursingjobs.now/jobs/team-select-home-care/licensed-practical-nurse-lpn-pediatric-adult-home-health-private-duty-nursing?utm_source=github&utm_medium=per-diem-jobs-list) | $20-$45/hr | Nov 19 |
 | Team Select Home Care | [Registered Nurse (RN) – Pediatric & Adult Home Health / Private Duty Nursing](https://nursingjobs.now/jobs/team-select-home-care/registered-nurse-rn-pediatric-adult-home-health-private-duty-nursing?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 19 |
 | Homewatch Caregivers of St Cloud Minneapolis St Paul | [PRN RN/LPN](https://nursingjobs.now/jobs/homewatch-caregivers-of-st-cloud-minneapolis-st-paul/prn-rn-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | $39/hr | Nov 18 |

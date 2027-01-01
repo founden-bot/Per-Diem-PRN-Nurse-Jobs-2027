@@ -1,22 +1,27 @@
 ---
 title: "Per Diem (PRN) PACU Nurse Jobs (2027)"
-description: "55 open jobs whose title says PACU nurse, with the place and the pay each posting states. Updated every day."
+description: "56 open jobs whose title says PACU nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) PACU Nurse Jobs (2027)
 
-**55 open jobs whose title names this work, in 38 states. Updated Dec 31, 2026.**
+**56 open jobs whose title names this work, in 38 states. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [PACU nurse pay, state by state](https://nursingjobs.now/salaries/pacu-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [RN - Pre-OP/Post-OP - PRN - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-pre-op-post-op-prn-mercy-jefferson?utm_source=github&utm_medium=per-diem-jobs-list) | Festus, MO |  | Dec 28 |
-| Baptist Memorial Health Care | [RN-PRN II-5 North- Pre/Post Op](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-5-north-pre-post-op?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN |  | Dec 30 |
+| Methodist Health System (Dallas) | [Registered Nurse - PACU - PRN Tier 2](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-pacu-prn-tier-2?utm_source=github&utm_medium=per-diem-jobs-list) | Dallas, Texas |  | Dec 28 |
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Gadsden, AL and 24 more |  | Jan 1 |
+| TLC Nursing Associates | [Per Diem PACU Registered Nurse - New Orleans, LA](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-pacu-registered-nurse-new-orleans-la?utm_source=github&utm_medium=per-diem-jobs-list) | New Orleans, LA | $68/hr | Jan 1 |
+| Endeavor Health | [Registered Nurse - PACU - Per Diem - Days](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-pacu-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Naperville, IL | $37.25-$57.74/hr | Dec 31 |
+| University of Arkansas for Medical Sciences | [RN PRN - One Day Surgery](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-prn-one-day-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR |  | Dec 31 |
+| WSi Healthcare Personnel | [PACU RNs Needed – Flexible PRN Shifts Available - Colorado Spgs, CO](https://nursingjobs.now/jobs/wsi-healthcare-personnel/pacu-rns-needed-flexible-prn-shifts-available-colorado-spgs-co?utm_source=github&utm_medium=per-diem-jobs-list) | Colorado Springs, CO | $48/hr | Dec 31 |
+| WSi Healthcare Personnel | [PACU RNs Needed – Flexible PRN Shifts Available - Denver, CO](https://nursingjobs.now/jobs/wsi-healthcare-personnel/pacu-rns-needed-flexible-prn-shifts-available-denver-co?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO | $48/hr | Dec 31 |
 | Beth Israel Lahey Health | [Registered Nurse (PACU, Per Diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-pacu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Milton, MA and 2 more | $36-$95.37/hr | Dec 30 |
-| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Gadsden, AL and 22 more |  | Dec 30 |
 | Marshall Health Network | [RN - Recovery Phase II (Per Diem) - 6217](https://nursingjobs.now/jobs/marshall-health-network/rn-recovery-phase-ii-per-diem-6217?utm_source=github&utm_medium=per-diem-jobs-list) | Huntington, WV |  | Dec 30 |
 | Munson Healthcare | [PRN Registered Nurse - PACU](https://nursingjobs.now/jobs/munson-healthcare/prn-registered-nurse-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Cadillac, Michigan |  | Dec 30 |
 | Northwell Health | [Registered Nurse (RN) - Perianesthesia Per Diem](https://nursingjobs.now/jobs/northwell-health/registered-nurse-rn-perianesthesia-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY | $79.66/hr | Dec 30 |
@@ -28,40 +33,36 @@ description: "55 open jobs whose title says PACU nurse, with the place and the p
 | CHS (Community Health Systems) | [RN Day Surgery PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-day-surgery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Milton, FL |  | Dec 29 |
 | Hudson Regional Health | [RN-Same Day Surgery (Per Diem II, Varied shift)](https://nursingjobs.now/jobs/hudson-regional-health/rn-same-day-surgery-per-diem-ii-varied-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bayonne, NJ | $62.13-$84.04/hr | Dec 29 |
 | Ochsner LSU Health System of North Louisiana | [RN - Day Surgery - St. Mary - PRN](https://nursingjobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/rn-day-surgery-st-mary-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Shreveport, Louisiana |  | Dec 29 |
-| LifePoint Health | [Registered Nurse (RN) PACU PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pacu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Versailles, KY and 2 more |  | Dec 28 |
-| Methodist Health System (Dallas) | [Registered Nurse - PACU - PRN Tier 2](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-pacu-prn-tier-2?utm_source=github&utm_medium=per-diem-jobs-list) | Dallas, Texas |  | Dec 28 |
+| LifePoint Health | [Registered Nurse (RN) PACU PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pacu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Ishpeming, MI and 2 more |  | Dec 28 |
 | Saint Luke's Health System | [Registered Nurse - PreOp/PACU PRN](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-preop-pacu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO |  | Dec 28 |
 | AdventHealth | [Registered Nurse Same Day Surgery](https://nursingjobs.now/jobs/adventhealth/registered-nurse-same-day-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | La Grange, IL and 2 more | $33.94-$57.08/hr | Dec 27 |
 | University of Mississippi Medical Center | [RN I-PRN-Health System Tiered - Main Preop and Postop - Rotating Shift](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/rn-i-prn-health-system-tiered-main-preop-and-postop-rotating-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson, MS |  | Dec 27 |
 | Atlas Healthcare Partners | [PRN Registered Nurse - PreOp/PACU](https://nursingjobs.now/jobs/atlas-healthcare-partners/prn-registered-nurse-preop-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Greeley, CO and 2 more |  | Dec 23 |
-| CHRISTUS Health | [RN, Registered Nurse - Post Surgical PACU - Mount Pleasant, TX](https://nursingjobs.now/jobs/christus-health/rn-registered-nurse-post-surgical-pacu-mount-pleasant-tx?utm_source=github&utm_medium=per-diem-jobs-list) | Mount Pleasant, TX |  | Dec 23 |
 | Cape Fear Valley Health | [Registered Nurse-Post Anesthesia, Per Diem Days](https://nursingjobs.now/jobs/cape-fear-valley-health/registered-nurse-post-anesthesia-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Fayetteville, NC |  | Dec 23 |
 | SUNY Downstate University Hospital | [Registered Nurse 1, PACU Recovery Room (Hourly/Per Diem)](https://nursingjobs.now/jobs/suny-downstate-university-hospital/registered-nurse-1-pacu-recovery-room-hourly-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Brooklyn, NY | $69-$71/hr | Dec 23 |
-| Avita Health System | [RN - OP-PACU](https://nursingjobs.now/jobs/avita-health-system/rn-op-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Ontario, OH and 1 more |  | Dec 22 |
 | Baptist Health (Kentucky) | [Main PACU Registered Nurse PRN](https://nursingjobs.now/jobs/baptist-health-kentucky/main-pacu-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 22 |
 | LifePoint Health | [Registered Nurse(RN)PACU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, AL and 5 more |  | Dec 22 |
 | Aspen Valley Health | [Registered Nurse (RN) - Same Day Surgery and PACU - PRN](https://nursingjobs.now/jobs/aspen-valley-health/registered-nurse-rn-same-day-surgery-and-pacu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Aspen, CO | $45.15-$72.24/hr | Dec 21 |
 | Cookeville Regional Medical Center | [Registered Nurse- Same Day Surgery](https://nursingjobs.now/jobs/cookeville-regional-medical-center/registered-nurse-same-day-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | Cookeville, TN |  | Dec 21 |
 | Deaconess Health System | [PRN Registered Nurse - Same Day Surgery (RN)](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-same-day-surgery-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Newburgh, IN |  | Dec 21 |
-| Virtua Health | [Registered Nurse (RN) Main PACU - Per Diem Level 1](https://nursingjobs.now/jobs/virtua-health/registered-nurse-rn-main-pacu-per-diem-level-1?utm_source=github&utm_medium=per-diem-jobs-list) | Voorhees Township, NJ |  | Dec 20 |
 | LCMC Health | [Registered Nurse - Same Day Surgery PRN](https://nursingjobs.now/jobs/lcmc-health/registered-nurse-same-day-surgery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, LA |  | Dec 18 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): PACU](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS and 1 more | $2,130-$2,860/wk | Dec 18 |
 | MU Health Care | [PACU Nurse PRN](https://nursingjobs.now/jobs/mu-health-care/pacu-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, MO | $36.40/hr | Dec 18 |
 | Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / Recovery Room / University / PRN Days](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-recovery-room-university-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN |  | Dec 18 |
-| AdventHealth | [Preop/PACU RN Contract $80/hr](https://nursingjobs.now/jobs/adventhealth/preop-pacu-rn-contract-80-hr?utm_source=github&utm_medium=per-diem-jobs-list) | Castle Rock, CO | $80/hr | Dec 17 |
 | OrthoIndy | [Registered Nurse (RN) - PPOP-PACU - PRN](https://nursingjobs.now/jobs/orthoindy/registered-nurse-rn-ppop-pacu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Greenwood, IN |  | Dec 17 |
 | Panorama Eye Care | [PRN Registered Nurse Pre-op and Recovery (PACU)](https://nursingjobs.now/jobs/panorama-eye-care/prn-registered-nurse-pre-op-and-recovery-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Collins, CO | $40-$45/hr | Dec 17 |
 | Spartanburg Regional Healthcare System | [PRN Registered Nurse (RN) Tier I- Recovery Room PMC](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/prn-registered-nurse-rn-tier-i-recovery-room-pmc?utm_source=github&utm_medium=per-diem-jobs-list) | Greer, SC |  | Dec 17 |
 | WVU Medicine | [PACU Casual RN](https://nursingjobs.now/jobs/wvu-medicine/pacu-casual-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Parkersburg, WV |  | Dec 17 |
 | Johns Hopkins Medicine | [RN - Per diem - Preop PACU - White Marsh ASC - White Marsh, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/rn-per-diem-preop-pacu-white-marsh-asc-white-marsh-md?utm_source=github&utm_medium=per-diem-jobs-list) | White Marsh, MD |  | Dec 16 |
 | EyeCare Partners | [Registered Nurse, Pre-Op/PACU - PRN - Emporia, KS](https://nursingjobs.now/jobs/eyecare-partners/registered-nurse-pre-op-pacu-prn-emporia-ks?utm_source=github&utm_medium=per-diem-jobs-list) | Emporia, KS |  | Dec 15 |
+| WVU Medicine | [RN: Same Day Surgery/PACU PRN](https://nursingjobs.now/jobs/wvu-medicine/rn-same-day-surgery-pacu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Martinsburg, WV |  | Dec 15 |
 | Intermountain Health | [Registered Nurse Same Day Surgery Post Anesthesia PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-same-day-surgery-post-anesthesia-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Park City, UT | $35.22-$53.29/hr | Dec 14 |
 | Three Crosses Regional Hospital | [Registered Nurse, Preop/PACU - PRN (Mon and Fri Preferably)](https://nursingjobs.now/jobs/three-crosses-regional-hospital/registered-nurse-preop-pacu-prn-mon-and-fri-preferably?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM |  | Dec 11 |
 | University of Arkansas for Medical Sciences | [RN PRN Pre-Op/PACU (UAMS Health Benton/Bryant)](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-prn-pre-op-pacu-uams-health-benton-bryant?utm_source=github&utm_medium=per-diem-jobs-list) | AR and 1 more |  | Dec 11 |
 | CHS (Community Health Systems) | [PRN RN PACU](https://nursingjobs.now/jobs/chs-community-health-systems/prn-rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN |  | Dec 9 |
 | Essentia Health | [Registered Nurse - (RN) - PACU PRN - Detroit Lakes, MN](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-pacu-prn-detroit-lakes-mn?utm_source=github&utm_medium=per-diem-jobs-list) | Detroit Lakes, MN |  | Dec 9 |
 | Terrebonne General Health System | [PACU Ambulatory RN (PRN/Occasional)- Physician's Medical Center](https://nursingjobs.now/jobs/terrebonne-general-health-system/pacu-ambulatory-rn-prn-occasional-physician-s-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Houma, LA |  | Dec 9 |
-| Atlas Healthcare Partners | [Registered Nurse - PreOp/PACU - PRN](https://nursingjobs.now/jobs/atlas-healthcare-partners/registered-nurse-preop-pacu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Rapids, MI and 1 more |  | Dec 7 |
+| Atlas Healthcare Partners | [Registered Nurse - PreOp/PACU - PRN](https://nursingjobs.now/jobs/atlas-healthcare-partners/registered-nurse-preop-pacu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Rapids, MI |  | Dec 7 |
 | Ochsner LSU Health System of North Louisiana | [RN - PACU - Kings Hwy (PRN)](https://nursingjobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/rn-pacu-kings-hwy-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Shreveport, Louisiana |  | Dec 4 |
 | MaineGeneral Health | [Perianesthesia Registered Nurse (RN) - Waterville, per diem](https://nursingjobs.now/jobs/mainegeneral-health/perianesthesia-registered-nurse-rn-waterville-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Waterville, ME |  | Dec 3 |
 | Ochsner LSU Health System of North Louisiana | [RN - In House Agency - PACU - Kings Hwy (PRN)](https://nursingjobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/rn-in-house-agency-pacu-kings-hwy-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Shreveport, Louisiana |  | Dec 2 |

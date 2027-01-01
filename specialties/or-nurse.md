@@ -1,21 +1,25 @@
 ---
 title: "Per Diem (PRN) OR Nurse Jobs (2027)"
-description: "75 open jobs whose title says OR nurse, with the place and the pay each posting states. Updated every day."
+description: "76 open jobs whose title says OR nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) OR Nurse Jobs (2027)
 
-**75 open jobs whose title names this work, in 36 states and Washington, DC. Updated Dec 31, 2026.**
+**76 open jobs whose title names this work, in 37 states and Washington, DC. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [OR nurse pay, state by state](https://nursingjobs.now/salaries/or-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| The University of Kansas Health System | [PRN Registered Nurse (RN) - Surgical OR](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
+| Wellstar Health System | [Registered Nurse (RN) OR-WMCG-PRN](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-or-wmcg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Augusta, GA |  | Dec 20 |
+| Wellstar Health System | [Registered Nurse (RN)-Main OR Circulator-Roswell-PRN Days](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-main-or-circulator-roswell-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Roswell, GA |  | Dec 18 |
 | ChristianaCare | [Registered Nurse (RN) Per Diem 60 Operating Room](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-per-diem-60-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, DE | $54.00/hr | Dec 11 |
+| Hospital Sisters Health System | [Registered Nurse (RN) OR, PRN](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-or-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, IL | $34.00-$51.00/hr | Dec 4 |
+| AdventHealth | [Registered Nurse Operating Room](https://nursingjobs.now/jobs/adventhealth/registered-nurse-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Littleton, CO and 4 more | $33.08-$65.82/hr | Dec 31 |
 | Adventist Health | [RN, First Assistant (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-first-assistant-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bakersfield, CA | $62.83-$86.18/hr | Dec 31 |
+| Iredell Memorial Hospital | [Registered Nurse (RN) / OR Circulator / Surgery Center on Bluefield Road / PRN](https://nursingjobs.now/jobs/iredell-memorial-hospital/registered-nurse-rn-or-circulator-surgery-center-on-bluefield-road-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mooresville, NC |  | Dec 31 |
 | AdventHealth | [RN OR Contract $70/hr 36hrs](https://nursingjobs.now/jobs/adventhealth/rn-or-contract-70-hr-36hrs?utm_source=github&utm_medium=per-diem-jobs-list) | Orlando, FL | $70/hr | Dec 30 |
 | Beth Israel Lahey Health | [Registered Nurse (Operating Room, Per Diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-operating-room-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Milton, MA and 1 more | $36-$92.84/hr | Dec 30 |
 | CHRISTUS Health | [Registered Nurse - Ambulatory Surgery Center - San Antonio, TX](https://nursingjobs.now/jobs/christus-health/registered-nurse-ambulatory-surgery-center-san-antonio-tx?utm_source=github&utm_medium=per-diem-jobs-list) | San Antonio, TX |  | Dec 30 |
@@ -34,24 +38,22 @@ description: "75 open jobs whose title says OR nurse, with the place and the pay
 | Intermountain Health | [Registered Nurse Operating Room PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-operating-room-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, CO and 2 more | $35.22-$57.29/hr | Dec 28 |
 | Memorial Health System (Gulfport) | [Registered Nurse - Memorial Surgery Center-Ocean Springs - Days - PRN](https://nursingjobs.now/jobs/memorial-health-system-gulfport/registered-nurse-memorial-surgery-center-ocean-springs-days-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Ocean Springs, MS |  | Dec 28 |
 | NewYork-Presbyterian | [Staff Nurse - RN - Operating Room - Per Diem - Rotating](https://nursingjobs.now/jobs/newyork-presbyterian/staff-nurse-rn-operating-room-per-diem-rotating?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY | $86.2600/hr | Dec 28 |
+| ProCare USA | [Per diem OR RN - Irvine, CA](https://nursingjobs.now/jobs/procare-usa/per-diem-or-rn-irvine-ca?utm_source=github&utm_medium=per-diem-jobs-list) | Irvine, CA | $73.27/hr | Dec 28 |
 | Trinity Health | [Operating Room RN - Per Diem](https://nursingjobs.now/jobs/trinity-health/operating-room-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Hartford, CT | $37.25-$61.75/hr | Dec 28 |
-| University of Miami | [Registered Nurse 2 – Operating Room - Per Diem](https://nursingjobs.now/jobs/university-of-miami/registered-nurse-2-operating-room-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Miami, FL |  | Dec 24 |
 | Wellstar Health System | [Registered Nurse (RN) Periop - PRN Wednesday (mid shift)](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-periop-prn-wednesday-mid-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Austell, GA |  | Dec 24 |
 | Atlantic Health | [Registered Nurse, Per Diem, Operating Room, Ambulatory Surgery Center, Atlantic Health Morristown Medical Center](https://nursingjobs.now/jobs/atlantic-health/registered-nurse-per-diem-operating-room-ambulatory-surgery-center-atlantic-health?utm_source=github&utm_medium=per-diem-jobs-list) | Morristown, NJ | $55.62/hr | Dec 23 |
 | Erlanger Health | [RN Circulator - Baroness Hospital Surgery - PRN](https://nursingjobs.now/jobs/erlanger-health/rn-circulator-baroness-hospital-surgery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Chattanooga, TN |  | Dec 23 |
 | Erlanger Health | [RN Circulator - Elective Orthopedic OR Circulator - PRN](https://nursingjobs.now/jobs/erlanger-health/rn-circulator-elective-orthopedic-or-circulator-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Chattanooga, TN |  | Dec 23 |
 | Erlanger Health | [RN, Cert. First Asst, PRN, Operating Room, EWCH, Murphy, NC](https://nursingjobs.now/jobs/erlanger-health/rn-cert-first-asst-prn-operating-room-ewch-murphy-nc?utm_source=github&utm_medium=per-diem-jobs-list) | Murphy, NC |  | Dec 23 |
 | NorthBay Health | [RN First Assistant - QVTR (Per Diem, Day)](https://nursingjobs.now/jobs/northbay-health/rn-first-assistant-qvtr-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Napa, CA | $84.24-$101.72/hr | Dec 23 |
-| RWJBarnabas Health | [Registered Nurse (RN), Operating Room - Pediatric](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-operating-room-pediatric?utm_source=github&utm_medium=per-diem-jobs-list) | New Brunswick, NJ | $49.03-$72.39/hr | Dec 23 |
 | Scripps Health | [RN - Surgery (OR) - Casual Status - La Jolla](https://nursingjobs.now/jobs/scripps-health/rn-surgery-or-casual-status-la-jolla?utm_source=github&utm_medium=per-diem-jobs-list) | San Diego, CA | $65-$92/hr | Dec 23 |
 | Snoqualmie Valley Health | [Circulating Registered Nurse](https://nursingjobs.now/jobs/snoqualmie-valley-health/circulating-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Snoqualmie, WA | $43.79-$80.11/hr | Dec 23 |
 | Grady Health System | [Registered Nurse - Operating Room - PRN Days](https://nursingjobs.now/jobs/grady-health-system/registered-nurse-operating-room-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA |  | Dec 22 |
-| MUSC Health | [Registered Nurse (RN) Operating Room (PRN)](https://nursingjobs.now/jobs/musc-health/registered-nurse-rn-operating-room-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Chester, SC |  | Dec 22 |
 | Presbyterian Healthcare Services | [RN - Operating Room](https://nursingjobs.now/jobs/presbyterian-healthcare-services/rn-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | NM and 6 more |  | Dec 22 |
-| AtlantiCare | [Registered Nurse Operating Room - Cape May Court House Surgery Center - Per Diem Tier A](https://nursingjobs.now/jobs/atlanticare/registered-nurse-operating-room-cape-may-court-house-surgery-center-per-diem-tier-a?utm_source=github&utm_medium=per-diem-jobs-list) | Cape May Court House, NJ | $43.50/hr | Dec 21 |
-| Baptist Health (Arkansas) | [RN Specialty Circulating Nurse](https://nursingjobs.now/jobs/baptist-health-arkansas/rn-specialty-circulating-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | El Dorado, AR and 2 more |  | Dec 21 |
+| Baptist Health (Arkansas) | [RN Specialty Circulating Nurse](https://nursingjobs.now/jobs/baptist-health-arkansas/rn-specialty-circulating-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | El Dorado, AR and 1 more |  | Dec 21 |
 | Mass General Brigham | [Operating Room Nurse - Per Diem - Faulkner](https://nursingjobs.now/jobs/mass-general-brigham/operating-room-nurse-per-diem-faulkner?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $41.36-$100.00/hr | Dec 21 |
 | McLeod Health | [Staff Nurse (PRN) Operating Room - MHCF](https://nursingjobs.now/jobs/mcleod-health/staff-nurse-prn-operating-room-mhcf?utm_source=github&utm_medium=per-diem-jobs-list) | Myrtle Beach, SC |  | Dec 21 |
+| The University of Kansas Health System | [PRN Registered Nurse (RN) - Surgical OR](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
 | The University of Kansas Health System | [Registered Nurse - OR Circulator - PRN](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-or-circulator-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Great Bend, KS |  | Dec 20 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): OR](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-or?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS and 1 more | $2,978-$3,269/wk | Dec 18 |
 | Montrose Regional Health | [Registered Nurse (RN) - Surgical Services - PRN](https://nursingjobs.now/jobs/montrose-regional-health/registered-nurse-rn-surgical-services-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Montrose, CO | $35.12-$56.19/hr | Dec 18 |
@@ -71,7 +73,6 @@ description: "75 open jobs whose title says OR nurse, with the place and the pay
 | Atlas Healthcare Partners | [Registered Nurse - OR - PRN](https://nursingjobs.now/jobs/atlas-healthcare-partners/registered-nurse-or-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Tempe, AZ and 2 more |  | Dec 11 |
 | Atlas Healthcare Partners | [OR Registered Nurse - Per Diem](https://nursingjobs.now/jobs/atlas-healthcare-partners/or-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Mesa, AZ |  | Dec 10 |
 | GBMC HealthCare | [General Operating Room Registered Nurse 2 PRN](https://nursingjobs.now/jobs/gbmc-healthcare/general-operating-room-registered-nurse-2-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD | $32.18-$49.46/hr | Dec 10 |
-| HonorHealth | [RN CVOR, PRN- Network Float Pool](https://nursingjobs.now/jobs/honorhealth/rn-cvor-prn-network-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Phoenix, AZ |  | Dec 10 |
 | Mercyhealth | [Registered Nurse, Operating Room - PRN](https://nursingjobs.now/jobs/mercyhealth/registered-nurse-operating-room-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Janesville, WI | $34.45-$51.68/hr | Dec 9 |
 | UAB Medicine | [RN - Registered Nurse - Surgical Services - Days](https://nursingjobs.now/jobs/uab-medicine/rn-registered-nurse-surgical-services-days?utm_source=github&utm_medium=per-diem-jobs-list) | Pell City, AL |  | Dec 8 |
 | SCA Health | [Registered Nurse Operating Room II, Per Diem - Birmingham Outpatient](https://nursingjobs.now/jobs/sca-health/registered-nurse-operating-room-ii-per-diem-birmingham-outpatient?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL | $30.00/hr | Dec 7 |

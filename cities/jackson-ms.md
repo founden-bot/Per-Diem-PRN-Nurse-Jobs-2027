@@ -1,25 +1,25 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Jackson, MS (2027)"
-description: "21 open per diem and PRN jobs in Jackson, Mississippi, with the pay each posting states. Updated every day."
+description: "22 open per diem and PRN jobs in Jackson, Mississippi, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Jackson, MS (2027)
 
-**21 open per diem and PRN jobs in Jackson, MS, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Mississippi, with filters](https://nursingjobs.now/prn-jobs/mississippi?utm_source=github&utm_medium=per-diem-jobs-list).
+**22 open per diem and PRN jobs in Jackson, MS, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Mississippi, with filters](https://nursingjobs.now/prn-jobs/mississippi?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Mississippi](../states/mississippi.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MS&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| CHS (Community Health Systems) | [RN ICU PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 31 |
 | FMOL Health | [Nursing Assistant PRN Premium](https://nursingjobs.now/jobs/fmol-health/nursing-assistant-prn-premium?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | FMOL Health | [Registered Nurse PRN Premium - Emergency Department](https://nursingjobs.now/jobs/fmol-health/registered-nurse-prn-premium-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | University of Mississippi Medical Center | [Fetal Center LPN - PRN](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/fetal-center-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | University of Mississippi Medical Center | [PRN - Nurse Practitioner - Pediatric Critical Care - Department of Pediatrics](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/prn-nurse-practitioner-pediatric-critical-care-department-of-pediatrics?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | University of Mississippi Medical Center | [RN I-PRN-Health System Tiered - Main Preop and Postop - Rotating Shift](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/rn-i-prn-health-system-tiered-main-preop-and-postop-rotating-shift?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 27 |
 | CHS (Community Health Systems) | [RN Emergency Room PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-emergency-room-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
-| CHS (Community Health Systems) | [RN ICU PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
 | FMOL Health | [Registered Nurse - CV Surgery - CC PRN Premium](https://nursingjobs.now/jobs/fmol-health/registered-nurse-cv-surgery-cc-prn-premium?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 21 |
 | FMOL Health | [Registered Nurse PRN CVICU](https://nursingjobs.now/jobs/fmol-health/registered-nurse-prn-cvicu?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 21 |
 | FMOL Health | [Registered Nurse PRN Premium - CARDIAC STEPDOWN (DAYS)](https://nursingjobs.now/jobs/fmol-health/registered-nurse-prn-premium-cardiac-stepdown-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 21 |
@@ -34,3 +34,4 @@ description: "21 open per diem and PRN jobs in Jackson, Mississippi, with the pa
 | Baptist Memorial Health Care | [RN-PRN](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 9 |
 | FMOL Health | [Registered Nurse PRN Premium - OB Emergency Dept. (NIGHTS)](https://nursingjobs.now/jobs/fmol-health/registered-nurse-prn-premium-ob-emergency-dept-nights?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 9 |
 | FMOL Health | [Registered Nurse - PRN Premium - Wound Care](https://nursingjobs.now/jobs/fmol-health/registered-nurse-prn-premium-wound-care?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 8 |
+| University of Mississippi Medical Center | [Registered Nurse - Adult Hospital - Bone Marrow Transplant - PRN](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/registered-nurse-adult-hospital-bone-marrow-transplant-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 4 |

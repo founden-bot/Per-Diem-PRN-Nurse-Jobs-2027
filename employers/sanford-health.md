@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Sanford Health, with the pay each po
 
 # Sanford Health: per diem and PRN jobs (2027)
 
-**60 open per diem and PRN jobs at Sanford Health, from its own job site. Updated Dec 31, 2026.** [Sanford Health on NursingJobs.Now](https://nursingjobs.now/employers/sanford-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**61 open per diem and PRN jobs at Sanford Health, from its own job site. Updated Jan 1, 2027.** [Sanford Health on NursingJobs.Now](https://nursingjobs.now/employers/sanford-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -16,17 +16,17 @@ description: "Open per diem and PRN jobs at Sanford Health, with the pay each po
 | [Nursing Assistant, Certified Woodland LTC PRN](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-certified-woodland-ltc-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Brainerd, MN | $24.11-$25.50/hr | Dec 29 |
 | [LPN - Licensed Practical Nurse - PRN - Woodland](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-prn-woodland?utm_source=github&utm_medium=per-diem-jobs-list) | Brainerd, MN | $29.00-$36.00/hr | Dec 16 |
 | [RN Long Term Care (LTC) - PRN](https://nursingjobs.now/jobs/sanford-health/rn-long-term-care-ltc-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Atkinson, NE and 1 more | $32-$48/hr | Nov 30 |
+| [CNA - Certified Nursing Assistant - PRN](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Kaneohe, HI and 5 more |  | Dec 31 |
+| [CNA - Neilson Place - PRN](https://nursingjobs.now/jobs/sanford-health/cna-neilson-place-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bemidji, MN |  | Dec 31 |
+| [RAMA - Resident Assistant, Medication Aide - PRN](https://nursingjobs.now/jobs/sanford-health/rama-resident-assistant-medication-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Pine River, MN | $18.00-$25.50/hr | Dec 31 |
 | [QMAP - PRN](https://nursingjobs.now/jobs/sanford-health/qmap-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Windsor, CO | $17.25-$26.75/hr | Dec 30 |
 | [RN - Home Health - PRN](https://nursingjobs.now/jobs/sanford-health/rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Canby, MN and 2 more | $32-$48/hr | Dec 30 |
-| [RN - Registered Nurse - Wound Healing Clinic - PRN](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-wound-healing-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $32.00-$48.00/hr | Dec 30 |
 | [Registered Nurse, Inpatient - Emergency Services/Urgent Care (PRN)](https://nursingjobs.now/jobs/sanford-health/registered-nurse-inpatient-emergency-services-urgent-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Minocqua, WI |  | Dec 30 |
 | [Resident Assistant, Medication Aide, PRN](https://nursingjobs.now/jobs/sanford-health/resident-assistant-medication-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Albert Lea, MN and 1 more | $16-$25.50/hr | Dec 30 |
 | [CNA - Certified Nursing Assistant - PRN - St. Vincent's](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn-st-vincent-s?utm_source=github&utm_medium=per-diem-jobs-list) | Bismarck, ND and 1 more | $19.50-$25.50/hr | Dec 29 |
 | [CNA - Certified Nursing Assistant - PRN Evenings](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn-evenings?utm_source=github&utm_medium=per-diem-jobs-list) | Hutchinson, KS | $17.00-$25.50/hr | Dec 28 |
 | [CNA - PRN](https://nursingjobs.now/jobs/sanford-health/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | GSS KS Oberlin Decatur Cty, KS and 1 more | $17.00-$25.50/hr | Dec 28 |
-| [RN - Registered Nurse - PRN Days](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Hutchinson, KS and 1 more | $32.00-$48.00/hr | Dec 28 |
 | [CNA - Certified Nursing Assistant - PRN - Varied](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn-varied?utm_source=github&utm_medium=per-diem-jobs-list) | Waukon, IA | $17.00-$25.50/hr | Dec 27 |
-| [CNA - Certified Nursing Assistant - PRN](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Kaneohe, HI and 4 more |  | Dec 23 |
 | [CNA - Ellis - PRN](https://nursingjobs.now/jobs/sanford-health/cna-ellis-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Ellis, KS |  | Dec 23 |
 | [LPN - Grand Forks Family Medicine Clinic (PRN)](https://nursingjobs.now/jobs/sanford-health/lpn-grand-forks-family-medicine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | East Grand Forks, MN and 1 more | $21.00-$29.50/hr | Dec 23 |
 | [PCT - Family Medicine - PRN](https://nursingjobs.now/jobs/sanford-health/pct-family-medicine-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Walker, MN and 1 more | $17.85-$24.29/hr | Dec 23 |
@@ -71,5 +71,6 @@ description: "Open per diem and PRN jobs at Sanford Health, with the pay each po
 | [Registered Nurse - RN - Urogynecology Clinic - PRN](https://nursingjobs.now/jobs/sanford-health/registered-nurse-rn-urogynecology-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $29.50-$44.50/hr | Nov 25 |
 | [Nursing Assistant - Canby Medical Center - PRN](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-canby-medical-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Canby, MN | $18.00-$24.00/hr | Nov 24 |
 | [CMA - Certified Medication Assistant - PRN Evenings](https://nursingjobs.now/jobs/sanford-health/cma-certified-medication-assistant-prn-evenings?utm_source=github&utm_medium=per-diem-jobs-list) | Albion, NE | $18.50-$28.00/hr | Nov 23 |
-| [Resident Assistant Med Aide - As Needed - Assisted Living](https://nursingjobs.now/jobs/sanford-health/resident-assistant-med-aide-as-needed-assisted-living?utm_source=github&utm_medium=per-diem-jobs-list) | International Falls, MN | $18.00-$25.50/hr | Nov 20 |
-| [CNA - Long Term Care - PRN](https://nursingjobs.now/jobs/sanford-health/cna-long-term-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Waconia, MN | $22.60-$28.00/hr | Nov 19 |
+| [LPN - Licensed Practical Nurse - PRN Nights](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Wamego, KS | $24.00-$36.00/hr | Nov 20 |
+| [LPN or Medical Assistant - Canton Clinic - PRN](https://nursingjobs.now/jobs/sanford-health/lpn-or-medical-assistant-canton-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Canton, SD | $19.00-$29.50/hr | Nov 20 |
+| [RN - PRN - Luther Manor](https://nursingjobs.now/jobs/sanford-health/rn-prn-luther-manor?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $34.00-$48.00/hr | Nov 19 |

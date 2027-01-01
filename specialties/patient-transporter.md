@@ -1,18 +1,20 @@
 ---
 title: "Per Diem (PRN) Transporter Jobs (2027)"
-description: "54 open jobs whose title says Transporter, with the place and the pay each posting states. Updated every day."
+description: "52 open jobs whose title says Transporter, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Transporter Jobs (2027)
 
-**54 open jobs whose title names this work, in 23 states. Updated Dec 31, 2026.**
+**52 open jobs whose title names this work, in 23 states. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Transporter pay, state by state](https://nursingjobs.now/salaries/patient-transporter?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Beth Israel Lahey Health | [Patient Transporter (Per Diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/patient-transporter-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Plymouth, MA | $18.79-$29.08/hr | Dec 31 |
+| MUSC Health | [Patient Transporter-PRN- Days-Kershaw](https://nursingjobs.now/jobs/musc-health/patient-transporter-prn-days-kershaw?utm_source=github&utm_medium=per-diem-jobs-list) | Camden, SC |  | Dec 31 |
 | IU Health | [Patient Transporter-PRN-Arnett Hospital](https://nursingjobs.now/jobs/iu-health/patient-transporter-prn-arnett-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, IN |  | Dec 30 |
 | Mary Washington Healthcare | [Patient Transport Dispatcher - PRN - Day/Evening](https://nursingjobs.now/jobs/mary-washington-healthcare/patient-transport-dispatcher-prn-day-evening?utm_source=github&utm_medium=per-diem-jobs-list) | Fredericksburg, VA | $18.07-$23.49/hr | Dec 30 |
 | University of Maryland Medical System | [Clinical Transporter, Days, PRN](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-transporter-days-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bel Air, MD |  | Dec 30 |
@@ -32,10 +34,8 @@ description: "54 open jobs whose title says Transporter, with the place and the 
 | RWJBarnabas Health | [Patient Transporter](https://nursingjobs.now/jobs/rwjbarnabas-health/patient-transporter?utm_source=github&utm_medium=per-diem-jobs-list) | New Brunswick, NJ and 1 more | $16.56-$18.99/hr | Dec 23 |
 | Virtua Health | [Patient Transporter Per Diem / VOLOL Camden](https://nursingjobs.now/jobs/virtua-health/patient-transporter-per-diem-volol-camden?utm_source=github&utm_medium=per-diem-jobs-list) | Camden, NJ |  | Dec 23 |
 | Ballad Health | [Transporter](https://nursingjobs.now/jobs/ballad-health/transporter?utm_source=github&utm_medium=per-diem-jobs-list) | Greeneville, TN and 4 more |  | Dec 22 |
-| MUSC Health | [Patient Transporter - PRN Days](https://nursingjobs.now/jobs/musc-health/patient-transporter-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Camden, SC |  | Dec 22 |
 | South Central Regional Medical Center | [ORDERLY PreOp and PACU- (PRN)](https://nursingjobs.now/jobs/south-central-regional-medical-center/orderly-preop-and-pacu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Laurel, MS |  | Dec 22 |
 | The Christ Hospital Health Network | [Patient Transporter- Patient Trans Svc - Main- PRN Days - Cincinnati, OH](https://nursingjobs.now/jobs/the-christ-hospital-health-network/patient-transporter-patient-trans-svc-main-prn-days-cincinnati-oh?utm_source=github&utm_medium=per-diem-jobs-list) | Cincinnati, OH |  | Dec 22 |
-| Mass General Brigham | [Per Diem Lead Escort/Dispatcher](https://nursingjobs.now/jobs/mass-general-brigham/per-diem-lead-escort-dispatcher?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $23.34-$33.37/hr | Dec 21 |
 | UCLA Health | [Patient Transport Technician (Per Diem) - West Valley](https://nursingjobs.now/jobs/ucla-health/patient-transport-technician-per-diem-west-valley?utm_source=github&utm_medium=per-diem-jobs-list) | Los Angeles, CA | $29.44/hr | Dec 21 |
 | Baptist Health South Florida | [Pool Transporter, Patient Transportation, Per Diem, 03P-11:30P](https://nursingjobs.now/jobs/baptist-health-south-florida/pool-transporter-patient-transportation-per-diem-03p-11-30p?utm_source=github&utm_medium=per-diem-jobs-list) | Miami, FL | $16.50/hr | Dec 17 |
 | Marshall Health Network | [Clinical Support Transporter - Transport (Casual) - 6013](https://nursingjobs.now/jobs/marshall-health-network/clinical-support-transporter-transport-casual-6013?utm_source=github&utm_medium=per-diem-jobs-list) | Huntington, WV |  | Dec 17 |
@@ -55,7 +55,6 @@ description: "54 open jobs whose title says Transporter, with the place and the 
 | Primary Vascular Care | [Patient Escort](https://nursingjobs.now/jobs/primary-vascular-care/patient-escort?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY | $16.50/hr | Dec 8 |
 | Guthrie | [Transporter - Medical Transport - Per Diem](https://nursingjobs.now/jobs/guthrie/transporter-medical-transport-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Binghamton, NY and 1 more |  | Dec 7 |
 | Trinity Health | [Patient & Equipment Transporter PRN overnight (Boise)](https://nursingjobs.now/jobs/trinity-health/patient-equipment-transporter-prn-overnight-boise?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID |  | Dec 7 |
-| Virtua Health | [Patient Transporter Per Diem / Marlton](https://nursingjobs.now/jobs/virtua-health/patient-transporter-per-diem-marlton?utm_source=github&utm_medium=per-diem-jobs-list) | Marlton, NJ |  | Dec 7 |
 | Ambassador Healthcare | [Transporter](https://nursingjobs.now/jobs/ambassador-healthcare/transporter?utm_source=github&utm_medium=per-diem-jobs-list) | Centerville, IN |  | Dec 4 |
 | University of Maryland Medical System | [Transporter, PRN Nights](https://nursingjobs.now/jobs/university-of-maryland-medical-system/transporter-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Glen Burnie, MD |  | Dec 2 |
 | The Christ Hospital Health Network | [Patient Transporter- Main Patient Trans Svc- PRN Evenings - Cincinnati, OH](https://nursingjobs.now/jobs/the-christ-hospital-health-network/patient-transporter-main-patient-trans-svc-prn-evenings-cincinnati-oh?utm_source=github&utm_medium=per-diem-jobs-list) | Cincinnati, OH |  | Nov 30 |
@@ -63,7 +62,6 @@ description: "54 open jobs whose title says Transporter, with the place and the 
 | Baptist Health (Kentucky) | [Transporter PRN](https://nursingjobs.now/jobs/baptist-health-kentucky/transporter-prn?utm_source=github&utm_medium=per-diem-jobs-list) | New Albany, IN |  | Nov 25 |
 | Avera Health | [Transporter / PRN](https://nursingjobs.now/jobs/avera-health/transporter-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Granite Falls, MN | $17.75-$21.75/hr | Nov 24 |
 | Endeavor Health | [Patient Transporter, Per Diem - Northwest Community Hospital - Evenings](https://nursingjobs.now/jobs/endeavor-health/patient-transporter-per-diem-northwest-community-hospital-evenings?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington Heights, IL | $18.23-$25.52/hr | Nov 20 |
-| Lehigh Valley Health Network | [Patient Transporter - Per Diem](https://nursingjobs.now/jobs/lehigh-valley-health-network/patient-transporter-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Bethlehem, PA |  | Nov 20 |
 | Baptist Health (Kentucky) | [Transporter PRN Days](https://nursingjobs.now/jobs/baptist-health-kentucky/transporter-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | La Grange, KY |  | Nov 19 |
 | Cheshire Medical Center | [Patient Transporter (Internal Transportation), Varied Shifts](https://nursingjobs.now/jobs/cheshire-medical-center/patient-transporter-internal-transportation-varied-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Keene, NH | $17.00-$23.35/hr | Nov 19 |
 | Forrest General Hospital | [Patient Transporter](https://nursingjobs.now/jobs/forrest-general-hospital/patient-transporter?utm_source=github&utm_medium=per-diem-jobs-list) | Hattiesburg, MS |  | Nov 18 |

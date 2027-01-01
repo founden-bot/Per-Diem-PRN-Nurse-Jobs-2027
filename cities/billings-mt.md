@@ -5,15 +5,15 @@ description: "11 open per diem and PRN jobs in Billings, Montana, with the pay e
 
 # Per Diem and PRN Nurse Jobs in Billings, MT (2027)
 
-**11 open per diem and PRN jobs in Billings, MT, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Montana, with filters](https://nursingjobs.now/prn-jobs/montana?utm_source=github&utm_medium=per-diem-jobs-list).
+**11 open per diem and PRN jobs in Billings, MT, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Montana, with filters](https://nursingjobs.now/prn-jobs/montana?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Montana](../states/montana.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MT&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Concentric Healthcare Solutions | [CNA - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/cna-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
+| Concentric Healthcare Solutions | [CNA - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/cna-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 1 |
 | Intermountain Health | [Patient Care Tech CNA Float Pool PRN](https://nursingjobs.now/jobs/intermountain-health/patient-care-tech-cna-float-pool-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $18.40-$23.92/hr | Dec 30 |
 | Intermountain Health | [Registered Nurse Endoscopy PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-endoscopy-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $35.22-$57.29/hr | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |

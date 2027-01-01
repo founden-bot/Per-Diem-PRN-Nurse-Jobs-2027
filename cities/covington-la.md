@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Covington, LA (2027)"
-description: "11 open per diem and PRN jobs in Covington, Louisiana, with the pay each posting states. Updated every day."
+description: "10 open per diem and PRN jobs in Covington, Louisiana, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Covington, LA (2027)
 
-**11 open per diem and PRN jobs in Covington, LA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Louisiana, with filters](https://nursingjobs.now/prn-jobs/louisiana?utm_source=github&utm_medium=per-diem-jobs-list).
+**10 open per diem and PRN jobs in Covington, LA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Louisiana, with filters](https://nursingjobs.now/prn-jobs/louisiana?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Louisiana](../states/louisiana.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=LA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -23,4 +23,3 @@ description: "11 open per diem and PRN jobs in Covington, Louisiana, with the pa
 | St. Tammany Health System | [LPN Per Diem - Emergency Care Services (Night Shift)](https://nursingjobs.now/jobs/st-tammany-health-system/lpn-per-diem-emergency-care-services-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 2 |
 | St. Tammany Health System | [RN Staff Per Diem - Emergency Services (Day Shift)](https://nursingjobs.now/jobs/st-tammany-health-system/rn-staff-per-diem-emergency-services-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 2 |
 | St. Tammany Health System | [RN Staff Per Diem - New Family Center](https://nursingjobs.now/jobs/st-tammany-health-system/rn-staff-per-diem-new-family-center?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 2 |
-| St. Tammany Health System | [RN Staff - Telemetry Medicine B (Per Diem)](https://nursingjobs.now/jobs/st-tammany-health-system/rn-staff-telemetry-medicine-b-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 23 |

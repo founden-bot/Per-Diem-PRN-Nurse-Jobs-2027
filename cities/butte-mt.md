@@ -1,19 +1,18 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Butte, MT (2027)"
-description: "9 open per diem and PRN jobs in Butte, Montana, with the pay each posting states. Updated every day."
+description: "8 open per diem and PRN jobs in Butte, Montana, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Butte, MT (2027)
 
-**9 open per diem and PRN jobs in Butte, MT, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Montana, with filters](https://nursingjobs.now/prn-jobs/montana?utm_source=github&utm_medium=per-diem-jobs-list).
+**8 open per diem and PRN jobs in Butte, MT, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Montana, with filters](https://nursingjobs.now/prn-jobs/montana?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Montana](../states/montana.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MT&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $30.52 per hour - Butte, MT](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-30-52-per-hour-butte-mt?utm_source=github&utm_medium=per-diem-jobs-list) | $30.52/hr | Dec 30 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $55.85 per hour - Butte, MT](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-55-85-per-hour-butte-mt?utm_source=github&utm_medium=per-diem-jobs-list) | $55.85/hr | Dec 30 |
 | Nursa | [Per Diem Registered Nurse RN - Skilled Nursing $57.44 per hour - Butte, MT](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-57-44-per-hour-butte-mt?utm_source=github&utm_medium=per-diem-jobs-list) | $57.44/hr | Dec 30 |
 | Nursa | [Per Diem Registered Nurse RN - Skilled Nursing $64.69 per hour - Butte, MT](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-64-69-per-hour-butte-mt?utm_source=github&utm_medium=per-diem-jobs-list) | $64.69/hr | Dec 30 |

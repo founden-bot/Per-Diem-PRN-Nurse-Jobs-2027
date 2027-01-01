@@ -5,9 +5,9 @@ description: "16 open jobs whose title says neonatal nurse practitioner (NNP), w
 
 # Per Diem (PRN) Neonatal Nurse Practitioner (NNP) Jobs (2027)
 
-**16 open jobs whose title names this work, in 13 states. Updated Dec 31, 2026.**
+**16 open jobs whose title names this work, in 13 states. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Neonatal nurse practitioner (NNP) pay, state by state](https://nursingjobs.now/salaries/neonatal-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 

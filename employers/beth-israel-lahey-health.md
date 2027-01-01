@@ -5,14 +5,16 @@ description: "Open per diem and PRN jobs at Beth Israel Lahey Health, with the p
 
 # Beth Israel Lahey Health: per diem and PRN jobs (2027)
 
-**29 open per diem and PRN jobs at Beth Israel Lahey Health, from its own job site. Updated Dec 31, 2026.** [Beth Israel Lahey Health on NursingJobs.Now](https://nursingjobs.now/employers/beth-israel-lahey-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**29 open per diem and PRN jobs at Beth Israel Lahey Health, from its own job site. Updated Jan 1, 2027.** [Beth Israel Lahey Health on NursingJobs.Now](https://nursingjobs.now/employers/beth-israel-lahey-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [ED TECH - Per diem evening shifts](https://nursingjobs.now/jobs/beth-israel-lahey-health/ed-tech-per-diem-evening-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Newburyport, MA | $19.50-$26.24/hr | Dec 31 |
+| [Patient Transporter (Per Diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/patient-transporter-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Plymouth, MA | $18.79-$29.08/hr | Dec 31 |
 | [Patient Care Technician, Farr 3 MedSurg, Per Diem](https://nursingjobs.now/jobs/beth-israel-lahey-health/patient-care-technician-farr-3-medsurg-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $20.50-$27.59/hr | Dec 30 |
 | [Registered Nurse (Operating Room, Per Diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-operating-room-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Milton, MA and 1 more | $36-$92.84/hr | Dec 30 |
 | [Registered Nurse (PACU, Per Diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-pacu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Milton, MA and 2 more | $36-$95.37/hr | Dec 30 |
@@ -35,8 +37,6 @@ description: "Open per diem and PRN jobs at Beth Israel Lahey Health, with the p
 | [Patient Care Tech Per diem](https://nursingjobs.now/jobs/beth-israel-lahey-health/patient-care-tech-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $20.50-$27.59/hr | Dec 18 |
 | [APP (NP/PA) Inpatient Cardiology (per-diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/app-np-pa-inpatient-cardiology-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, MA | $64.00-$103.37/hr | Dec 17 |
 | [Addictions APP (NP/PA) Per Diem Burlington](https://nursingjobs.now/jobs/beth-israel-lahey-health/addictions-app-np-pa-per-diem-burlington?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, MA | $56.25-$105.00/hr | Dec 17 |
-| [Certified Nursing Assistant (CNA) - CCC- Per Diem](https://nursingjobs.now/jobs/beth-israel-lahey-health/certified-nursing-assistant-cna-ccc-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Plymouth, MA | $18.81-$33.00/hr | Dec 17 |
-| [ED Tech (Per Diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/ed-tech-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Needham, MA and 1 more | $19.50-$26.24/hr | Dec 17 |
 | [Psychiatric APP (NP/PA) – Center for Healthy Aging / Geriatrics Per Diem](https://nursingjobs.now/jobs/beth-israel-lahey-health/psychiatric-app-np-pa-center-for-healthy-aging-geriatrics-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Danvers, MA | $54.70-$74.40/hr | Dec 17 |
 | [RN Urology (per diem) - Londonderry, NH](https://nursingjobs.now/jobs/beth-israel-lahey-health/rn-urology-per-diem-londonderry-nh?utm_source=github&utm_medium=per-diem-jobs-list) | Londonderry, NH | $37.00-$95.37/hr | Dec 16 |
 | [Urgent Care APP (NP, PA) (per-diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/urgent-care-app-np-pa-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Middleboro, MA | $54.70-$74.40/hr | Dec 14 |

@@ -5,27 +5,26 @@ description: "Open per diem and PRN jobs at Cone Health, with the pay each posti
 
 # Cone Health: per diem and PRN jobs (2027)
 
-**16 open per diem and PRN jobs at Cone Health, from its own job site. Updated Dec 31, 2026.** [Cone Health on NursingJobs.Now](https://nursingjobs.now/employers/cone-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**15 open per diem and PRN jobs at Cone Health, from its own job site. Updated Jan 1, 2027.** [Cone Health on NursingJobs.Now](https://nursingjobs.now/employers/cone-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [RN Float PRN Days 47.70 hour](https://nursingjobs.now/jobs/cone-health/rn-float-prn-days-47-70-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 23 |
 | [RN LTC Per Diem Annie Penn Nursing Center](https://nursingjobs.now/jobs/cone-health/rn-ltc-per-diem-annie-penn-nursing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Reidsville, NC |  | Dec 16 |
-| [Nursing Technician](https://nursingjobs.now/jobs/cone-health/nursing-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Reidsville, NC and 3 more |  | Dec 30 |
+| [RN Heart Failure Cardiac PCU Per Diem Nights](https://nursingjobs.now/jobs/cone-health/rn-heart-failure-cardiac-pcu-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 1 |
+| [Nursing Technician](https://nursingjobs.now/jobs/cone-health/nursing-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, NC and 3 more |  | Dec 31 |
 | [Urgent Care Greensboro PRN RN](https://nursingjobs.now/jobs/cone-health/urgent-care-greensboro-prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 30 |
-| [Nursing Secretary](https://nursingjobs.now/jobs/cone-health/nursing-secretary?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 29 |
 | [Observer Non Nursing Sitter](https://nursingjobs.now/jobs/cone-health/observer-non-nursing-sitter?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, NC |  | Dec 29 |
 | [Operative Clinical Technician-Operating Room](https://nursingjobs.now/jobs/cone-health/operative-clinical-technician-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 29 |
 | [RN Per Diem](https://nursingjobs.now/jobs/cone-health/rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 29 |
 | [Per Diem RN](https://nursingjobs.now/jobs/cone-health/per-diem-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 28 |
 | [Experienced Family Nurse Practitioner, Psychiatric Nurse Practitioner or Physician Assistant / PRN / Days / Guilford County Behavioral Health Center](https://nursingjobs.now/jobs/cone-health/experienced-family-nurse-practitioner-psychiatric-nurse-practitioner-or-physician?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 24 |
 | [Experienced Family Nurse Practitioner or Physician Assistant / PRN / LeBauer HealthCare at Green Valley](https://nursingjobs.now/jobs/cone-health/experienced-family-nurse-practitioner-or-physician-assistant-prn-lebauer-healthcare-at?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 23 |
-| [RN Float PRN Days 47.70 hour](https://nursingjobs.now/jobs/cone-health/rn-float-prn-days-47-70-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 23 |
 | [ARMC NICU Registered Nurse - Per Diem](https://nursingjobs.now/jobs/cone-health/armc-nicu-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, NC |  | Dec 22 |
 | [NICU Registered Nurse - Per Diem](https://nursingjobs.now/jobs/cone-health/nicu-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 22 |
-| [Registered Nurse- Per Diem Days](https://nursingjobs.now/jobs/cone-health/registered-nurse-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, NC |  | Dec 17 |
 | [Nurse Aide Cert - Home Care](https://nursingjobs.now/jobs/cone-health/nurse-aide-cert-home-care?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, NC |  | Dec 16 |
 | [Experienced PMHNP / PRN / Bridge to Health at The Resurgent](https://nursingjobs.now/jobs/cone-health/experienced-pmhnp-prn-bridge-to-health-at-the-resurgent?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 14 |

@@ -1,31 +1,31 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Idaho (2027)"
-description: "59 open per diem and PRN jobs in Idaho, at Nursa, Trinity Health, Life Care Centers of America and others, with the pay each posting states. Updated every day."
+description: "50 open per diem and PRN jobs in Idaho, at Nursa, Trinity Health, Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Idaho (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New per diem and PRN jobs in Idaho by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=ID&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Boise](../cities/boise-id.md) (17), [Coeur d'Alene](../cities/coeur-d-alene-id.md) (5), [Lewiston](../cities/lewiston-id.md) (5)
+By city: [Boise](../cities/boise-id.md) (16), [Coeur d'Alene](../cities/coeur-d-alene-id.md) (5), [Lewiston](../cities/lewiston-id.md) (5)
 
 ## RNs and LPNs
 
-**24 open in Idaho. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $48.13 and $57.86, with $54.66 in the middle. The 24 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/idaho?utm_source=github&utm_medium=per-diem-jobs-list).
+**23 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $47.72 and $58.71, with $55.33 in the middle. The 23 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/idaho?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Post Falls, ID and 137 more |  | Dec 30 |
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Twin Falls, ID and 142 more |  | Dec 30 |
+| Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Post Falls, ID and 137 more |  | Dec 30 |
+| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Twin Falls, ID and 63 more | $34.95-$84.15/hr | Dec 31 |
 | Trinity Health | [Registered Nurse, RN, ED Per Diem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-ed-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID and 1 more | $55-$67/hr | Dec 30 |
 | Trinity Health | [Registered Nurse, RN, ICU, Per Diem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-icu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID and 1 more | $55-$67/hr | Dec 30 |
 | Trinity Health | [Registered Nurse, RN, Med Surg Tele, Per Diem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-med-surg-tele-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID and 1 more | $52-$60/hr | Dec 30 |
 | Kootenai Health | [Circulating RN](https://nursingjobs.now/jobs/kootenai-health/circulating-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Coeur d'Alene, ID |  | Dec 29 |
-| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Twin Falls, ID and 62 more | $34.95-$84.15/hr | Dec 29 |
 | Symbii Home Health | [Licensed Practical Nurse (LPN) Weekends PRN/Part Time / Symbii Home Health & Hospice / Pocatello, ID](https://nursingjobs.now/jobs/symbii-home-health/licensed-practical-nurse-lpn-weekends-prn-part-time-symbii-home-health-hospice-pocatello?utm_source=github&utm_medium=per-diem-jobs-list) | Chubbuck, ID |  | Dec 29 |
 | Symbii Home Health | [Registered Nurse, PRN Weekend On Call / Preston/Soda Springs](https://nursingjobs.now/jobs/symbii-home-health/registered-nurse-prn-weekend-on-call-preston-soda-springs?utm_source=github&utm_medium=per-diem-jobs-list) | Preston, ID |  | Dec 29 |
 | Kootenai Health | [RN](https://nursingjobs.now/jobs/kootenai-health/rn?utm_source=github&utm_medium=per-diem-jobs-list) | Coeur d'Alene, ID |  | Dec 24 |
@@ -35,7 +35,6 @@ By city: [Boise](../cities/boise-id.md) (17), [Coeur d'Alene](../cities/coeur-d-
 | Nursa | [Per Diem Registered Nurse RN - Psychiatric Unit $56.18 per hour - Boise, ID](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-psychiatric-unit-56-18-per-hour-boise-id?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID | $56.18/hr | Dec 18 |
 | Enhabit Home Health & Hospice | [Licensed Practical Nurse (LPN) - Home Health - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/licensed-practical-nurse-lpn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fruitland, ID and 46 more |  | Dec 17 |
 | Enhabit Home Health & Hospice | [Registered Nurse (RN) - Home Health - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/registered-nurse-rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fruitland, ID and 74 more |  | Dec 16 |
-| Trinity Health | [Registered Nurse RN NICU, Per DIem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-nicu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID and 1 more | $37.25-$61.75/hr | Dec 15 |
 | ScionHealth | [Registered Nurse (RN) Endoscopy PRN](https://nursingjobs.now/jobs/scionhealth/registered-nurse-rn-endoscopy-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lewiston, ID |  | Dec 13 |
 | Universal Health Services | [Registered Nurse - Behavioral Health](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID and 4 more |  | Dec 11 |
 | Universal Health Services | [Licensed Practical Nurse Behavioral Health](https://nursingjobs.now/jobs/universal-health-services/licensed-practical-nurse-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID and 1 more |  | Dec 11 |
@@ -46,7 +45,7 @@ By city: [Boise](../cities/boise-id.md) (17), [Coeur d'Alene](../cities/coeur-d-
 
 ## Nursing assistants and technicians
 
-**33 open in Idaho. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $27.37 and $31.87, with $29.43 in the middle. The 18 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/idaho?utm_source=github&utm_medium=per-diem-jobs-list).
+**25 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $26.02 and $32.49, with $30.09 in the middle. The 18 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/idaho?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -54,24 +53,24 @@ By city: [Boise](../cities/boise-id.md) (17), [Coeur d'Alene](../cities/coeur-d-
 | Kootenai Health | [CNA - Certified Nursing Assistant](https://nursingjobs.now/jobs/kootenai-health/cna-certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Coeur d'Alene, ID |  | Dec 29 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Memory Care $28.80 per hour - Boise, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-memory-care-28-80-per-hour-boise?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID | $28.80/hr | Dec 29 |
 | Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID and 19 more |  | Dec 28 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $28.11 per hour - Eagle, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-28-11-per-hour-eagle-id?utm_source=github&utm_medium=per-diem-jobs-list) | Eagle, ID | $28.11/hr | Dec 28 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $33.29 per hour - Eagle, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-33-29-per-hour-eagle-id?utm_source=github&utm_medium=per-diem-jobs-list) | Eagle, ID | $33.29/hr | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Psychiatric Unit $24.66 per hour - Boise, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-psychiatric-unit-24-66-per-hour-boise-id?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID | $24.66/hr | Dec 28 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Assisted Living $24.00 per hour - Boise, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-assisted-living-24-00-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID | $24/hr | Dec 28 |
 | PACS Group | [PRN CNA](https://nursingjobs.now/jobs/pacs-group/prn-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Lewiston, ID and 3 more |  | Dec 28 |
 | ScionHealth | [Certified Nursing Assistant (CNA) Behavioral Health PRN Nights](https://nursingjobs.now/jobs/scionhealth/certified-nursing-assistant-cna-behavioral-health-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Lewiston, ID |  | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $30.83 per hour - Eagle, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-30-83-per-hour-eagle-id?utm_source=github&utm_medium=per-diem-jobs-list) | Eagle, ID | $30.83/hr | Dec 27 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $32.99 per hour - Lewiston, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-32-99-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Lewiston, ID | $32.99/hr | Dec 25 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $38.81 per hour - Lewiston, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-38-81-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Lewiston, ID | $38.81/hr | Dec 25 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Psychiatric Unit $30.09 per hour - Boise, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-psychiatric-unit-30-09-per-hour-boise-id?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID | $30.09/hr | Dec 24 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Assisted Living $24.00 per hour - Boise, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-assisted-living-24-00-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID | $24/hr | Dec 24 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $24.66 per hour - Emmett, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-24-66-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Emmett, ID | $24.66/hr | Dec 23 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $27.37 per hour - Emmett, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-27-37-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Emmett, ID | $27.37/hr | Dec 23 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $31.25 per hour - Meridian, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-31-25-per-hour-meridian-id?utm_source=github&utm_medium=per-diem-jobs-list) | Meridian, ID | $31.25/hr | Dec 22 |
 | UnitedHealth Group | [CNA (Idaho Home Health-Meridian) Per Diem](https://nursingjobs.now/jobs/unitedhealth-group/cna-idaho-home-health-meridian-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Meridian, ID | $13.00-$20.00/hr | Dec 17 |
 | Trinity Health | [Patient & Equipment Transporter PRN overnight (Boise)](https://nursingjobs.now/jobs/trinity-health/patient-equipment-transporter-prn-overnight-boise?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID |  | Dec 7 |
 | Integral Senior Living | [PRN Medication Technician - Burley, ID](https://nursingjobs.now/jobs/integral-senior-living/prn-medication-technician-burley-id?utm_source=github&utm_medium=per-diem-jobs-list) | Burley, ID | $16-$18/hr | Nov 19 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**2 open in Idaho. Updated Dec 31, 2026.** The 2 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/idaho?utm_source=github&utm_medium=per-diem-jobs-list).
+**2 open in Idaho. Updated Jan 1, 2027.** The 2 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/idaho?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

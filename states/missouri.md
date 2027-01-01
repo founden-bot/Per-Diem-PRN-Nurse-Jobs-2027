@@ -1,28 +1,28 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Missouri (2027)"
-description: "219 open per diem and PRN jobs in Missouri, at Mercy, Nursa, MU Health Care and others, with the pay each posting states. Updated every day."
+description: "214 open per diem and PRN jobs in Missouri, at Mercy, Nursa, MU Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Missouri (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New per diem and PRN jobs in Missouri by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MO&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/independence-mo.md) (14), [Kansas City](../cities/kansas-city-mo.md) (10), [Springfield](../cities/springfield-mo.md) (10), [Bolivar](../cities/bolivar-mo.md) (5), [Cape Girardeau](../cities/cape-girardeau-mo.md) (5), [Columbia](../cities/columbia-mo.md) (5), [Liberty](../cities/liberty-mo.md) (5)
+By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/independence-mo.md) (12), [Springfield](../cities/springfield-mo.md) (11), [Kansas City](../cities/kansas-city-mo.md) (10), [Columbia](../cities/columbia-mo.md) (6), [Bolivar](../cities/bolivar-mo.md) (5)
 
 ## RNs and LPNs
 
-**163 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $36.40 and $45.30, with $40.14 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
+**159 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $36.40 and $44.17, with $40.14 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [RN - Pre-OP/Post-OP - PRN - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-pre-op-post-op-prn-mercy-jefferson?utm_source=github&utm_medium=per-diem-jobs-list) | Festus, MO |  | Dec 28 |
 | Mercy | [RN - Co-Worker Health (PRN Days)](https://nursingjobs.now/jobs/mercy/rn-co-worker-health-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 23 |
 | Mercy | [Registered Nurse (RN) - Pain Management & Spine Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 22 |
-| The University of Kansas Health System | [PRN Registered Nurse (RN) - Surgical OR](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
+| Mercy | [House Supervisor - PRN](https://nursingjobs.now/jobs/mercy/house-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Perryville, MO |  | Dec 17 |
 | Mercy | [Registered Nurse-PRN- Mercy St. Francis ER](https://nursingjobs.now/jobs/mercy/registered-nurse-prn-mercy-st-francis-er?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain View, MO |  | Dec 17 |
 | Mercy | [Registered Nurse (RN) - Wound Care Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-wound-care-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 16 |
 | Mercy | [Registered Nurse -Washington Pain Therapy Clinic- PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-washington-pain-therapy-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, MO |  | Dec 15 |
@@ -34,15 +34,22 @@ By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/in
 | Mercy | [Registered Nurse (PRN)](https://nursingjobs.now/jobs/mercy/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Joplin, MO |  | Nov 24 |
 | Mercy | [RN - Cardiac Rehab - PRN - Days](https://nursingjobs.now/jobs/mercy/rn-cardiac-rehab-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, MO |  | Nov 23 |
 | Mercy | [Registered Nurse - PRN ER Aurora](https://nursingjobs.now/jobs/mercy/registered-nurse-prn-er-aurora?utm_source=github&utm_medium=per-diem-jobs-list) | Aurora, MO |  | Nov 20 |
-| Mercy | [LPN - PRN, Days, Primary Care Clinic](https://nursingjobs.now/jobs/mercy/lpn-prn-days-primary-care-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | Cape Girardeau, MO |  | Nov 17 |
-| LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO and 42 more |  | Dec 30 |
+| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 34 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 44 more |  | Jan 1 |
+| MU Health Care | [RN, Utilization Management Analyst - PRN](https://nursingjobs.now/jobs/mu-health-care/rn-utilization-management-analyst-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, MO | $36.11/hr | Dec 31 |
+| Luminary Hospice | [PRN Registered Nurse Case Manager](https://nursingjobs.now/jobs/luminary-hospice/prn-registered-nurse-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO and 9 more |  | Dec 31 |
+| Favorite Healthcare Staffing | [Licensed Practical Nurse - Lees Summit, MO](https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-lees-summit-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Lee's Summit, MO | $25-$27/hr | Dec 31 |
+| Freeman Health System | [RN / Freeman Fort Scott Emergency Department / PRN](https://nursingjobs.now/jobs/freeman-health-system/rn-freeman-fort-scott-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Freeman Fort Scott, MO |  | Dec 31 |
+| Freeman Health System | [RN / Freeman Fort Scott Medical Unit / PRN](https://nursingjobs.now/jobs/freeman-health-system/rn-freeman-fort-scott-medical-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Freeman Fort Scott, MO |  | Dec 31 |
+| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO and 63 more | $34.95-$84.15/hr | Dec 31 |
+| UnitedHealth Group | [Hospice Registered Nurse - PRN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO and 4 more | $21.70-$62.05/hr | Dec 31 |
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Brookfield, MO and 137 more |  | Dec 30 |
+| Innovative Renal Care | [Registered Nurse](https://nursingjobs.now/jobs/innovative-renal-care/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 36 more |  | Dec 30 |
 | MU Health Care | [RN - Maternal Newborn PRN](https://nursingjobs.now/jobs/mu-health-care/rn-maternal-newborn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, MO | $36.40/hr | Dec 30 |
-| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 33 more |  | Dec 30 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 41 more |  | Dec 30 |
+| VitalCore Health Strategies | [Registered Nurse](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Hillsboro, MO and 24 more |  | Dec 30 |
+| LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO and 43 more |  | Dec 30 |
 | CoxHealth | [Registered Nurse - PRN - Cardiac Rehab](https://nursingjobs.now/jobs/coxhealth/registered-nurse-prn-cardiac-rehab?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO |  | Dec 29 |
 | Lake Regional Health System | [Registered Nurse (RN)](https://nursingjobs.now/jobs/lake-regional-health-system/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Osage Beach, MO and 1 more |  | Dec 29 |
-| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO and 62 more | $34.95-$84.15/hr | Dec 29 |
 | Life Care Centers of America | [MDS Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-coordinator-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Chesterfield, MO and 29 more |  | Dec 28 |
 | Compassus | [Registered Nurse (RN) - Hospice - Branson, MO - PRN](https://nursingjobs.now/jobs/compassus/registered-nurse-rn-hospice-branson-mo-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Branson, MO |  | Dec 28 |
 | MU Health Care | [RN - Neonatal ICU PRN](https://nursingjobs.now/jobs/mu-health-care/rn-neonatal-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, MO | $36.40/hr | Dec 28 |
@@ -53,8 +60,6 @@ By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/in
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $37.00 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-37-00-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Independence, MO | $37/hr | Dec 28 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $39.96 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-39-96-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Independence, MO | $39.96/hr | Dec 28 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $41.07 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-41-07-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Independence, MO | $41.07/hr | Dec 28 |
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $44.96 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-44-96-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Independence, MO | $44.96/hr | Dec 28 |
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $45.84 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-45-84-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Independence, MO | $45.84/hr | Dec 28 |
 | Nursa | [Per Diem Registered Nurse RN - Skilled Nursing $45.20 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-45-20-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Independence, MO | $45.20/hr | Dec 28 |
 | Nursa | [Per Diem Registered Nurse RN - Skilled Nursing $48.82 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-48-82-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Independence, MO | $48.82/hr | Dec 28 |
 | Nursa | [Per Diem Registered Nurse RN - Skilled Nursing $50.17 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-50-17-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Independence, MO | $50.17/hr | Dec 28 |
@@ -69,7 +74,6 @@ By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/in
 | Elara Caring | [Registered Nurse RN Home Health PRN](https://nursingjobs.now/jobs/elara-caring/registered-nurse-rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Ozark, MO and 4 more |  | Dec 23 |
 | Saint Francis Healthcare System | [Registered Nurse (RN) - Level III NICU](https://nursingjobs.now/jobs/saint-francis-healthcare-system/registered-nurse-rn-level-iii-nicu?utm_source=github&utm_medium=per-diem-jobs-list) | Cape Girardeau, MO |  | Dec 23 |
 | MU Health Care | [PRN Registered Nurse (RN) – Keene St. Medical Center Urgent Care – Columbia, MO](https://nursingjobs.now/jobs/mu-health-care/prn-registered-nurse-rn-keene-st-medical-center-urgent-care-columbia-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, MO | $33.75/hr | Dec 22 |
-| Luminary Hospice | [PRN Registered Nurse Case Manager](https://nursingjobs.now/jobs/luminary-hospice/prn-registered-nurse-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO and 7 more |  | Dec 22 |
 | Blessing Hospital | [Clinic Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/blessing-hospital/clinic-licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Hannibal, MO and 2 more | $22.32-$33.48/hr | Dec 22 |
 | University Health (Kansas City) | [PRN Medical Assistant (MA) or Licensed Practical Nurse (LPN)- Clinic Orthopedic](https://nursingjobs.now/jobs/university-health-kansas-city/prn-medical-assistant-ma-or-licensed-practical-nurse-lpn-clinic-orthopedic?utm_source=github&utm_medium=per-diem-jobs-list) | MO |  | Dec 22 |
 | University Health (Kansas City) | [PRN Registered Nurse (RN) - Cardiac Cath lab](https://nursingjobs.now/jobs/university-health-kansas-city/prn-registered-nurse-rn-cardiac-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO |  | Dec 22 |
@@ -81,7 +85,8 @@ By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/in
 | North Kansas City Hospital | [RN (PRN-Level 1) - Oncology](https://nursingjobs.now/jobs/north-kansas-city-hospital/rn-prn-level-1-oncology?utm_source=github&utm_medium=per-diem-jobs-list) | North Kansas City, MO |  | Dec 21 |
 | The University of Kansas Health System | [PRN Registered Nurse- Emergency Department](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
 | The University of Kansas Health System | [PRN Registered Nurse- ICU](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
-| LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 24 more |  | Dec 20 |
+| The University of Kansas Health System | [PRN Registered Nurse (RN) - Surgical OR](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
+| LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 23 more |  | Dec 20 |
 | CoxHealth | [Registered Nurse - Neuro 800 West Tower South - PRN - Night Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-neuro-800-west-tower-south-prn-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO |  | Dec 19 |
 | BAYADA Home Health Care | [Registered Nurse, Per Diem Weekends, Home Health](https://nursingjobs.now/jobs/bayada/registered-nurse-per-diem-weekends-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO and 1 more |  | Dec 18 |
 | BAYADA Home Health Care | [Registered Nurse (RN), Per Diem, Hospice](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-per-diem-hospice?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO |  | Dec 18 |
@@ -90,25 +95,21 @@ By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/in
 | Science 37 | [Per Diem Clinical Research Nurse - Home Visits](https://nursingjobs.now/jobs/science-37/per-diem-clinical-research-nurse-home-visits?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO and 55 more | $50-$55/hr | Dec 18 |
 | ScionHealth | [LPN PRN Days](https://nursingjobs.now/jobs/scionhealth/lpn-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO |  | Dec 18 |
 | ScionHealth | [Registered Nurse PRN Weekend Nights](https://nursingjobs.now/jobs/scionhealth/registered-nurse-prn-weekend-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO |  | Dec 18 |
-| UnitedHealth Group | [Hospice Registered Nurse-PRN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO and 3 more | $21.70-$53.15/hr | Dec 18 |
 | Medcor | [LPN or Paramedic (PRN)](https://nursingjobs.now/jobs/medcor/lpn-or-paramedic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO |  | Dec 17 |
 | Mia Aesthetics Services | [Registered Nurse - PRN](https://nursingjobs.now/jobs/mia-aesthetics-services/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 2 more |  | Dec 17 |
 | Citizens Memorial | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/citizens-memorial/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Stockton, MO and 2 more |  | Dec 17 |
 | Crown Care Center | [PRN LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/crown-care-center/prn-lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Harrisonville, MO |  | Dec 17 |
-| Mercy | [House Supervisor - PRN](https://nursingjobs.now/jobs/mercy/house-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Perryville, MO |  | Dec 17 |
-| North Kansas City Hospital | [RN](https://nursingjobs.now/jobs/north-kansas-city-hospital/rn?utm_source=github&utm_medium=per-diem-jobs-list) | North Kansas City, MO |  | Dec 17 |
-| Ozarks Healthcare | [RN- OPS/GI](https://nursingjobs.now/jobs/ozarks-healthcare/rn-ops-gi?utm_source=github&utm_medium=per-diem-jobs-list) | West Plains, MO |  | Dec 17 |
-| BJC HealthCare | [Telemetry (RN) (PRN)](https://nursingjobs.now/jobs/bjc-healthcare/telemetry-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Farmington, MO | $32-$48.28/hr | Dec 16 |
 
 ## Nursing assistants and technicians
 
-**42 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.00 and $21.60, with $20.76 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
+**41 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.80 and $21.43, with $20.76 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Concentric Healthcare Solutions | [CNA - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/cna-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO and 9 more |  | Jan 1 |
 | Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Bridgeton, MO and 141 more |  | Dec 31 |
+| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 33 more |  | Dec 31 |
 | LifePoint Health | [Nurse Technician](https://nursingjobs.now/jobs/lifepoint-health/nurse-technician?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 11 more |  | Dec 30 |
-| Concentric Healthcare Solutions | [CNA - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/cna-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 8 more |  | Dec 30 |
 | StoneBridge Senior Living | [Certified Medication Technician-PRN](https://nursingjobs.now/jobs/stonebridge-senior-living/certified-medication-technician-prn?utm_source=github&utm_medium=per-diem-jobs-list) | De Soto, MO |  | Dec 30 |
 | StoneBridge Senior Living | [Certified Medication Technician- PT/PRN](https://nursingjobs.now/jobs/stonebridge-senior-living/certified-medication-technician-pt-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jefferson City, MO |  | Dec 29 |
 | Citizens Memorial | [Transporter](https://nursingjobs.now/jobs/citizens-memorial/transporter?utm_source=github&utm_medium=per-diem-jobs-list) | Bolivar, MO |  | Dec 29 |
@@ -119,14 +120,13 @@ By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/in
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $23.33 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-23-33-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Independence, MO | $23.33/hr | Dec 28 |
 | Hannibal Regional Hospital | [Patient Care Tech/Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/hannibal-regional-hospital/patient-care-tech-certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Hannibal, MO |  | Dec 23 |
 | Western Missouri Medical Center | [Student Nurse Tech w/ Stipend (PRN)](https://nursingjobs.now/jobs/western-missouri-medical-center/student-nurse-tech-w-stipend-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Warrensburg, MO |  | Dec 22 |
-| LifePoint Health | [Restorative Aide, PRN](https://nursingjobs.now/jobs/lifepoint-health/restorative-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 22 |
+| LifePoint Health | [Restorative Aide PRN Lifepoint Rehabilitation at Kindred Hospital St. Louis South](https://nursingjobs.now/jobs/lifepoint-health/restorative-aide-prn-lifepoint-rehabilitation-at-kindred-hospital-st-louis-south?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 22 |
 | Washington University in St. Louis | [Patient Care Associate II (PRN) - Medical Oncology (Siteman Northwest)](https://nursingjobs.now/jobs/washington-university-in-st-louis/patient-care-associate-ii-prn-medical-oncology-siteman-northwest?utm_source=github&utm_medium=per-diem-jobs-list) | Florissant, MO | $16.92-$24.59/hr | Dec 22 |
 | Aegis Therapies | [CNA Restorative - PRN](https://nursingjobs.now/jobs/aegis-therapies/cna-restorative-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO and 24 more |  | Dec 21 |
 | Mercy | [Nurse Technician-NT - PRN- Part Time Cassville](https://nursingjobs.now/jobs/mercy/nurse-technician-nt-prn-part-time-cassville?utm_source=github&utm_medium=per-diem-jobs-list) | Cassville, MO |  | Dec 21 |
 | The University of Kansas Health System | [PRN Nurse Tech- Liberty Hospital](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-nurse-tech-liberty-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
 | Cooperative Home Care | [Caregiver / CNA / HCA– Hermann, MO (PRN)](https://nursingjobs.now/jobs/cooperative-home-care/caregiver-cna-hca-hermann-mo-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Hermann, MO | $15-$17/hr | Dec 17 |
 | Aging Well Health Care | [Caregiver / CNA / PRN On Call Shifts Ballwin Ellisville West County](https://nursingjobs.now/jobs/aging-well-health-care/caregiver-cna-prn-on-call-shifts-ballwin-ellisville-west-county?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO | $17-$20/hr | Dec 17 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $24.86 per hour - St. Louis, MO](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-24-86-per-hour-st?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO | $24.86/hr | Dec 17 |
 | Freeman Health System | [Patient Care Technician / Springdale Cardiac Stepdown / PRN](https://nursingjobs.now/jobs/freeman-health-system/patient-care-technician-springdale-cardiac-stepdown-prn?utm_source=github&utm_medium=per-diem-jobs-list) | MO |  | Dec 16 |
 | EyeCare Partners | [Patient Care Attendant - PRN, 1-2 days/week - No Weekends! - Des Peres, MO](https://nursingjobs.now/jobs/eyecare-partners/patient-care-attendant-prn-1-2-days-week-no-weekends-des-peres-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Des Peres, MO |  | Dec 15 |
 | Bethesda Health Group | [Certified Nursing Assistant (CNA) / Casual Part Time /6:45a - 3:15p /32hrs/pp](https://nursingjobs.now/jobs/bethesda-health-group/certified-nursing-assistant-cna-casual-part-time-6-45a-3-15p-32hrs-pp?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO | $16.54-$25.97/hr | Dec 14 |
@@ -147,15 +147,15 @@ By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/in
 | Aegis Therapies | [Certified Nursing Assistant- CNA Restorative- PRN](https://nursingjobs.now/jobs/aegis-therapies/certified-nursing-assistant-cna-restorative-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rolla, MO |  | Nov 23 |
 | Freeman Health System | [Patient Care Tech / Med-Surg Acute Care / PRN Nights / Siloam Springs](https://nursingjobs.now/jobs/freeman-health-system/patient-care-tech-med-surg-acute-care-prn-nights-siloam-springs?utm_source=github&utm_medium=per-diem-jobs-list) | MO |  | Nov 23 |
 | Freeman Health System | [Patient Care Tech / Siloam Springs Emergency Department / PRN](https://nursingjobs.now/jobs/freeman-health-system/patient-care-tech-siloam-springs-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | MO |  | Nov 23 |
-| Arvum Senior Living | [Medication Technician/Level 1 Medication Aide - PRN - Liberty, MO](https://nursingjobs.now/jobs/arvum-senior-living/medication-technician-level-1-medication-aide-prn-liberty-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO | $19/hr | Nov 16 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**14 open in Missouri. Updated Dec 31, 2026.** The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
+**14 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $62.51 and $64.22, with $63.84 in the middle. The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [PRN Nurse Anesthetist - Mercy Hospital Perry, Perryville, MO](https://nursingjobs.now/jobs/mercy/prn-nurse-anesthetist-mercy-hospital-perry-perryville-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Perryville, MO |  | Dec 28 |
+| CVS Health | [In-Home Nurse Practitioner Per Diem - Jefferson City](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-per-diem-jefferson-city?utm_source=github&utm_medium=per-diem-jobs-list) | MO | $37.66-$81.11/hr | Dec 31 |
 | VitalCore Health Strategies | [PA / NP / APRN](https://nursingjobs.now/jobs/vitalcore-health-strategies/pa-np-aprn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Charles, MO and 2 more |  | Dec 30 |
 | Shriners Children's | [Advanced Practice Provider - Nurse Practitioner or Physician Assistant](https://nursingjobs.now/jobs/shriners-childrens/advanced-practice-provider-nurse-practitioner-or-physician-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 5 more |  | Dec 18 |
 | Citizens Memorial | [Nurse Practitioner or Physician Assistant / PRN / Bolivar](https://nursingjobs.now/jobs/citizens-memorial/nurse-practitioner-or-physician-assistant-prn-bolivar?utm_source=github&utm_medium=per-diem-jobs-list) | Bolivar, MO |  | Dec 17 |
@@ -168,5 +168,4 @@ By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/in
 | VITAS Healthcare | [Nurse Practitioner (PRN)](https://nursingjobs.now/jobs/vitas-healthcare/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 1 more |  | Dec 4 |
 | Saint Luke's Health System | [Hospitalist Advanced Practice Provider PRN at Wright Memorial and Hedrick Medical Centers](https://nursingjobs.now/jobs/saint-lukes-health-system/hospitalist-advanced-practice-provider-prn-at-wright-memorial-and-hedrick-medical-centers?utm_source=github&utm_medium=per-diem-jobs-list) | Trenton, MO |  | Dec 3 |
 | BJC HealthCare | [Advanced Practice Provider - Emergency Medicine (PRN)](https://nursingjobs.now/jobs/bjc-healthcare/advanced-practice-provider-emergency-medicine-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO | $50.66-$76.44/hr | Nov 18 |
-| CoxHealth | [NP or PA for Monett ED PRN](https://nursingjobs.now/jobs/coxhealth/np-or-pa-for-monett-ed-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Monett, MO |  | Nov 17 |
 

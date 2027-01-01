@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Spartanburg, SC (2027)"
-description: "14 open per diem and PRN jobs in Spartanburg, South Carolina, with the pay each posting states. Updated every day."
+description: "15 open per diem and PRN jobs in Spartanburg, South Carolina, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Spartanburg, SC (2027)
 
-**14 open per diem and PRN jobs in Spartanburg, SC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in South Carolina, with filters](https://nursingjobs.now/prn-jobs/south-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
+**15 open per diem and PRN jobs in Spartanburg, SC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in South Carolina, with filters](https://nursingjobs.now/prn-jobs/south-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in South Carolina](../states/south-carolina.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=SC&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -27,3 +27,4 @@ description: "14 open per diem and PRN jobs in Spartanburg, South Carolina, with
 | Spartanburg Regional Healthcare System | [Patient Care Associate (PCA)- PRN 4 West - Multi-Specialty Acute Care/Tele](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/patient-care-associate-pca-prn-4-west-multi-specialty-acute-care-tele?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 18 |
 | Spartanburg Regional Healthcare System | [Patient Transporter (PRN)-SMC](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/patient-transporter-prn-smc?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |
 | Spartanburg Regional Healthcare System | [Patient Care Associate (PCA)-PRN Restorative Care (Nights)](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/patient-care-associate-pca-prn-restorative-care-nights?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 9 |
+| Spartanburg Regional Healthcare System | [Patient Care Associate-Neuro Trauma-PRN days](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/patient-care-associate-neuro-trauma-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 24 |

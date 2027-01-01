@@ -5,14 +5,17 @@ description: "Open per diem and PRN jobs at Trinity Health, with the pay each po
 
 # Trinity Health: per diem and PRN jobs (2027)
 
-**63 open per diem and PRN jobs at Trinity Health, from its own job site. Updated Dec 31, 2026.** [Trinity Health on NursingJobs.Now](https://nursingjobs.now/employers/trinity-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**56 open per diem and PRN jobs at Trinity Health, from its own job site. Updated Jan 1, 2027.** [Trinity Health on NursingJobs.Now](https://nursingjobs.now/employers/trinity-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Patient Care Technician - Inpatient Behavioral Health - Per Diem](https://nursingjobs.now/jobs/trinity-health/patient-care-technician-inpatient-behavioral-health-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Syracuse, NY | $18.10-$22.30/hr | Dec 31 |
+| [Registered Nurse (RN) Intake/Admissions - Per Diem - Community Hospice](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-intake-admissions-per-diem-community-hospice?utm_source=github&utm_medium=per-diem-jobs-list) | Albany, NY | $38.00-$50.18/hr | Dec 31 |
+| [Registered Nurse - Fayetteville Cardiology (Perdiem)](https://nursingjobs.now/jobs/trinity-health/registered-nurse-fayetteville-cardiology-perdiem?utm_source=github&utm_medium=per-diem-jobs-list) | Syracuse, NY | $35.20-$51.10/hr | Dec 31 |
 | [Acute Care Inpatient Rehab RN - Registered Nurse PRN](https://nursingjobs.now/jobs/trinity-health/acute-care-inpatient-rehab-rn-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Waterloo, IA |  | Dec 30 |
 | [ED Tech - PRN](https://nursingjobs.now/jobs/trinity-health/ed-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Athens, GA |  | Dec 30 |
 | [Registered Nurse RN Cardiology, Per Diem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-cardiology-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Waterbury, CT |  | Dec 30 |
@@ -31,11 +34,6 @@ description: "Open per diem and PRN jobs at Trinity Health, with the pay each po
 | [RN - Infusion Room - Per Diem Days](https://nursingjobs.now/jobs/trinity-health/rn-infusion-room-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Langhorne, PA |  | Dec 28 |
 | [Registered Nurse - RN - Orthopedics - Latham - Per Diem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-orthopedics-latham-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Latham, NY | $36.00-$47.50/hr | Dec 28 |
 | [Casual Float Pool RN - Med-Surg IMCU](https://nursingjobs.now/jobs/trinity-health/casual-float-pool-rn-med-surg-imcu?utm_source=github&utm_medium=per-diem-jobs-list) | Westerville, OH | $38.76-$54.02/hr | Dec 25 |
-| [Casual RN Float Pool - Intensive Care unit](https://nursingjobs.now/jobs/trinity-health/casual-rn-float-pool-intensive-care-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Westerville, OH | $38.76-$54.02/hr | Dec 25 |
-| [Casual RN Float Pool - Med Surg IMCU](https://nursingjobs.now/jobs/trinity-health/casual-rn-float-pool-med-surg-imcu?utm_source=github&utm_medium=per-diem-jobs-list) | Columbus, OH | $38.76-$54.02/hr | Dec 25 |
-| [Float Pool Casual Endoscopy RN](https://nursingjobs.now/jobs/trinity-health/float-pool-casual-endoscopy-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Columbus, OH and 1 more | $38.76-$54.02/hr | Dec 25 |
-| [Float Pool Casual RN - Labor and Delivery](https://nursingjobs.now/jobs/trinity-health/float-pool-casual-rn-labor-and-delivery?utm_source=github&utm_medium=per-diem-jobs-list) | Westerville, OH | $38.76-$54.02/hr | Dec 25 |
-| [Float Pool Casual RN - Mother Infant](https://nursingjobs.now/jobs/trinity-health/float-pool-casual-rn-mother-infant?utm_source=github&utm_medium=per-diem-jobs-list) | Westerville, OH | $38.76-$54.02/hr | Dec 25 |
 | [ER Tech Newton Iowa PRN](https://nursingjobs.now/jobs/trinity-health/er-tech-newton-iowa-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Newton, IA |  | Dec 23 |
 | [Licensed Practical Nurse (LPN) - PRN](https://nursingjobs.now/jobs/trinity-health/licensed-practical-nurse-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Watkinsville, GA |  | Dec 23 |
 | [PCA (PRN)](https://nursingjobs.now/jobs/trinity-health/pca-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Watkinsville, GA |  | Dec 23 |
@@ -51,12 +49,9 @@ description: "Open per diem and PRN jobs at Trinity Health, with the pay each po
 | [PRN Hospice Registered Nurse (RN)](https://nursingjobs.now/jobs/trinity-health/prn-hospice-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Silver Spring, MD and 1 more |  | Dec 17 |
 | [Case Manager (RN) - Emergency- Contingent](https://nursingjobs.now/jobs/trinity-health/case-manager-rn-emergency-contingent?utm_source=github&utm_medium=per-diem-jobs-list) | Livonia, MI |  | Dec 16 |
 | [Certified Hemodialysis Tech Outpatient Dialysis Maywood PRN](https://nursingjobs.now/jobs/trinity-health/certified-hemodialysis-tech-outpatient-dialysis-maywood-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Maywood, IL | $20.38-$28.14/hr | Dec 16 |
-| [Nursing Supervisor PRN](https://nursingjobs.now/jobs/trinity-health/nursing-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Melrose Park, IL | $35.89-$62.91/hr | Dec 16 |
 | [Patient Transporter - Per Diem](https://nursingjobs.now/jobs/trinity-health/patient-transporter-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Langhorne, PA |  | Dec 16 |
-| [Registered Nurse - Acute Rehab PRN](https://nursingjobs.now/jobs/trinity-health/registered-nurse-acute-rehab-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Berwyn, IL | $34.48-$59.92/hr | Dec 16 |
 | [Unit Tech / Clerk Relief Casual](https://nursingjobs.now/jobs/trinity-health/unit-tech-clerk-relief-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Haven, MI |  | Dec 16 |
 | [Registered Nurse (RN)- Per Diem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Wilmington, DE and 1 more |  | Dec 15 |
-| [Registered Nurse RN NICU, Per DIem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-nicu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Hartford, CT and 1 more | $37.25-$61.75/hr | Dec 15 |
 | [Registered Nurse Case Manager RN Per Diem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-case-manager-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Hartford, CT | $75,712-$124,800/yr | Dec 11 |
 | [CNA/Med Tech - Per Diem](https://nursingjobs.now/jobs/trinity-health/cna-med-tech-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Southern Pines, NC |  | Dec 10 |
 | [RN Emergency Department - PRN](https://nursingjobs.now/jobs/trinity-health/rn-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Waterloo, IA and 1 more |  | Dec 10 |
@@ -72,7 +67,5 @@ description: "Open per diem and PRN jobs at Trinity Health, with the pay each po
 | [Breast Health, RN Nurse Navigator, Per Diem](https://nursingjobs.now/jobs/trinity-health/breast-health-rn-nurse-navigator-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Hartford, CT |  | Nov 25 |
 | [Registered Nurse - Med/Surg/Tele (PRN)](https://nursingjobs.now/jobs/trinity-health/registered-nurse-med-surg-tele-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Germantown, MD | $40.09-$57.35/hr | Nov 24 |
 | [Registered Nurse, RN, Mother Baby, Per Diem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-mother-baby-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Silver Spring, MD | $54.00-$57.00/hr | Nov 24 |
-| [Nurse Assistant - MS1A Neuro Stroke - Per Diem Days](https://nursingjobs.now/jobs/trinity-health/nurse-assistant-ms1a-neuro-stroke-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Langhorne, PA |  | Nov 23 |
-| [Personal Care Assistant/CNA (PRN)](https://nursingjobs.now/jobs/trinity-health/personal-care-assistant-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Norristown, PA |  | Nov 20 |
 | [Long Term Care CNA PRN](https://nursingjobs.now/jobs/trinity-health/long-term-care-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Centerville, IA |  | Nov 19 |
 | [RN SPAR PRN Days](https://nursingjobs.now/jobs/trinity-health/rn-spar-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Baker City, OR |  | Nov 18 |

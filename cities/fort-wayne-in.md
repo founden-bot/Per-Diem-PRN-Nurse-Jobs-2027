@@ -1,22 +1,21 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Fort Wayne, IN (2027)"
-description: "12 open per diem and PRN jobs in Fort Wayne, Indiana, with the pay each posting states. Updated every day."
+description: "11 open per diem and PRN jobs in Fort Wayne, Indiana, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Fort Wayne, IN (2027)
 
-**12 open per diem and PRN jobs in Fort Wayne, IN, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Indiana, with filters](https://nursingjobs.now/prn-jobs/indiana?utm_source=github&utm_medium=per-diem-jobs-list).
+**11 open per diem and PRN jobs in Fort Wayne, IN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Indiana, with filters](https://nursingjobs.now/prn-jobs/indiana?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Indiana](../states/indiana.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=IN&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 1 |
+| CHS (Community Health Systems) | [Patient Care Technician - Med/Surg - PRN Nights](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-med-surg-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 31 |
 | CHS (Community Health Systems) | [Licensed Practical Nurse -Gastroenterology - PRN -Dupont](https://nursingjobs.now/jobs/chs-community-health-systems/licensed-practical-nurse-gastroenterology-prn-dupont?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
-| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
-| Parkview Health | [RN PRN](https://nursingjobs.now/jobs/parkview-health/rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | Life Care Centers of America | [MDS Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-coordinator-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | CHS (Community Health Systems) | [RN Med/Surg PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
 | CHS (Community Health Systems) | [Student Nurse Intern PRN House Rotation](https://nursingjobs.now/jobs/chs-community-health-systems/student-nurse-intern-prn-house-rotation?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 21 |

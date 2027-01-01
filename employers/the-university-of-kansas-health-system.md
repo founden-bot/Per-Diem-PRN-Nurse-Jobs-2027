@@ -5,15 +5,14 @@ description: "Open per diem and PRN jobs at The University of Kansas Health Syst
 
 # The University of Kansas Health System: per diem and PRN jobs (2027)
 
-**22 open per diem and PRN jobs at The University of Kansas Health System, from its own job site. Updated Dec 31, 2026.** [The University of Kansas Health System on NursingJobs.Now](https://nursingjobs.now/employers/the-university-of-kansas-health-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**22 open per diem and PRN jobs at The University of Kansas Health System, from its own job site. Updated Jan 1, 2027.** [The University of Kansas Health System on NursingJobs.Now](https://nursingjobs.now/employers/the-university-of-kansas-health-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [PRN Registered Nurse (RN) - Surgical OR](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
 | [ED PRN APP](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/ed-prn-app?utm_source=github&utm_medium=per-diem-jobs-list) | Gardner, KS |  | Dec 30 |
 | [ED APRN PRN](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/ed-aprn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Great Bend, KS |  | Dec 29 |
 | [PRN Registered Nurse ED](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-ed?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, KS |  | Dec 29 |
@@ -29,6 +28,7 @@ description: "Open per diem and PRN jobs at The University of Kansas Health Syst
 | [PRN Certified Registered Nurse Anesthetist (CRNA)](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-certified-registered-nurse-anesthetist-crna?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, KS |  | Dec 20 |
 | [PRN Certified Registered Nurse Anesthetist (CRNA) - St. Francis Campus](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-certified-registered-nurse-anesthetist-crna-st-francis-campus?utm_source=github&utm_medium=per-diem-jobs-list) | Topeka, KS |  | Dec 20 |
 | [PRN Nurse Tech- Liberty Hospital](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-nurse-tech-liberty-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
+| [PRN Registered Nurse (RN) - Surgical OR](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
 | [PRN Registered Nurse- Emergency Department](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
 | [PRN Registered Nurse- ICU](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Liberty, MO |  | Dec 20 |
 | [Patient Care Assistant (CNA) - Med Surg - PRN](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/patient-care-assistant-cna-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Great Bend, KS |  | Dec 20 |

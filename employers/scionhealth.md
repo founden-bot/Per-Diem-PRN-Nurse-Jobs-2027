@@ -5,16 +5,15 @@ description: "Open per diem and PRN jobs at ScionHealth, with the pay each posti
 
 # ScionHealth: per diem and PRN jobs (2027)
 
-**25 open per diem and PRN jobs at ScionHealth, from its own job site. Updated Dec 31, 2026.** [ScionHealth on NursingJobs.Now](https://nursingjobs.now/employers/scionhealth?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**24 open per diem and PRN jobs at ScionHealth, from its own job site. Updated Jan 1, 2027.** [ScionHealth on NursingJobs.Now](https://nursingjobs.now/employers/scionhealth?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [ICU RN PRN Nights](https://nursingjobs.now/jobs/scionhealth/icu-rn-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Webster, TX |  | Dec 29 |
-| [Nursing Supervisor, PRN](https://nursingjobs.now/jobs/scionhealth/nursing-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 29 |
 | [Certified Nursing Assistant (CNA) Behavioral Health PRN Nights](https://nursingjobs.now/jobs/scionhealth/certified-nursing-assistant-cna-behavioral-health-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Lewiston, ID |  | Dec 28 |
 | [Certified Nursing Assistant CNA Per Diem Days](https://nursingjobs.now/jobs/scionhealth/certified-nursing-assistant-cna-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Baldwin Park, CA and 2 more | $16.88-$30.17/hr | Dec 28 |
 | [LPN/LVN-Medical/Surgical-PRN-Days-4th Floor](https://nursingjobs.now/jobs/scionhealth/lpn-lvn-medical-surgical-prn-days-4th-floor?utm_source=github&utm_medium=per-diem-jobs-list) | Logan, WV |  | Dec 28 |

@@ -1,13 +1,13 @@
 ---
 title: "Per Diem (PRN) Psychiatric Nurse Practitioner (PMHNP) Jobs (2027)"
-description: "25 open jobs whose title says psychiatric nurse practitioner (PMHNP), with the place and the pay each posting states. Updated every day."
+description: "23 open jobs whose title says psychiatric nurse practitioner (PMHNP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Psychiatric Nurse Practitioner (PMHNP) Jobs (2027)
 
-**25 open jobs whose title names this work, in 17 states. Updated Dec 31, 2026.**
+**23 open jobs whose title names this work, in 16 states. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Psychiatric nurse practitioner (PMHNP) pay, state by state](https://nursingjobs.now/salaries/psychiatric-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -36,5 +36,3 @@ description: "25 open jobs whose title says psychiatric nurse practitioner (PMHN
 | Recreate Behavioral Health | [Family Nurse Practitioner / Psychiatric Mental Health Nurse Practitioner (FNP/PMHNP)](https://nursingjobs.now/jobs/recreate-behavioral-health/family-nurse-practitioner-psychiatric-mental-health-nurse-practitioner-fnp-pmhnp?utm_source=github&utm_medium=per-diem-jobs-list) | Hicksville, NY | $110-$130/hr | Dec 2 |
 | Deaconess Health System | [Psychiatric Mental Health Nurse Practitioner – Behavioral Health - Deaconess Cross Pointe Outpatient - PRN/Supplemental](https://nursingjobs.now/jobs/deaconess-health-system/psychiatric-mental-health-nurse-practitioner-behavioral-health-deaconess-cross-pointe?utm_source=github&utm_medium=per-diem-jobs-list) | Evansville, IN |  | Nov 30 |
 | Boston Children's Hospital | [Per Diem Psychiatric Nurse Practitioner, Waltham](https://nursingjobs.now/jobs/boston-childrens-hospital/per-diem-psychiatric-nurse-practitioner-waltham?utm_source=github&utm_medium=per-diem-jobs-list) | Waltham, MA | $60-$96.28/hr | Nov 24 |
-| Virtua Health | [Psychiatric Mental Health Nurse Practitioner- Per Diem (Mt Holly, Willingboro, Voorhees, Marlton, NJ)](https://nursingjobs.now/jobs/virtua-health/psychiatric-mental-health-nurse-practitioner-per-diem-mt-holly-willingboro-voorhees?utm_source=github&utm_medium=per-diem-jobs-list) | Mount Holly Township, NJ | $94.00/hr | Nov 17 |
-| INTEGRIS Health | [PMHNP - PRN - Arcadia Trails Center for Addiction Recovery - Edmond, OK](https://nursingjobs.now/jobs/integris-health/pmhnp-prn-arcadia-trails-center-for-addiction-recovery-edmond-ok?utm_source=github&utm_medium=per-diem-jobs-list) | Edmond, OK |  | Nov 16 |

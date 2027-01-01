@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Atlas Healthcare Partners, with the 
 
 # Atlas Healthcare Partners: per diem and PRN jobs (2027)
 
-**6 open per diem and PRN jobs at Atlas Healthcare Partners, from its own job site. Updated Dec 31, 2026.** [Atlas Healthcare Partners on NursingJobs.Now](https://nursingjobs.now/employers/atlas-healthcare-partners?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**6 open per diem and PRN jobs at Atlas Healthcare Partners, from its own job site. Updated Jan 1, 2027.** [Atlas Healthcare Partners on NursingJobs.Now](https://nursingjobs.now/employers/atlas-healthcare-partners?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -18,4 +18,4 @@ description: "Open per diem and PRN jobs at Atlas Healthcare Partners, with the 
 | [Circulating Nurse (RN)-PRN](https://nursingjobs.now/jobs/atlas-healthcare-partners/circulating-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Glendale, AZ |  | Dec 15 |
 | [Registered Nurse - OR - PRN](https://nursingjobs.now/jobs/atlas-healthcare-partners/registered-nurse-or-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Tempe, AZ and 2 more |  | Dec 11 |
 | [OR Registered Nurse - Per Diem](https://nursingjobs.now/jobs/atlas-healthcare-partners/or-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Mesa, AZ |  | Dec 10 |
-| [Registered Nurse - PreOp/PACU - PRN](https://nursingjobs.now/jobs/atlas-healthcare-partners/registered-nurse-preop-pacu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Rapids, MI and 1 more |  | Dec 7 |
+| [Registered Nurse - PreOp/PACU - PRN](https://nursingjobs.now/jobs/atlas-healthcare-partners/registered-nurse-preop-pacu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Rapids, MI |  | Dec 7 |

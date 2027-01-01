@@ -1,45 +1,51 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Tennessee (2027)"
-description: "279 open per diem and PRN jobs in Tennessee, at Erlanger Health, LifePoint Health, Life Care Centers of America and others, with the pay each posting states. Updated every day."
+description: "264 open per diem and PRN jobs in Tennessee, at Erlanger Health, LifePoint Health, Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Tennessee (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New per diem and PRN jobs in Tennessee by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=TN&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Chattanooga](../cities/chattanooga-tn.md) (22), [Nashville](../cities/nashville-tn.md) (13), [Memphis](../cities/memphis-tn.md) (11), [Cookeville](../cities/cookeville-tn.md) (10), [Athens](../cities/athens-tn.md) (6), [Powell](../cities/powell-tn.md) (6), [Clarksville](../cities/clarksville-tn.md) (5), [Gallatin](../cities/gallatin-tn.md) (5), [Jefferson City](../cities/jefferson-city-tn.md) (5), [Winchester](../cities/winchester-tn.md) (5)
+By city: [Chattanooga](../cities/chattanooga-tn.md) (22), [Nashville](../cities/nashville-tn.md) (12), [Memphis](../cities/memphis-tn.md) (10), [Cookeville](../cities/cookeville-tn.md) (9), [Athens](../cities/athens-tn.md) (6), [Powell](../cities/powell-tn.md) (6), [Clarksville](../cities/clarksville-tn.md) (5), [Gallatin](../cities/gallatin-tn.md) (5), [Jefferson City](../cities/jefferson-city-tn.md) (5), [Winchester](../cities/winchester-tn.md) (5)
 
 ## RNs and LPNs
 
-**198 open in Tennessee. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $34.50 and $43.78, with $39.00 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/tennessee?utm_source=github&utm_medium=per-diem-jobs-list).
+**188 open in Tennessee. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $34.13 and $45.27, with $37.35 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/tennessee?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Athens, TN and 36 more |  | Dec 30 |
+| LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Athens, TN and 37 more |  | Dec 31 |
+| LifePoint Health | [Registered Nurse (RN)Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Gallatin, TN and 35 more |  | Dec 31 |
 | UnitedHealth Group | [RN Hospice Nurse PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Kingsport, TN and 1 more | $36.35-$63.15/hr | Dec 30 |
+| Baptist Memorial Health Care | [RN-PRN II-3 North - Med Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-3-north-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN |  | Dec 28 |
+| Baptist Memorial Health Care | [RN-PRN II 3 South Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-3-south-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN |  | Dec 22 |
+| Baptist Memorial Health Care | [RN-PRN II-Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Somerville, TN |  | Dec 4 |
+| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Rockwood, TN and 35 more |  | Jan 1 |
+| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Maryville, TN and 61 more |  | Jan 1 |
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, TN and 24 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, TN and 34 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Livingston, TN and 44 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Gallatin, TN and 19 more |  | Jan 1 |
+| LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Athens, TN and 28 more |  | Dec 31 |
+| LifePoint Health | [Registered Nurse (RN), ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Athens, TN and 33 more |  | Dec 31 |
+| LifePoint Health | [Registered Nurse (RN) Stress/Interventional Radiology](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-stress-interventional-radiology?utm_source=github&utm_medium=per-diem-jobs-list) | Gallatin, TN |  | Dec 31 |
+| LifePoint Health | [Registered Nurse (RN) Surgery](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | Carthage, TN and 8 more |  | Dec 31 |
+| Ballad Health | [Registered Nurse](https://nursingjobs.now/jobs/ballad-health/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Johnson City, TN and 13 more |  | Dec 31 |
+| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN and 63 more | $34.95-$84.15/hr | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Gallatin, TN and 12 more |  | Dec 30 |
-| LifePoint Health | [Registered Nurse (RN) Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Gallatin, TN and 35 more |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) House Supervisor PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-house-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Winchester, TN and 5 more |  | Dec 30 |
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Jefferson City, TN and 142 more |  | Dec 30 |
-| LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, TN and 42 more |  | Dec 30 |
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Gray, TN and 137 more |  | Dec 30 |
-| LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Athens, TN and 27 more |  | Dec 30 |
-| LifePoint Health | [Registered Nurse (RN) - ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Athens, TN and 34 more |  | Dec 30 |
-| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, TN and 22 more |  | Dec 30 |
-| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Monteagle, TN and 24 more |  | Dec 30 |
 | LifePoint Health | [Licensed Practical Nurse (LPN) Medical-Surgical (Med Surg) PRN](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-medical-surgical-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Winchester, TN and 1 more |  | Dec 30 |
-| Concentric Healthcare Solutions | [Medical/Surgical/Telemetry Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/medical-surgical-telemetry-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, TN and 7 more |  | Dec 30 |
-| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, TN and 33 more |  | Dec 30 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, TN and 41 more |  | Dec 30 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Gallatin, TN and 17 more |  | Dec 30 |
+| Concentric Healthcare Solutions | [Medical/Surgical/Telemetry Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/medical-surgical-telemetry-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, TN and 3 more |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) Medical-Surgical (Med Surg) PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Winchester, TN and 1 more |  | Dec 30 |
-| Ballad Health | [Nurse Navigator](https://nursingjobs.now/jobs/ballad-health/nurse-navigator?utm_source=github&utm_medium=per-diem-jobs-list) | Johnson City, TN |  | Dec 30 |
+| LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, TN and 43 more |  | Dec 30 |
 | Baptist Memorial Health Care | [RN-PRN II](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, TN and 8 more |  | Dec 30 |
-| Baptist Memorial Health Care | [RN-PRN II-5 North- Pre/Post Op](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-5-north-pre-post-op?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN |  | Dec 30 |
 | Cookeville Regional Medical Center | [Registered Nurse- Cath Lab](https://nursingjobs.now/jobs/cookeville-regional-medical-center/registered-nurse-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Cookeville, TN |  | Dec 30 |
 | Humana | [Home Health Registered Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Chattanooga, TN and 34 more | $69,500-$116,800/yr | Dec 30 |
 | Vanderbilt University Medical Center | [Licensed Practical Nurse PRN - MOHS Dermatology](https://nursingjobs.now/jobs/vanderbilt-university-medical-center/licensed-practical-nurse-prn-mohs-dermatology?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, TN |  | Dec 30 |
@@ -48,18 +54,14 @@ By city: [Chattanooga](../cities/chattanooga-tn.md) (22), [Nashville](../cities/
 | TerraBella Senior Living | [LPN needed PRN for Luxury Senior Community in Brentwood. $2500 sign on - Brentwood, TN](https://nursingjobs.now/jobs/terrabella-senior-living/lpn-needed-prn-for-luxury-senior-community-in-brentwood-2500-sign-on-brentwood-tn?utm_source=github&utm_medium=per-diem-jobs-list) | Brentwood, TN | $39/hr | Dec 29 |
 | Thrive USA Home Care | [PRN RN](https://nursingjobs.now/jobs/thrive-usa-home-care/prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Clarksville, TN and 24 more |  | Dec 29 |
 | Mental Health Cooperative | [PRN Licensed Practical Nurse, Emergency Psychiatric Services (Nashville, TN)](https://nursingjobs.now/jobs/mental-health-cooperative/prn-licensed-practical-nurse-emergency-psychiatric-services-nashville-tn?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, TN |  | Dec 29 |
-| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN and 62 more | $34.95-$84.15/hr | Dec 29 |
 | PACS Group | [LPN-PRN](https://nursingjobs.now/jobs/pacs-group/lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Cookeville, TN and 12 more |  | Dec 29 |
 | Premise Health | [Licensed Practical Nurse](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Morristown, TN and 11 more |  | Dec 29 |
 | The Waters of Memphis | [LPN Licensed Practical Nurse PRN](https://nursingjobs.now/jobs/the-waters-of-memphis/lpn-licensed-practical-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN |  | Dec 29 |
 | Life Care Centers of America | [MDS Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-coordinator-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, TN and 29 more |  | Dec 28 |
 | CHS (Community Health Systems) | [RN Pre-Admission Testing PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-pre-admission-testing-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Powell, TN |  | Dec 28 |
 | CHS (Community Health Systems) | [RN Surgical Circulator PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-surgical-circulator-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jefferson City, TN |  | Dec 28 |
-| Ballad Health | [Registered Nurse](https://nursingjobs.now/jobs/ballad-health/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Bristol, TN and 13 more |  | Dec 28 |
-| Baptist Memorial Health Care | [RN-PRN II-3 North - Med Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-3-north-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN |  | Dec 28 |
-| LifePoint Health | [Registered Nurse (RN) - Wound Care](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-wound-care?utm_source=github&utm_medium=per-diem-jobs-list) | Gallatin, TN and 3 more |  | Dec 24 |
 | Williamson Health | [Registered Nurse 3 - Labor & Delivery - PRN - nights](https://nursingjobs.now/jobs/williamson-health/registered-nurse-3-labor-delivery-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Franklin, TN |  | Dec 24 |
-| VitalCore Health Strategies | [Registered Nurse (RN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, TN and 41 more |  | Dec 23 |
+| VitalCore Health Strategies | [Registered Nurse (RN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, TN and 40 more |  | Dec 23 |
 | CHS (Community Health Systems) | [RN Behavioral Health PRN Nights](https://nursingjobs.now/jobs/chs-community-health-systems/rn-behavioral-health-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | La Follette, TN and 1 more |  | Dec 23 |
 | Erlanger Health | [Clinical Call Center RN- PRN](https://nursingjobs.now/jobs/erlanger-health/clinical-call-center-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Chattanooga, TN |  | Dec 23 |
 | Erlanger Health | [LPN -Erlanger Medical Group Float Pool TN or GA - PRN](https://nursingjobs.now/jobs/erlanger-health/lpn-erlanger-medical-group-float-pool-tn-or-ga-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Chattanooga, TN |  | Dec 23 |
@@ -76,22 +78,18 @@ By city: [Chattanooga](../cities/chattanooga-tn.md) (22), [Nashville](../cities/
 | ScionHealth | [Hospital Chief Nursing Officer PRN](https://nursingjobs.now/jobs/scionhealth/hospital-chief-nursing-officer-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Brentwood, TN |  | Dec 23 |
 | Silverado | [PRN Licensed Practical Nurse, LPN (NOC)](https://nursingjobs.now/jobs/silverado/prn-licensed-practical-nurse-lpn-noc?utm_source=github&utm_medium=per-diem-jobs-list) | Franklin, Tennessee | $33-$36/hr | Dec 22 |
 | Silverado | [PRN Licensed Practical Nurse, LPN (AM)](https://nursingjobs.now/jobs/silverado/prn-licensed-practical-nurse-lpn-am?utm_source=github&utm_medium=per-diem-jobs-list) | Franklin, Tennessee | $33-$36/hr | Dec 22 |
-| Baptist Memorial Health Care | [RN-PRN II 3 South Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-3-south-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN |  | Dec 22 |
 | Cookeville Regional Medical Center | [Registered Nurse- Emergency Department](https://nursingjobs.now/jobs/cookeville-regional-medical-center/registered-nurse-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Cookeville, TN |  | Dec 22 |
 | Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / NICU / Germantown / PRN Nights](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-nicu-germantown-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Germantown, TN |  | Dec 22 |
 | Vanderbilt University Medical Center | [Triage Registered Nurse PRN, Gastroenterology and Center for Human Nutrition](https://nursingjobs.now/jobs/vanderbilt-university-medical-center/triage-registered-nurse-prn-gastroenterology-and-center-for-human-nutrition?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, TN |  | Dec 22 |
 | Progressive Directions, Inc. (PDI) | [LPN / RN – Residential Nursing – Days, Overnights & PRN – Clarksville, TN](https://nursingjobs.now/jobs/progressive-directions-inc-pdi/lpn-rn-residential-nursing-days-overnights-prn-clarksville-tn?utm_source=github&utm_medium=per-diem-jobs-list) | Clarksville, TN | $30-$32/hr | Dec 21 |
-| Brookdale Senior Living | [LPN or LVN - PRN Position](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-or-lvn-prn-position?utm_source=github&utm_medium=per-diem-jobs-list) | Cleveland, TN |  | Dec 21 |
 | Life Care Centers of America | [Admissions Nurse (Licensed Practical Nurse/LPN)](https://nursingjobs.now/jobs/life-care-centers-of-america/admissions-nurse-licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Chattanooga, TN and 3 more |  | Dec 21 |
 | Life Care Centers of America | [Admissions Nurse (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/admissions-nurse-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Chattanooga, TN and 2 more |  | Dec 21 |
 | Ballad Health | [Registered Nurse/Licensed Practical Nurse](https://nursingjobs.now/jobs/ballad-health/registered-nurse-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Bristol, TN and 2 more |  | Dec 21 |
 | Cookeville Regional Medical Center | [Registered Nurse- Same Day Surgery](https://nursingjobs.now/jobs/cookeville-regional-medical-center/registered-nurse-same-day-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | Cookeville, TN |  | Dec 21 |
 | Humana | [Home Health Licensed Practical Nurse PRN](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Murfreesboro, TN and 17 more | $47,700-$87,600/yr | Dec 21 |
-| PACS Group | [RN, PRN](https://nursingjobs.now/jobs/pacs-group/rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Brownsville, TN and 10 more |  | Dec 21 |
 | UnitedHealth Group | [LPN Licensed Practical Nurse Home Health PRN](https://nursingjobs.now/jobs/unitedhealth-group/lpn-licensed-practical-nurse-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jefferson City, TN | $22.39-$33.58/hr | Dec 21 |
 | Life Care Centers of America | [LPN Personal Care Unit](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-personal-care-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Dayton, TN and 2 more |  | Dec 20 |
 | Vanderbilt University Medical Center | [Licensed Practical Nurse PRN - Plastics & Cosmetic Surgery Clinic](https://nursingjobs.now/jobs/vanderbilt-university-medical-center/licensed-practical-nurse-prn-plastics-cosmetic-surgery-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | Clarksville, TN |  | Dec 19 |
-| Vanderbilt University Medical Center | [Registered Nurse, Float Pool, PRN Shift - VWCH](https://nursingjobs.now/jobs/vanderbilt-university-medical-center/registered-nurse-float-pool-prn-shift-vwch?utm_source=github&utm_medium=per-diem-jobs-list) | Lebanon, TN |  | Dec 19 |
 | Malone Healthcare | [Registered Nurse - 4452 (PRN - Day)](https://nursingjobs.now/jobs/malone-healthcare/registered-nurse-4452-prn-day?utm_source=github&utm_medium=per-diem-jobs-list) | Powell, TN | $1,668/wk | Dec 18 |
 | Cumberland Heights Foundation | [Registered Nurse PRN 7A-7P & 7P-7A](https://nursingjobs.now/jobs/cumberland-heights-foundation/registered-nurse-prn-7a-7p-7p-7a?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, TN |  | Dec 18 |
 | Ballad Health | [Registered Nurse Home Health](https://nursingjobs.now/jobs/ballad-health/registered-nurse-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Johnson City, TN |  | Dec 18 |
@@ -99,16 +97,19 @@ By city: [Chattanooga](../cities/chattanooga-tn.md) (22), [Nashville](../cities/
 | Addus HomeCare | [LPN- PRN](https://nursingjobs.now/jobs/addus-homecare/lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Clarksville, TN and 2 more |  | Dec 17 |
 | Addus HomeCare | [LPN- PRN On-Call Weekends](https://nursingjobs.now/jobs/addus-homecare/lpn-prn-on-call-weekends?utm_source=github&utm_medium=per-diem-jobs-list) | Martin, TN |  | Dec 17 |
 | Addus HomeCare | [RN- PRN](https://nursingjobs.now/jobs/addus-homecare/rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Clarksville, TN |  | Dec 17 |
+| Addus HomeCare | [RN- PRN Weekends](https://nursingjobs.now/jobs/addus-homecare/rn-prn-weekends?utm_source=github&utm_medium=per-diem-jobs-list) | Martin, TN |  | Dec 17 |
+| Stand Out Home Care | [PRN RN Home Health Visits High Pay & True Flexibility](https://nursingjobs.now/jobs/stand-out-home-care/prn-rn-home-health-visits-high-pay-true-flexibility?utm_source=github&utm_medium=per-diem-jobs-list) | Knoxville, TN |  | Dec 17 |
 
 ## Nursing assistants and technicians
 
-**62 open in Tennessee. Updated Dec 31, 2026.** The 56 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/tennessee?utm_source=github&utm_medium=per-diem-jobs-list).
+**58 open in Tennessee. Updated Jan 1, 2027.** The 53 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/tennessee?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Centerville, TN and 141 more |  | Dec 31 |
+| Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Gray, TN and 141 more |  | Dec 31 |
+| Ballad Health | [CNA/Nursing Assistant/Nurse Intern](https://nursingjobs.now/jobs/ballad-health/cna-nursing-assistant-nurse-intern?utm_source=github&utm_medium=per-diem-jobs-list) | Kingsport, TN and 7 more |  | Dec 31 |
+| Cookeville Regional Medical Center | [Sitter- Nursing Administration](https://nursingjobs.now/jobs/cookeville-regional-medical-center/sitter-nursing-administration?utm_source=github&utm_medium=per-diem-jobs-list) | Cookeville, TN |  | Dec 31 |
 | LifePoint Health | [Nurse Technician](https://nursingjobs.now/jobs/lifepoint-health/nurse-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Athens, TN and 11 more |  | Dec 30 |
-| Ballad Health | [CNA/Nursing Assistant/Nurse Intern](https://nursingjobs.now/jobs/ballad-health/cna-nursing-assistant-nurse-intern?utm_source=github&utm_medium=per-diem-jobs-list) | Elizabethton, TN and 7 more |  | Dec 30 |
 | CHS (Community Health Systems) | [Patient Transporter PRN Days](https://nursingjobs.now/jobs/chs-community-health-systems/patient-transporter-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Jefferson City, TN and 1 more |  | Dec 29 |
 | Erlanger Health | [PCT-East Med Surg-Wing 2-PRN](https://nursingjobs.now/jobs/erlanger-health/pct-east-med-surg-wing-2-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Erlanger East Chattanooga, TN |  | Dec 29 |
 | PACS Group | [CNA PRN](https://nursingjobs.now/jobs/pacs-group/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Goodlettsville, TN and 17 more |  | Dec 29 |
@@ -117,8 +118,7 @@ By city: [Chattanooga](../cities/chattanooga-tn.md) (22), [Nashville](../cities/
 | Home Dialysis Services and Dialysis Care Center | [Patient Care Tech - In Center](https://nursingjobs.now/jobs/home-dialysis-services-and-dialysis-care-center/patient-care-tech-in-center?utm_source=github&utm_medium=per-diem-jobs-list) | Ooltewah, TN and 15 more |  | Dec 28 |
 | LifePoint Health | [Nurse Extern (RN) PRN](https://nursingjobs.now/jobs/lifepoint-health/nurse-extern-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lawrenceburg, TN |  | Dec 28 |
 | CHS (Community Health Systems) | [Patient Transporter PRN Evenings](https://nursingjobs.now/jobs/chs-community-health-systems/patient-transporter-prn-evenings?utm_source=github&utm_medium=per-diem-jobs-list) | Powell, TN |  | Dec 28 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $21.20 per hour - Germantown, TN](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-21-20-per-hour-germantown-tn?utm_source=github&utm_medium=per-diem-jobs-list) | Germantown, TN | $21.20/hr | Dec 27 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $22.17 per hour - Germantown, TN](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-22-17-per-hour-germantown-tn?utm_source=github&utm_medium=per-diem-jobs-list) | Germantown, TN | $22.17/hr | Dec 27 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $22.37 per hour - Germantown, TN](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-22-37-per-hour-germantown-tn?utm_source=github&utm_medium=per-diem-jobs-list) | Germantown, TN | $22.37/hr | Dec 27 |
 | LifePoint Health | [Nurse Technician (Med Surg) PRN](https://nursingjobs.now/jobs/lifepoint-health/nurse-technician-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lawrenceburg, TN |  | Dec 25 |
 | Erlanger Health | [Nurse Tech 1 Estar/Surgical Admit Unit \* Nursing Student in last year of Nursing School\* PRN](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-estar-surgical-admit-unit-nursing-student-in-last-year-of-nursing-school-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Chattanooga, TN |  | Dec 24 |
 | Erlanger Health | [Nurse Tech East Wing 3 PRN \* Nursing Student in the last year of Nursing School\*](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-east-wing-3-prn-nursing-student-in-the-last-year-of-nursing-school?utm_source=github&utm_medium=per-diem-jobs-list) | Erlanger East Chattanooga, TN |  | Dec 24 |
@@ -133,9 +133,6 @@ By city: [Chattanooga](../cities/chattanooga-tn.md) (22), [Nashville](../cities/
 | Life Care Centers of America | [Personal Care Unit Certified Nursing Aide (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/personal-care-unit-certified-nursing-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Sparta, TN and 2 more |  | Dec 22 |
 | Ballad Health | [Transporter](https://nursingjobs.now/jobs/ballad-health/transporter?utm_source=github&utm_medium=per-diem-jobs-list) | Greeneville, TN and 4 more |  | Dec 22 |
 | CHS (Community Health Systems) | [CNA SNF/State PRN Days](https://nursingjobs.now/jobs/chs-community-health-systems/cna-snf-state-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | La Follette, TN |  | Dec 21 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $20.15 per hour - Murfreesboro, TN](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-20-15-per-hour-murfreesboro-tn?utm_source=github&utm_medium=per-diem-jobs-list) | Murfreesboro, TN | $20.15/hr | Dec 21 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $21.37 per hour - Cookeville, TN](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-21-37-per-hour-cookeville-tn?utm_source=github&utm_medium=per-diem-jobs-list) | Cookeville, TN | $21.37/hr | Dec 21 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $22.13 per hour - Cookeville, TN](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-22-13-per-hour-cookeville-tn?utm_source=github&utm_medium=per-diem-jobs-list) | Cookeville, TN | $22.13/hr | Dec 21 |
 | Malone Healthcare | [Certified Nursing Assistant - 4452 (PRN - Night)](https://nursingjobs.now/jobs/malone-healthcare/certified-nursing-assistant-4452-prn-night?utm_source=github&utm_medium=per-diem-jobs-list) | Powell, TN | $715.44/wk | Dec 18 |
 | Malone Healthcare | [Certified Nursing Assistant - 4417 (PRN - Night)](https://nursingjobs.now/jobs/malone-healthcare/certified-nursing-assistant-4417-prn-night?utm_source=github&utm_medium=per-diem-jobs-list) | Knoxville, TN | $662.16/wk | Dec 18 |
 | ScionHealth | [Nurse Aide GeriPsych PRN](https://nursingjobs.now/jobs/scionhealth/nurse-aide-geripsych-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Livingston, TN |  | Dec 18 |
@@ -165,7 +162,7 @@ By city: [Chattanooga](../cities/chattanooga-tn.md) (22), [Nashville](../cities/
 
 ## Nurse practitioners, PAs and CRNAs
 
-**19 open in Tennessee. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $61.10 and $155.00, with $71.50 in the middle. The 19 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/tennessee?utm_source=github&utm_medium=per-diem-jobs-list).
+**18 open in Tennessee. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $61.10 and $155.00, with $71.50 in the middle. The 18 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/tennessee?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -187,5 +184,4 @@ By city: [Chattanooga](../cities/chattanooga-tn.md) (22), [Nashville](../cities/
 | North American Partners in Anesthesia | [CRNA - Baptist Memorial Hospital of Memphis - Weekend Per Diem](https://nursingjobs.now/jobs/napa-anesthesia/crna-baptist-memorial-hospital-of-memphis-weekend-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN | $200/hr | Nov 18 |
 | North American Partners in Anesthesia | [CRNA- North Knoxville Medical Center - Per Diem](https://nursingjobs.now/jobs/napa-anesthesia/crna-north-knoxville-medical-center-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Powell, TN | $175/hr | Nov 18 |
 | North American Partners in Anesthesia | [CRNA - Turkey Creek Medical Center - Per Diem](https://nursingjobs.now/jobs/napa-anesthesia/crna-turkey-creek-medical-center-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Knoxville, TN | $175/hr | Nov 18 |
-| Diana Health | [Certified Nurse Midwife (CNM) - (PRN)](https://nursingjobs.now/jobs/diana-health/certified-nurse-midwife-cnm-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Smyrna, TN and 4 more |  | Nov 16 |
 

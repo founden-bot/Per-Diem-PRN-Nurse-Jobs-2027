@@ -1,32 +1,33 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Wisconsin (2027)"
-description: "77 open per diem and PRN jobs in Wisconsin, at Mercyhealth, LifePoint Health, Advocate Health and others, with the pay each posting states. Updated every day."
+description: "74 open per diem and PRN jobs in Wisconsin, at Mercyhealth, Advocate Health, LifePoint Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Wisconsin (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New per diem and PRN jobs in Wisconsin by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=WI&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Janesville](../cities/janesville-wi.md) (9), [Milwaukee](../cities/milwaukee-wi.md) (7), [Madison](../cities/madison-wi.md) (5)
+By city: [Janesville](../cities/janesville-wi.md) (9), [Milwaukee](../cities/milwaukee-wi.md) (7)
 
 ## RNs and LPNs
 
-**58 open in Wisconsin. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $41.50 and $47.25, with $43.07 in the middle. The 58 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/wisconsin?utm_source=github&utm_medium=per-diem-jobs-list).
+**55 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $41.50 and $46.00, with $43.07 in the middle. The 55 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/wisconsin?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Advocate Health | [Home Health Registered Nurse PRN](https://nursingjobs.now/jobs/advocate-health/home-health-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, WI | $35.50-$53.25/hr | Dec 11 |
 | ThedaCare | [RN House Supervisor - PRN](https://nursingjobs.now/jobs/thedacare/rn-house-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Neenah, WI and 1 more |  | Dec 2 |
-| LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Fitchburg, WI and 42 more |  | Dec 30 |
-| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Milwaukee, WI and 22 more |  | Dec 30 |
-| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Waupun, WI and 24 more |  | Dec 30 |
-| Health Advocates Network | [RN - Corrections](https://nursingjobs.now/jobs/health-advocates-network/rn-corrections?utm_source=github&utm_medium=per-diem-jobs-list) | Madison, WI and 25 more |  | Dec 30 |
-| Concentric Healthcare Solutions | [Medical-Surgical Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/medical-surgical-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Madison, WI and 4 more |  | Dec 30 |
-| VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Racine, WI and 32 more |  | Dec 30 |
+| Health Advocates Network | [RN - Corrections](https://nursingjobs.now/jobs/health-advocates-network/rn-corrections?utm_source=github&utm_medium=per-diem-jobs-list) | Madison, WI and 29 more |  | Jan 1 |
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Milwaukee, WI and 24 more |  | Jan 1 |
+| Favorite Healthcare Staffing | [Registered Nurse - West Bend, WI](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-west-bend-wi?utm_source=github&utm_medium=per-diem-jobs-list) | West Bend, WI | $46/hr | Dec 31 |
+| Concentric Healthcare Solutions | [Medical-Surgical Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/medical-surgical-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Madison, WI and 3 more |  | Dec 30 |
+| VitalCore Health Strategies | [Registered Nurse](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Racine, WI and 24 more |  | Dec 30 |
 | Acadia Healthcare | [LPN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Madison, WI and 21 more |  | Dec 30 |
+| LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Fitchburg, WI and 43 more |  | Dec 30 |
 | Compassus | [Home Health Registered Nurse - PRN](https://nursingjobs.now/jobs/compassus/home-health-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wausau, WI and 3 more |  | Dec 30 |
 | Sanford Health | [Registered Nurse, Inpatient - Emergency Services/Urgent Care (PRN)](https://nursingjobs.now/jobs/sanford-health/registered-nurse-inpatient-emergency-services-urgent-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Minocqua, WI |  | Dec 30 |
 | UnitedHealth Group | [Case Manager RN - Per Diem, Supporting ProHealth Care WI](https://nursingjobs.now/jobs/unitedhealth-group/case-manager-rn-per-diem-supporting-prohealth-care-wi?utm_source=github&utm_medium=per-diem-jobs-list) | Waukesha, WI | $29-$52/hr | Dec 30 |
@@ -38,8 +39,7 @@ By city: [Janesville](../cities/janesville-wi.md) (9), [Milwaukee](../cities/mil
 | VitalCore Health Strategies | [Licensed Practical Nurse](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Janesville, WI and 14 more |  | Dec 23 |
 | Sanford Health | [RN - Neillsville Med/Surg - PRN](https://nursingjobs.now/jobs/sanford-health/rn-neillsville-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Neillsville, WI | $35.00-$48.00/hr | Dec 23 |
 | Children's Wisconsin | [Behavioral Health Nurse - Casual, Nights](https://nursingjobs.now/jobs/childrens-wisconsin/behavioral-health-nurse-casual-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Milwaukee, WI |  | Dec 22 |
-| LifePoint Health | [Registered Nurse, Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Oak Creek, WI and 6 more |  | Dec 21 |
-| LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Oak Creek, WI and 24 more |  | Dec 20 |
+| LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Oak Creek, WI and 23 more |  | Dec 20 |
 | Advocate Health | [Medical Assistant (MA) or Licensed Practical Nurse (LPN) Clinic - Primary Care - PRN](https://nursingjobs.now/jobs/advocate-health/medical-assistant-ma-or-licensed-practical-nurse-lpn-clinic-primary-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mequon, WI | $21.85-$32.80/hr | Dec 20 |
 | Malone Healthcare | [Registered Nurse - 6004 (PRN - Night)](https://nursingjobs.now/jobs/malone-healthcare/registered-nurse-6004-prn-night?utm_source=github&utm_medium=per-diem-jobs-list) | Madison, WI | $1,623/wk | Dec 18 |
 | Malone Healthcare | [Registered Nurse - 4425 (PRN - Day)](https://nursingjobs.now/jobs/malone-healthcare/registered-nurse-4425-prn-day?utm_source=github&utm_medium=per-diem-jobs-list) | Milwaukee, WI | $1,830/wk | Dec 18 |
@@ -47,12 +47,10 @@ By city: [Janesville](../cities/janesville-wi.md) (9), [Milwaukee](../cities/mil
 | Advocate Health | [Casual Pool A ICU RN](https://nursingjobs.now/jobs/advocate-health/casual-pool-a-icu-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Oshkosh, WI | $38.20-$57.30/hr | Dec 17 |
 | Children's Wisconsin | [Pediatric Floor Nurse - PRN Day/Night Rotating Children's Neenah](https://nursingjobs.now/jobs/childrens-wisconsin/pediatric-floor-nurse-prn-day-night-rotating-children-s-neenah?utm_source=github&utm_medium=per-diem-jobs-list) | Neenah, WI |  | Dec 17 |
 | ScionHealth | [RN-Surgery/OR PRN Day](https://nursingjobs.now/jobs/scionhealth/rn-surgery-or-prn-day?utm_source=github&utm_medium=per-diem-jobs-list) | Watertown, WI |  | Dec 17 |
-| VitalCore Health Strategies | [Registered Nurse](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Racine, WI and 23 more |  | Dec 16 |
 | Summit BHC | [PRN Registered Nurse](https://nursingjobs.now/jobs/summit-bhc/prn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Middleton, WI and 1 more |  | Dec 16 |
 | LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation - PRN](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Howard, WI and 1 more |  | Dec 15 |
 | Nutex Health | [Emergency Room RN (PRN, Float)](https://nursingjobs.now/jobs/nutex-health/emergency-room-rn-prn-float?utm_source=github&utm_medium=per-diem-jobs-list) | Milwaukee, WI |  | Dec 15 |
 | Acadia Healthcare | [LPN - PRN](https://nursingjobs.now/jobs/acadia-healthcare/lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Milwaukee, WI and 4 more |  | Dec 11 |
-| Advocate Health | [Home Health Registered Nurse PRN](https://nursingjobs.now/jobs/advocate-health/home-health-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, WI | $35.50-$53.25/hr | Dec 11 |
 | Premise Health | [Registered Nurse - PRN](https://nursingjobs.now/jobs/premise-health/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mineral Point, Wisconsin |  | Dec 11 |
 | ScionHealth | [RN, Emergency Services, PRN, Nights](https://nursingjobs.now/jobs/scionhealth/rn-emergency-services-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Watertown, WI and 1 more |  | Dec 11 |
 | Compassus | [Hospice Registered Nurse - PRN RN](https://nursingjobs.now/jobs/compassus/hospice-registered-nurse-prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Arbor Vitae, WI and 3 more |  | Dec 10 |
@@ -76,17 +74,16 @@ By city: [Janesville](../cities/janesville-wi.md) (9), [Milwaukee](../cities/mil
 | Mile Bluff Medical Center | [Registered Nurse (RN) - MED/SURG/eICU](https://nursingjobs.now/jobs/mile-bluff-medical-center/registered-nurse-rn-med-surg-eicu?utm_source=github&utm_medium=per-diem-jobs-list) | Mauston, WI |  | Nov 25 |
 | Advocate Health | [Registered Nurse (RN) Inpatient Care Manager - Casual](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-inpatient-care-manager-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Sheboygan, WI | $38.20-$57.30/hr | Nov 22 |
 | ClearSky Health | [Registered Nurse, RN Night Shift , PRN](https://nursingjobs.now/jobs/clearsky-health/registered-nurse-rn-night-shift-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Eau Claire, WI |  | Nov 18 |
-| UW Health | [RN Pediatric ICU- Per Diem Nurse Option 1A](https://nursingjobs.now/jobs/uw-health/rn-pediatric-icu-per-diem-nurse-option-1a?utm_source=github&utm_medium=per-diem-jobs-list) | Madison, WI | $44.65-$49.85/hr | Nov 17 |
 
 ## Nursing assistants and technicians
 
-**12 open in Wisconsin. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.46 and $21.00, with $20.00 in the middle. The 12 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/wisconsin?utm_source=github&utm_medium=per-diem-jobs-list).
+**12 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.46 and $21.00, with $20.00 in the middle. The 12 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/wisconsin?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Certified Nurse Aide CNA](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Waukesha, WI and 30 more |  | Dec 30 |
 | Beloit Health System | [Certified Nursing Assistant- Cardiac ICU](https://nursingjobs.now/jobs/beloit-health-system/certified-nursing-assistant-cardiac-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Beloit, WI | $17.75-$26.63/hr | Dec 28 |
 | Aegis Therapies | [CNA Restorative - PRN](https://nursingjobs.now/jobs/aegis-therapies/cna-restorative-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Richland Center, WI and 24 more |  | Dec 21 |
+| LifePoint Health | [Certified Nurse Aide CNA](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Waukesha, WI and 31 more |  | Dec 20 |
 | Sanford Health | [Nursing Assistant Inpatient - Med/Surg - PRN](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-inpatient-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Weston, WI | $18.00-$24.00/hr | Dec 18 |
 | Jaybird Senior Living | [Certified Medication Aide PRN](https://nursingjobs.now/jobs/jaybird-senior-living/certified-medication-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Stoughton, WI | $20-$22/hr | Dec 15 |
 | Beloit Health System | [Student Nurse - Cardiac ICU](https://nursingjobs.now/jobs/beloit-health-system/student-nurse-cardiac-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Beloit, WI | $20/hr | Dec 15 |
@@ -99,7 +96,7 @@ By city: [Janesville](../cities/janesville-wi.md) (9), [Milwaukee](../cities/mil
 
 ## Nurse practitioners, PAs and CRNAs
 
-**7 open in Wisconsin. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $66.47 and $73.75, with $70.07 in the middle. The 7 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/wisconsin?utm_source=github&utm_medium=per-diem-jobs-list).
+**7 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $66.47 and $73.75, with $70.07 in the middle. The 7 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/wisconsin?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

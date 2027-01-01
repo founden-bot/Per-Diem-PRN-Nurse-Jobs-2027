@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Concord Hospital, with the pay each 
 
 # Concord Hospital: per diem and PRN jobs (2027)
 
-**11 open per diem and PRN jobs at Concord Hospital, from its own job site. Updated Dec 31, 2026.** [Concord Hospital on NursingJobs.Now](https://nursingjobs.now/employers/concord-hospital?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**9 open per diem and PRN jobs at Concord Hospital, from its own job site. Updated Jan 1, 2027.** [Concord Hospital on NursingJobs.Now](https://nursingjobs.now/employers/concord-hospital?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -22,5 +22,3 @@ description: "Open per diem and PRN jobs at Concord Hospital, with the pay each 
 | [Licensed Nursing Assistant - Per Diem](https://nursingjobs.now/jobs/concord-hospital/licensed-nursing-assistant-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, New Hampshire |  | Dec 15 |
 | [Nursing Supervisor / Per Diem / Rotating (Laconia/Franklin)](https://nursingjobs.now/jobs/concord-hospital/nursing-supervisor-per-diem-rotating-laconia-franklin?utm_source=github&utm_medium=per-diem-jobs-list) | Laconia, New Hampshire and 1 more |  | Dec 3 |
 | [RN / Pediatrics / Per Diem / Rotating](https://nursingjobs.now/jobs/concord-hospital/rn-pediatrics-per-diem-rotating?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, New Hampshire |  | Dec 1 |
-| [LNA / ICU / Per Diem](https://nursingjobs.now/jobs/concord-hospital/lna-icu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, New Hampshire |  | Nov 17 |
-| [RN / Float Pool / Per Diem Day/Night Rotating](https://nursingjobs.now/jobs/concord-hospital/rn-float-pool-per-diem-day-night-rotating?utm_source=github&utm_medium=per-diem-jobs-list) | Laconia, New Hampshire and 1 more |  | Nov 17 |

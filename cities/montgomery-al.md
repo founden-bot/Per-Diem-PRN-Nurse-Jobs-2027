@@ -1,18 +1,20 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Montgomery, AL (2027)"
-description: "13 open per diem and PRN jobs in Montgomery, Alabama, with the pay each posting states. Updated every day."
+description: "15 open per diem and PRN jobs in Montgomery, Alabama, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Montgomery, AL (2027)
 
-**13 open per diem and PRN jobs in Montgomery, AL, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Alabama, with filters](https://nursingjobs.now/prn-jobs/alabama?utm_source=github&utm_medium=per-diem-jobs-list).
+**15 open per diem and PRN jobs in Montgomery, AL, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Alabama, with filters](https://nursingjobs.now/prn-jobs/alabama?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Alabama](../states/alabama.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=AL&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Baptist Health Montgomery | [Emergency Department PCT 7A PRN](https://nursingjobs.now/jobs/baptist-health-montgomery/emergency-department-pct-7a-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 31 |
+| Baptist Health Montgomery | [Wound Care Adv Nurse Extern PRN](https://nursingjobs.now/jobs/baptist-health-montgomery/wound-care-adv-nurse-extern-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 31 |
 | Baptist Health Montgomery | [LPN Cardiology PRN](https://nursingjobs.now/jobs/baptist-health-montgomery/lpn-cardiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | Baptist Health Montgomery | [Med Surg RN Float Pool PRN 7a](https://nursingjobs.now/jobs/baptist-health-montgomery/med-surg-rn-float-pool-prn-7a?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | Baptist Health Montgomery | [Med/ONC - RN - Registered PRN 7A](https://nursingjobs.now/jobs/baptist-health-montgomery/med-onc-rn-registered-prn-7a?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |

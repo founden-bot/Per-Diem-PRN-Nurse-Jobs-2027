@@ -1,19 +1,25 @@
 ---
 title: "Per Diem (PRN) RN Case Manager Jobs (2027)"
-description: "45 open jobs whose title says RN case manager, with the place and the pay each posting states. Updated every day."
+description: "47 open jobs whose title says RN case manager, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) RN Case Manager Jobs (2027)
 
-**45 open jobs whose title names this work, in 28 states. Updated Dec 31, 2026.**
+**47 open jobs whose title names this work, in 28 states. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [RN case manager pay, state by state](https://nursingjobs.now/salaries/rn-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Providence | [Care Manager RN - Per Diem - Day](https://nursingjobs.now/jobs/providence/care-manager-rn-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Petaluma, CA and 2 more | $57.28-$101/hr | Dec 30 |
+| AdventHealth | [Registered Nurse - Care Manager](https://nursingjobs.now/jobs/adventhealth/registered-nurse-care-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Orange City, FL and 2 more | $33.08-$58.04/hr | Dec 31 |
+| BayCare Health System | [Hospital Care Coordinator - RN Case Management](https://nursingjobs.now/jobs/baycare-health-system/hospital-care-coordinator-rn-case-management?utm_source=github&utm_medium=per-diem-jobs-list) | St. Petersburg, FL and 6 more |  | Dec 31 |
+| Empath Health | [RN Case Manager - PRN](https://nursingjobs.now/jobs/empath-health/rn-case-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Port Charlotte, FL and 1 more |  | Dec 31 |
+| Luminary Hospice | [PRN Registered Nurse Case Manager](https://nursingjobs.now/jobs/luminary-hospice/prn-registered-nurse-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | South Bend, IN and 9 more |  | Dec 31 |
+| MU Health Care | [RN, Utilization Management Analyst - PRN](https://nursingjobs.now/jobs/mu-health-care/rn-utilization-management-analyst-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, MO | $36.11/hr | Dec 31 |
+| Parkland Health | [Registered Nurse - Care Coordinator - Utilization Management- PRN](https://nursingjobs.now/jobs/parkland-health/registered-nurse-care-coordinator-utilization-management-prn?utm_source=github&utm_medium=per-diem-jobs-list) | TX |  | Dec 31 |
 | AdventHealth | [RN Care Manager PRN](https://nursingjobs.now/jobs/adventhealth/rn-care-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Tavares, FL | $33.08-$58.04/hr | Dec 30 |
 | Intermountain Health | [RN Care Manager PRN](https://nursingjobs.now/jobs/intermountain-health/rn-care-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, CO and 4 more | $36.92-$62.17/hr | Dec 30 |
 | Kaiser Permanente | [RN Case Manager, Oncology (Per Diem, Days)](https://nursingjobs.now/jobs/kaiser-permanente/rn-case-manager-oncology-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR | $56.74-$84.16/hr | Dec 30 |
@@ -32,14 +38,11 @@ description: "45 open jobs whose title says RN case manager, with the place and 
 | Adventist HealthCare | [Care Navigator/Discharge Planner RN or Social Worker, Per Diem, Care Navigation](https://nursingjobs.now/jobs/adventist-healthcare/care-navigator-discharge-planner-rn-or-social-worker-per-diem-care-navigation?utm_source=github&utm_medium=per-diem-jobs-list) | Silver Spring, MD | $48/hr | Dec 23 |
 | Main Line Health | [Per Diem Care Coordinator RN - Bryn Mawr, PA](https://nursingjobs.now/jobs/main-line-health/per-diem-care-coordinator-rn-bryn-mawr-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Bryn Mawr, PA |  | Dec 23 |
 | Northern Light Health | [Care Manager- RN](https://nursingjobs.now/jobs/northern-light-health/care-manager-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Bangor, ME and 3 more | $35.92-$55.13/hr | Dec 23 |
+| Ocean Healthcare | [RN Case Manager](https://nursingjobs.now/jobs/ocean-healthcare/rn-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Bordentown, NJ and 7 more |  | Dec 23 |
 | PIH Health | [Case Manager - RN - Per Diem, 8:30 AM - 5:00 PM](https://nursingjobs.now/jobs/pih-health/case-manager-rn-per-diem-8-30-am-5-00-pm?utm_source=github&utm_medium=per-diem-jobs-list) | Downey, CA |  | Dec 23 |
-| PIH Health | [RN Care Manager, Per Diem, Weekends - 1PM Shift](https://nursingjobs.now/jobs/pih-health/rn-care-manager-per-diem-weekends-1pm-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Los Angeles, CA |  | Dec 23 |
-| PIH Health | [RN Case Manager, Care Management, Per Diem, Weekend](https://nursingjobs.now/jobs/pih-health/rn-case-manager-care-management-per-diem-weekend?utm_source=github&utm_medium=per-diem-jobs-list) | Los Angeles, CA |  | Dec 23 |
 | St. Tammany Health System | [RN Care Coordinator Per Diem](https://nursingjobs.now/jobs/st-tammany-health-system/rn-care-coordinator-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, LA |  | Dec 23 |
 | Adventist Health | [RN, Care Manager (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-care-manager-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR and 4 more | $45.75-$78.87/hr | Dec 22 |
 | Corewell Health | [RN Care Coordinator PRN](https://nursingjobs.now/jobs/corewell-health/rn-care-coordinator-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Grosse Pointe, MI |  | Dec 22 |
-| Luminary Hospice | [PRN Registered Nurse Case Manager](https://nursingjobs.now/jobs/luminary-hospice/prn-registered-nurse-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | South Bend, IN and 7 more |  | Dec 22 |
-| Ocean Healthcare | [RN Case Manager](https://nursingjobs.now/jobs/ocean-healthcare/rn-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Union Township, NJ and 6 more |  | Dec 22 |
 | Deaconess Health System | [PRN Registered Nurse - Case Management (RN)](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-case-management-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Hopkinsville, KY |  | Dec 20 |
 | Baystate Health | [Per Diem RN Care Coordinator](https://nursingjobs.now/jobs/baystate-health/per-diem-rn-care-coordinator?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, Massachusetts | $47.14-$64.11/hr | Dec 18 |
 | MerrimackHealth | [Registered Nurse Care Coordinator](https://nursingjobs.now/jobs/merrimackhealth/registered-nurse-care-coordinator?utm_source=github&utm_medium=per-diem-jobs-list) | Lawrence, MA and 1 more | $37.50-$85.51/hr | Dec 18 |
@@ -47,7 +50,6 @@ description: "45 open jobs whose title says RN case manager, with the place and 
 | UVA Health | [Case Manager RN-PRN](https://nursingjobs.now/jobs/uva-health/case-manager-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Culpeper, VA | $48.50/hr | Dec 18 |
 | University of Maryland Medical System | [Clinical Nurse II (RN), Case Manager - UMMS Staffing Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-rn-case-manager-umms-staffing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD |  | Dec 18 |
 | Covenant Health (New England) | [RN Case Manager Per-Diem](https://nursingjobs.now/jobs/covenant-health-new-england/rn-case-manager-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Lewiston, ME |  | Dec 17 |
-| Effingham Hospital | [RN Case Manager (PRN)](https://nursingjobs.now/jobs/effingham-hospital/rn-case-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, GA |  | Dec 17 |
 | Homewatch Caregivers of St Cloud Minneapolis St Paul | [PRN RN Case Manager](https://nursingjobs.now/jobs/homewatch-caregivers-of-st-cloud-minneapolis-st-paul/prn-rn-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Park Rapids, MN | $50/hr | Dec 17 |
 | PurposeCare | [RN: Case Manager](https://nursingjobs.now/jobs/purposecare/rn-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | South Bend, IN and 1 more |  | Dec 17 |
 | LifePoint Health | [Registered Nurse (RN), Case Manager (PRN)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-case-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Havasu City, AZ and 3 more |  | Dec 16 |

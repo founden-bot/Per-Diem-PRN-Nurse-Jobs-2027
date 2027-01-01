@@ -5,14 +5,18 @@ description: "Open per diem and PRN jobs at CHS (Community Health Systems), with
 
 # CHS (Community Health Systems): per diem and PRN jobs (2027)
 
-**53 open per diem and PRN jobs at CHS (Community Health Systems), from its own job site. Updated Dec 31, 2026.** [CHS (Community Health Systems) on NursingJobs.Now](https://nursingjobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**55 open per diem and PRN jobs at CHS (Community Health Systems), from its own job site. Updated Jan 1, 2027.** [CHS (Community Health Systems) on NursingJobs.Now](https://nursingjobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Patient Care Technician - Med/Surg - PRN Nights](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-med-surg-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN |  | Dec 31 |
+| [Patient Care Technician MedSurg Days PRN](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-medsurg-days-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM |  | Dec 31 |
+| [Patient Care Technician Ortho PRN](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-ortho-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gadsden, AL |  | Dec 31 |
+| [RN ICU PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson, MS and 4 more |  | Dec 31 |
 | [ER Tech PRN Nights](https://nursingjobs.now/jobs/chs-community-health-systems/er-tech-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL |  | Dec 30 |
 | [Licensed Practical Nurse -Gastroenterology - PRN -Dupont](https://nursingjobs.now/jobs/chs-community-health-systems/licensed-practical-nurse-gastroenterology-prn-dupont?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN |  | Dec 30 |
 | [Patient Care Technician PRN Days](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL and 2 more |  | Dec 30 |
@@ -28,14 +32,12 @@ description: "Open per diem and PRN jobs at CHS (Community Health Systems), with
 | [RN Pre-Admission Testing PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-pre-admission-testing-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Powell, TN |  | Dec 28 |
 | [RN Surgical Circulator PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-surgical-circulator-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jefferson City, TN |  | Dec 28 |
 | [Patient Care Technician PRN Days Women's Care](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-prn-days-women-s-care?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL |  | Dec 25 |
-| [RN Labor and Delivery PRN Nights](https://nursingjobs.now/jobs/chs-community-health-systems/rn-labor-and-delivery-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Milton, FL and 1 more |  | Dec 24 |
 | [Merit Health Float Pool RN, PRN](https://nursingjobs.now/jobs/chs-community-health-systems/merit-health-float-pool-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Flowood, MS |  | Dec 23 |
 | [RN Behavioral Health PRN Nights](https://nursingjobs.now/jobs/chs-community-health-systems/rn-behavioral-health-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Poplar Bluff, MO and 1 more |  | Dec 23 |
 | [RN ER PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-er-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Durant, OK |  | Dec 23 |
 | [RN Emergency Room PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-emergency-room-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson, MS |  | Dec 23 |
 | [ER Technician - Collier - PRN - Mid-shift](https://nursingjobs.now/jobs/chs-community-health-systems/er-technician-collier-prn-mid-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Naples, FL |  | Dec 22 |
 | [PRN PM Patient Care Technician Surgical Unit](https://nursingjobs.now/jobs/chs-community-health-systems/prn-pm-patient-care-technician-surgical-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Longview, TX |  | Dec 22 |
-| [RN ICU PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson, MS and 3 more |  | Dec 22 |
 | [RN Labor and Delivery PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-labor-and-delivery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Durant, OK |  | Dec 22 |
 | [RN Med/Surg PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN and 2 more |  | Dec 22 |
 | [RN PRN ICU](https://nursingjobs.now/jobs/chs-community-health-systems/rn-prn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Durant, OK |  | Dec 22 |

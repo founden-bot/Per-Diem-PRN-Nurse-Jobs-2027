@@ -1,24 +1,25 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in New Orleans, LA (2027)"
-description: "13 open per diem and PRN jobs in New Orleans, Louisiana, with the pay each posting states. Updated every day."
+description: "14 open per diem and PRN jobs in New Orleans, Louisiana, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in New Orleans, LA (2027)
 
-**13 open per diem and PRN jobs in New Orleans, LA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Louisiana, with filters](https://nursingjobs.now/prn-jobs/louisiana?utm_source=github&utm_medium=per-diem-jobs-list).
+**14 open per diem and PRN jobs in New Orleans, LA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Louisiana, with filters](https://nursingjobs.now/prn-jobs/louisiana?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Louisiana](../states/louisiana.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=LA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LCMC Health | [PCT Spinal Cord Injury Rehab PRN](https://nursingjobs.now/jobs/lcmc-health/pct-spinal-cord-injury-rehab-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
+| TLC Nursing Associates | [Per Diem PACU Registered Nurse - New Orleans, LA](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-pacu-registered-nurse-new-orleans-la?utm_source=github&utm_medium=per-diem-jobs-list) | $68/hr | Jan 1 |
 | LCMC Health | [RN Labor & Delivery PRN Nights](https://nursingjobs.now/jobs/lcmc-health/rn-labor-delivery-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | Ochsner Health | [LPN - Pediatric Primary Care - PRN](https://nursingjobs.now/jobs/ochsner-health/lpn-pediatric-primary-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 29 |
 | LCMC Health | [RN Transitional Recovery Unit PRN Days](https://nursingjobs.now/jobs/lcmc-health/rn-transitional-recovery-unit-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | LCMC Health | [Dialysis Tech PRN](https://nursingjobs.now/jobs/lcmc-health/dialysis-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
 | LCMC Health | [RN- Ortho & Spine- Med/Surg PRN Days](https://nursingjobs.now/jobs/lcmc-health/rn-ortho-spine-med-surg-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |
+| TLC Nursing Associates | [Per Diem ER Registered Nurse - New Orleans, LA](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-er-registered-nurse-new-orleans-la?utm_source=github&utm_medium=per-diem-jobs-list) | $68/hr | Dec 23 |
 | LCMC Health | [Patient Care Technician Certified Acute Medicine PRN Days](https://nursingjobs.now/jobs/lcmc-health/patient-care-technician-certified-acute-medicine-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
 | LCMC Health | [RN Home Health PRN](https://nursingjobs.now/jobs/lcmc-health/rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
 | Ochsner Health | [Registered Nurse (RN) - School Nurse - PRN - Greater New Orleans](https://nursingjobs.now/jobs/ochsner-health/registered-nurse-rn-school-nurse-prn-greater-new-orleans?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 21 |

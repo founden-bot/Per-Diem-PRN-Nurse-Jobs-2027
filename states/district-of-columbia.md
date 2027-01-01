@@ -1,24 +1,25 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in District of Columbia (2027)"
-description: "22 open per diem and PRN jobs in District of Columbia, at Universal Health Services, Children's National Hospital, Community Bridges and others, with the pay each posting states. Updated every day."
+description: "24 open per diem and PRN jobs in District of Columbia, at Universal Health Services, Children's National Hospital, Innovative Renal Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in District of Columbia (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New per diem and PRN jobs in District of Columbia by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=DC&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Washington](../cities/washington-dc.md) (19)
+By city: [Washington](../cities/washington-dc.md) (21)
 
 ## RNs and LPNs
 
-**18 open in District of Columbia. Updated Dec 31, 2026.** The 17 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/district-of-columbia?utm_source=github&utm_medium=per-diem-jobs-list).
+**19 open in District of Columbia. Updated Jan 1, 2027.** The 18 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/district-of-columbia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Innovative Renal Care | [Registered Nurse](https://nursingjobs.now/jobs/innovative-renal-care/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, DC and 36 more |  | Dec 30 |
 | Children's National Hospital | [Radiology Registered Nurse II - PRN](https://nursingjobs.now/jobs/childrens-national-hospital/radiology-registered-nurse-ii-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, DC | $41.69-$60.18/hr | Dec 22 |
 | Capital Caring Health | [Registered Nurse Pediatrics (Per Diem)](https://nursingjobs.now/jobs/capital-caring-health/registered-nurse-pediatrics-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Fairview Park and 1 more |  | Dec 17 |
 | Universal Health Services | [RN](https://nursingjobs.now/jobs/universal-health-services/rn?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, DC and 8 more |  | Dec 16 |
@@ -39,16 +40,17 @@ By city: [Washington](../cities/washington-dc.md) (19)
 
 ## Nursing assistants and technicians
 
-**2 open in District of Columbia. Updated Dec 31, 2026.** The 2 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/district-of-columbia?utm_source=github&utm_medium=per-diem-jobs-list).
+**3 open in District of Columbia. Updated Jan 1, 2027.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/district-of-columbia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, DC and 33 more |  | Dec 31 |
 | Children's National Hospital | [Patient Care Technician - Hematology/Oncology - PRN (as needed)](https://nursingjobs.now/jobs/childrens-national-hospital/patient-care-technician-hematology-oncology-prn-as-needed?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, DC | $21.37-$42.22/hr | Dec 21 |
 | Universal Health Services | [Patient Care Tech](https://nursingjobs.now/jobs/universal-health-services/patient-care-tech?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, DC and 3 more |  | Dec 15 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**2 open in District of Columbia. Updated Dec 31, 2026.** The 2 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/district-of-columbia?utm_source=github&utm_medium=per-diem-jobs-list).
+**2 open in District of Columbia. Updated Jan 1, 2027.** The 2 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/district-of-columbia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

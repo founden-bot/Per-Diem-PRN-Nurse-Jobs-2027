@@ -5,27 +5,30 @@ description: "Open per diem and PRN jobs at PACS Group, with the pay each postin
 
 # PACS Group: per diem and PRN jobs (2027)
 
-**26 open per diem and PRN jobs at PACS Group, from its own job site. Updated Dec 31, 2026.** [PACS Group on NursingJobs.Now](https://nursingjobs.now/employers/pacs-group?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**29 open per diem and PRN jobs at PACS Group, from its own job site. Updated Jan 1, 2027.** [PACS Group on NursingJobs.Now](https://nursingjobs.now/employers/pacs-group?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [LPN PT/PRN](https://nursingjobs.now/jobs/pacs-group/lpn-pt-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Parma, OH |  | Dec 31 |
+| [MDS Nurse-PRN](https://nursingjobs.now/jobs/pacs-group/mds-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Hurst, TX |  | Dec 31 |
+| [Nursing Assistant PT/PRN (New Rates)](https://nursingjobs.now/jobs/pacs-group/nursing-assistant-pt-prn-new-rates?utm_source=github&utm_medium=per-diem-jobs-list) | Parma, OH |  | Dec 31 |
+| [RN- PRN](https://nursingjobs.now/jobs/pacs-group/rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mesa, AZ and 10 more |  | Dec 31 |
+| [Register Nurse Part Time/PRN](https://nursingjobs.now/jobs/pacs-group/register-nurse-part-time-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Parma, OH |  | Dec 31 |
 | [CNA PRN](https://nursingjobs.now/jobs/pacs-group/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mesa, AZ and 17 more |  | Dec 29 |
 | [LPN-PRN](https://nursingjobs.now/jobs/pacs-group/lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mesa, AZ and 12 more |  | Dec 29 |
-| [PRN MDS Coordinator](https://nursingjobs.now/jobs/pacs-group/prn-mds-coordinator?utm_source=github&utm_medium=per-diem-jobs-list) | Hurst, TX |  | Dec 29 |
+| [PRN MDS Coordinator-RN](https://nursingjobs.now/jobs/pacs-group/prn-mds-coordinator-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Hurst, TX |  | Dec 29 |
 | [Registered Nurse-PRN](https://nursingjobs.now/jobs/pacs-group/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Boulder, CO and 5 more |  | Dec 29 |
 | [STNA ALL Shifts PRN $19-23](https://nursingjobs.now/jobs/pacs-group/stna-all-shifts-prn-19-23?utm_source=github&utm_medium=per-diem-jobs-list) | Miamisburg, OH |  | Dec 29 |
 | [STNA- Part Time/PRN](https://nursingjobs.now/jobs/pacs-group/stna-part-time-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Circleville, OH | $18-$20/hr | Dec 29 |
 | [CNA / SRNA Part-Time / PRN](https://nursingjobs.now/jobs/pacs-group/cna-srna-part-time-prn?utm_source=github&utm_medium=per-diem-jobs-list) | La Grange, KY |  | Dec 28 |
 | [PRN CNA](https://nursingjobs.now/jobs/pacs-group/prn-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Lewiston, ID and 3 more |  | Dec 28 |
-| [LVN- PRN](https://nursingjobs.now/jobs/pacs-group/lvn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Walnut Creek, CA and 3 more |  | Dec 23 |
 | [RN PRN Days](https://nursingjobs.now/jobs/pacs-group/rn-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Iva, SC | $38/hr | Dec 23 |
 | [LPN PRN Days](https://nursingjobs.now/jobs/pacs-group/lpn-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Iva, SC | $30-$34/hr | Dec 22 |
 | [PRN STNA](https://nursingjobs.now/jobs/pacs-group/prn-stna?utm_source=github&utm_medium=per-diem-jobs-list) | Westerville, OH and 1 more |  | Dec 22 |
-| [RN, PRN](https://nursingjobs.now/jobs/pacs-group/rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mesa, AZ and 10 more |  | Dec 21 |
 | [PRN LVN/LPN](https://nursingjobs.now/jobs/pacs-group/prn-lvn-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Pendleton, OR and 1 more |  | Dec 20 |
 | [Part-Time/PRN STNA](https://nursingjobs.now/jobs/pacs-group/part-time-prn-stna?utm_source=github&utm_medium=per-diem-jobs-list) | Hillsboro, OH and 1 more |  | Dec 18 |
 | [CNA PRN 12hrs](https://nursingjobs.now/jobs/pacs-group/cna-prn-12hrs?utm_source=github&utm_medium=per-diem-jobs-list) | Houston, TX |  | Dec 15 |

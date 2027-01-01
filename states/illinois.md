@@ -1,34 +1,44 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Illinois (2027)"
-description: "242 open per diem and PRN jobs in Illinois, at Endeavor Health, Northwestern Medicine, Deaconess Health System and others, with the pay each posting states. Updated every day."
+description: "246 open per diem and PRN jobs in Illinois, at Endeavor Health, Deaconess Health System, Northwestern Medicine and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Illinois (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New per diem and PRN jobs in Illinois by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=IL&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Chicago](../cities/chicago-il.md) (24), [Arlington Heights](../cities/arlington-heights-il.md) (7), [Quincy](../cities/quincy-il.md) (7), [Rockford](../cities/rockford-il.md) (5)
+By city: [Chicago](../cities/chicago-il.md) (24), [Evanston](../cities/evanston-il.md) (6), [Quincy](../cities/quincy-il.md) (6), [Arlington Heights](../cities/arlington-heights-il.md) (5), [Rockford](../cities/rockford-il.md) (5)
 
 ## RNs and LPNs
 
-**168 open in Illinois. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $39.80 and $47.75, with $45.51 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/illinois?utm_source=github&utm_medium=per-diem-jobs-list).
+**172 open in Illinois. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.00 and $47.75, with $45.51 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/illinois?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Hospital Sisters Health System | [Registered Nurse (RN) OR, PRN](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-or-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, IL | $34.00-$51.00/hr | Dec 4 |
 | Endeavor Health | [Registered Nurse - Per Diem Level 1 - 5EN Medical Surgical Unit- Nights](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-per-diem-level-1-5en-medical-surgical-unit-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington Heights, IL | $37.25-$57.74/hr | Nov 18 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | New Lenox, IL and 19 more |  | Jan 1 |
 | PurposeCare | [Home Health Registered Nurse](https://nursingjobs.now/jobs/purposecare/home-health-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Aurora, IL and 3 more |  | Dec 31 |
+| AdventHealth | [Registered Nurse Medical Surgical](https://nursingjobs.now/jobs/adventhealth/registered-nurse-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Hinsdale, IL and 5 more | $33.61-$62.53/hr | Dec 31 |
+| AdventHealth | [Registered Nurse Operating Room](https://nursingjobs.now/jobs/adventhealth/registered-nurse-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Bolingbrook, IL and 4 more | $33.08-$65.82/hr | Dec 31 |
+| Endeavor Health | [Registered Nurse - PACU - Per Diem - Days](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-pacu-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Naperville, IL | $37.25-$57.74/hr | Dec 31 |
+| Endeavor Health | [RN - HOA - Per Diem Night shift](https://nursingjobs.now/jobs/endeavor-health/rn-hoa-per-diem-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Glenview, IL | $45.21-$70.08/hr | Dec 31 |
+| Endeavor Health | [RN - ICU - Per Diem - Days](https://nursingjobs.now/jobs/endeavor-health/rn-icu-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Evanston, IL | $37.25-$57.74/hr | Dec 31 |
+| Endeavor Health | [RN - ICU - Per Diem - Days + Nights](https://nursingjobs.now/jobs/endeavor-health/rn-icu-per-diem-days-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Evanston, IL | $37.25-$57.74/hr | Dec 31 |
+| Endeavor Health | [RN - ICU - Per Diem - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-icu-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Evanston, IL | $37.25-$57.74/hr | Dec 31 |
+| Favorite Healthcare Staffing | [Registered Nurse - Glenview, IL](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-glenview-il?utm_source=github&utm_medium=per-diem-jobs-list) | Glenview, IL |  | Dec 31 |
+| Healogics | [Registered Nurse- RN- PRN](https://nursingjobs.now/jobs/healogics/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Decatur, IL and 3 more | $33.58-$52.90/hr | Dec 31 |
 | Morris Hospital | [Clinic Registered Nurse](https://nursingjobs.now/jobs/morris-hospital/clinic-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Morris, IL and 1 more | $30.86-$46.29/hr | Dec 31 |
+| Northwestern Medicine | [RN Staff Nurse Outpatient Oncology Infusion Casual](https://nursingjobs.now/jobs/northwestern-medicine/rn-staff-nurse-outpatient-oncology-infusion-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Warrenville, IL |  | Dec 31 |
+| UnitedHealth Group | [Hospice Registered Nurse - PRN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rolling Meadows, IL and 4 more | $21.70-$62.05/hr | Dec 31 |
 | Senior Lifestyle | [Licensed Practical Nurse (LPN) - Assisted Living PRN All Shifts](https://nursingjobs.now/jobs/senior-lifestyle/licensed-practical-nurse-lpn-assisted-living-prn-all-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Lincolnwood, IL and 1 more |  | Dec 30 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | New Lenox, IL and 17 more |  | Dec 30 |
 | Concentric Healthcare Solutions | [Per Diem - Registered Nurse (RN) - Cath Lab / Interventional Radiology (IR) (Days) Mattoon, IL](https://nursingjobs.now/jobs/concentric-healthcare-solutions/per-diem-registered-nurse-rn-cath-lab-interventional-radiology-ir-days-mattoon-il?utm_source=github&utm_medium=per-diem-jobs-list) | Mattoon, IL |  | Dec 30 |
 | Endeavor Health | [Registered Nurse House Operations Administrator - Per Diem - Day and Night Shifts](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-house-operations-administrator-per-diem-day-and-night-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Highland Park, IL | $45.21-$70.08/hr | Dec 30 |
 | Favorite Healthcare Staffing | [Registered Nurse - Elgin, IL](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-elgin-il?utm_source=github&utm_medium=per-diem-jobs-list) | Elgin, IL | $50/hr | Dec 30 |
-| Favorite Healthcare Staffing | [Registered Nurse - Glenview, IL](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-glenview-il?utm_source=github&utm_medium=per-diem-jobs-list) | Glenview, IL |  | Dec 30 |
-| Healogics | [Registered Nurse- RN PRN](https://nursingjobs.now/jobs/healogics/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Decatur, IL and 2 more | $33.58-$52.90/hr | Dec 30 |
 | Ignite Medical Resorts | [Registered Nurse PT/PRN](https://nursingjobs.now/jobs/ignite-medical-resorts/registered-nurse-pt-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lisle, IL | $35-$45/hr | Dec 29 |
 | Medcor | [LPN or RN (PRN)](https://nursingjobs.now/jobs/medcor/lpn-or-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Decatur, IL | $35/hr | Dec 29 |
 | AdventHealth | [Registered Nurse](https://nursingjobs.now/jobs/adventhealth/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | La Grange, IL and 6 more | $31.85-$59.83/hr | Dec 29 |
@@ -55,15 +65,15 @@ By city: [Chicago](../cities/chicago-il.md) (24), [Arlington Heights](../cities/
 | Blessing Hospital | [Registered Nurse - Home Care](https://nursingjobs.now/jobs/blessing-hospital/registered-nurse-home-care?utm_source=github&utm_medium=per-diem-jobs-list) | Quincy, IL | $32.28-$53.50/hr | Dec 21 |
 | Elara Caring | [Hospice Registered Nurse - PRN](https://nursingjobs.now/jobs/elara-caring/hospice-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Tinley Park, IL and 6 more |  | Dec 21 |
 | Deaconess Health System | [IL Registered Nurse Dialysis - PRN](https://nursingjobs.now/jobs/deaconess-health-system/il-registered-nurse-dialysis-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Marion, IL | $37.50-$47.50/hr | Dec 20 |
-| LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Edwardsville, IL and 24 more |  | Dec 20 |
+| LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Edwardsville, IL and 23 more |  | Dec 20 |
 | Artis Senior Living of Wilmette | [Licensed Practical Nurse (LPN) - PRN](https://nursingjobs.now/jobs/artis-senior-living-of-wilmette/licensed-practical-nurse-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wilmette, IL | $36/hr | Dec 19 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): Cath Lab](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL and 1 more | $2,625-$2,717/wk | Dec 18 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): ER](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-er?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL and 10 more | $1,816-$2,964/wk | Dec 18 |
+| Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): Psych/Behavioral Health](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-psych-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL and 3 more | $1,624-$2,147/wk | Dec 18 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): Rehab](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-rehab?utm_source=github&utm_medium=per-diem-jobs-list) | Olympia Fields, IL and 9 more | $1,986-$2,582/wk | Dec 18 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): Telemetry](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL and 11 more | $1,685-$2,735/wk | Dec 18 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): L&D](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-l-d?utm_source=github&utm_medium=per-diem-jobs-list) | Olympia Fields, IL and 2 more | $1,339-$2,831/wk | Dec 18 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): ICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Joliet, IL and 12 more | $1,960-$2,860/wk | Dec 18 |
-| Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): Psych/Behavioral Health](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-psych-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL and 3 more | $1,624-$2,147/wk | Dec 18 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): NICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-nicu?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL and 3 more | $1,262-$2,413/wk | Dec 18 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): MS](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-ms?utm_source=github&utm_medium=per-diem-jobs-list) | Olympia Fields, IL and 6 more | $1,677-$2,735/wk | Dec 18 |
 | Endeavor Health | [RN - Cardiac Rehab - PRN](https://nursingjobs.now/jobs/endeavor-health/rn-cardiac-rehab-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Highland Park, IL | $37.25-$57.74/hr | Dec 18 |
@@ -89,42 +99,32 @@ By city: [Chicago](../cities/chicago-il.md) (24), [Arlington Heights](../cities/
 | Endeavor Health | [RN - Intermediate Care Unit - Per Diem - Days](https://nursingjobs.now/jobs/endeavor-health/rn-intermediate-care-unit-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington Heights, IL | $37.25-$57.74/hr | Dec 17 |
 | Jacksonville Skilled Nursing and Rehab | [Nurse PRN](https://nursingjobs.now/jobs/jacksonville-skilled-nursing-and-rehab/nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jacksonville, IL | $32-$47/hr | Dec 17 |
 | Northwestern Medicine | [Registered Nurse Float Intermediate CDH Resource Team Per Diem Nights](https://nursingjobs.now/jobs/northwestern-medicine/registered-nurse-float-intermediate-cdh-resource-team-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Winfield, IL |  | Dec 17 |
-| Northwestern Medicine | [Staff Nurse - Physical Medicine, Casual](https://nursingjobs.now/jobs/northwestern-medicine/staff-nurse-physical-medicine-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Wheaton, IL |  | Dec 17 |
-| BrightStar Care of Central DuPage | [Registered Nurse (RN) Weekly Pay & Flexible Scheduling](https://nursingjobs.now/jobs/brightstar-care-of-central-dupage/registered-nurse-rn-weekly-pay-flexible-scheduling?utm_source=github&utm_medium=per-diem-jobs-list) | Bloomingdale, IL | $45/hr | Dec 16 |
-| AdventHealth | [Registered Nurse Lactation Consultant](https://nursingjobs.now/jobs/adventhealth/registered-nurse-lactation-consultant?utm_source=github&utm_medium=per-diem-jobs-list) | Hinsdale, IL and 1 more | $34.32-$69.07/hr | Dec 16 |
-| Covenant Living | [Nurse, RN Per Diem](https://nursingjobs.now/jobs/covenant-living/nurse-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Evanston, IL and 2 more | $33.73-$53.83/hr | Dec 16 |
-| Endeavor Health | [RN - Postpartum Per Diem - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-postpartum-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington Heights, IL | $37.25-$57.74/hr | Dec 16 |
-| Endeavor Health | [RN - Resource Team/Float Pool - Per Diem - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-resource-team-float-pool-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington Heights, IL | $37.25-$57.74/hr | Dec 16 |
-| Enhabit Home Health & Hospice | [Registered Nurse (RN) - Hospice - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/registered-nurse-rn-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, IL and 36 more |  | Dec 16 |
-| Northwestern Medicine | [Registered Nurse BSN-MRI Casual Days](https://nursingjobs.now/jobs/northwestern-medicine/registered-nurse-bsn-mri-casual-days?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Forest, IL |  | Dec 16 |
-| Trinity Health | [Nursing Supervisor PRN](https://nursingjobs.now/jobs/trinity-health/nursing-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Melrose Park, IL | $35.89-$62.91/hr | Dec 16 |
-| Trinity Health | [Registered Nurse - Acute Rehab PRN](https://nursingjobs.now/jobs/trinity-health/registered-nurse-acute-rehab-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Berwyn, IL | $34.48-$59.92/hr | Dec 16 |
 
 ## Nursing assistants and technicians
 
-**49 open in Illinois. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.08 and $23.87, with $22.50 in the middle. The 49 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/illinois?utm_source=github&utm_medium=per-diem-jobs-list).
+**49 open in Illinois. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.08 and $23.74, with $22.50 in the middle. The 49 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/illinois?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Deaconess Health System | [IL Patient Sitter - PRN](https://nursingjobs.now/jobs/deaconess-health-system/il-patient-sitter-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Anna, IL and 1 more | $18.00-$27.00/hr | Dec 31 |
+| Villas of Holly Brook | [Resident Aide (CNA/RA)](https://nursingjobs.now/jobs/villas-of-holly-brook/resident-aide-cna-ra?utm_source=github&utm_medium=per-diem-jobs-list) | Belleville, IL and 5 more | $17-$21/hr | Dec 31 |
+| AdventHealth | [Student Nurse Tech](https://nursingjobs.now/jobs/adventhealth/student-nurse-tech?utm_source=github&utm_medium=per-diem-jobs-list) | Hinsdale, IL and 12 more | $16.42-$31.01/hr | Dec 31 |
+| Mercyhealth | [Certified Nursing Assistant, Medical Surgical Unit - PRN](https://nursingjobs.now/jobs/mercyhealth/certified-nursing-assistant-medical-surgical-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Crystal Lake, IL | $17.57-$25.48/hr | Dec 31 |
+| Northwestern Medicine | [Patient Care Technician Medical Surgical Intermediate Casual Days](https://nursingjobs.now/jobs/northwestern-medicine/patient-care-technician-medical-surgical-intermediate-casual-days?utm_source=github&utm_medium=per-diem-jobs-list) | Winfield, IL |  | Dec 31 |
 | Felician Sisters of North America | [Certified Nurse Aide (CNA), Nurse Aide, per diem - unscheduled / daylight](https://nursingjobs.now/jobs/felician-sisters-of-north-america/certified-nurse-aide-cna-nurse-aide-per-diem-unscheduled-daylight?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL | $16.94-$24.87/hr | Dec 30 |
-| Villas of Holly Brook | [Resident Aide (CNA/RA)](https://nursingjobs.now/jobs/villas-of-holly-brook/resident-aide-cna-ra?utm_source=github&utm_medium=per-diem-jobs-list) | Collinsville, IL and 4 more | $17-$21/hr | Dec 30 |
 | Silverado | [PRN Certified Nursing Assistant (AM)](https://nursingjobs.now/jobs/silverado/prn-certified-nursing-assistant-am?utm_source=github&utm_medium=per-diem-jobs-list) | St. Charles, IL and 1 more | $19-$28/hr | Dec 29 |
 | Home Dialysis Services and Dialysis Care Center | [Patient Care Tech - In Center](https://nursingjobs.now/jobs/home-dialysis-services-and-dialysis-care-center/patient-care-tech-in-center?utm_source=github&utm_medium=per-diem-jobs-list) | Evergreen Park, IL and 15 more |  | Dec 28 |
 | Endeavor Health | [Patient Care Technician Unit Secretary - Peds Picu - Nights - Per Diem](https://nursingjobs.now/jobs/endeavor-health/patient-care-technician-unit-secretary-peds-picu-nights-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Naperville, IL | $19.71-$28.58/hr | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $21.96 per hour - Quincy, IL](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-21-96-per-hour-quincy-il?utm_source=github&utm_medium=per-diem-jobs-list) | Quincy, IL | $21.96/hr | Dec 26 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $23.34 per hour - Quincy, IL](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-23-34-per-hour-quincy-il?utm_source=github&utm_medium=per-diem-jobs-list) | Quincy, IL | $23.34/hr | Dec 26 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $25.52 per hour - Quincy, IL](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-25-52-per-hour-quincy-il?utm_source=github&utm_medium=per-diem-jobs-list) | Quincy, IL | $25.52/hr | Dec 26 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $26.85 per hour - Quincy, IL](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-26-85-per-hour-quincy-il?utm_source=github&utm_medium=per-diem-jobs-list) | Quincy, IL | $26.85/hr | Dec 26 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $30.79 per hour - Quincy, IL](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-30-79-per-hour-quincy-il?utm_source=github&utm_medium=per-diem-jobs-list) | Quincy, IL | $30.79/hr | Dec 26 |
 | Northwestern Medicine | [Patient Care Technician-Medical Surgical Observation Casual Rotating Shifts](https://nursingjobs.now/jobs/northwestern-medicine/patient-care-technician-medical-surgical-observation-casual-rotating-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | McHenry, IL |  | Dec 23 |
 | Sinai Chicago | [CNA REGISTRY](https://nursingjobs.now/jobs/sinai-chicago/cna-registry?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL | $20/hr | Dec 23 |
 | Endeavor Health | [PCT - Central Resource Team - Per Diem](https://nursingjobs.now/jobs/endeavor-health/pct-central-resource-team-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Naperville, IL | $19.71-$28.58/hr | Dec 22 |
 | Northwestern Medicine | [Patient Care Tech-Transplant Hepatology 14E Casual Nights](https://nursingjobs.now/jobs/northwestern-medicine/patient-care-tech-transplant-hepatology-14e-casual-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL |  | Dec 22 |
-| Northwestern Medicine | [Patient Care Technician-Psychiatric Casual Nights](https://nursingjobs.now/jobs/northwestern-medicine/patient-care-technician-psychiatric-casual-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Palos Heights, IL |  | Dec 22 |
 | Sinai Chicago | [HCH Hemodialysis Tech Registry](https://nursingjobs.now/jobs/sinai-chicago/hch-hemodialysis-tech-registry?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL | $22/hr | Dec 21 |
 | Sinai Chicago | [Hemodialysis Tech](https://nursingjobs.now/jobs/sinai-chicago/hemodialysis-tech?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL | $19-$24/hr | Dec 21 |
-| Villas of Holly Brook | [Certified Nursing Assistant](https://nursingjobs.now/jobs/villas-of-holly-brook/certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Carterville, IL and 2 more |  | Dec 18 |
-| Deaconess Health System | [IL Patient Sitter - PRN](https://nursingjobs.now/jobs/deaconess-health-system/il-patient-sitter-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mount Vernon, IL and 1 more | $18.00-$27.00/hr | Dec 17 |
 | Evercare of Lebanon | [Certified Nurse Aide CNA](https://nursingjobs.now/jobs/evercare-of-lebanon/certified-nurse-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Lebanon, IL | $20-$26.50/hr | Dec 17 |
 | Sinai Chicago | [PCT](https://nursingjobs.now/jobs/sinai-chicago/pct?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL | $18.74-$21.50/hr | Dec 17 |
 | Northwestern Medicine | [Patient Transporter-Casual Rotating Shift](https://nursingjobs.now/jobs/northwestern-medicine/patient-transporter-casual-rotating-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Forest, IL |  | Dec 16 |
@@ -134,7 +134,6 @@ By city: [Chicago](../cities/chicago-il.md) (24), [Arlington Heights](../cities/
 | Mercyhealth | [Student Nurse Intern, Emergency Department - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Freeport, IL | $17.34/hr | Dec 14 |
 | Mercyhealth | [Student Nurse Intern, Med-Surg - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Freeport, IL | $17.34/hr | Dec 14 |
 | SYNERGY HomeCare (Plainfield, IL) | [Certified Nursing Assistants (CNA)](https://nursingjobs.now/jobs/synergy-homecare-plainfield-il/certified-nursing-assistants-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Plainfield, IL |  | Dec 13 |
-| AdventHealth | [Student Nurse Tech](https://nursingjobs.now/jobs/adventhealth/student-nurse-tech?utm_source=github&utm_medium=per-diem-jobs-list) | La Grange, IL and 12 more | $16.42-$31.01/hr | Dec 11 |
 | Mercyhealth | [Student Nurse Intern, Telemetry - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-telemetry-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Freeport, IL | $17.34/hr | Dec 9 |
 | UnitedHealth Group | [Hospice CNA - PRN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gurnee, IL and 1 more | $17.55-$27.60/hr | Dec 9 |
 | Covenant Living | [Per Diem Certified Nursing Assistant](https://nursingjobs.now/jobs/covenant-living/per-diem-certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Evanston, IL | $19.42-$26.18/hr | Dec 8 |
@@ -150,6 +149,7 @@ By city: [Chicago](../cities/chicago-il.md) (24), [Arlington Heights](../cities/
 | Winning Wheels | [PT and PRN CNAs](https://nursingjobs.now/jobs/winning-wheels/pt-and-prn-cnas?utm_source=github&utm_medium=per-diem-jobs-list) | Savanna, IL | $17.50-$21.94/hr | Nov 24 |
 | Deaconess Health System | [Certified Nursing Assistant / PRN / Days](https://nursingjobs.now/jobs/deaconess-health-system/certified-nursing-assistant-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Red Bud, IL | $18.00-$27.00/hr | Nov 23 |
 | Deaconess Health System | [Certified Nursing Assistant / PRN / Nights](https://nursingjobs.now/jobs/deaconess-health-system/certified-nursing-assistant-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Red Bud, IL | $18.00-$27.00/hr | Nov 23 |
+| Villas of Holly Brook | [Certified Nursing Assistant](https://nursingjobs.now/jobs/villas-of-holly-brook/certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Morton, IL and 1 more |  | Nov 20 |
 | Endeavor Health | [Patient Transporter, Per Diem - Northwest Community Hospital - Evenings](https://nursingjobs.now/jobs/endeavor-health/patient-transporter-per-diem-northwest-community-hospital-evenings?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington Heights, IL | $18.23-$25.52/hr | Nov 20 |
 | Sarah Bush Lincoln | [Hospice Aide / CNA (Hospice House) - 6am-6pm - PRN](https://nursingjobs.now/jobs/sarah-bush-lincoln/hospice-aide-cna-hospice-house-6am-6pm-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Hospice House, IL | $18.68-$28.95/hr | Nov 20 |
 | Sinai Chicago | [Greeter \*CNA & Bilingual Spanish Required](https://nursingjobs.now/jobs/sinai-chicago/greeter-cna-bilingual-spanish-required?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL | $21.50/hr | Nov 19 |
@@ -158,12 +158,12 @@ By city: [Chicago](../cities/chicago-il.md) (24), [Arlington Heights](../cities/
 
 ## Nurse practitioners, PAs and CRNAs
 
-**25 open in Illinois. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $72.81 and $85.00, with $77.00 in the middle. The 25 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/illinois?utm_source=github&utm_medium=per-diem-jobs-list).
+**25 open in Illinois. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $73.50 and $85.00, with $75.00 in the middle. The 25 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/illinois?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL and 25 more |  | Dec 30 |
-| Premise Health | [Nurse Practitioner - PRN](https://nursingjobs.now/jobs/premise-health/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | North Chicago, IL and 2 more |  | Dec 29 |
+| Premise Health | [Nurse Practitioner - PRN](https://nursingjobs.now/jobs/premise-health/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | North Chicago, IL and 1 more | $52-$95/hr | Dec 29 |
 | Deaconess Health System | [Nurse Practitioner Clinic - PRN](https://nursingjobs.now/jobs/deaconess-health-system/nurse-practitioner-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Anna, IL | $100,000-$150,000/yr | Dec 28 |
 | Proactive MD | [PRN Family Nurse Practitioner](https://nursingjobs.now/jobs/proactive-md/prn-family-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | O'Fallon, IL and 1 more | $79/hr | Dec 28 |
 | Kirby Medical Center | [Certified Registered Nurse Anesthetist-PRN](https://nursingjobs.now/jobs/kirby-medical-center/certified-registered-nurse-anesthetist-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Monticello, IL | $129-$160/hr | Dec 23 |

@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Monarch Communities, with the pay ea
 
 # Monarch Communities: per diem and PRN jobs (2027)
 
-**19 open per diem and PRN jobs at Monarch Communities, from its own job site. Updated Dec 31, 2026.** [Monarch Communities on NursingJobs.Now](https://nursingjobs.now/employers/monarch-communities?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**17 open per diem and PRN jobs at Monarch Communities, from its own job site. Updated Jan 1, 2027.** [Monarch Communities on NursingJobs.Now](https://nursingjobs.now/employers/monarch-communities?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -20,11 +20,9 @@ description: "Open per diem and PRN jobs at Monarch Communities, with the pay ea
 | [CMA Certified Medication Aide - PER DIEM](https://nursingjobs.now/jobs/monarch-communities/cma-certified-medication-aide-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson Township, New Jersey | $25-$26/hr | Dec 23 |
 | [Care Manager (CNA/CHHA) Per-Diem](https://nursingjobs.now/jobs/monarch-communities/care-manager-cna-chha-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson Township, New Jersey and 5 more | $19-$23/hr | Dec 23 |
 | [Care Manager (CNA/CHHA) PT/ Per Diem all shifts](https://nursingjobs.now/jobs/monarch-communities/care-manager-cna-chha-pt-per-diem-all-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Livingston Township, New Jersey | $20-$22/hr | Dec 22 |
-| [Wellness Nurse (LPN) Part time/ Perdiem](https://nursingjobs.now/jobs/monarch-communities/wellness-nurse-lpn-part-time-perdiem?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson Township, New Jersey | $35-$37/hr | Dec 22 |
 | [Care Manager (CNA) Per-Diem - 1st & 2nd shifts](https://nursingjobs.now/jobs/monarch-communities/care-manager-cna-per-diem-1st-2nd-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Litchfield, Connecticut | $22-$23/hr | Dec 21 |
 | [Caregiver (HHA/CNA)- Part Time & Per Diem](https://nursingjobs.now/jobs/monarch-communities/caregiver-hha-cna-part-time-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Watchung, NJ and 1 more | $20-$23/hr | Dec 21 |
 | [Med Tech- Part Time & Per Diem](https://nursingjobs.now/jobs/monarch-communities/med-tech-part-time-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Watchung, New Jersey | $22-$24/hr | Dec 21 |
-| [Wellness Nurse (LPN) - Perdiem/Part-time](https://nursingjobs.now/jobs/monarch-communities/wellness-nurse-lpn-perdiem-part-time?utm_source=github&utm_medium=per-diem-jobs-list) | Tuckahoe, New York | $37-$40/hr | Dec 21 |
 | [Med Tech -Certified Medication Aide (FT/PT or Per-Diem)](https://nursingjobs.now/jobs/monarch-communities/med-tech-certified-medication-aide-ft-pt-or-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Rehoboth Beach, Delaware | $21-$23.75/hr | Dec 19 |
 | [Care Manager HHA/CNA Per Diem](https://nursingjobs.now/jobs/monarch-communities/care-manager-hha-cna-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Bernards Township, New Jersey | $20-$21/hr | Dec 18 |
 | [Med Tech (Certified) Per Diem](https://nursingjobs.now/jobs/monarch-communities/med-tech-certified-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Bernards Township, New Jersey | $24-$25/hr | Dec 18 |

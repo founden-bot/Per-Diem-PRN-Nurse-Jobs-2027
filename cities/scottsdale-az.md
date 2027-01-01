@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Scottsdale, AZ (2027)"
-description: "8 open per diem and PRN jobs in Scottsdale, Arizona, with the pay each posting states. Updated every day."
+description: "7 open per diem and PRN jobs in Scottsdale, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Scottsdale, AZ (2027)
 
-**8 open per diem and PRN jobs in Scottsdale, AZ, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Arizona, with filters](https://nursingjobs.now/prn-jobs/arizona?utm_source=github&utm_medium=per-diem-jobs-list).
+**7 open per diem and PRN jobs in Scottsdale, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Arizona, with filters](https://nursingjobs.now/prn-jobs/arizona?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Arizona](../states/arizona.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=AZ&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -19,5 +19,4 @@ description: "8 open per diem and PRN jobs in Scottsdale, Arizona, with the pay 
 | HonorHealth | [RN Interventional Radiology](https://nursingjobs.now/jobs/honorhealth/rn-interventional-radiology?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |
 | Enhabit Home Health & Hospice | [Registered Nurse (RN) - Home Health - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/registered-nurse-rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 16 |
 | Acadia Healthcare | [LPN - PRN](https://nursingjobs.now/jobs/acadia-healthcare/lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 11 |
-| Universal Health Services | [Registered Nurse RN-PRN](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 10 |
 | HonorHealth | [Nurse Practitioner (NE)](https://nursingjobs.now/jobs/honorhealth/nurse-practitioner-ne?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 23 |

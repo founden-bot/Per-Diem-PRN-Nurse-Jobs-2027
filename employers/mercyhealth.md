@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Mercyhealth, with the pay each posti
 
 # Mercyhealth: per diem and PRN jobs (2027)
 
-**16 open per diem and PRN jobs at Mercyhealth, from its own job site. Updated Dec 31, 2026.** [Mercyhealth on NursingJobs.Now](https://nursingjobs.now/employers/mercyhealth?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**17 open per diem and PRN jobs at Mercyhealth, from its own job site. Updated Jan 1, 2027.** [Mercyhealth on NursingJobs.Now](https://nursingjobs.now/employers/mercyhealth?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Certified Nursing Assistant, Medical Surgical Unit - PRN](https://nursingjobs.now/jobs/mercyhealth/certified-nursing-assistant-medical-surgical-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Crystal Lake, IL | $17.57-$25.48/hr | Dec 31 |
 | [Registered Nurse, Medical Unit - PRN](https://nursingjobs.now/jobs/mercyhealth/registered-nurse-medical-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Janesville, WI | $35.85-$55.56/hr | Dec 29 |
 | [PRN Neonatal Nurse Practitioner - Janesville, WI](https://nursingjobs.now/jobs/mercyhealth/prn-neonatal-nurse-practitioner-janesville-wi?utm_source=github&utm_medium=per-diem-jobs-list) | Rockford, IL and 1 more | $69-$80/hr | Dec 15 |
 | [PRN Neonatal Nurse Practitioner - Rockford, IL](https://nursingjobs.now/jobs/mercyhealth/prn-neonatal-nurse-practitioner-rockford-il?utm_source=github&utm_medium=per-diem-jobs-list) | Rockford, IL and 1 more | $69-$80/hr | Dec 15 |

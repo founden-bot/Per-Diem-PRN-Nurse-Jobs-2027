@@ -5,29 +5,28 @@ description: "49 open jobs whose title says Psych nurse, with the place and the 
 
 # Per Diem (PRN) Psych Nurse Jobs (2027)
 
-**49 open jobs whose title names this work, in 35 states and Washington, DC. Updated Dec 31, 2026.**
+**49 open jobs whose title names this work, in 35 states and Washington, DC. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Psych nurse pay, state by state](https://nursingjobs.now/salaries/psychiatric-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifePoint Health | [Registered Nurse (RN)Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Gilbert, AZ and 35 more |  | Dec 31 |
+| John Muir Health | [RN - BHC Adult Psychiatric Services-Inpatient - Per Diem - 8 Hour - Variable Shift](https://nursingjobs.now/jobs/john-muir-health/rn-bhc-adult-psychiatric-services-inpatient-per-diem-8-hour-variable-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, CA | $76.30-$103.85/hr | Dec 31 |
+| LifePoint Health | [PRN Registered Nurse (RN) Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/prn-registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Conroe, TX |  | Dec 31 |
+| LifePoint Health | [Registered Nurse, Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, IN and 7 more |  | Dec 31 |
 | Concentric Healthcare Solutions | [Behavioral Psychology Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/behavioral-psychology-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Los Angeles, CA and 1 more |  | Dec 30 |
 | Corewell Health | [RN Behavioral Health PRN](https://nursingjobs.now/jobs/corewell-health/rn-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Joseph, MI |  | Dec 30 |
 | FMOL Health | [Registered Nurse PRN- St. Clare Mental Health](https://nursingjobs.now/jobs/fmol-health/registered-nurse-prn-st-clare-mental-health?utm_source=github&utm_medium=per-diem-jobs-list) | Baton Rouge, LA |  | Dec 30 |
-| LifePoint Health | [Registered Nurse (RN) Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Gilbert, AZ and 35 more |  | Dec 30 |
-| LifePoint Health | [Registered Nurse, Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, IN and 5 more |  | Dec 30 |
 | Onvida Health | [Registered Nurse II / Behavioral Health / PRN / Day Shift / - Yuma, AZ](https://nursingjobs.now/jobs/onvida-health/registered-nurse-ii-behavioral-health-prn-day-shift-yuma-az?utm_source=github&utm_medium=per-diem-jobs-list) | Yuma, AZ |  | Dec 30 |
 | Guthrie | [Registered Nurse - Psych Services - Per Diem](https://nursingjobs.now/jobs/guthrie/registered-nurse-psych-services-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Cortland, NY | $39.00-$54.12/hr | Dec 29 |
 | Magnolia Regional Health Center | [RN - Behavioral Health](https://nursingjobs.now/jobs/magnolia-regional-health-center/rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Corinth, MS |  | Dec 29 |
-| ProMedica | [RN - Flower Hospital - Psychiatric Unit](https://nursingjobs.now/jobs/promedica/rn-flower-hospital-psychiatric-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Sylvania, OH |  | Dec 29 |
 | UT Southwestern Medical Center | [Registered Nurse Inpatient Psychiatry PRN Days](https://nursingjobs.now/jobs/ut-southwestern-medical-center/registered-nurse-inpatient-psychiatry-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Dallas, TX |  | Dec 29 |
 | UofL Health | [RN, Peace Hospital, Psych Outpatient, PRN - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/rn-peace-hospital-psych-outpatient-prn-louisville-ky?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 29 |
 | Baptist Health (Kentucky) | [Inpatient Behavioral Health Unit RN PRN Nights](https://nursingjobs.now/jobs/baptist-health-kentucky/inpatient-behavioral-health-unit-rn-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | La Grange, KY |  | Dec 28 |
 | Clarvida | [Psychiatric Registered Nurse - Per Diem](https://nursingjobs.now/jobs/clarvida/psychiatric-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Vancouver, WA | $43-$55/hr | Dec 28 |
-| Trilogy Home Healthcare Jacksonville | [Behavioral Health Psych Registered Nurse RN (PRN Home Health Visits)](https://nursingjobs.now/jobs/trilogy-home-healthcare-jacksonville/behavioral-health-psych-registered-nurse-rn-prn-home-health-visits?utm_source=github&utm_medium=per-diem-jobs-list) | Jacksonville, FL |  | Dec 27 |
-| Trilogy Home Healthcare Sarasota | [Psych Behavioral Health Registered Nurse, Home Health Visits](https://nursingjobs.now/jobs/trilogy-home-healthcare-sarasota/psych-behavioral-health-registered-nurse-home-health-visits?utm_source=github&utm_medium=per-diem-jobs-list) | Sarasota, FL |  | Dec 27 |
 | LifePoint Health | [Registered Nurse (RN) – Behavioral Health (PRN)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Pasco, WA and 1 more |  | Dec 24 |
 | CHS (Community Health Systems) | [RN Behavioral Health PRN Nights](https://nursingjobs.now/jobs/chs-community-health-systems/rn-behavioral-health-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Poplar Bluff, MO and 1 more |  | Dec 23 |
 | Deaconess Health System | [PRN Clinic RN- Behavioral Health](https://nursingjobs.now/jobs/deaconess-health-system/prn-clinic-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Evansville, IN |  | Dec 23 |
@@ -58,6 +57,7 @@ description: "49 open jobs whose title says Psych nurse, with the place and the 
 | Universal Health Services | [Registered Nurse (RN)- Behavioral Health PRN](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Murray, KY |  | Dec 9 |
 | Acadia Healthcare | [RN PRN Admissions - Intake Behavioral Health](https://nursingjobs.now/jobs/acadia-healthcare/rn-prn-admissions-intake-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN |  | Dec 7 |
 | AdventHealth | [Behavioral Health RN](https://nursingjobs.now/jobs/adventhealth/behavioral-health-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Shawnee Mission, KS | $32.83-$61.05/hr | Dec 7 |
+| Baptist Memorial Health Care | [RN-PRN-Geriatric Behavioral Health Unit](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-geriatric-behavioral-health-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Booneville, MS |  | Dec 7 |
 | Universal Health Services | [Registered Nurse (RN) - Behavioral Health](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Huntington, WV and 5 more |  | Dec 3 |
 | Avera Health | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Behavioral Health Urgent Care PRN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-behavioral-health-urgent-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $25.00-$49.50/hr | Dec 2 |
 | Brown University Health | [RN Behavioral Health: Community Outpatient, per diem - Pawtucket, RI](https://nursingjobs.now/jobs/brown-university-health/rn-behavioral-health-community-outpatient-per-diem-pawtucket-ri?utm_source=github&utm_medium=per-diem-jobs-list) | Pawtucket, RI | $35.70-$71.40/hr | Dec 2 |

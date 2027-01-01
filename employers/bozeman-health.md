@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Bozeman Health, with the pay each po
 
 # Bozeman Health: per diem and PRN jobs (2027)
 
-**9 open per diem and PRN jobs at Bozeman Health, from its own job site. Updated Dec 31, 2026.** [Bozeman Health on NursingJobs.Now](https://nursingjobs.now/employers/bozeman-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**10 open per diem and PRN jobs at Bozeman Health, from its own job site. Updated Jan 1, 2027.** [Bozeman Health on NursingJobs.Now](https://nursingjobs.now/employers/bozeman-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Patient Care Tech - ICU (Casual Call, Variable Shift)](https://nursingjobs.now/jobs/bozeman-health/patient-care-tech-icu-casual-call-variable-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bozeman, MT |  | Dec 30 |
 | [Patient Care Tech- Wellness Way Sleep Clinic (Casual Call, Day Shift)](https://nursingjobs.now/jobs/bozeman-health/patient-care-tech-wellness-way-sleep-clinic-casual-call-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bozeman, MT |  | Dec 17 |
 | [RN- Inpatient Psychiatric Unit (Casual Call, Variable Shift)](https://nursingjobs.now/jobs/bozeman-health/rn-inpatient-psychiatric-unit-casual-call-variable-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bozeman, MT |  | Dec 17 |
 | [Patient Care Tech - Neurosurgery Clinic (Casual Call, Day Shift)](https://nursingjobs.now/jobs/bozeman-health/patient-care-tech-neurosurgery-clinic-casual-call-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bozeman, MT |  | Dec 15 |

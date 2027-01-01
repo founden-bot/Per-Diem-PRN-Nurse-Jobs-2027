@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Unity Health, with the pay each post
 
 # Unity Health: per diem and PRN jobs (2027)
 
-**12 open per diem and PRN jobs at Unity Health, from its own job site. Updated Dec 31, 2026.** [Unity Health on NursingJobs.Now](https://nursingjobs.now/employers/unity-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**11 open per diem and PRN jobs at Unity Health, from its own job site. Updated Jan 1, 2027.** [Unity Health on NursingJobs.Now](https://nursingjobs.now/employers/unity-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -24,4 +24,3 @@ description: "Open per diem and PRN jobs at Unity Health, with the pay each post
 | [Registered Nurse RN, PRN](https://nursingjobs.now/jobs/unity-health/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Searcy, AR |  | Dec 2 |
 | [Patient Care Associate, 3 South Post Op/Pediatrics, PRN 6a-6p](https://nursingjobs.now/jobs/unity-health/patient-care-associate-3-south-post-op-pediatrics-prn-6a-6p?utm_source=github&utm_medium=per-diem-jobs-list) | AR |  | Nov 25 |
 | [Perioperative Nurse RN PRN Days 630-1715 + Weekend Call](https://nursingjobs.now/jobs/unity-health/perioperative-nurse-rn-prn-days-630-1715-weekend-call?utm_source=github&utm_medium=per-diem-jobs-list) | AR |  | Nov 25 |
-| [Nurse Intern R, Float Pool, PRN, 6a-6p](https://nursingjobs.now/jobs/unity-health/nurse-intern-r-float-pool-prn-6a-6p?utm_source=github&utm_medium=per-diem-jobs-list) | AR |  | Nov 16 |

@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at HonorHealth, with the pay each posti
 
 # HonorHealth: per diem and PRN jobs (2027)
 
-**10 open per diem and PRN jobs at HonorHealth, from its own job site. Updated Dec 31, 2026.** [HonorHealth on NursingJobs.Now](https://nursingjobs.now/employers/honorhealth?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**9 open per diem and PRN jobs at HonorHealth, from its own job site. Updated Jan 1, 2027.** [HonorHealth on NursingJobs.Now](https://nursingjobs.now/employers/honorhealth?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -21,5 +21,4 @@ description: "Open per diem and PRN jobs at HonorHealth, with the pay each posti
 | [RN Nursery Level II PRN Nights](https://nursingjobs.now/jobs/honorhealth/rn-nursery-level-ii-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Phoenix, AZ |  | Dec 16 |
 | [RN Endoscopy PRN - DV](https://nursingjobs.now/jobs/honorhealth/rn-endoscopy-prn-dv?utm_source=github&utm_medium=per-diem-jobs-list) | Phoenix, AZ |  | Dec 15 |
 | [RN ICU, PRN Days- Network Float Pool](https://nursingjobs.now/jobs/honorhealth/rn-icu-prn-days-network-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Phoenix, AZ |  | Dec 13 |
-| [RN CVOR, PRN- Network Float Pool](https://nursingjobs.now/jobs/honorhealth/rn-cvor-prn-network-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Phoenix, AZ |  | Dec 10 |
 | [Nurse Practitioner (NE)](https://nursingjobs.now/jobs/honorhealth/nurse-practitioner-ne?utm_source=github&utm_medium=per-diem-jobs-list) | Scottsdale, AZ and 1 more |  | Nov 23 |

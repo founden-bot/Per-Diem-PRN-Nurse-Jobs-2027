@@ -5,9 +5,9 @@ description: "15 open per diem and PRN jobs in Huntington, West Virginia, with t
 
 # Per Diem and PRN Nurse Jobs in Huntington, WV (2027)
 
-**15 open per diem and PRN jobs in Huntington, WV, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in West Virginia, with filters](https://nursingjobs.now/prn-jobs/west-virginia?utm_source=github&utm_medium=per-diem-jobs-list).
+**15 open per diem and PRN jobs in Huntington, WV, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in West Virginia, with filters](https://nursingjobs.now/prn-jobs/west-virginia?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in West Virginia](../states/west-virginia.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=WV&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 

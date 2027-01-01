@@ -5,14 +5,16 @@ description: "Open per diem and PRN jobs at Baptist Health Montgomery, with the 
 
 # Baptist Health Montgomery: per diem and PRN jobs (2027)
 
-**12 open per diem and PRN jobs at Baptist Health Montgomery, from its own job site. Updated Dec 31, 2026.** [Baptist Health Montgomery on NursingJobs.Now](https://nursingjobs.now/employers/baptist-health-montgomery?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**14 open per diem and PRN jobs at Baptist Health Montgomery, from its own job site. Updated Jan 1, 2027.** [Baptist Health Montgomery on NursingJobs.Now](https://nursingjobs.now/employers/baptist-health-montgomery?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Emergency Department PCT 7A PRN](https://nursingjobs.now/jobs/baptist-health-montgomery/emergency-department-pct-7a-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Montgomery, AL |  | Dec 31 |
+| [Wound Care Adv Nurse Extern PRN](https://nursingjobs.now/jobs/baptist-health-montgomery/wound-care-adv-nurse-extern-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Montgomery, AL |  | Dec 31 |
 | [LPN Cardiology PRN](https://nursingjobs.now/jobs/baptist-health-montgomery/lpn-cardiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Montgomery, AL |  | Dec 28 |
 | [Med Surg RN Float Pool PRN 7a](https://nursingjobs.now/jobs/baptist-health-montgomery/med-surg-rn-float-pool-prn-7a?utm_source=github&utm_medium=per-diem-jobs-list) | Montgomery, AL |  | Dec 28 |
 | [Med/ONC - RN - Registered PRN 7A](https://nursingjobs.now/jobs/baptist-health-montgomery/med-onc-rn-registered-prn-7a?utm_source=github&utm_medium=per-diem-jobs-list) | Montgomery, AL |  | Dec 28 |

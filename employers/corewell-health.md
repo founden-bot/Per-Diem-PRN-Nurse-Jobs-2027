@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Corewell Health, with the pay each p
 
 # Corewell Health: per diem and PRN jobs (2027)
 
-**19 open per diem and PRN jobs at Corewell Health, from its own job site. Updated Dec 31, 2026.** [Corewell Health on NursingJobs.Now](https://nursingjobs.now/employers/corewell-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**19 open per diem and PRN jobs at Corewell Health, from its own job site. Updated Jan 1, 2027.** [Corewell Health on NursingJobs.Now](https://nursingjobs.now/employers/corewell-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Nurse Assistant Pre Post Recovery PRN](https://nursingjobs.now/jobs/corewell-health/nurse-assistant-pre-post-recovery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Troy, MI |  | Dec 31 |
 | [RN Behavioral Health PRN](https://nursingjobs.now/jobs/corewell-health/rn-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Joseph, MI |  | Dec 30 |
 | [Cardiac Progressive PRN Student Nurse](https://nursingjobs.now/jobs/corewell-health/cardiac-progressive-prn-student-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | St. Joseph, MI |  | Dec 29 |
 | [Nurse Technician PRN Emergency Center](https://nursingjobs.now/jobs/corewell-health/nurse-technician-prn-emergency-center?utm_source=github&utm_medium=per-diem-jobs-list) | Dearborn, MI |  | Dec 29 |
@@ -31,4 +32,3 @@ description: "Open per diem and PRN jobs at Corewell Health, with the pay each p
 | [RN MS PRN](https://nursingjobs.now/jobs/corewell-health/rn-ms-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fremont, MI |  | Dec 7 |
 | [RN Float PRN](https://nursingjobs.now/jobs/corewell-health/rn-float-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Taylor, MI and 1 more |  | Dec 4 |
 | [Nurse Assistant PRN 2NE Progressive Care Unit](https://nursingjobs.now/jobs/corewell-health/nurse-assistant-prn-2ne-progressive-care-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Grosse Pointe, MI |  | Nov 24 |
-| [Nurse Practioner/Physician Assistant (C) PRN, Neonatology - Dearborn](https://nursingjobs.now/jobs/corewell-health/nurse-practioner-physician-assistant-c-prn-neonatology-dearborn?utm_source=github&utm_medium=per-diem-jobs-list) | Dearborn, MI |  | Nov 17 |

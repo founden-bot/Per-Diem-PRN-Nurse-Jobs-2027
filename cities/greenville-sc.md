@@ -1,20 +1,21 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Greenville, SC (2027)"
-description: "19 open per diem and PRN jobs in Greenville, South Carolina, with the pay each posting states. Updated every day."
+description: "20 open per diem and PRN jobs in Greenville, South Carolina, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Greenville, SC (2027)
 
-**19 open per diem and PRN jobs in Greenville, SC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in South Carolina, with filters](https://nursingjobs.now/prn-jobs/south-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
+**20 open per diem and PRN jobs in Greenville, SC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in South Carolina, with filters](https://nursingjobs.now/prn-jobs/south-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in South Carolina](../states/south-carolina.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=SC&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Bon Secours | [Clinical Nursing Student - St. Francis Downtown - PRN](https://nursingjobs.now/jobs/bon-secours/clinical-nursing-student-st-francis-downtown-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 31 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $22.24 per hour - Greenville, SC](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-22-24-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $22.24/hr | Dec 30 |
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing, Acute Care $34.20 per hour - Greenville, SC](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-acute-care-34-20-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $34.20/hr | Dec 30 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $22.40 per hour - Greenville, SC](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-22-40-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $22.40/hr | Dec 30 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing, Acute Care $34.36 per hour - Greenville, SC](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-acute-care-34-36-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $34.36/hr | Dec 30 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing, Acute Care $35.03 per hour - Greenville, SC](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-acute-care-35-03-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $35.03/hr | Dec 30 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing, Acute Care $35.74 per hour - Greenville, SC](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-acute-care-35-74-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $35.74/hr | Dec 30 |

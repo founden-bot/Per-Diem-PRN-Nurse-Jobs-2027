@@ -1,24 +1,26 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Rhode Island (2027)"
-description: "23 open per diem and PRN jobs in Rhode Island, at Brown University Health, Marquis Health Consulting Services, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
+description: "26 open per diem and PRN jobs in Rhode Island, at Brown University Health, Marquis Health Consulting Services, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Rhode Island (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New per diem and PRN jobs in Rhode Island by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=RI&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Providence](../cities/providence-ri.md) (7)
+By city: [Providence](../cities/providence-ri.md) (9)
 
 ## RNs and LPNs
 
-**14 open in Rhode Island. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $48.25 and $59.35, with $53.55 in the middle. The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/rhode-island?utm_source=github&utm_medium=per-diem-jobs-list).
+**16 open in Rhode Island. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $45.00 and $53.55, with $52.50 in the middle. The 16 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/rhode-island?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Everleap Fertility | [Per Diem Registered Nurse](https://nursingjobs.now/jobs/everleap-fertility/per-diem-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Providence, RI and 2 more | $45/hr | Dec 31 |
+| Favorite Healthcare Staffing | [Registered Nurse - Kingstown, RI](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-kingstown-ri?utm_source=github&utm_medium=per-diem-jobs-list) | Kingstown, RI | $49.50/hr | Dec 31 |
 | Marquis Health Consulting Services | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/marquis-health-consulting-services/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Providence, RI and 31 more | $28-$50/hr | Dec 30 |
 | Benchmark Senior Living | [Per Diem - RN Nurse](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-rn-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Middletown, RI |  | Dec 29 |
 | Life Care Centers of America | [MDS Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-coordinator-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Johnston, RI and 29 more |  | Dec 28 |
@@ -36,21 +38,22 @@ By city: [Providence](../cities/providence-ri.md) (7)
 
 ## Nursing assistants and technicians
 
-**7 open in Rhode Island. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.00 and $24.05, with $22.25 in the middle. The 7 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/rhode-island?utm_source=github&utm_medium=per-diem-jobs-list).
+**8 open in Rhode Island. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.00 and $24.05, with $22.25 in the middle. The 8 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/rhode-island?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Certified Nurse Aide CNA](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | North Smithfield, RI and 30 more |  | Dec 30 |
+| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Providence, RI and 33 more |  | Dec 31 |
+| Benchmark Senior Living | [Per Diem CNA - Assisted Living](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-cna-assisted-living?utm_source=github&utm_medium=per-diem-jobs-list) | Middletown, RI and 1 more |  | Dec 31 |
 | Marquis Health Consulting Services | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/marquis-health-consulting-services/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Providence, RI and 28 more | $16-$28.50/hr | Dec 23 |
+| LifePoint Health | [Certified Nurse Aide CNA](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | North Smithfield, RI and 31 more |  | Dec 20 |
 | Wingate Living | [CNA](https://nursingjobs.now/jobs/wingate-living/cna?utm_source=github&utm_medium=per-diem-jobs-list) | Providence, RI and 3 more | $18.50-$25/hr | Dec 17 |
 | Care New England | [Transport Aide](https://nursingjobs.now/jobs/care-new-england/transport-aide?utm_source=github&utm_medium=per-diem-jobs-list) | Warwick, RI |  | Dec 9 |
-| Innovative Renal Care | [Patient Care Technician II](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician-ii?utm_source=github&utm_medium=per-diem-jobs-list) | Tiverton, RI and 2 more | $19.99-$31.69/hr | Dec 2 |
-| Benchmark Senior Living | [Per Diem CNA - Assisted Living](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-cna-assisted-living?utm_source=github&utm_medium=per-diem-jobs-list) | Middletown, RI and 1 more |  | Nov 29 |
+| Innovative Renal Care | [Patient Care Technician II](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician-ii?utm_source=github&utm_medium=per-diem-jobs-list) | Tiverton, RI and 3 more | $19.99-$31.69/hr | Dec 2 |
 | Benchmark Senior Living | [Per Diem Med Tech/CMT](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-med-tech-cmt?utm_source=github&utm_medium=per-diem-jobs-list) | Middletown, RI |  | Nov 29 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**2 open in Rhode Island. Updated Dec 31, 2026.** The 2 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/rhode-island?utm_source=github&utm_medium=per-diem-jobs-list).
+**2 open in Rhode Island. Updated Jan 1, 2027.** The 2 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/rhode-island?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

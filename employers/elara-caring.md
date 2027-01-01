@@ -5,19 +5,20 @@ description: "Open per diem and PRN jobs at Elara Caring, with the pay each post
 
 # Elara Caring: per diem and PRN jobs (2027)
 
-**22 open per diem and PRN jobs at Elara Caring, from its own job site. Updated Dec 31, 2026.** [Elara Caring on NursingJobs.Now](https://nursingjobs.now/employers/elara-caring?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**23 open per diem and PRN jobs at Elara Caring, from its own job site. Updated Jan 1, 2027.** [Elara Caring on NursingJobs.Now](https://nursingjobs.now/employers/elara-caring?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [PRN RN Home Health](https://nursingjobs.now/jobs/elara-caring/prn-rn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Natchitoches, LA and 7 more |  | Dec 31 |
+| [Registered Nurse RN PRN Home Health](https://nursingjobs.now/jobs/elara-caring/registered-nurse-rn-prn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Houston, TX and 1 more |  | Dec 31 |
 | [Registered Nurse Home Health RN PRN](https://nursingjobs.now/jobs/elara-caring/registered-nurse-home-health-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Worthington, OH and 1 more |  | Dec 30 |
 | [PRN LPN Home Health](https://nursingjobs.now/jobs/elara-caring/prn-lpn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Hammond, LA and 3 more |  | Dec 29 |
 | [Certified Nurses Aide Home Visits PRN](https://nursingjobs.now/jobs/elara-caring/certified-nurses-aide-home-visits-prn?utm_source=github&utm_medium=per-diem-jobs-list) | New Haven, CT and 4 more | $19.00-$20.00/hr | Dec 24 |
 | [Certified Nursing Assistant CNA Home Health PRN](https://nursingjobs.now/jobs/elara-caring/certified-nursing-assistant-cna-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Adrian, MI |  | Dec 23 |
-| [PRN RN Home Health](https://nursingjobs.now/jobs/elara-caring/prn-rn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Natchitoches, LA and 6 more |  | Dec 23 |
 | [Registered Nurse RN Home Health PRN](https://nursingjobs.now/jobs/elara-caring/registered-nurse-rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Winnsboro, LA and 4 more |  | Dec 23 |
 | [Weekend RN PRN Home Health](https://nursingjobs.now/jobs/elara-caring/weekend-rn-prn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Ruston, LA |  | Dec 22 |
 | [Hospice LPN PRN](https://nursingjobs.now/jobs/elara-caring/hospice-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Enid, OK and 1 more |  | Dec 21 |

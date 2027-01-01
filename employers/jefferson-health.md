@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Jefferson Health, with the pay each 
 
 # Jefferson Health: per diem and PRN jobs (2027)
 
-**22 open per diem and PRN jobs at Jefferson Health, from its own job site. Updated Dec 31, 2026.** [Jefferson Health on NursingJobs.Now](https://nursingjobs.now/employers/jefferson-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**21 open per diem and PRN jobs at Jefferson Health, from its own job site. Updated Jan 1, 2027.** [Jefferson Health on NursingJobs.Now](https://nursingjobs.now/employers/jefferson-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -16,7 +16,6 @@ description: "Open per diem and PRN jobs at Jefferson Health, with the pay each 
 | [Patient Care Tech PRN Float ELKINS PARK](https://nursingjobs.now/jobs/jefferson-health/patient-care-tech-prn-float-elkins-park?utm_source=github&utm_medium=per-diem-jobs-list) | Montgomery County, PA |  | Dec 30 |
 | [Registered Nurse Hospital Per Diem Days](https://nursingjobs.now/jobs/jefferson-health/registered-nurse-hospital-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Philadelphia, PA |  | Dec 30 |
 | [Emergency Dept. Registered Nurse RN Flex Per Diem Pocono Creek](https://nursingjobs.now/jobs/jefferson-health/emergency-dept-registered-nurse-rn-flex-per-diem-pocono-creek?utm_source=github&utm_medium=per-diem-jobs-list) | Bartonsville, PA |  | Dec 28 |
-| [Patient Care Tech PRN Days, B-1 Acute Care Elderly](https://nursingjobs.now/jobs/jefferson-health/patient-care-tech-prn-days-b-1-acute-care-elderly?utm_source=github&utm_medium=per-diem-jobs-list) | Philadelphia, PA |  | Dec 28 |
 | [Home Care Registered Nurse Per Diem II](https://nursingjobs.now/jobs/jefferson-health/home-care-registered-nurse-per-diem-ii?utm_source=github&utm_medium=per-diem-jobs-list) | Pottsville, PA |  | Dec 27 |
 | [Patient Transporter - Per Diem](https://nursingjobs.now/jobs/jefferson-health/patient-transporter-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Bethlehem, PA |  | Dec 27 |
 | [Registered Nurse (RN) Emergency Dept. Flex Per Diem - Hellertown](https://nursingjobs.now/jobs/jefferson-health/registered-nurse-rn-emergency-dept-flex-per-diem-hellertown?utm_source=github&utm_medium=per-diem-jobs-list) | Hellertown, PA |  | Dec 27 |

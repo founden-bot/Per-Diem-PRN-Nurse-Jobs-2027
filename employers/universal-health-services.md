@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Universal Health Services, with the 
 
 # Universal Health Services: per diem and PRN jobs (2027)
 
-**55 open per diem and PRN jobs at Universal Health Services, from its own job site. Updated Dec 31, 2026.** [Universal Health Services on NursingJobs.Now](https://nursingjobs.now/employers/universal-health-services?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**54 open per diem and PRN jobs at Universal Health Services, from its own job site. Updated Jan 1, 2027.** [Universal Health Services on NursingJobs.Now](https://nursingjobs.now/employers/universal-health-services?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -39,7 +39,6 @@ description: "Open per diem and PRN jobs at Universal Health Services, with the 
 | [REGISTERED NURSE, Med/Tele Unit - Per Diem Days](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-med-tele-unit-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Sparks, NV | $51.17-$55.24/hr | Dec 11 |
 | [Registered Nurse (RN)- Labor & Delivery](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-labor-delivery?utm_source=github&utm_medium=per-diem-jobs-list) | Las Vegas, NV and 1 more |  | Dec 11 |
 | [Registered Nurse - Behavioral Health](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID and 4 more |  | Dec 11 |
-| [Registered Nurse- PRN](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Colorado Springs, CO and 5 more |  | Dec 11 |
 | [SENIOR ER TECH, Per Diem](https://nursingjobs.now/jobs/universal-health-services/senior-er-tech-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Reno, NV | $21.15-$30.14/hr | Dec 11 |
 | [Nurse Tech - RN Student - Stepdown - PRN](https://nursingjobs.now/jobs/universal-health-services/nurse-tech-rn-student-stepdown-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Enid, OK |  | Dec 10 |
 | [Nurse Tech - RN Student- Med Surg - PRN](https://nursingjobs.now/jobs/universal-health-services/nurse-tech-rn-student-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Enid, OK |  | Dec 10 |
@@ -49,7 +48,7 @@ description: "Open per diem and PRN jobs at Universal Health Services, with the 
 | [Registered Nurse - Emergency Department](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, DC | $37.05-$55.50/hr | Dec 10 |
 | [Registered Nurse - Medical Surgical](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, DC | $50.88/hr | Dec 10 |
 | [Registered Nurse Experienced Labor and Delivery (Per Diem Nights)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-experienced-labor-and-delivery-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Las Vegas, NV | $53.48-$58.01/hr | Dec 10 |
-| [Registered Nurse RN-PRN](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Scottsdale, AZ and 8 more |  | Dec 10 |
+| [Registered Nurse RN-PRN](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, DC and 8 more |  | Dec 10 |
 | [House Supervisor (RN)](https://nursingjobs.now/jobs/universal-health-services/house-supervisor-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, DC | $41.70-$60.93/hr | Dec 9 |
 | [LPN/LVN](https://nursingjobs.now/jobs/universal-health-services/lpn-lvn?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, DE and 8 more |  | Dec 9 |
 | [Registered Nurse (RN)- Behavioral Health PRN](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Murray, KY |  | Dec 9 |

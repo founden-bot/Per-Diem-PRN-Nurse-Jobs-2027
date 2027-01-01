@@ -1,40 +1,42 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Indiana (2027)"
-description: "169 open per diem and PRN jobs in Indiana, at Deaconess Health System, Quality Correctional Care, IU Health and others, with the pay each posting states. Updated every day."
+description: "167 open per diem and PRN jobs in Indiana, at Deaconess Health System, Quality Correctional Care, Union Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Indiana (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New per diem and PRN jobs in Indiana by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=IN&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Fort Wayne](../cities/fort-wayne-in.md) (12), [Evansville](../cities/evansville-in.md) (10), [Indianapolis](../cities/indianapolis-in.md) (10), [Lafayette](../cities/lafayette-in.md) (8), [Newburgh](../cities/newburgh-in.md) (7), [Terre Haute](../cities/terre-haute-in.md) (7), [New Albany](../cities/new-albany-in.md) (5)
+By city: [Fort Wayne](../cities/fort-wayne-in.md) (11), [Evansville](../cities/evansville-in.md) (10), [Indianapolis](../cities/indianapolis-in.md) (10), [Terre Haute](../cities/terre-haute-in.md) (8), [Lafayette](../cities/lafayette-in.md) (7), [Newburgh](../cities/newburgh-in.md) (7), [New Albany](../cities/new-albany-in.md) (5)
 
 ## RNs and LPNs
 
-**116 open in Indiana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $29.07 and $44.00, with $35.99 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/indiana?utm_source=github&utm_medium=per-diem-jobs-list).
+**112 open in Indiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $31.14 and $43.57, with $36.00 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/indiana?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | IU Health | [Registered Nurse - Radiation Oncology - Ambulatory - PRN Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-radiation-oncology-ambulatory-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Bloomington, IN |  | Dec 29 |
 | IU Health | [Registered Nurse - Ambulatory Procedural - OP Infusion - Paoli - PRN Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-op-infusion-paoli-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Paoli, IN |  | Dec 15 |
 | IU Health | [Registered Nurse - Outpatient Infusion (PRN)](https://nursingjobs.now/jobs/iu-health/registered-nurse-outpatient-infusion-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bloomington, IN |  | Dec 3 |
+| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Bremen, IN and 35 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN and 34 more |  | Jan 1 |
+| Recovery Centers of America | [Licensed Practical Nurse](https://nursingjobs.now/jobs/recovery-centers-of-america/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Indianapolis, IN and 1 more |  | Dec 31 |
+| LifePoint Health | [Registered Nurse, Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, IN and 7 more |  | Dec 31 |
+| Luminary Hospice | [PRN Registered Nurse Case Manager](https://nursingjobs.now/jobs/luminary-hospice/prn-registered-nurse-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | South Bend, IN and 9 more |  | Dec 31 |
 | PurposeCare | [Home Health Registered Nurse](https://nursingjobs.now/jobs/purposecare/home-health-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Indianapolis, IN and 3 more |  | Dec 31 |
-| LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Brownsburg, IN and 42 more |  | Dec 30 |
+| Favorite Healthcare Staffing | [Licensed Practical Nurse - Brazil, IN](https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-brazil-in?utm_source=github&utm_medium=per-diem-jobs-list) | Brazil, IN | $37.50/hr | Dec 31 |
+| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, IN and 63 more | $34.95-$84.15/hr | Dec 31 |
+| Powers Health | [Registered Nurse](https://nursingjobs.now/jobs/powers-health/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | East Chicago, IN and 3 more | $33.50-$53.63/hr | Dec 31 |
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Muncie, IN and 137 more |  | Dec 30 |
 | CHS (Community Health Systems) | [Licensed Practical Nurse -Gastroenterology - PRN -Dupont](https://nursingjobs.now/jobs/chs-community-health-systems/licensed-practical-nurse-gastroenterology-prn-dupont?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN |  | Dec 30 |
-| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Bremen, IN and 24 more |  | Dec 30 |
-| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN and 33 more |  | Dec 30 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN and 41 more |  | Dec 30 |
-| LifePoint Health | [Registered Nurse, Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, IN and 5 more |  | Dec 30 |
+| LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Brownsburg, IN and 43 more |  | Dec 30 |
 | CommuniCare Health Services | [PRN Home Health RN Field Nurse](https://nursingjobs.now/jobs/communicare-health-services/prn-home-health-rn-field-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | IN and 3 more |  | Dec 30 |
 | Marion Health | [Staff Registered Nurse](https://nursingjobs.now/jobs/marion-health/staff-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Marion, IN |  | Dec 30 |
-| Parkview Health | [RN PRN](https://nursingjobs.now/jobs/parkview-health/rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN |  | Dec 29 |
 | Marion Health | [Oncology RN](https://nursingjobs.now/jobs/marion-health/oncology-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Marion, IN |  | Dec 29 |
-| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, IN and 62 more | $34.95-$84.15/hr | Dec 29 |
 | Premise Health | [Licensed Practical Nurse](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Columbus, IN and 11 more |  | Dec 29 |
 | Life Care Centers of America | [MDS Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-coordinator-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN and 29 more |  | Dec 28 |
 | Deaconess Health System | [PRN Registered Nurse - Endoscopy (RN)](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-endoscopy-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Newburgh, IN and 1 more |  | Dec 28 |
@@ -43,18 +45,15 @@ By city: [Fort Wayne](../cities/fort-wayne-in.md) (12), [Evansville](../cities/e
 | Enliven Home Infusion Specialists Colorado | [Home Infusion Registered Nurse (RN)](https://nursingjobs.now/jobs/enliven-home-infusion-specialists-colorado/home-infusion-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Westfield, IN and 15 more | $50-$55/hr | Dec 26 |
 | PurposeCare | [Registered Nurse (RN)](https://nursingjobs.now/jobs/purposecare/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Granger, IN and 4 more |  | Dec 25 |
 | Deaconess Health System | [PRN Registered Nurse - MSICU](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-msicu?utm_source=github&utm_medium=per-diem-jobs-list) | Newburgh, IN |  | Dec 24 |
-| Recovery Centers of America | [Licensed Practical Nurse](https://nursingjobs.now/jobs/recovery-centers-of-america/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Indianapolis, IN and 1 more |  | Dec 23 |
 | Deaconess Health System | [PRN Clinic RN- Behavioral Health](https://nursingjobs.now/jobs/deaconess-health-system/prn-clinic-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Evansville, IN |  | Dec 23 |
 | IU Health | [Registered Nurse - Ambulatory Procedural - Urgent Care Avon - PRN Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-urgent-care-avon-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Avon, IN |  | Dec 23 |
 | Theracare | [RN / LPN - Nurse (PRN)](https://nursingjobs.now/jobs/theracare/rn-lpn-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mooresville, Indiana |  | Dec 23 |
 | Powers Health | [RN Fellow](https://nursingjobs.now/jobs/powers-health/rn-fellow?utm_source=github&utm_medium=per-diem-jobs-list) | Munster, IN and 2 more | $18-$26.50/hr | Dec 23 |
 | CHS (Community Health Systems) | [RN Med/Surg PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN and 2 more |  | Dec 22 |
-| Luminary Hospice | [PRN Registered Nurse Case Manager](https://nursingjobs.now/jobs/luminary-hospice/prn-registered-nurse-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | South Bend, IN and 7 more |  | Dec 22 |
 | Recovery Centers of America | [Registered Nurse](https://nursingjobs.now/jobs/recovery-centers-of-america/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Indianapolis, IN and 7 more |  | Dec 22 |
 | Deaconess Health System | [PRN Registered Nurse - Surgical Medical](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-surgical-medical?utm_source=github&utm_medium=per-diem-jobs-list) | Evansville, IN |  | Dec 22 |
 | Union Health | [RN-UHR Behavioral Health 4W](https://nursingjobs.now/jobs/union-health/rn-uhr-behavioral-health-4w?utm_source=github&utm_medium=per-diem-jobs-list) | Terre Haute, IN |  | Dec 22 |
 | CHS (Community Health Systems) | [RN Inpatient Rehab PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-inpatient-rehab-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Valparaiso, IN |  | Dec 21 |
-| LifePoint Health | [Registered Nurse, Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Greenwood, IN and 6 more |  | Dec 21 |
 | Deaconess Health System | [PRN Registered Nurse - Same Day Surgery (RN)](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-same-day-surgery-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Newburgh, IN |  | Dec 21 |
 | Elara Caring | [PRN Hospice Registered Nurse](https://nursingjobs.now/jobs/elara-caring/prn-hospice-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN and 5 more |  | Dec 21 |
 | Deaconess Health System | [Clinic Office Assistant; RN, LPN, CMA/RMA (PRN)](https://nursingjobs.now/jobs/deaconess-health-system/clinic-office-assistant-rn-lpn-cma-rma-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Princeton, IN | $19.52-$27.33/hr | Dec 20 |
@@ -62,7 +61,7 @@ By city: [Fort Wayne](../cities/fort-wayne-in.md) (12), [Evansville](../cities/e
 | Deaconess Health System | [PRN Registered Nurse - Emergency Department (RN)](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-emergency-department-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Jasper, IN and 2 more |  | Dec 20 |
 | Deaconess Health System | [PRN Registered Nurse - Emergency Dept - (RN)](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-emergency-dept-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Princeton, IN |  | Dec 20 |
 | Deaconess Health System | [PRN Registered Nurse - Emergency Room (RN)](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-emergency-room-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Evansville, IN |  | Dec 20 |
-| LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Greenwood, IN and 24 more |  | Dec 20 |
+| LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Greenwood, IN and 23 more |  | Dec 20 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): Rehab](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-rehab?utm_source=github&utm_medium=per-diem-jobs-list) | Indianapolis, IN and 9 more | $1,986-$2,582/wk | Dec 18 |
 | Medcor | [EMT, Paramedic, or LPN (Clinic) PRN](https://nursingjobs.now/jobs/medcor/emt-paramedic-or-lpn-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Pendleton, IN |  | Dec 17 |
 | Good Samaritan Hospital (Vincennes) | [Staff Nurse- Surgical Unit, PRN](https://nursingjobs.now/jobs/good-samaritan-hospital-vincennes/staff-nurse-surgical-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | IN |  | Dec 17 |
@@ -79,10 +78,8 @@ By city: [Fort Wayne](../cities/fort-wayne-in.md) (12), [Evansville](../cities/e
 | Quality Correctional Care | [LPN / RN PRN Days or Nights](https://nursingjobs.now/jobs/quality-correctional-care/lpn-rn-prn-days-or-nights?utm_source=github&utm_medium=per-diem-jobs-list) | South Bend, IN and 1 more | $32-$48/hr | Dec 17 |
 | Union Health | [RN-Observation Unit](https://nursingjobs.now/jobs/union-health/rn-observation-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Terre Haute, IN |  | Dec 17 |
 | Universal Health Services | [RN](https://nursingjobs.now/jobs/universal-health-services/rn?utm_source=github&utm_medium=per-diem-jobs-list) | Bloomington, IN and 8 more |  | Dec 16 |
-| Beacon Health System | [Registered Nurse, IV Therapy, PRN](https://nursingjobs.now/jobs/beacon-health-system/registered-nurse-iv-therapy-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Elkhart, IN |  | Dec 16 |
 | CommonSpirit Health | [LPN Home Health](https://nursingjobs.now/jobs/commonspirit-health/lpn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Richmond, IN and 6 more | $24.27-$38/hr | Dec 16 |
 | Enhabit Home Health & Hospice | [Registered Nurse (RN) - Hospice - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/registered-nurse-rn-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Evansville, IN and 36 more |  | Dec 16 |
-| Metro Infectious Disease Consultants | [Infusion Registered Nurse (PRN)](https://nursingjobs.now/jobs/metro-infectious-disease-consultants/infusion-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, IN and 1 more | $50-$60/hr | Dec 16 |
 | CommonSpirit Health | [RN Home Health](https://nursingjobs.now/jobs/commonspirit-health/rn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Indianapolis, IN and 17 more | $35.01-$74.67/hr | Dec 15 |
 | Goshen Health | [Medical Assistant/ LPN](https://nursingjobs.now/jobs/goshen-health/medical-assistant-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Goshen, IN and 1 more |  | Dec 15 |
 | Goshen Health | [Registered Nurse, Float](https://nursingjobs.now/jobs/goshen-health/registered-nurse-float?utm_source=github&utm_medium=per-diem-jobs-list) | Goshen, IN |  | Dec 15 |
@@ -99,30 +96,33 @@ By city: [Fort Wayne](../cities/fort-wayne-in.md) (12), [Evansville](../cities/e
 | DaVita | [Registered Nurse PRN](https://nursingjobs.now/jobs/davita/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | North Vernon, IN and 1 more |  | Dec 8 |
 | Acadia Healthcare | [RN PRN Admissions - Intake Behavioral Health](https://nursingjobs.now/jobs/acadia-healthcare/rn-prn-admissions-intake-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN |  | Dec 7 |
 | LifePoint Health | [Licensed Practical Nurse/Licensed Vocational Nurse, Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-licensed-vocational-nurse-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Greenwood, IN and 2 more |  | Dec 7 |
+| Powers Health | [LPN - Clinic, Occupational Health](https://nursingjobs.now/jobs/powers-health/lpn-clinic-occupational-health?utm_source=github&utm_medium=per-diem-jobs-list) | Gary, IN | $22.29-$31.68/hr | Dec 7 |
+| Powers Health | [Occ Health Nurse - Clinic](https://nursingjobs.now/jobs/powers-health/occ-health-nurse-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | Gary, IN | $28.35-$41.73/hr | Dec 7 |
+| Union Health | [LPN-Surgical-Oncology 3ec](https://nursingjobs.now/jobs/union-health/lpn-surgical-oncology-3ec?utm_source=github&utm_medium=per-diem-jobs-list) | Terre Haute, IN |  | Dec 4 |
 
 ## Nursing assistants and technicians
 
-**36 open in Indiana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.00 and $24.00, with $22.00 in the middle. The 36 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/indiana?utm_source=github&utm_medium=per-diem-jobs-list).
+**37 open in Indiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.00 and $24.00, with $22.00 in the middle. The 37 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/indiana?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Michigan City, IN and 141 more |  | Dec 31 |
+| CHS (Community Health Systems) | [Patient Care Technician - Med/Surg - PRN Nights](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-med-surg-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN |  | Dec 31 |
 | IU Health | [Patient Transporter-PRN-Arnett Hospital](https://nursingjobs.now/jobs/iu-health/patient-transporter-prn-arnett-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, IN |  | Dec 30 |
 | Deaconess Health System | [PRN Patient Care Technician - Post Anesthesia Care Unit (PACU)](https://nursingjobs.now/jobs/deaconess-health-system/prn-patient-care-technician-post-anesthesia-care-unit-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Newburgh, IN |  | Dec 30 |
 | Life Care Centers of America | [Certified Medication Aide (CMA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-medication-aide-cma?utm_source=github&utm_medium=per-diem-jobs-list) | Lagrange, IN and 7 more |  | Dec 29 |
 | Good Samaritan Hospital (Vincennes) | [Patient Care Technician - Rehab Nursing, PRN](https://nursingjobs.now/jobs/good-samaritan-hospital-vincennes/patient-care-technician-rehab-nursing-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Vincennes, IN |  | Dec 29 |
+| Union Health | [Patient Sitter PRN-Emergency Room](https://nursingjobs.now/jobs/union-health/patient-sitter-prn-emergency-room?utm_source=github&utm_medium=per-diem-jobs-list) | Terre Haute, IN |  | Dec 29 |
 | Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=per-diem-jobs-list) | Rensselaer, IN and 19 more |  | Dec 28 |
 | LakeHouse Senior Living | [Medication Technician (Must have Indiana QMA License) PRN - New Albany, IN](https://nursingjobs.now/jobs/lakehouse-senior-living/medication-technician-must-have-indiana-qma-license-prn-new-albany-in?utm_source=github&utm_medium=per-diem-jobs-list) | New Albany, IN |  | Dec 25 |
 | Deaconess Health System | [PRN Patient Safety Attendant - Resource Team (PSA)](https://nursingjobs.now/jobs/deaconess-health-system/prn-patient-safety-attendant-resource-team-psa?utm_source=github&utm_medium=per-diem-jobs-list) | Evansville, IN |  | Dec 25 |
 | Deaconess Health System | [PRN Patient Care Technician - Resource Team (PCT)](https://nursingjobs.now/jobs/deaconess-health-system/prn-patient-care-technician-resource-team-pct?utm_source=github&utm_medium=per-diem-jobs-list) | Evansville, IN |  | Dec 24 |
 | Affinity Hospice Management | [Hospice CNA](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Indianapolis, IN and 9 more |  | Dec 24 |
 | Theracare | [CNA - Certified Nursing Assistant (PRN)](https://nursingjobs.now/jobs/theracare/cna-certified-nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Culver, Indiana |  | Dec 22 |
-| Union Health | [Patient Care Technician PRN-Telemetry 2ea](https://nursingjobs.now/jobs/union-health/patient-care-technician-prn-telemetry-2ea?utm_source=github&utm_medium=per-diem-jobs-list) | Terre Haute, IN |  | Dec 22 |
 | CHS (Community Health Systems) | [Student Nurse Intern PRN House Rotation](https://nursingjobs.now/jobs/chs-community-health-systems/student-nurse-intern-prn-house-rotation?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN |  | Dec 21 |
 | Aegis Therapies | [CNA Restorative - PRN](https://nursingjobs.now/jobs/aegis-therapies/cna-restorative-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mishawaka, IN and 24 more |  | Dec 21 |
 | Deaconess Health System | [PRN Patient Care Technician - Surgery Oncology (PCT)](https://nursingjobs.now/jobs/deaconess-health-system/prn-patient-care-technician-surgery-oncology-pct?utm_source=github&utm_medium=per-diem-jobs-list) | Newburgh, IN |  | Dec 20 |
 | IU Health | [Patient Care Technician Adult Cardiac Progressive Care Unit PRN - Ball Memorial](https://nursingjobs.now/jobs/iu-health/patient-care-technician-adult-cardiac-progressive-care-unit-prn-ball-memorial?utm_source=github&utm_medium=per-diem-jobs-list) | Muncie, IN |  | Dec 18 |
-| Villas of Holly Brook | [Certified Nursing Assistant](https://nursingjobs.now/jobs/villas-of-holly-brook/certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Brazil, IN and 2 more |  | Dec 18 |
 | Marion Health | [Unit Secretary/Sitter](https://nursingjobs.now/jobs/marion-health/unit-secretary-sitter?utm_source=github&utm_medium=per-diem-jobs-list) | Marion, IN |  | Dec 18 |
 | PurposeCare | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/purposecare/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Granger, IN |  | Dec 17 |
 | Marion Health | [Patient Care Technician](https://nursingjobs.now/jobs/marion-health/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Marion, IN |  | Dec 17 |
@@ -135,29 +135,31 @@ By city: [Fort Wayne](../cities/fort-wayne-in.md) (12), [Evansville](../cities/e
 | Harrison County Hospital | [CNA MS/TCU, PRN Days](https://nursingjobs.now/jobs/harrison-county-hospital/cna-ms-tcu-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Corydon, IN |  | Dec 9 |
 | Good Samaritan Hospital (Vincennes) | [Patient Care Technician - Surgical Unit, PRN](https://nursingjobs.now/jobs/good-samaritan-hospital-vincennes/patient-care-technician-surgical-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | IN |  | Dec 7 |
 | Ambassador Healthcare | [Transporter](https://nursingjobs.now/jobs/ambassador-healthcare/transporter?utm_source=github&utm_medium=per-diem-jobs-list) | Centerville, IN |  | Dec 4 |
-| Innovative Renal Care | [Patient Care Technician II](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician-ii?utm_source=github&utm_medium=per-diem-jobs-list) | Valparaiso, IN and 2 more | $19.99-$31.69/hr | Dec 2 |
+| Innovative Renal Care | [Patient Care Technician II](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician-ii?utm_source=github&utm_medium=per-diem-jobs-list) | Valparaiso, IN and 3 more | $19.99-$31.69/hr | Dec 2 |
 | Cedarhurst | [PRN Qualified Medication Aide (QMA)](https://nursingjobs.now/jobs/cedarhurst/prn-qualified-medication-aide-qma?utm_source=github&utm_medium=per-diem-jobs-list) | Warsaw, IN | $20-$24/hr | Dec 1 |
 | Aegis Therapies | [CNA Restorative Aide - PRN](https://nursingjobs.now/jobs/aegis-therapies/cna-restorative-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Richmond, IN |  | Dec 1 |
 | Silver Memories Health Care | [Qualified Medication Aide (QMA)](https://nursingjobs.now/jobs/silver-memories-health-care/qualified-medication-aide-qma?utm_source=github&utm_medium=per-diem-jobs-list) | Versailles, IN |  | Nov 28 |
 | Baptist Health (Kentucky) | [Transporter PRN](https://nursingjobs.now/jobs/baptist-health-kentucky/transporter-prn?utm_source=github&utm_medium=per-diem-jobs-list) | New Albany, IN |  | Nov 25 |
 | Silver Memories Health Care | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/silver-memories-health-care/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Versailles, IN |  | Nov 22 |
+| Villas of Holly Brook | [Certified Nursing Assistant](https://nursingjobs.now/jobs/villas-of-holly-brook/certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Brazil, IN and 1 more |  | Nov 20 |
 | New Harmony Health Care Center | [Certified Nursing Assistant CNA PRN](https://nursingjobs.now/jobs/new-harmony-health-care-center/certified-nursing-assistant-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | New Harmony, IN | $20-$22/hr | Nov 19 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**17 open in Indiana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $63.75 and $77.13, with $68.00 in the middle. The 17 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/indiana?utm_source=github&utm_medium=per-diem-jobs-list).
+**18 open in Indiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $63.75 and $77.13, with $68.00 in the middle. The 18 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/indiana?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, IN and 25 more |  | Dec 30 |
 | Proactive MD | [PRN Family Nurse Practitioner](https://nursingjobs.now/jobs/proactive-md/prn-family-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Jeffersonville, IN and 1 more | $79/hr | Dec 28 |
+| Affinity Hospice Management | [Hospice Nurse Practitioner NP prn](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-nurse-practitioner-np-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Indianapolis, IN and 1 more |  | Dec 26 |
 | Marathon Health | [PRN NP](https://nursingjobs.now/jobs/marathon-health/prn-np?utm_source=github&utm_medium=per-diem-jobs-list) | Seymour, IN and 9 more | $52-$91/hr | Dec 22 |
 | Trinity Health | [Neonatal Nurse Practitioner (Per-Diem) - Saint Joseph Mishawaka Medical Center](https://nursingjobs.now/jobs/trinity-health/neonatal-nurse-practitioner-per-diem-saint-joseph-mishawaka-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Mishawaka, IN |  | Dec 22 |
 | Vituity | [CRNA - Independent Contractor - Anesthesiology - Saint Joseph Plymouth Medical Center](https://nursingjobs.now/jobs/vituity/crna-independent-contractor-anesthesiology-saint-joseph-plymouth-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Plymouth, IN |  | Dec 21 |
 | Metro Infectious Disease Consultants | [Infusion Nurse Practitioner (PRN)](https://nursingjobs.now/jobs/metro-infectious-disease-consultants/infusion-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, IN and 3 more | $80/hr | Dec 18 |
+| WoundGen | [Nurse Practitioner](https://nursingjobs.now/jobs/woundgen/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Gary, IN | $800-$1,000/day | Dec 17 |
 | Vituity | [Nurse Practitioner or Physician Assistant - Emergency Medicine - Schneck Medical Center](https://nursingjobs.now/jobs/vituity/nurse-practitioner-or-physician-assistant-emergency-medicine-schneck-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Seymour, IN |  | Dec 17 |
 | Fast Pace Health | [PRN - Family Nurse Practitioner](https://nursingjobs.now/jobs/fast-pace-health/prn-family-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | New Castle, IN and 13 more |  | Dec 16 |
-| Affinity Hospice Management | [Hospice Nurse Practitioner NP prn](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-nurse-practitioner-np-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Indianapolis, IN and 1 more |  | Dec 16 |
 | Elara Caring | [PRN Hospice Nurse Practitioner](https://nursingjobs.now/jobs/elara-caring/prn-hospice-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Terre Haute, IN and 1 more |  | Dec 16 |
 | Marathon Health | [PRN Nurse Practitioner](https://nursingjobs.now/jobs/marathon-health/prn-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Kokomo, IN and 31 more | $52-$77/hr | Dec 11 |
 | Recovery Centers of America | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/recovery-centers-of-america/psychiatric-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Indianapolis, IN and 1 more |  | Dec 9 |

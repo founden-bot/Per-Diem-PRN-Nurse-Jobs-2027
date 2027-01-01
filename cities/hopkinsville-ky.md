@@ -5,9 +5,9 @@ description: "7 open per diem and PRN jobs in Hopkinsville, Kentucky, with the p
 
 # Per Diem and PRN Nurse Jobs in Hopkinsville, KY (2027)
 
-**7 open per diem and PRN jobs in Hopkinsville, KY, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Kentucky, with filters](https://nursingjobs.now/prn-jobs/kentucky?utm_source=github&utm_medium=per-diem-jobs-list).
+**7 open per diem and PRN jobs in Hopkinsville, KY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Kentucky, with filters](https://nursingjobs.now/prn-jobs/kentucky?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Kentucky](../states/kentucky.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=KY&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 

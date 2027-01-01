@@ -1,18 +1,19 @@
 ---
 title: "Per Diem (PRN) Peds Nurse Jobs (2027)"
-description: "13 open jobs whose title says Peds nurse, with the place and the pay each posting states. Updated every day."
+description: "14 open jobs whose title says Peds nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Peds Nurse Jobs (2027)
 
-**13 open jobs whose title names this work, in 9 states and Washington, DC. Updated Dec 31, 2026.**
+**14 open jobs whose title names this work, in 10 states and Washington, DC. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Peds nurse pay, state by state](https://nursingjobs.now/salaries/pediatric-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| RWJBarnabas Health | [Registered Nurse (RN) Pediatric Unit Per Diem Day](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-pediatric-unit-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, NJ | $49.28-$67.04/hr | Dec 23 |
 | Cleveland Clinic | [RN PRN Pediatrics](https://nursingjobs.now/jobs/cleveland-clinic/rn-prn-pediatrics?utm_source=github&utm_medium=per-diem-jobs-list) | Cleveland, OH |  | Dec 30 |
 | Affirmed Home Care | [Pediatric Registered Nurse (RN) - Per Diem](https://nursingjobs.now/jobs/affirmed-home-care/pediatric-registered-nurse-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Somers, CT and 2 more | $40-$50/hr | Dec 29 |
 | MUSC Health | [Registered Nurse II (PRN) - Pediatric Afterhours and Specialty Clinic (North Charleston)](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-prn-pediatric-afterhours-and-specialty-clinic-north-charleston?utm_source=github&utm_medium=per-diem-jobs-list) | North Charleston, SC |  | Dec 29 |

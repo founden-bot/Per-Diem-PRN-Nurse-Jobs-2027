@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Adventist Health, with the pay each 
 
 # Adventist Health: per diem and PRN jobs (2027)
 
-**23 open per diem and PRN jobs at Adventist Health, from its own job site. Updated Dec 31, 2026.** [Adventist Health on NursingJobs.Now](https://nursingjobs.now/employers/adventist-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**22 open per diem and PRN jobs at Adventist Health, from its own job site. Updated Jan 1, 2027.** [Adventist Health on NursingJobs.Now](https://nursingjobs.now/employers/adventist-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -16,10 +16,10 @@ description: "Open per diem and PRN jobs at Adventist Health, with the pay each 
 | [Patient Care Technician, Variable Shift, Per Diem](https://nursingjobs.now/jobs/adventist-health/patient-care-technician-variable-shift-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Willits, CA | $25-$29.56/hr | Dec 31 |
 | [RN - Outpatient Surgery (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-outpatient-surgery-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bakersfield, CA | $49.60-$73.64/hr | Dec 31 |
 | [RN, First Assistant (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-first-assistant-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bakersfield, CA | $62.83-$86.18/hr | Dec 31 |
+| [RN, Obstetrics Acute (Per Diem, Variable Shift)](https://nursingjobs.now/jobs/adventist-health/rn-obstetrics-acute-per-diem-variable-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Hanford, CA and 1 more | $49.60-$73.67/hr | Dec 31 |
 | [ED Technician, Per Diem, Variable Shift](https://nursingjobs.now/jobs/adventist-health/ed-technician-per-diem-variable-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Simi Valley, CA and 1 more | $25-$31.36/hr | Dec 30 |
 | [RN Emergency Department (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-emergency-department-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Reedley, CA and 2 more | $49.60-$110.29/hr | Dec 30 |
 | [RN Emergency Department (Per Diem, Night Shift)](https://nursingjobs.now/jobs/adventist-health/rn-emergency-department-per-diem-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Tulare, CA and 3 more | $49.60-$73.64/hr | Dec 30 |
-| [RN Med/Surg Acute 1 (Per Diem, Night Shift)](https://nursingjobs.now/jobs/adventist-health/rn-med-surg-acute-1-per-diem-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Tulare, CA | $49.60-$73.64/hr | Dec 30 |
 | [RN, Med/Surg (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-med-surg-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Tehachapi, CA and 1 more | $49.60-$99.90/hr | Dec 30 |
 | [RN - Labor and Delivery (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-labor-and-delivery-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bakersfield, CA | $49.60-$73.64/hr | Dec 29 |
 | [RN Nurse Lead, Med Surg, Per Diem Day](https://nursingjobs.now/jobs/adventist-health/rn-nurse-lead-med-surg-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Sonora, CA | $59.23-$81.24/hr | Dec 28 |
@@ -35,4 +35,3 @@ description: "Open per diem and PRN jobs at Adventist Health, with the pay each 
 | [RN, House Supervisor (AHCG) Per Diem, Variable](https://nursingjobs.now/jobs/adventist-health/rn-house-supervisor-ahcg-per-diem-variable?utm_source=github&utm_medium=per-diem-jobs-list) | The Dalles, OR | $55.77-$83.59/hr | Dec 14 |
 | [RN (ONA) Medical ICU, Per Diem, Variable](https://nursingjobs.now/jobs/adventist-health/rn-ona-medical-icu-per-diem-variable?utm_source=github&utm_medium=per-diem-jobs-list) | The Dalles, OR | $53.01-$78.20/hr | Dec 4 |
 | [Unit Associate/Nursing Assistant/Monitor Technician Academy, Per Diem, Nights](https://nursingjobs.now/jobs/adventist-health/unit-associate-nursing-assistant-monitor-technician-academy-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Kailua, HI | $23.37-$30.49/hr | Dec 3 |
-| [CNA, Float Per Diem, Day Shift](https://nursingjobs.now/jobs/adventist-health/cna-float-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Glendale, CA | $25-$29.56/hr | Nov 17 |

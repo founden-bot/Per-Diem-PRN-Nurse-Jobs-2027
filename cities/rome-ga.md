@@ -1,18 +1,19 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Rome, GA (2027)"
-description: "6 open per diem and PRN jobs in Rome, Georgia, with the pay each posting states. Updated every day."
+description: "7 open per diem and PRN jobs in Rome, Georgia, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Rome, GA (2027)
 
-**6 open per diem and PRN jobs in Rome, GA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Georgia, with filters](https://nursingjobs.now/prn-jobs/georgia?utm_source=github&utm_medium=per-diem-jobs-list).
+**7 open per diem and PRN jobs in Rome, GA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Georgia, with filters](https://nursingjobs.now/prn-jobs/georgia?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Georgia](../states/georgia.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=GA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 1 |
 | Interim HealthCare - Knaus Organization | [PRN Registered Nurse (RN)](https://nursingjobs.now/jobs/interim-healthcare-knaus-organization/prn-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | $75/assessment | Dec 30 |
 | Interim HealthCare of Northwest Georgia | [PRN Registered Nurse (RN)](https://nursingjobs.now/jobs/interim-healthcare-of-northwest-georgia/prn-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | $75/assessment | Dec 30 |
 | Humana | [Home Health Registered Nurse PRN](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $69,500-$138,100/yr | Dec 29 |

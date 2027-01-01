@@ -1,19 +1,20 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Tulsa, OK (2027)"
-description: "15 open per diem and PRN jobs in Tulsa, Oklahoma, with the pay each posting states. Updated every day."
+description: "16 open per diem and PRN jobs in Tulsa, Oklahoma, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Tulsa, OK (2027)
 
-**15 open per diem and PRN jobs in Tulsa, OK, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Oklahoma, with filters](https://nursingjobs.now/prn-jobs/oklahoma?utm_source=github&utm_medium=per-diem-jobs-list).
+**16 open per diem and PRN jobs in Tulsa, OK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Oklahoma, with filters](https://nursingjobs.now/prn-jobs/oklahoma?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Oklahoma](../states/oklahoma.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=OK&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | UnitedHealth Group | [RN Hospice PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $75,620-$113,430/yr | Dec 23 |
+| Nursa | [Per Diem Licensed Practical Nurse LPN - Assisted Living $36.64 per hour - Tulsa, OK](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-assisted-living-36-64-per-hour-tulsa-ok?utm_source=github&utm_medium=per-diem-jobs-list) | $36.64/hr | Dec 29 |
 | Ennoble Care | [Per Diem Hospice RN(Tulsa, OK)](https://nursingjobs.now/jobs/ennoble-care/per-diem-hospice-rn-tulsa-ok?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 18 |
 | Malone Healthcare | [Registered Nurse - 4544 (PRN - Night)](https://nursingjobs.now/jobs/malone-healthcare/registered-nurse-4544-prn-night?utm_source=github&utm_medium=per-diem-jobs-list) | $1,615/wk | Dec 18 |
 | Ennoble Care | [Certified Nursing Assistant (Tulsa, OK) - Per Diem](https://nursingjobs.now/jobs/ennoble-care/certified-nursing-assistant-tulsa-ok-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $16.00/hr | Dec 16 |

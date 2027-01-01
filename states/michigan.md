@@ -1,30 +1,36 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Michigan (2027)"
-description: "146 open per diem and PRN jobs in Michigan, at Corewell Health, LifePoint Health, Munson Healthcare and others, with the pay each posting states. Updated every day."
+description: "141 open per diem and PRN jobs in Michigan, at Corewell Health, LifePoint Health, Munson Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Michigan (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New per diem and PRN jobs in Michigan by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MI&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Adrian](../cities/adrian-mi.md) (5), [Grand Rapids](../cities/grand-rapids-mi.md) (5), [Hancock](../cities/hancock-mi.md) (5), [St. Joseph](../cities/st-joseph-mi.md) (5)
+By city: [Lansing](../cities/lansing-mi.md) (6), [Adrian](../cities/adrian-mi.md) (5), [Grand Rapids](../cities/grand-rapids-mi.md) (5), [Hancock](../cities/hancock-mi.md) (5), [Marquette](../cities/marquette-mi.md) (5), [St. Joseph](../cities/st-joseph-mi.md) (5)
 
 ## RNs and LPNs
 
-**105 open in Michigan. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $38.71 and $50.85, with $42.84 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/michigan?utm_source=github&utm_medium=per-diem-jobs-list).
+**99 open in Michigan. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.94 and $50.85, with $42.84 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/michigan?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifePoint Health | [Registered Nurse (RN) - Medical/Surgical (PRN)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Ishpeming, MI and 6 more |  | Dec 31 |
+| LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Marquette, MI and 37 more |  | Dec 31 |
+| LifePoint Health | [Registered Nurse (RN) - Dialysis](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) | Hancock, MI and 2 more |  | Dec 31 |
+| LifePoint Health | [Registered Nurse (RN), ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Marquette, MI and 33 more |  | Dec 31 |
+| RestorixHealth | [Wound Care Nurse - RN - PRN](https://nursingjobs.now/jobs/restorixhealth/wound-care-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Allegan, MI and 8 more |  | Dec 31 |
+| AdvisaCare | [Per Diem Hospice Registered Nurse](https://nursingjobs.now/jobs/advisacare/per-diem-hospice-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Port Huron, MI and 2 more |  | Dec 31 |
+| Humana | [Home Health Licensed Practical Nurse, Per Diem](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Muskegon, MI and 7 more | $53,000-$73,000/yr | Dec 31 |
+| UnitedHealth Group | [Hospice Registered Nurse - PRN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Escanaba, MI and 4 more | $21.70-$62.05/hr | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) House Supervisor PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-house-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Marquette, MI and 5 more |  | Dec 30 |
-| LifePoint Health | [Registered Nurse (RN) Dialysis](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) | Hancock, MI and 1 more |  | Dec 30 |
 | Munson Healthcare | [PRN Registered Nurse - PACU](https://nursingjobs.now/jobs/munson-healthcare/prn-registered-nurse-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Cadillac, Michigan |  | Dec 30 |
-| VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | West Olive, MI and 32 more |  | Dec 30 |
-| LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Marquette, MI and 36 more |  | Dec 30 |
-| RestorixHealth | [Wound Care Nurse - RN - PRN](https://nursingjobs.now/jobs/restorixhealth/wound-care-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Allegan, MI and 8 more |  | Dec 30 |
+| Innovative Renal Care | [Registered Nurse](https://nursingjobs.now/jobs/innovative-renal-care/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Detroit, MI and 36 more |  | Dec 30 |
+| VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | West Olive, MI and 33 more |  | Dec 30 |
 | Compassus | [Home Health Registered Nurse - PRN](https://nursingjobs.now/jobs/compassus/home-health-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Tawas City, MI and 3 more |  | Dec 30 |
 | AdvisaCare | [Per Diem Infusion Registered Nurse](https://nursingjobs.now/jobs/advisacare/per-diem-infusion-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Muskegon, Michigan |  | Dec 30 |
 | Corewell Health | [RN Behavioral Health PRN](https://nursingjobs.now/jobs/corewell-health/rn-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Joseph, MI |  | Dec 30 |
@@ -35,19 +41,16 @@ By city: [Adrian](../cities/adrian-mi.md) (5), [Grand Rapids](../cities/grand-ra
 | Compassus | [Hospice Registered Nurse Case Manager PRN](https://nursingjobs.now/jobs/compassus/hospice-registered-nurse-case-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | West Branch, MI and 5 more |  | Dec 28 |
 | Corewell Health | [RN Emergency Department PRN](https://nursingjobs.now/jobs/corewell-health/rn-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Joseph, MI and 1 more |  | Dec 28 |
 | PurposeCare | [Registered Nurse (RN)](https://nursingjobs.now/jobs/purposecare/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Niles, MI and 4 more |  | Dec 25 |
-| AdvisaCare | [Per Diem Hospice Registered Nurse](https://nursingjobs.now/jobs/advisacare/per-diem-hospice-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Port Huron, MI and 2 more |  | Dec 24 |
-| VitalCore Health Strategies | [Registered Nurse (RN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Rapids, MI and 41 more |  | Dec 23 |
+| VitalCore Health Strategies | [Registered Nurse (RN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Rapids, MI and 40 more |  | Dec 23 |
 | VitalCore Health Strategies | [Licensed Practical Nurse](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Muskegon, MI and 14 more |  | Dec 23 |
 | Beacon Health System | [Nursing Intern 2 KAL](https://nursingjobs.now/jobs/beacon-health-system/nursing-intern-2-kal?utm_source=github&utm_medium=per-diem-jobs-list) | Kalamazoo, MI |  | Dec 23 |
 | Elara Caring | [Registered Nurse RN Home Health PRN](https://nursingjobs.now/jobs/elara-caring/registered-nurse-rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Rapids, MI and 4 more |  | Dec 23 |
 | LifePoint Health | [Registered Nurse (RN) OB PRN Temporary Need](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-ob-prn-temporary-need?utm_source=github&utm_medium=per-diem-jobs-list) | Hancock, MI |  | Dec 22 |
-| Crossover Health | [PRN / As Needed LPN](https://nursingjobs.now/jobs/crossover-health/prn-as-needed-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Westland, MI |  | Dec 22 |
 | Atrium Centers | [RN/LPN](https://nursingjobs.now/jobs/atrium-centers/rn-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Ironwood, MI and 2 more |  | Dec 22 |
 | Corewell Health | [RN Care Coordinator PRN](https://nursingjobs.now/jobs/corewell-health/rn-care-coordinator-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Grosse Pointe, MI |  | Dec 22 |
 | Healogics | [Licensed Practical Nurse (LPN) - PRN](https://nursingjobs.now/jobs/healogics/licensed-practical-nurse-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Midland, MI and 6 more |  | Dec 22 |
 | Trinity Health | [Radiation Oncology RN contingent](https://nursingjobs.now/jobs/trinity-health/radiation-oncology-rn-contingent?utm_source=github&utm_medium=per-diem-jobs-list) | Pontiac, MI |  | Dec 22 |
 | University of Michigan Health-Sparrow | [SHCC-Home Care Nurse](https://nursingjobs.now/jobs/university-of-michigan-health-sparrow/shcc-home-care-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Lansing, MI |  | Dec 22 |
-| LifePoint Health | [Registered Nurse (RN) Medical-Surgical PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Ishpeming, MI and 5 more |  | Dec 21 |
 | VitalCore Health Strategies | [Licensed Practical Nurse (LPN) for PRN](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn-for-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Joseph, MI |  | Dec 21 |
 | Elara Caring | [Hospice Registered Nurse - PRN](https://nursingjobs.now/jobs/elara-caring/hospice-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Ledge, MI and 6 more |  | Dec 21 |
 | Mary Free Bed Rehabilitation Hospital | [LPN - Resource/PRN (Nights)](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/lpn-resource-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Saginaw, MI |  | Dec 19 |
@@ -57,10 +60,8 @@ By city: [Adrian](../cities/adrian-mi.md) (5), [Grand Rapids](../cities/grand-ra
 | Munson Healthcare | [PRN Registered Nurse (RN) or Licensed Practical Nurse (LPN) - Long Term Care](https://nursingjobs.now/jobs/munson-healthcare/prn-registered-nurse-rn-or-licensed-practical-nurse-lpn-long-term-care?utm_source=github&utm_medium=per-diem-jobs-list) | Frankfort, Michigan |  | Dec 18 |
 | Corewell Health | [Infusion RN PRN](https://nursingjobs.now/jobs/corewell-health/infusion-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Zeeland, MI and 1 more |  | Dec 18 |
 | Corewell Health | [RN Progressive Care PRN](https://nursingjobs.now/jobs/corewell-health/rn-progressive-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Royal Oak, MI |  | Dec 18 |
-| UnitedHealth Group | [Hospice Registered Nurse-PRN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Escanaba, MI and 3 more | $21.70-$53.15/hr | Dec 18 |
 | LMMC | [PRN - Licensed practical nurse or Registered Nurse](https://nursingjobs.now/jobs/lmmc/prn-licensed-practical-nurse-or-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Flint, MI and 2 more |  | Dec 17 |
 | PurposeCare | [Home Health Registered Nurse RN](https://nursingjobs.now/jobs/purposecare/home-health-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Niles, MI and 3 more |  | Dec 17 |
-| Henry Ford Health | [Registered Nurse- Radiation Oncology- Contingent](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-radiation-oncology-contingent?utm_source=github&utm_medium=per-diem-jobs-list) | West Bloomfield Township, MI |  | Dec 17 |
 | Compassus | [PRN Hospice RN Case Manager](https://nursingjobs.now/jobs/compassus/prn-hospice-rn-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Cass City, MI |  | Dec 17 |
 | Trinity Health | [PRN Hospice Registered Nurse (RN)](https://nursingjobs.now/jobs/trinity-health/prn-hospice-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Haven, MI and 1 more |  | Dec 17 |
 | Henry Ford Health | [Registered Nurse- Operating Room - Contingent](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-operating-room-contingent?utm_source=github&utm_medium=per-diem-jobs-list) | West Bloomfield Township, MI |  | Dec 16 |
@@ -72,7 +73,6 @@ By city: [Adrian](../cities/adrian-mi.md) (5), [Grand Rapids](../cities/grand-ra
 | Option Care Health | [Infusion Nurse - Per Diem - Grand Rapids](https://nursingjobs.now/jobs/option-care-health/infusion-nurse-per-diem-grand-rapids?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Rapids, MI | $36.89-$61.49/hr | Dec 16 |
 | Trinity Health | [Case Manager (RN) - Emergency- Contingent](https://nursingjobs.now/jobs/trinity-health/case-manager-rn-emergency-contingent?utm_source=github&utm_medium=per-diem-jobs-list) | Livonia, MI |  | Dec 16 |
 | Corewell Health | [RN Cath Lab and Interventional Radiology PRN](https://nursingjobs.now/jobs/corewell-health/rn-cath-lab-and-interventional-radiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wayne, MI |  | Dec 15 |
-| Humana | [Home Health Licensed Practical Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Muskegon, MI and 7 more | $53,000-$73,000/yr | Dec 14 |
 | The Orchards at Armada | [Charge Nurse RN/LPN Contingent](https://nursingjobs.now/jobs/the-orchards-at-armada/charge-nurse-rn-lpn-contingent?utm_source=github&utm_medium=per-diem-jobs-list) | Armada, MI |  | Dec 12 |
 | Acadia Healthcare | [RN Admissions - Behavioral Health - PRN](https://nursingjobs.now/jobs/acadia-healthcare/rn-admissions-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Detroit, MI |  | Dec 11 |
 | OSF HealthCare | [Registered Nurse - Emergency Department (PRN)](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Escanaba, MI | $34.96-$50.72/hr | Dec 11 |
@@ -91,33 +91,35 @@ By city: [Adrian](../cities/adrian-mi.md) (5), [Grand Rapids](../cities/grand-ra
 | AdvisaCare | [PRN Hospice Registered Nurse](https://nursingjobs.now/jobs/advisacare/prn-hospice-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Monroe, Michigan |  | Dec 8 |
 | University of Michigan Health-Sparrow | [Per Diem RN-Emergency Dept / UMH-Sparrow Clinton](https://nursingjobs.now/jobs/university-of-michigan-health-sparrow/per-diem-rn-emergency-dept-umh-sparrow-clinton?utm_source=github&utm_medium=per-diem-jobs-list) | St. Johns, MI |  | Dec 8 |
 | Henry Ford Health | [Registered Nurse Contingent I - Neuro ICU](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-contingent-i-neuro-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Detroit, MI |  | Dec 7 |
-| Atlas Healthcare Partners | [Registered Nurse - PreOp/PACU - PRN](https://nursingjobs.now/jobs/atlas-healthcare-partners/registered-nurse-preop-pacu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Rapids, MI and 1 more |  | Dec 7 |
+| Atlas Healthcare Partners | [Registered Nurse - PreOp/PACU - PRN](https://nursingjobs.now/jobs/atlas-healthcare-partners/registered-nurse-preop-pacu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Rapids, MI |  | Dec 7 |
 | Corewell Health | [RN MS PRN](https://nursingjobs.now/jobs/corewell-health/rn-ms-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fremont, MI |  | Dec 7 |
 | LifePoint Health | [Registered Nurse (RN) Surgery PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-surgery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Marquette, MI and 2 more |  | Dec 5 |
 | Acadia Healthcare | [RN Admissions PRN](https://nursingjobs.now/jobs/acadia-healthcare/rn-admissions-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Battle Creek, MI and 3 more |  | Dec 4 |
-| Atrium Centers | [Licensed Practical Nurses (LPN)](https://nursingjobs.now/jobs/atrium-centers/licensed-practical-nurses-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Gladwin, MI |  | Dec 4 |
-| Atrium Centers | [Registered Nurse (RN)](https://nursingjobs.now/jobs/atrium-centers/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Gladwin, MI |  | Dec 4 |
 | Corewell Health | [RN Float PRN](https://nursingjobs.now/jobs/corewell-health/rn-float-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Taylor, MI and 1 more |  | Dec 4 |
 | Ro Health | [School Nurse (RN & LPN) - Oakland County](https://nursingjobs.now/jobs/ro-health/school-nurse-rn-lpn-oakland-county?utm_source=github&utm_medium=per-diem-jobs-list) | Commerce Township, MI | $25-$30/hr | Dec 3 |
+| University of Michigan Health-Sparrow | [RN - Home Hospice / UM Health-Sparrow](https://nursingjobs.now/jobs/university-of-michigan-health-sparrow/rn-home-hospice-um-health-sparrow?utm_source=github&utm_medium=per-diem-jobs-list) | Lansing, MI |  | Dec 3 |
+| University of Michigan Health-Sparrow | [RN - Patient Placement Coord](https://nursingjobs.now/jobs/university-of-michigan-health-sparrow/rn-patient-placement-coord?utm_source=github&utm_medium=per-diem-jobs-list) | Lansing, MI |  | Dec 3 |
 
 ## Nursing assistants and technicians
 
-**26 open in Michigan. Updated Dec 31, 2026.** The 26 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/michigan?utm_source=github&utm_medium=per-diem-jobs-list).
+**28 open in Michigan. Updated Jan 1, 2027.** The 28 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/michigan?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Certified Nurse Aide CNA](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Hancock, MI and 30 more |  | Dec 30 |
+| Munson Healthcare | [PRN Nursing Assistant - A7-Stroke unit](https://nursingjobs.now/jobs/munson-healthcare/prn-nursing-assistant-a7-stroke-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Traverse City, Michigan |  | Dec 31 |
+| AdvisaCare | [Per Diem Hospice Certified Nursing Assistant](https://nursingjobs.now/jobs/advisacare/per-diem-hospice-certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Port Huron, MI and 2 more |  | Dec 31 |
+| Corewell Health | [Nurse Assistant Pre Post Recovery PRN](https://nursingjobs.now/jobs/corewell-health/nurse-assistant-pre-post-recovery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Troy, MI |  | Dec 31 |
 | LifePoint Health | [Elder Associate (CNA)](https://nursingjobs.now/jobs/lifepoint-health/elder-associate-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Hancock, MI |  | Dec 29 |
 | Corewell Health | [Cardiac Progressive PRN Student Nurse](https://nursingjobs.now/jobs/corewell-health/cardiac-progressive-prn-student-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | St. Joseph, MI |  | Dec 29 |
 | Corewell Health | [Nurse Technician PRN Emergency Center](https://nursingjobs.now/jobs/corewell-health/nurse-technician-prn-emergency-center?utm_source=github&utm_medium=per-diem-jobs-list) | Dearborn, MI |  | Dec 29 |
 | Home Dialysis Services and Dialysis Care Center | [Patient Care Tech - In Center](https://nursingjobs.now/jobs/home-dialysis-services-and-dialysis-care-center/patient-care-tech-in-center?utm_source=github&utm_medium=per-diem-jobs-list) | Taylor, MI and 15 more |  | Dec 28 |
-| AdvisaCare | [Per Diem Hospice Certified Nursing Assistant](https://nursingjobs.now/jobs/advisacare/per-diem-hospice-certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Port Huron, MI and 2 more |  | Dec 24 |
 | Memorial Healthcare | [Patient Care Tech II](https://nursingjobs.now/jobs/memorial-healthcare/patient-care-tech-ii?utm_source=github&utm_medium=per-diem-jobs-list) | Owosso, MI |  | Dec 24 |
 | Beacon Health System | [Patient Care Tech III KAL](https://nursingjobs.now/jobs/beacon-health-system/patient-care-tech-iii-kal?utm_source=github&utm_medium=per-diem-jobs-list) | Kalamazoo, MI |  | Dec 23 |
 | Corewell Health | [Nurse Assistant Progressive Care Cardiac PRN](https://nursingjobs.now/jobs/corewell-health/nurse-assistant-progressive-care-cardiac-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Troy, MI |  | Dec 23 |
 | Elara Caring | [Certified Nursing Assistant CNA Home Health PRN](https://nursingjobs.now/jobs/elara-caring/certified-nursing-assistant-cna-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Adrian, MI |  | Dec 23 |
 | Bronson Healthcare | [Patient Care Assistant (PCA) / Part-Time Nights, Days & PRN / Bronson Methodist Hospital](https://nursingjobs.now/jobs/bronson-healthcare/patient-care-assistant-pca-part-time-nights-days-prn-bronson-methodist-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Kalamazoo, MI |  | Dec 21 |
 | Corewell Health | [Nursing Assistant PRN](https://nursingjobs.now/jobs/corewell-health/nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Royal Oak, MI |  | Dec 21 |
+| LifePoint Health | [Certified Nurse Aide CNA](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Hancock, MI and 31 more |  | Dec 20 |
 | Symphony Care Network | [Certified Nursing Assistants (CNA) PRN](https://nursingjobs.now/jobs/symphony-care-network/certified-nursing-assistants-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Brighton, MI | up to $25/hr | Dec 18 |
 | ProMedica | [Patient Care Technician I - Charles Virginia Hickman Hospital - MedSurg](https://nursingjobs.now/jobs/promedica/patient-care-technician-i-charles-virginia-hickman-hospital-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Adrian, MI |  | Dec 17 |
 | Trinity Health | [Unit Tech / Clerk Relief Casual](https://nursingjobs.now/jobs/trinity-health/unit-tech-clerk-relief-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Haven, MI |  | Dec 16 |
@@ -135,7 +137,7 @@ By city: [Adrian](../cities/adrian-mi.md) (5), [Grand Rapids](../cities/grand-ra
 
 ## Nurse practitioners, PAs and CRNAs
 
-**15 open in Michigan. Updated Dec 31, 2026.** The 15 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/michigan?utm_source=github&utm_medium=per-diem-jobs-list).
+**14 open in Michigan. Updated Jan 1, 2027.** The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/michigan?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -153,5 +155,4 @@ By city: [Adrian](../cities/adrian-mi.md) (5), [Grand Rapids](../cities/grand-ra
 | AdvisaCare | [PRN Hospice and Palliative Nurse Practitioner](https://nursingjobs.now/jobs/advisacare/prn-hospice-and-palliative-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Monroe, Michigan |  | Dec 8 |
 | Munson Healthcare | [Critical Care Nurse Practitioner (NP) or Physician Assistant (PA)- PRN](https://nursingjobs.now/jobs/munson-healthcare/critical-care-nurse-practitioner-np-or-physician-assistant-pa-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Traverse City, Michigan |  | Nov 24 |
 | CVS Health | [In-Home Nurse Practitioner or Physician Assistant Per Diem - Kalamazoo](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-kalamazoo?utm_source=github&utm_medium=per-diem-jobs-list) | MI | $41.85-$90.13/hr | Nov 24 |
-| Corewell Health | [Nurse Practioner/Physician Assistant (C) PRN, Neonatology - Dearborn](https://nursingjobs.now/jobs/corewell-health/nurse-practioner-physician-assistant-c-prn-neonatology-dearborn?utm_source=github&utm_medium=per-diem-jobs-list) | Dearborn, MI |  | Nov 17 |
 

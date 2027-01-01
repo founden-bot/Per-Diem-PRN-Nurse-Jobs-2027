@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Presbyterian Healthcare Services, wi
 
 # Presbyterian Healthcare Services: per diem and PRN jobs (2027)
 
-**11 open per diem and PRN jobs at Presbyterian Healthcare Services, from its own job site. Updated Dec 31, 2026.** [Presbyterian Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/presbyterian-healthcare-services?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**12 open per diem and PRN jobs at Presbyterian Healthcare Services, from its own job site. Updated Jan 1, 2027.** [Presbyterian Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/presbyterian-healthcare-services?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Unit Secretary/Nursing Tech - Family Birthing Center](https://nursingjobs.now/jobs/presbyterian-healthcare-services/unit-secretary-nursing-tech-family-birthing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Albuquerque, NM |  | Dec 31 |
 | [RN](https://nursingjobs.now/jobs/presbyterian-healthcare-services/rn?utm_source=github&utm_medium=per-diem-jobs-list) | PMG, NM and 2 more |  | Dec 28 |
 | [RN - PRESNow 24/7 Urgent and Emergency Care](https://nursingjobs.now/jobs/presbyterian-healthcare-services/rn-presnow-24-7-urgent-and-emergency-care?utm_source=github&utm_medium=per-diem-jobs-list) | Coors, NM and 3 more |  | Dec 28 |
 | [RN - Emergency Department](https://nursingjobs.now/jobs/presbyterian-healthcare-services/rn-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | NM and 3 more |  | Dec 22 |

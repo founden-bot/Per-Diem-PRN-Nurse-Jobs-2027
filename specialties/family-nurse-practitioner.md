@@ -5,9 +5,9 @@ description: "8 open jobs whose title says family nurse practitioner (FNP), with
 
 # Per Diem (PRN) Family Nurse Practitioner (FNP) Jobs (2027)
 
-**8 open jobs whose title names this work, in 15 states. Updated Dec 31, 2026.**
+**8 open jobs whose title names this work, in 15 states. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Family nurse practitioner (FNP) pay, state by state](https://nursingjobs.now/salaries/family-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 

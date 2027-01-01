@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Piedmont Healthcare, with the pay ea
 
 # Piedmont Healthcare: per diem and PRN jobs (2027)
 
-**14 open per diem and PRN jobs at Piedmont Healthcare, from its own job site. Updated Dec 31, 2026.** [Piedmont Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/piedmont-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**11 open per diem and PRN jobs at Piedmont Healthcare, from its own job site. Updated Jan 1, 2027.** [Piedmont Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/piedmont-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -17,12 +17,9 @@ description: "Open per diem and PRN jobs at Piedmont Healthcare, with the pay ea
 | [Emergency Services - PRN – Nurse Practitioner/Physician Assistant -Piedmont Atlanta Hospital](https://nursingjobs.now/jobs/piedmont-healthcare/emergency-services-prn-nurse-practitioner-physician-assistant-piedmont-atlanta-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA |  | Dec 17 |
 | [Inpatient Medical – PRN Night– Nurse Practitioner/Physician Assistant – Piedmont Henry Hospital](https://nursingjobs.now/jobs/piedmont-healthcare/inpatient-medical-prn-night-nurse-practitioner-physician-assistant-piedmont-henry-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Stockbridge, GA |  | Dec 17 |
 | [Inpatient Surg Non-OR (Transplant, PRN-weekend)– Nurse Practitioner/Physician Assistant -Piedmont Atlanta Hospital](https://nursingjobs.now/jobs/piedmont-healthcare/inpatient-surg-non-or-transplant-prn-weekend-nurse-practitioner-physician-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA |  | Dec 17 |
-| [LPN - Cardiology, PRN](https://nursingjobs.now/jobs/piedmont-healthcare/lpn-cardiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Augusta, GA |  | Dec 17 |
-| [LPN - MedSurg, Ortho, PRN, Nights](https://nursingjobs.now/jobs/piedmont-healthcare/lpn-medsurg-ortho-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Macon, GA |  | Dec 17 |
 | [Neurosurgery- Surgical OR PRN - Nurse Practitioner/Physician Assistant - Piedmont Augusta Hospital](https://nursingjobs.now/jobs/piedmont-healthcare/neurosurgery-surgical-or-prn-nurse-practitioner-physician-assistant-piedmont-augusta?utm_source=github&utm_medium=per-diem-jobs-list) | Augusta, GA |  | Dec 17 |
 | [Nurse Extern, Cardiac/Tele, PRN](https://nursingjobs.now/jobs/piedmont-healthcare/nurse-extern-cardiac-tele-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Athens, GA |  | Dec 17 |
 | [Nurse Extern, PRN, Nights](https://nursingjobs.now/jobs/piedmont-healthcare/nurse-extern-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Cartersville, GA |  | Dec 17 |
-| [Nursing Admin Supervisor - PRN](https://nursingjobs.now/jobs/piedmont-healthcare/nursing-admin-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jasper, GA and 1 more |  | Dec 17 |
 | [Patient Care Tech - Cardiac/Tele, PRN](https://nursingjobs.now/jobs/piedmont-healthcare/patient-care-tech-cardiac-tele-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Athens, GA |  | Dec 17 |
 | [Patient Care Tech - Float Pool, PRN, Variable Shifts](https://nursingjobs.now/jobs/piedmont-healthcare/patient-care-tech-float-pool-prn-variable-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, GA |  | Dec 17 |
 | [Patient Care Tech Float - Surgical Support Services, PRN](https://nursingjobs.now/jobs/piedmont-healthcare/patient-care-tech-float-surgical-support-services-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Augusta, GA |  | Dec 17 |

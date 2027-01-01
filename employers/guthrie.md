@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Guthrie, with the pay each posting s
 
 # Guthrie: per diem and PRN jobs (2027)
 
-**16 open per diem and PRN jobs at Guthrie, from its own job site. Updated Dec 31, 2026.** [Guthrie on NursingJobs.Now](https://nursingjobs.now/employers/guthrie?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**14 open per diem and PRN jobs at Guthrie, from its own job site. Updated Jan 1, 2027.** [Guthrie on NursingJobs.Now](https://nursingjobs.now/employers/guthrie?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -17,9 +17,7 @@ description: "Open per diem and PRN jobs at Guthrie, with the pay each posting s
 | [RN - Critical Care Float - Per Diem](https://nursingjobs.now/jobs/guthrie/rn-critical-care-float-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Cortland, NY |  | Dec 30 |
 | [Patient Care Technician - Emergency Services - Per Diem](https://nursingjobs.now/jobs/guthrie/patient-care-technician-emergency-services-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Corning, NY | $17.68-$26.25/hr | Dec 29 |
 | [Registered Nurse - Psych Services - Per Diem](https://nursingjobs.now/jobs/guthrie/registered-nurse-psych-services-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Cortland, NY | $39.00-$54.12/hr | Dec 29 |
-| [RN Registered Nurse - ICU - Per Diem](https://nursingjobs.now/jobs/guthrie/rn-registered-nurse-icu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Cortland, NY and 1 more | $40.00-$54.12/hr | Dec 22 |
-| [Registered Nurse - Cardiac Telemetry - per diem](https://nursingjobs.now/jobs/guthrie/registered-nurse-cardiac-telemetry-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Binghamton, NY and 1 more |  | Dec 22 |
-| [Registered Nurse - Infusion Center - per diem](https://nursingjobs.now/jobs/guthrie/registered-nurse-infusion-center-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Cortland, NY |  | Dec 22 |
+| [Registered Nurse - Cardiac Telemetry - per diem](https://nursingjobs.now/jobs/guthrie/registered-nurse-cardiac-telemetry-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Sayre, PA and 1 more |  | Dec 22 |
 | [Patient Care Partner - Prep & Recovery - Per Diem](https://nursingjobs.now/jobs/guthrie/patient-care-partner-prep-recovery-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Binghamton, NY | $17.34-$24.32/hr | Dec 21 |
 | [Patient Care Partner - Float Pool - Per Diem](https://nursingjobs.now/jobs/guthrie/patient-care-partner-float-pool-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Cortland, NY and 1 more |  | Dec 16 |
 | [Patient Care Partner - Seton 2 - Per Diem](https://nursingjobs.now/jobs/guthrie/patient-care-partner-seton-2-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Binghamton, NY | $17.34-$24.32/hr | Dec 16 |
