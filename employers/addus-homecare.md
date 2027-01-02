@@ -13,7 +13,6 @@ description: "Open per diem and PRN jobs at Addus HomeCare, with the pay each po
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [PRN Home Care Registered Nurse](https://nursingjobs.now/jobs/addus-homecare/prn-home-care-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, DE and 1 more |  | Dec 17 |
 | [Registered Nurse PRN](https://nursingjobs.now/jobs/addus-homecare/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Belen, NM and 4 more |  | Dec 29 |
 | [Nurse Practitioner- PRN](https://nursingjobs.now/jobs/addus-homecare/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM and 4 more |  | Dec 24 |
 | [CNA- PRN](https://nursingjobs.now/jobs/addus-homecare/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM and 3 more |  | Dec 17 |
@@ -26,6 +25,7 @@ description: "Open per diem and PRN jobs at Addus HomeCare, with the pay each po
 | [Licensed Practical Nurse PRN](https://nursingjobs.now/jobs/addus-homecare/licensed-practical-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Truth and 1 more |  | Dec 17 |
 | [Nurse Practitioner- PRN Palliative](https://nursingjobs.now/jobs/addus-homecare/nurse-practitioner-prn-palliative?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson, TN and 2 more |  | Dec 17 |
 | [PRN Home Care Licensed Practical Nurse](https://nursingjobs.now/jobs/addus-homecare/prn-home-care-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Ashford, AL and 3 more |  | Dec 17 |
+| [PRN Home Care Registered Nurse](https://nursingjobs.now/jobs/addus-homecare/prn-home-care-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, DE and 1 more |  | Dec 17 |
 | [PRN LPN](https://nursingjobs.now/jobs/addus-homecare/prn-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, SC and 1 more | $23-$30/hr | Dec 17 |
 | [PRN Licensed Practical Nurse](https://nursingjobs.now/jobs/addus-homecare/prn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Schaumburg, IL |  | Dec 17 |
 | [RN- PRN](https://nursingjobs.now/jobs/addus-homecare/rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Clarksville, TN |  | Dec 17 |

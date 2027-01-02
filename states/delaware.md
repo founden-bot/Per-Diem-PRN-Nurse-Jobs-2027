@@ -19,7 +19,6 @@ By city: [Dover](../cities/dover-de.md) (9), [Newark](../cities/newark-de.md) (5
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Addus HomeCare | [PRN Home Care Registered Nurse](https://nursingjobs.now/jobs/addus-homecare/prn-home-care-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, DE and 1 more |  | Dec 17 |
 | ChristianaCare | [Registered Nurse (RN) Per Diem 60 Operating Room](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-per-diem-60-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, DE | $54.00/hr | Dec 11 |
 | ChristianaCare | [Registered Nurse - Per Diem - Med/Surg OVERNIGHT](https://nursingjobs.now/jobs/christianacare/registered-nurse-per-diem-med-surg-overnight?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, DE | $54/hr | Dec 7 |
 | VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Georgetown, DE and 33 more |  | Dec 30 |
@@ -28,6 +27,7 @@ By city: [Dover](../cities/dover-de.md) (9), [Newark](../cities/newark-de.md) (5
 | Bayhealth | [Collegiate Nurse Care Technician](https://nursingjobs.now/jobs/bayhealth/collegiate-nurse-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Milford, DE and 1 more |  | Dec 29 |
 | VitalCore Health Strategies | [Registered Nurse (RN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Georgetown, DE and 40 more |  | Dec 23 |
 | Nemours Children's Health | [Registered Nurse Per Diem-Staffing Resource Pool](https://nursingjobs.now/jobs/nemours/registered-nurse-per-diem-staffing-resource-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Wilmington, DE |  | Dec 23 |
+| Addus HomeCare | [PRN Home Care Registered Nurse](https://nursingjobs.now/jobs/addus-homecare/prn-home-care-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, DE and 1 more |  | Dec 17 |
 | Bayhealth | [Patient Care RN, PRN - Emergency Department](https://nursingjobs.now/jobs/bayhealth/patient-care-rn-prn-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Milton, DE and 2 more |  | Dec 17 |
 | Bayhealth | [Surgical Services RN, PRN - Operating Room](https://nursingjobs.now/jobs/bayhealth/surgical-services-rn-prn-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, DE |  | Dec 17 |
 | Nemours Children's Health | [Registered Nurse-Advanced Delivery Unit (casual)](https://nursingjobs.now/jobs/nemours/registered-nurse-advanced-delivery-unit-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Wilmington, DE |  | Dec 16 |

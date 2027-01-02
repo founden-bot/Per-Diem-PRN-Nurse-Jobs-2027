@@ -13,10 +13,10 @@ description: "9 open per diem and PRN jobs in Dover, Delaware, with the pay each
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Addus HomeCare | [PRN Home Care Registered Nurse](https://nursingjobs.now/jobs/addus-homecare/prn-home-care-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |
 | Acadia Healthcare | [LPN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | Bayhealth | [Nursing Assistant I - Day Surgery - Per Diem](https://nursingjobs.now/jobs/bayhealth/nursing-assistant-i-day-surgery-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | Bayhealth | [Nursing Assistant I - Recovery Room - Per Diem](https://nursingjobs.now/jobs/bayhealth/nursing-assistant-i-recovery-room-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
+| Addus HomeCare | [PRN Home Care Registered Nurse](https://nursingjobs.now/jobs/addus-homecare/prn-home-care-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |
 | Bayhealth | [Surgical Services RN, PRN - Operating Room](https://nursingjobs.now/jobs/bayhealth/surgical-services-rn-prn-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |
 | Universal Health Services | [PRN ADMISSIONS RN](https://nursingjobs.now/jobs/universal-health-services/prn-admissions-rn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 14 |
 | Universal Health Services | [PRN RN](https://nursingjobs.now/jobs/universal-health-services/prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 11 |

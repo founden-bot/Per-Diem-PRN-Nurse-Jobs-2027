@@ -194,11 +194,11 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Addus HomeCare | [PRN Home Care Registered Nurse](https://nursingjobs.now/jobs/addus-homecare/prn-home-care-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, DE and 1 more |  | Dec 17 |
+| ChristianaCare | [Registered Nurse (RN) Per Diem 60 Operating Room](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-per-diem-60-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, DE | $54.00/hr | Dec 11 |
 | Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, DE and 33 more |  | Dec 31 |
 | Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Selbyville, DE and 25 more |  | Dec 30 |
-| ChristianaCare | [Registered Nurse (RN) Per Diem 60 Operating Room](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-per-diem-60-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Newark, DE | $54.00/hr | Dec 11 |
 | Bayhealth | [Nursing Assistant I - Day Surgery - Per Diem](https://nursingjobs.now/jobs/bayhealth/nursing-assistant-i-day-surgery-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, DE |  | Dec 28 |
+| GoHealth Urgent Care | [Nurse Practitioner or Physician Assistant Urgent Care Per Diem](https://nursingjobs.now/jobs/gohealth-urgent-care/nurse-practitioner-or-physician-assistant-urgent-care-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Bear, DE and 9 more | $80/hr | Dec 4 |
 
 ### District of Columbia
 
