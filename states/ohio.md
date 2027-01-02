@@ -7,15 +7,15 @@ description: "405 open per diem and PRN jobs in Ohio, at OhioHealth, Mercy Healt
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Ohio by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=OH&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Cincinnati](../cities/cincinnati-oh.md) (16), [Columbus](../cities/columbus-oh.md) (10), [Dayton](../cities/dayton-oh.md) (8), [Cleveland](../cities/cleveland-oh.md) (7), [Mansfield](../cities/mansfield-oh.md) (6), [Canton](../cities/canton-oh.md) (5), [Marion](../cities/marion-oh.md) (5), [Wilmington](../cities/wilmington-oh.md) (5), [Youngstown](../cities/youngstown-oh.md) (5)
+By city: [Cincinnati](../cities/cincinnati-oh.md) (16), [Columbus](../cities/columbus-oh.md) (10), [Cleveland](../cities/cleveland-oh.md) (7), [Dayton](../cities/dayton-oh.md) (7), [Mansfield](../cities/mansfield-oh.md) (7), [Canton](../cities/canton-oh.md) (5), [Marion](../cities/marion-oh.md) (5), [Wilmington](../cities/wilmington-oh.md) (5), [Youngstown](../cities/youngstown-oh.md) (5)
 
 ## RNs and LPNs
 
-**313 open in Ohio. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $39.25 and $56.24, with $42.29 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/ohio?utm_source=github&utm_medium=per-diem-jobs-list).
+**314 open in Ohio. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $39.25 and $55.77, with $41.75 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/ohio?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -37,12 +37,15 @@ By city: [Cincinnati](../cities/cincinnati-oh.md) (16), [Columbus](../cities/col
 | OhioHealth | [Staff RN- Med Surg - Hardin (Casual)](https://nursingjobs.now/jobs/ohiohealth/staff-rn-med-surg-hardin-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Kenton, OH | $34.68-$43.81/hr | Dec 18 |
 | OhioHealth | [Staff RN - Med Surg Peds (Casual)](https://nursingjobs.now/jobs/ohiohealth/staff-rn-med-surg-peds-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Mansfield, OH | $34.68-$43.81/hr | Dec 18 |
 | OhioHealth | [Staff RN, Part-time/Casual, Emergency Department-Grady Memorial Hospital](https://nursingjobs.now/jobs/ohiohealth/staff-rn-part-time-casual-emergency-department-grady-memorial-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Delaware, OH | $34.68-$43.81/hr | Dec 18 |
-| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Westlake, OH and 61 more |  | Jan 1 |
-| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Zanesville, OH and 24 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Lima, OH and 19 more |  | Jan 1 |
+| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Highland Hills, OH and 71 more |  | Jan 2 |
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Zanesville, OH and 26 more |  | Jan 2 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Lima, OH and 16 more |  | Jan 1 |
+| Favorite Healthcare Staffing | [Registered Nurse - Kettering, OH](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-kettering-oh?utm_source=github&utm_medium=per-diem-jobs-list) | Kettering, OH | $41-$42.50/hr | Jan 1 |
+| University Hospitals | [RN PRN - Jail Services - Portage](https://nursingjobs.now/jobs/university-hospitals/rn-prn-jail-services-portage?utm_source=github&utm_medium=per-diem-jobs-list) | Ravenna, OH |  | Jan 1 |
 | LifePoint Health | [Registered Nurse, Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | West Chester Township, OH and 7 more |  | Dec 31 |
 | Luminary Hospice | [PRN Registered Nurse Case Manager](https://nursingjobs.now/jobs/luminary-hospice/prn-registered-nurse-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Dayton, OH and 9 more |  | Dec 31 |
 | LifePoint Health | [Licensed Practical Nurse/Licensed Vocational Nurse, Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-licensed-vocational-nurse-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Youngstown, OH and 2 more |  | Dec 31 |
+| Avita Health System | [RN - OP/PACU](https://nursingjobs.now/jobs/avita-health-system/rn-op-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Bucyrus, OH and 1 more |  | Dec 31 |
 | RestorixHealth | [Wound Care Nurse - LPN-LVN - PRN](https://nursingjobs.now/jobs/restorixhealth/wound-care-nurse-lpn-lvn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wilmington, OH and 6 more |  | Dec 31 |
 | RestorixHealth | [Wound Care Nurse - RN - PRN](https://nursingjobs.now/jobs/restorixhealth/wound-care-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wilmington, OH and 8 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN)Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Columbus, OH and 35 more |  | Dec 31 |
@@ -52,6 +55,8 @@ By city: [Cincinnati](../cities/cincinnati-oh.md) (16), [Columbus](../cities/col
 | The Christ Hospital Health Network | [Registered Nurse - Redbank Medical Oncology - PRN - Cincinnati, OH](https://nursingjobs.now/jobs/the-christ-hospital-health-network/registered-nurse-redbank-medical-oncology-prn-cincinnati-oh?utm_source=github&utm_medium=per-diem-jobs-list) | Cincinnati, OH |  | Dec 31 |
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Medina, OH and 137 more |  | Dec 30 |
 | Innovative Renal Care | [Registered Nurse](https://nursingjobs.now/jobs/innovative-renal-care/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Cambridge, OH and 36 more |  | Dec 30 |
+| Concentric Healthcare Solutions | [Intensive Care Unit Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/intensive-care-unit-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Mansfield, OH and 3 more |  | Dec 30 |
+| Concentric Healthcare Solutions | [Medical/Surgical/Telemetry Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/medical-surgical-telemetry-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Cleveland, OH and 7 more |  | Dec 30 |
 | VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Lebanon, OH and 33 more |  | Dec 30 |
 | Acadia Healthcare | [LPN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Cleveland, OH and 21 more |  | Dec 30 |
 | Premier Health | [Registered Nurse (RN)/Endoscopy (PRN)](https://nursingjobs.now/jobs/premier-health/registered-nurse-rn-endoscopy-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Dayton, OH |  | Dec 30 |
@@ -94,15 +99,10 @@ By city: [Cincinnati](../cities/cincinnati-oh.md) (16), [Columbus](../cities/col
 | Mercy Health (Ohio and Kentucky) | [Registered Nurse (RN) - Ortho Neuro Unit - St. Elizabeth Youngstown Hospital - Neuro Spine 5S - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/registered-nurse-rn-ortho-neuro-unit-st-elizabeth-youngstown-hospital-neuro-spine-5s-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Youngstown, OH |  | Dec 28 |
 | Nursa | [Per Diem Registered Nurse RN - Acute Care $54.00 per hour - Wilmington, OH](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-acute-care-54-00-per-hour-wilmington-oh?utm_source=github&utm_medium=per-diem-jobs-list) | Wilmington, OH | $54/hr | Dec 28 |
 | Shriners Children's | [Registered Nurse (RN) - Inpatient Services](https://nursingjobs.now/jobs/shriners-childrens/registered-nurse-rn-inpatient-services?utm_source=github&utm_medium=per-diem-jobs-list) | Dayton, OH and 3 more |  | Dec 28 |
-| The MetroHealth System | [Nurse Mentor- Nursing Education PRN - Cleveland, OH](https://nursingjobs.now/jobs/the-metrohealth-system/nurse-mentor-nursing-education-prn-cleveland-oh?utm_source=github&utm_medium=per-diem-jobs-list) | Cleveland, OH |  | Dec 28 |
-| University Hospitals | [RN PRN Emergency Services](https://nursingjobs.now/jobs/university-hospitals/rn-prn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Westlake, OH and 1 more |  | Dec 28 |
-| University Hospitals | [RN PRN ICU](https://nursingjobs.now/jobs/university-hospitals/rn-prn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Parma, OH |  | Dec 28 |
-| PurposeCare | [Registered Nurse (RN)](https://nursingjobs.now/jobs/purposecare/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Dayton, OH and 4 more |  | Dec 25 |
-| Trinity Health | [Casual Float Pool RN - Med-Surg IMCU](https://nursingjobs.now/jobs/trinity-health/casual-float-pool-rn-med-surg-imcu?utm_source=github&utm_medium=per-diem-jobs-list) | Westerville, OH | $38.76-$54.02/hr | Dec 25 |
 
 ## Nursing assistants and technicians
 
-**61 open in Ohio. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.38 and $22.81, with $20.75 in the middle. The 55 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/ohio?utm_source=github&utm_medium=per-diem-jobs-list).
+**61 open in Ohio. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.38 and $22.81, with $20.75 in the middle. The 55 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/ohio?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -164,7 +164,7 @@ By city: [Cincinnati](../cities/cincinnati-oh.md) (16), [Columbus](../cities/col
 
 ## Nurse practitioners, PAs and CRNAs
 
-**31 open in Ohio. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $65.25 and $73.24, with $65.99 in the middle. The 31 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/ohio?utm_source=github&utm_medium=per-diem-jobs-list).
+**30 open in Ohio. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $65.25 and $73.24, with $65.99 in the middle. The 30 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/ohio?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -198,5 +198,4 @@ By city: [Cincinnati](../cities/cincinnati-oh.md) (16), [Columbus](../cities/col
 | Cleveland Clinic | [Advanced Practice Provider (NP-Acute Care/ PA) Cardiothoracic Surgery II NE , Mercy Hospital (PRN)](https://nursingjobs.now/jobs/cleveland-clinic/advanced-practice-provider-np-acute-care-pa-cardiothoracic-surgery-ii-ne-mercy-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Canton, OH |  | Nov 20 |
 | Cleveland Clinic | [Advanced Practice Provider (NP/PA/CNS) - Wound Clinic I PRN](https://nursingjobs.now/jobs/cleveland-clinic/advanced-practice-provider-np-pa-cns-wound-clinic-i-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, OH |  | Nov 19 |
 | Cleveland Clinic | [Advanced Practice Provider (Peds Acute Care NP/PA) - Peds PCICU III PRN](https://nursingjobs.now/jobs/cleveland-clinic/advanced-practice-provider-peds-acute-care-np-pa-peds-pcicu-iii-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Cleveland, OH |  | Nov 19 |
-| Hometown Urgent Care | [Advanced Practice Provider (NP/PA) (PRN/PT/FT)](https://nursingjobs.now/jobs/hometown-urgent-care/advanced-practice-provider-np-pa-prn-pt-ft?utm_source=github&utm_medium=per-diem-jobs-list) | Barberton, Ohio |  | Nov 18 |
 

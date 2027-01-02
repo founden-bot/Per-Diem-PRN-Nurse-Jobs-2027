@@ -1,21 +1,21 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Arizona (2027)"
-description: "204 open per diem and PRN jobs in Arizona, at Nursa, LifePoint Health, Tucson Medical Center and others, with the pay each posting states. Updated every day."
+description: "214 open per diem and PRN jobs in Arizona, at Nursa, LifePoint Health, Tucson Medical Center and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Arizona (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Arizona by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=AZ&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Tucson](../cities/tucson-az.md) (26), [Phoenix](../cities/phoenix-az.md) (17), [Chandler](../cities/chandler-az.md) (7), [Lake Havasu City](../cities/lake-havasu-city-az.md) (7), [Mesa](../cities/mesa-az.md) (7), [Scottsdale](../cities/scottsdale-az.md) (7), [Fort Mohave](../cities/fort-mohave-az.md) (5)
+By city: [Tucson](../cities/tucson-az.md) (26), [Phoenix](../cities/phoenix-az.md) (16), [Chandler](../cities/chandler-az.md) (7), [Mesa](../cities/mesa-az.md) (7), [Scottsdale](../cities/scottsdale-az.md) (7), [Glendale](../cities/glendale-az.md) (6), [Lake Havasu City](../cities/lake-havasu-city-az.md) (6), [Fort Mohave](../cities/fort-mohave-az.md) (5)
 
 ## RNs and LPNs
 
-**148 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $36.74 and $50.88, with $44.10 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/arizona?utm_source=github&utm_medium=per-diem-jobs-list).
+**155 open in Arizona. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $36.36 and $50.26, with $42.54 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/arizona?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -27,10 +27,10 @@ By city: [Tucson](../cities/tucson-az.md) (26), [Phoenix](../cities/phoenix-az.m
 | LifePoint Health | [Registered Nurse (RN) Float Pool](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Havasu City, AZ and 16 more |  | Dec 29 |
 | Life Care Centers of America | [MDS Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-coordinator-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Chandler, AZ and 29 more |  | Dec 28 |
 | LifePoint Health | [Registered Nurse(RN)PACU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Mohave, AZ and 5 more |  | Dec 22 |
-| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Havasu City, AZ and 61 more |  | Jan 1 |
-| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Oro Valley, AZ and 24 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Havasu City, AZ and 34 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Sierra Vista, AZ and 19 more |  | Jan 1 |
+| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ and 71 more |  | Jan 2 |
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Oro Valley, AZ and 26 more |  | Jan 2 |
+| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Havasu City, AZ and 29 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Sierra Vista, AZ and 16 more |  | Jan 1 |
 | LifePoint Health | [Registered Nurse PRN (RN) ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-prn-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Mohave, AZ |  | Dec 31 |
 | VitalCaring | [RN, Registered Nurse Hospice - PRN](https://nursingjobs.now/jobs/vitalcaring/rn-registered-nurse-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Chandler, AZ and 3 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Mohave, AZ and 28 more |  | Dec 31 |
@@ -38,22 +38,22 @@ By city: [Tucson](../cities/tucson-az.md) (26), [Phoenix](../cities/phoenix-az.m
 | Agape Hospice | [LPN PRN (NE)](https://nursingjobs.now/jobs/agape-hospice/lpn-prn-ne?utm_source=github&utm_medium=per-diem-jobs-list) | Green Valley, Arizona |  | Dec 31 |
 | Agape Hospice | [PRN / RN / Agape South](https://nursingjobs.now/jobs/agape-hospice/prn-rn-agape-south?utm_source=github&utm_medium=per-diem-jobs-list) | Green Valley, Arizona |  | Dec 31 |
 | Angels of Care Pediatric Home Health | [Private Duty Registered Nurse (PRN) / Private Duty Licensed Vocational Nurse (LVN) – Pediatric Home Health](https://nursingjobs.now/jobs/angels-of-care-pediatric-home-health/private-duty-registered-nurse-prn-private-duty-licensed-vocational-nurse-lvn-pediatric?utm_source=github&utm_medium=per-diem-jobs-list) | Gilbert, AZ and 15 more |  | Dec 31 |
+| Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $43.03 per hour - Denver, CO](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-43-03-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ and 1 more | $43.03/hr | Dec 31 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $35.01 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-35-01-per-hour-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ | $35.01/hr | Dec 31 |
+| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $37.19 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-37-19-per-hour-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ | $37.19/hr | Dec 31 |
+| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $37.81 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-37-81-per-hour-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ | $37.81/hr | Dec 31 |
+| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $39.07 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-39-07-per-hour-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ | $39.07/hr | Dec 31 |
 | Nursa | [Per Diem Registered Nurse RN - Skilled Nursing $44.91 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-44-91-per-hour-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ | $44.91/hr | Dec 31 |
+| Nursa | [Per Diem Registered Nurse RN - Skilled Nursing $48.50 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-48-50-per-hour-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ | $48.50/hr | Dec 31 |
 | PACS Group | [RN- PRN](https://nursingjobs.now/jobs/pacs-group/rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mesa, AZ and 10 more |  | Dec 31 |
 | Innovative Renal Care | [Registered Nurse](https://nursingjobs.now/jobs/innovative-renal-care/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Phoenix, AZ and 36 more |  | Dec 30 |
 | Onvida Health | [Registered Nurse II / Behavioral Health / PRN / Day Shift / - Yuma, AZ](https://nursingjobs.now/jobs/onvida-health/registered-nurse-ii-behavioral-health-prn-day-shift-yuma-az?utm_source=github&utm_medium=per-diem-jobs-list) | Yuma, AZ |  | Dec 30 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - RHB $36.08 per hour - Phoenix, AZ](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-rhb-36-08-per-hour-phoenix-az?utm_source=github&utm_medium=per-diem-jobs-list) | Phoenix, AZ | $36.08/hr | Dec 30 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $32.50 per hour - Glendale, AZ](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-32-50-per-hour-glendale-az?utm_source=github&utm_medium=per-diem-jobs-list) | Glendale, AZ | $32.50/hr | Dec 30 |
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $36.08 per hour - Glendale, AZ](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-36-08-per-hour-glendale-az?utm_source=github&utm_medium=per-diem-jobs-list) | Glendale, AZ | $36.08/hr | Dec 30 |
+| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $35.10 per hour - Glendale, AZ](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-35-10-per-hour-glendale-az?utm_source=github&utm_medium=per-diem-jobs-list) | Glendale, AZ | $35.10/hr | Dec 30 |
 | Nutex Health | [ED Registered Nurse (PRN)](https://nursingjobs.now/jobs/nutex-health/ed-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | United States and 1 more |  | Dec 30 |
 | Panoramic Health | [PRN Registered Nurse - Ambulatory Surgical Center](https://nursingjobs.now/jobs/panoramic-health/prn-registered-nurse-ambulatory-surgical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Peoria, AZ |  | Dec 29 |
 | Humana | [Home Health Registered Nurse PRN](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Prescott, AZ and 17 more | $69,500-$138,100/yr | Dec 29 |
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $35.01 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-35-01-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ | $35.01/hr | Dec 29 |
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $37.81 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-37-81-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ | $37.81/hr | Dec 29 |
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $39.56 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-39-56-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ | $39.56/hr | Dec 29 |
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $39.91 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-39-91-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ | $39.91/hr | Dec 29 |
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $43.03 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-43-03-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ | $43.03/hr | Dec 29 |
 | PACS Group | [LPN-PRN](https://nursingjobs.now/jobs/pacs-group/lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mesa, AZ and 12 more |  | Dec 29 |
 | HonorHealth | [RN NICU PRN Days](https://nursingjobs.now/jobs/honorhealth/rn-nicu-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Scottsdale, AZ |  | Dec 28 |
 | HonorHealth | [RN NICU PRN Nights](https://nursingjobs.now/jobs/honorhealth/rn-nicu-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Scottsdale, AZ |  | Dec 28 |
@@ -102,14 +102,17 @@ By city: [Tucson](../cities/tucson-az.md) (26), [Phoenix](../cities/phoenix-az.m
 
 ## Nursing assistants and technicians
 
-**46 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.12 and $24.38, with $21.65 in the middle. The 29 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/arizona?utm_source=github&utm_medium=per-diem-jobs-list).
+**49 open in Arizona. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.88 and $24.38, with $21.65 in the middle. The 29 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/arizona?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Phoenix, AZ and 141 more |  | Dec 31 |
 | AdvisaCare | [Per Diem Hospice Certified Nursing Assistant](https://nursingjobs.now/jobs/advisacare/per-diem-hospice-certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Apache Junction, AZ and 2 more |  | Dec 31 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $18.85 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-18-85-per-hour-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ | $18.85/hr | Dec 31 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $20.36 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-20-36-per-hour-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ | $20.36/hr | Dec 31 |
 | CHS (Community Health Systems) | [Patient Care Technician PRN Days](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Oro Valley, AZ and 2 more |  | Dec 30 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $19.21 per hour - Glendale, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-19-21-per-hour-glendale-az?utm_source=github&utm_medium=per-diem-jobs-list) | Glendale, AZ | $19.21/hr | Dec 30 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $20.75 per hour - Glendale, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-20-75-per-hour-glendale-az?utm_source=github&utm_medium=per-diem-jobs-list) | Glendale, AZ | $20.75/hr | Dec 30 |
 | Life Care Centers of America | [Certified Medication Aide (CMA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-medication-aide-cma?utm_source=github&utm_medium=per-diem-jobs-list) | Sierra Vista, AZ and 7 more |  | Dec 29 |
 | CHS (Community Health Systems) | [Patient Care Technician Telemetry / PRN / Days](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-telemetry-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ |  | Dec 29 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Home Health $22.23 per hour - Phoenix, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-home-health-22-23-per-hour-phoenix-az?utm_source=github&utm_medium=per-diem-jobs-list) | Phoenix, AZ | $22.23/hr | Dec 29 |
@@ -118,10 +121,7 @@ By city: [Tucson](../cities/tucson-az.md) (26), [Phoenix](../cities/phoenix-az.m
 | Nursa | [Per Diem Certified Nursing Assistant CNA - RHB $21.65 per hour - Phoenix, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-rhb-21-65-per-hour-phoenix-az?utm_source=github&utm_medium=per-diem-jobs-list) | Phoenix, AZ | $21.65/hr | Dec 29 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - RHB $24.38 per hour - Phoenix, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-rhb-24-38-per-hour-phoenix-az?utm_source=github&utm_medium=per-diem-jobs-list) | Phoenix, AZ | $24.38/hr | Dec 29 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - RHB $24.44 per hour - Phoenix, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-rhb-24-44-per-hour-phoenix-az?utm_source=github&utm_medium=per-diem-jobs-list) | Phoenix, AZ | $24.44/hr | Dec 29 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $26.33 per hour - Phoenix, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-26-33-per-hour-phoenix-az?utm_source=github&utm_medium=per-diem-jobs-list) | Phoenix, AZ | $26.33/hr | Dec 29 |
-| PACS Group | [CNA PRN](https://nursingjobs.now/jobs/pacs-group/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mesa, AZ and 17 more |  | Dec 29 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $20.36 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-20-36-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ | $20.36/hr | Dec 28 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $21.30 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-21-30-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ | $21.30/hr | Dec 28 |
+| PACS Group | [CNA PRN](https://nursingjobs.now/jobs/pacs-group/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mesa, AZ and 16 more |  | Dec 29 |
 | LifePoint Health | [Certified Nurse Aide CNA](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Mohave, AZ and 31 more |  | Dec 20 |
 | Winslow Memorial Hospital | [CNA-PRN](https://nursingjobs.now/jobs/winslow-memorial-hospital/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Winslow, AZ |  | Dec 17 |
 | The Goodman Group | [Certified Nursing Assistant (CNA) PRN](https://nursingjobs.now/jobs/the-goodman-group/certified-nursing-assistant-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Flagstaff, AZ and 1 more |  | Dec 17 |
@@ -138,7 +138,7 @@ By city: [Tucson](../cities/tucson-az.md) (26), [Phoenix](../cities/phoenix-az.m
 
 ## Nurse practitioners, PAs and CRNAs
 
-**10 open in Arizona. Updated Jan 1, 2027.** The 10 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/arizona?utm_source=github&utm_medium=per-diem-jobs-list).
+**10 open in Arizona. Updated Jan 2, 2027.** The 10 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/arizona?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

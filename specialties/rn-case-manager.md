@@ -1,19 +1,20 @@
 ---
 title: "Per Diem (PRN) RN Case Manager Jobs (2027)"
-description: "47 open jobs whose title says RN case manager, with the place and the pay each posting states. Updated every day."
+description: "48 open jobs whose title says RN case manager, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) RN Case Manager Jobs (2027)
 
-**47 open jobs whose title names this work, in 28 states. Updated Jan 1, 2027.**
+**48 open jobs whose title names this work, in 28 states. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [RN case manager pay, state by state](https://nursingjobs.now/salaries/rn-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Providence | [Care Manager RN - Per Diem - Day](https://nursingjobs.now/jobs/providence/care-manager-rn-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Petaluma, CA and 2 more | $57.28-$101/hr | Dec 30 |
+| Adventist Health | [RN II-Case Management/ Utilization Review, Per Diem, Day Shift](https://nursingjobs.now/jobs/adventist-health/rn-ii-case-management-utilization-review-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | San Luis Obispo, CA | $74.48/hr | Jan 1 |
 | AdventHealth | [Registered Nurse - Care Manager](https://nursingjobs.now/jobs/adventhealth/registered-nurse-care-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Orange City, FL and 2 more | $33.08-$58.04/hr | Dec 31 |
 | BayCare Health System | [Hospital Care Coordinator - RN Case Management](https://nursingjobs.now/jobs/baycare-health-system/hospital-care-coordinator-rn-case-management?utm_source=github&utm_medium=per-diem-jobs-list) | St. Petersburg, FL and 6 more |  | Dec 31 |
 | Empath Health | [RN Case Manager - PRN](https://nursingjobs.now/jobs/empath-health/rn-case-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Port Charlotte, FL and 1 more |  | Dec 31 |
@@ -21,7 +22,7 @@ description: "47 open jobs whose title says RN case manager, with the place and 
 | MU Health Care | [RN, Utilization Management Analyst - PRN](https://nursingjobs.now/jobs/mu-health-care/rn-utilization-management-analyst-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, MO | $36.11/hr | Dec 31 |
 | Parkland Health | [Registered Nurse - Care Coordinator - Utilization Management- PRN](https://nursingjobs.now/jobs/parkland-health/registered-nurse-care-coordinator-utilization-management-prn?utm_source=github&utm_medium=per-diem-jobs-list) | TX |  | Dec 31 |
 | AdventHealth | [RN Care Manager PRN](https://nursingjobs.now/jobs/adventhealth/rn-care-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Tavares, FL | $33.08-$58.04/hr | Dec 30 |
-| Intermountain Health | [RN Care Manager PRN](https://nursingjobs.now/jobs/intermountain-health/rn-care-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, CO and 4 more | $36.92-$62.17/hr | Dec 30 |
+| Intermountain Health | [RN Care Manager PRN](https://nursingjobs.now/jobs/intermountain-health/rn-care-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, CO and 2 more | $36.92-$62.17/hr | Dec 30 |
 | Kaiser Permanente | [RN Case Manager, Oncology (Per Diem, Days)](https://nursingjobs.now/jobs/kaiser-permanente/rn-case-manager-oncology-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR | $56.74-$84.16/hr | Dec 30 |
 | LifePoint Health | [RN Case Manager Behavioral Health - PRN](https://nursingjobs.now/jobs/lifepoint-health/rn-case-manager-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Danville, VA |  | Dec 30 |
 | UMass Memorial Health | [RN, Case Manager, Per Diem](https://nursingjobs.now/jobs/umass-memorial-health/rn-case-manager-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Southbridge, MA | $42.96-$77.32/hr | Dec 30 |

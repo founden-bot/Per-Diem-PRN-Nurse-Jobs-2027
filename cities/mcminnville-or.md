@@ -5,9 +5,9 @@ description: "5 open per diem and PRN jobs in McMinnville, Oregon, with the pay 
 
 # Per Diem and PRN Nurse Jobs in McMinnville, OR (2027)
 
-**5 open per diem and PRN jobs in McMinnville, OR, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Oregon, with filters](https://nursingjobs.now/prn-jobs/oregon?utm_source=github&utm_medium=per-diem-jobs-list).
+**5 open per diem and PRN jobs in McMinnville, OR, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Oregon, with filters](https://nursingjobs.now/prn-jobs/oregon?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Oregon](../states/oregon.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=OR&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 

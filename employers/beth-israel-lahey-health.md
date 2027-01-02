@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Beth Israel Lahey Health, with the p
 
 # Beth Israel Lahey Health: per diem and PRN jobs (2027)
 
-**29 open per diem and PRN jobs at Beth Israel Lahey Health, from its own job site. Updated Jan 1, 2027.** [Beth Israel Lahey Health on NursingJobs.Now](https://nursingjobs.now/employers/beth-israel-lahey-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**28 open per diem and PRN jobs at Beth Israel Lahey Health, from its own job site. Updated Jan 2, 2027.** [Beth Israel Lahey Health on NursingJobs.Now](https://nursingjobs.now/employers/beth-israel-lahey-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -41,4 +41,3 @@ description: "Open per diem and PRN jobs at Beth Israel Lahey Health, with the p
 | [RN Urology (per diem) - Londonderry, NH](https://nursingjobs.now/jobs/beth-israel-lahey-health/rn-urology-per-diem-londonderry-nh?utm_source=github&utm_medium=per-diem-jobs-list) | Londonderry, NH | $37.00-$95.37/hr | Dec 16 |
 | [Urgent Care APP (NP, PA) (per-diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/urgent-care-app-np-pa-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Middleboro, MA | $54.70-$74.40/hr | Dec 14 |
 | [Nurse Practitioner (NP) - Orthopedics/Spine (Per Diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-practitioner-np-orthopedics-spine-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $70.76-$96.23/hr | Dec 8 |
-| [Registered Nurse (RN) - Stress Vascular, per diem, day shift](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-rn-stress-vascular-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Exeter, NH | $35.00-$63.15/hr | Nov 18 |

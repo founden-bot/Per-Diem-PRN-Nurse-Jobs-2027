@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Adventist Health, with the pay each 
 
 # Adventist Health: per diem and PRN jobs (2027)
 
-**22 open per diem and PRN jobs at Adventist Health, from its own job site. Updated Jan 1, 2027.** [Adventist Health on NursingJobs.Now](https://nursingjobs.now/employers/adventist-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**23 open per diem and PRN jobs at Adventist Health, from its own job site. Updated Jan 2, 2027.** [Adventist Health on NursingJobs.Now](https://nursingjobs.now/employers/adventist-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [RN II-Case Management/ Utilization Review, Per Diem, Day Shift](https://nursingjobs.now/jobs/adventist-health/rn-ii-case-management-utilization-review-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | San Luis Obispo, CA | $74.48/hr | Jan 1 |
 | [Patient Care Technician, Variable Shift, Per Diem](https://nursingjobs.now/jobs/adventist-health/patient-care-technician-variable-shift-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Willits, CA | $25-$29.56/hr | Dec 31 |
 | [RN - Outpatient Surgery (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-outpatient-surgery-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bakersfield, CA | $49.60-$73.64/hr | Dec 31 |
 | [RN, First Assistant (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-first-assistant-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bakersfield, CA | $62.83-$86.18/hr | Dec 31 |

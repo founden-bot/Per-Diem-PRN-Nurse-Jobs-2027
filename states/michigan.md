@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Michigan (2027)"
-description: "141 open per diem and PRN jobs in Michigan, at Corewell Health, LifePoint Health, Munson Healthcare and others, with the pay each posting states. Updated every day."
+description: "140 open per diem and PRN jobs in Michigan, at Corewell Health, LifePoint Health, Munson Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Michigan (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Michigan by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MI&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ By city: [Lansing](../cities/lansing-mi.md) (6), [Adrian](../cities/adrian-mi.md
 
 ## RNs and LPNs
 
-**99 open in Michigan. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.94 and $50.85, with $42.84 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/michigan?utm_source=github&utm_medium=per-diem-jobs-list).
+**99 open in Michigan. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $40.94 and $50.85, with $42.84 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/michigan?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -102,7 +102,7 @@ By city: [Lansing](../cities/lansing-mi.md) (6), [Adrian](../cities/adrian-mi.md
 
 ## Nursing assistants and technicians
 
-**28 open in Michigan. Updated Jan 1, 2027.** The 28 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/michigan?utm_source=github&utm_medium=per-diem-jobs-list).
+**27 open in Michigan. Updated Jan 2, 2027.** The 27 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/michigan?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -133,11 +133,10 @@ By city: [Lansing](../cities/lansing-mi.md) (6), [Adrian](../cities/adrian-mi.md
 | Atrium Centers | [CNA](https://nursingjobs.now/jobs/atrium-centers/cna?utm_source=github&utm_medium=per-diem-jobs-list) | Ironwood, MI | up to $26.40/hr | Dec 2 |
 | OSF HealthCare | [Patient Care Support Rep, PCT/CNA (PRN)](https://nursingjobs.now/jobs/osf-healthcare/patient-care-support-rep-pct-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Escanaba, MI | $19.45/hr | Nov 27 |
 | Corewell Health | [Nurse Assistant PRN 2NE Progressive Care Unit](https://nursingjobs.now/jobs/corewell-health/nurse-assistant-prn-2ne-progressive-care-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Grosse Pointe, MI |  | Nov 24 |
-| Munson Healthcare | [Med Surg Nursing Assistant - PRN - Charlevoix, MI](https://nursingjobs.now/jobs/munson-healthcare/med-surg-nursing-assistant-prn-charlevoix-mi?utm_source=github&utm_medium=per-diem-jobs-list) | Charlevoix, Michigan |  | Nov 17 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**14 open in Michigan. Updated Jan 1, 2027.** The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/michigan?utm_source=github&utm_medium=per-diem-jobs-list).
+**14 open in Michigan. Updated Jan 2, 2027.** The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/michigan?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -150,9 +149,9 @@ By city: [Lansing](../cities/lansing-mi.md) (6), [Adrian](../cities/adrian-mi.md
 | Corewell Health | [Nurse Practitioner/Physician Assistant PRN (B), Neurosurgery - Dearborn](https://nursingjobs.now/jobs/corewell-health/nurse-practitioner-physician-assistant-prn-b-neurosurgery-dearborn?utm_source=github&utm_medium=per-diem-jobs-list) | Dearborn, MI |  | Dec 15 |
 | CVS Health | [In-Home Nurse Practitioner or Physician Assistant (Per Diem) - Huron County, MI](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-huron-county-mi?utm_source=github&utm_medium=per-diem-jobs-list) | MI | $41.85-$90.13/hr | Dec 15 |
 | Beacon Health System | [Nurse Practitioner or Physician Assistant](https://nursingjobs.now/jobs/beacon-health-system/nurse-practitioner-or-physician-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Kalamazoo, MI and 2 more |  | Dec 14 |
-| CVS Health | [In-Home Nurse Practitioner or Physician Assistant Per Diem - Lansing](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-lansing?utm_source=github&utm_medium=per-diem-jobs-list) | MI | $41.85-$90.13/hr | Dec 11 |
 | University of Michigan Health-Sparrow | [On-Demand Video Visits - Virtual - NP/PA Per Diem](https://nursingjobs.now/jobs/university-of-michigan-health-sparrow/on-demand-video-visits-virtual-np-pa-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Lansing, MI |  | Dec 9 |
 | AdvisaCare | [PRN Hospice and Palliative Nurse Practitioner](https://nursingjobs.now/jobs/advisacare/prn-hospice-and-palliative-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Monroe, Michigan |  | Dec 8 |
 | Munson Healthcare | [Critical Care Nurse Practitioner (NP) or Physician Assistant (PA)- PRN](https://nursingjobs.now/jobs/munson-healthcare/critical-care-nurse-practitioner-np-or-physician-assistant-pa-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Traverse City, Michigan |  | Nov 24 |
 | CVS Health | [In-Home Nurse Practitioner or Physician Assistant Per Diem - Kalamazoo](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-kalamazoo?utm_source=github&utm_medium=per-diem-jobs-list) | MI | $41.85-$90.13/hr | Nov 24 |
+| CVS Health | [In-Home Nurse Practitioner or Physician Assistant Per Diem - Lansing](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-lansing?utm_source=github&utm_medium=per-diem-jobs-list) | MI | $41.85-$90.13/hr | Nov 24 |
 

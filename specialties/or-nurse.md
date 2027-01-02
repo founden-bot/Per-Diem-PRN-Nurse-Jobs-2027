@@ -1,13 +1,13 @@
 ---
 title: "Per Diem (PRN) OR Nurse Jobs (2027)"
-description: "76 open jobs whose title says OR nurse, with the place and the pay each posting states. Updated every day."
+description: "75 open jobs whose title says OR nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) OR Nurse Jobs (2027)
 
-**76 open jobs whose title names this work, in 37 states and Washington, DC. Updated Jan 1, 2027.**
+**75 open jobs whose title names this work, in 37 states and Washington, DC. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [OR nurse pay, state by state](https://nursingjobs.now/salaries/or-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -19,7 +19,6 @@ description: "76 open jobs whose title says OR nurse, with the place and the pay
 | Hospital Sisters Health System | [Registered Nurse (RN) OR, PRN](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-or-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, IL | $34.00-$51.00/hr | Dec 4 |
 | AdventHealth | [Registered Nurse Operating Room](https://nursingjobs.now/jobs/adventhealth/registered-nurse-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Littleton, CO and 4 more | $33.08-$65.82/hr | Dec 31 |
 | Adventist Health | [RN, First Assistant (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-first-assistant-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bakersfield, CA | $62.83-$86.18/hr | Dec 31 |
-| Iredell Memorial Hospital | [Registered Nurse (RN) / OR Circulator / Surgery Center on Bluefield Road / PRN](https://nursingjobs.now/jobs/iredell-memorial-hospital/registered-nurse-rn-or-circulator-surgery-center-on-bluefield-road-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mooresville, NC |  | Dec 31 |
 | AdventHealth | [RN OR Contract $70/hr 36hrs](https://nursingjobs.now/jobs/adventhealth/rn-or-contract-70-hr-36hrs?utm_source=github&utm_medium=per-diem-jobs-list) | Orlando, FL | $70/hr | Dec 30 |
 | Beth Israel Lahey Health | [Registered Nurse (Operating Room, Per Diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-operating-room-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Milton, MA and 1 more | $36-$92.84/hr | Dec 30 |
 | CHRISTUS Health | [Registered Nurse - Ambulatory Surgery Center - San Antonio, TX](https://nursingjobs.now/jobs/christus-health/registered-nurse-ambulatory-surgery-center-san-antonio-tx?utm_source=github&utm_medium=per-diem-jobs-list) | San Antonio, TX |  | Dec 30 |

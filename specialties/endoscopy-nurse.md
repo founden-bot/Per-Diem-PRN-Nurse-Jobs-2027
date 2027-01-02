@@ -1,13 +1,13 @@
 ---
 title: "Per Diem (PRN) Endo Nurse Jobs (2027)"
-description: "16 open jobs whose title says Endo nurse, with the place and the pay each posting states. Updated every day."
+description: "15 open jobs whose title says Endo nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Endo Nurse Jobs (2027)
 
-**16 open jobs whose title names this work, in 13 states. Updated Jan 1, 2027.**
+**15 open jobs whose title names this work, in 12 states. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Endo nurse pay, state by state](https://nursingjobs.now/salaries/endoscopy-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -27,5 +27,4 @@ description: "16 open jobs whose title says Endo nurse, with the place and the p
 | Valleywise Health System | [Registered Nurse (Pool) - Endoscopy](https://nursingjobs.now/jobs/valleywise-health-system/registered-nurse-pool-endoscopy?utm_source=github&utm_medium=per-diem-jobs-list) | Phoenix, AZ | $51/hr | Dec 14 |
 | ScionHealth | [Registered Nurse (RN) Endoscopy PRN](https://nursingjobs.now/jobs/scionhealth/registered-nurse-rn-endoscopy-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lewiston, ID |  | Dec 13 |
 | Cheshire Medical Center | [Registered Nurse, RN. Endoscopy, Per-Diem](https://nursingjobs.now/jobs/cheshire-medical-center/registered-nurse-rn-endoscopy-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Keene, NH | $39.92-$55.88/hr | Dec 10 |
-| Essentia Health | [Registered Nurse (RN)- Endoscopy - PRN - Detroit Lakes, MN](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-endoscopy-prn-detroit-lakes-mn?utm_source=github&utm_medium=per-diem-jobs-list) | Detroit Lakes, MN |  | Dec 9 |
 | Intermountain Health | [Registered Nurse Endoscopy PRN Call Team](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-endoscopy-prn-call-team?utm_source=github&utm_medium=per-diem-jobs-list) | Riverton, UT | $35.22-$53.29/hr | Dec 7 |

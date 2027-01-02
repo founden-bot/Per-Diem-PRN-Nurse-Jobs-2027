@@ -1,13 +1,13 @@
 ---
 title: "Per Diem (PRN) Med-Surg Nurse Jobs (2027)"
-description: "95 open jobs whose title says Med-surg nurse, with the place and the pay each posting states. Updated every day."
+description: "93 open jobs whose title says Med-surg nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Med-Surg Nurse Jobs (2027)
 
-**95 open jobs whose title names this work, in 41 states and Washington, DC. Updated Jan 1, 2027.**
+**93 open jobs whose title names this work, in 40 states and Washington, DC. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Med-surg nurse pay, state by state](https://nursingjobs.now/salaries/med-surg-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -29,8 +29,7 @@ description: "95 open jobs whose title says Med-surg nurse, with the place and t
 | Baptist Memorial Health Care | [RN-PRN II-Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Somerville, TN |  | Dec 4 |
 | Baptist Memorial Health Care | [RN-PRN II 3PT Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-3pt-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Columbus, MS |  | Dec 1 |
 | LifePoint Health | [Registered Nurse, Medical-Surgical (2nd Medical)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-medical-surgical-2nd-medical?utm_source=github&utm_medium=per-diem-jobs-list) | Rutherfordton, NC |  | Nov 19 |
-| Endeavor Health | [Registered Nurse - Per Diem Level 1 - 5EN Medical Surgical Unit- Nights](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-per-diem-level-1-5en-medical-surgical-unit-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington Heights, IL | $37.25-$57.74/hr | Nov 18 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, AL and 44 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, AL and 43 more |  | Jan 1 |
 | AdventHealth | [Register Nurse (RN) Med/Surg-Oncology, Nights (PRN)](https://nursingjobs.now/jobs/adventhealth/register-nurse-rn-med-surg-oncology-nights-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Burleson, TX | $33.61-$62.53/hr | Dec 31 |
 | AdventHealth | [Register Nurse (RN) Med/Surg-Oncology, Nights (Seasonal)](https://nursingjobs.now/jobs/adventhealth/register-nurse-rn-med-surg-oncology-nights-seasonal?utm_source=github&utm_medium=per-diem-jobs-list) | Burleson, TX | $38.97-$72.48/hr | Dec 31 |
 | AdventHealth | [Registered Nurse Medical Surgical](https://nursingjobs.now/jobs/adventhealth/registered-nurse-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Hinsdale, IL and 5 more | $33.61-$62.53/hr | Dec 31 |
@@ -44,7 +43,7 @@ description: "95 open jobs whose title says Med-surg nurse, with the place and t
 | Baylor Scott & White Health | [RN Med Surg Night PRN](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-surg-night-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lakeway, TX |  | Dec 30 |
 | Baylor Scott & White Health | [RN Med Surg PRN Days](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-surg-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Frisco, TX |  | Dec 30 |
 | Baylor Scott & White Health | [RN Med Surg PRN Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-surg-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Frisco, TX |  | Dec 30 |
-| Concentric Healthcare Solutions | [Medical-Surgical Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/medical-surgical-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Los Angeles, CA and 3 more |  | Dec 30 |
+| Concentric Healthcare Solutions | [Medical-Surgical Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/medical-surgical-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Los Angeles, CA and 4 more |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) Medical-Surgical (Med Surg) PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Winchester, TN and 1 more |  | Dec 30 |
 | MUSC Health | [Registered Nurse II- Medsurg - NE PRN](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-medsurg-ne-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, SC |  | Dec 30 |
 | Penn State Health | [RN Registered Nurse (PRN L2) - Med/Surg 5th Floor North](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-prn-l2-med-surg-5th-floor-north?utm_source=github&utm_medium=per-diem-jobs-list) | Lancaster, PA |  | Dec 30 |
@@ -69,6 +68,7 @@ description: "95 open jobs whose title says Med-surg nurse, with the place and t
 | Jefferson Health | [Registered Nurse (RN) Med Surg Flex Per Diem - Hellertown](https://nursingjobs.now/jobs/jefferson-health/registered-nurse-rn-med-surg-flex-per-diem-hellertown?utm_source=github&utm_medium=per-diem-jobs-list) | Hellertown, PA |  | Dec 27 |
 | Gotham Per Diem | [MED SURG RN - New York, NY](https://nursingjobs.now/jobs/gotham-per-diem/med-surg-rn-new-york-ny?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY | $59.70-$74.69/hr | Dec 26 |
 | Deaconess Health System | [PRN Registered Nurse - Med/Surg](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Henderson, KY |  | Dec 25 |
+| RWJBarnabas Health | [Per Diem Registered Nurse (RN), Medical/Surgical Float Pool](https://nursingjobs.now/jobs/rwjbarnabas-health/per-diem-registered-nurse-rn-medical-surgical-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) | Livingston Township, NJ | $67.79-$77.52/hr | Dec 25 |
 | Virtua Health | [Med Surg/Renal Registered Nurse- Per Diem Night](https://nursingjobs.now/jobs/virtua-health/med-surg-renal-registered-nurse-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list) | Mount Holly Township, NJ |  | Dec 24 |
 | Baptist Health (Arkansas) | [RN Med Surg](https://nursingjobs.now/jobs/baptist-health-arkansas/rn-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Conway, AR and 6 more |  | Dec 23 |
 | Beth Israel Lahey Health | [Experienced Registered Nurse, 6 Central, Medical Surgical Organ Transplant, Per Diem](https://nursingjobs.now/jobs/beth-israel-lahey-health/experienced-registered-nurse-6-central-medical-surgical-organ-transplant-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, MA | $37.00-$95.37/hr | Dec 23 |
@@ -85,7 +85,6 @@ description: "95 open jobs whose title says Med-surg nurse, with the place and t
 | Baptist Health (Arkansas) | [RN Med Surg / Fort Smith](https://nursingjobs.now/jobs/baptist-health-arkansas/rn-med-surg-fort-smith?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Smith, AR |  | Dec 21 |
 | Cape Fear Valley Health | [Registered Nurse- Medical Surgical Observation Unit, Per Diem Days](https://nursingjobs.now/jobs/cape-fear-valley-health/registered-nurse-medical-surgical-observation-unit-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Fayetteville, NC |  | Dec 21 |
 | ChristianaCare | [Registered Nurse - Per Diem - Med/Surg](https://nursingjobs.now/jobs/christianacare/registered-nurse-per-diem-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Elkton, MD | $52/hr | Dec 21 |
-| Temple Health | [Registered Nurse, Per Diem, 3C Med Surg, Jeanes Campus](https://nursingjobs.now/jobs/temple-health/registered-nurse-per-diem-3c-med-surg-jeanes-campus?utm_source=github&utm_medium=per-diem-jobs-list) | Philadelphia, PA |  | Dec 20 |
 | Deaconess Health System | [PRN Registered Nurse - Medical Surgical (RN)](https://nursingjobs.now/jobs/deaconess-health-system/prn-registered-nurse-medical-surgical-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Hopkinsville, KY |  | Dec 19 |
 | AdventHealth | [Med Surg RN Contract Assignment - 36 hrs./wk. - Nights - $78.60/hr.](https://nursingjobs.now/jobs/adventhealth/med-surg-rn-contract-assignment-36-hrs-wk-nights-78-60-hr?utm_source=github&utm_medium=per-diem-jobs-list) | Parker, CO | $78.60/hr | Dec 17 |
 | CHS (Community Health Systems) | [PRN Medsurg RN](https://nursingjobs.now/jobs/chs-community-health-systems/prn-medsurg-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Foley, AL |  | Dec 17 |
@@ -93,12 +92,12 @@ description: "95 open jobs whose title says Med-surg nurse, with the place and t
 | Winslow Memorial Hospital | [RN MED SURG-PRN](https://nursingjobs.now/jobs/winslow-memorial-hospital/rn-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Winslow, AZ |  | Dec 17 |
 | Riverside Health | [Registered Nurse Med Surg Medical 1 (4 West) PRN C-Days](https://nursingjobs.now/jobs/riverside-health/registered-nurse-med-surg-medical-1-4-west-prn-c-days?utm_source=github&utm_medium=per-diem-jobs-list) | Newport News, Virginia | $33.00-$66.00/hr | Dec 16 |
 | Saint Bernards Medical Center | [RN - Med/Surg - CROSSRIDGE](https://nursingjobs.now/jobs/saint-bernards-medical-center/rn-med-surg-crossridge?utm_source=github&utm_medium=per-diem-jobs-list) | Wynne, AR |  | Dec 11 |
+| TLC Nursing Associates | [Per Diem Med Surg Registered Nurse - New Orleans, LA](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-med-surg-registered-nurse-new-orleans-la?utm_source=github&utm_medium=per-diem-jobs-list) | New Orleans, LA | $68/hr | Dec 11 |
 | Samaritan Health Services | [Registered Nurse (RN) - Med Surg](https://nursingjobs.now/jobs/samaritan-health-services/registered-nurse-rn-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Albany, OR and 1 more | $55.53-$85.29/hr | Dec 10 |
 | Universal Health Services | [Registered Nurse - Medical Surgical](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, DC | $50.88/hr | Dec 10 |
 | Trinity Health | [Registered Nurse - Med Surg Renal - PRN](https://nursingjobs.now/jobs/trinity-health/registered-nurse-med-surg-renal-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mishawaka, IN |  | Dec 9 |
 | Ochsner Health | [RN - Specialty / MedSurg - PRN - Nights](https://nursingjobs.now/jobs/ochsner-health/rn-specialty-medsurg-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Meridian, MS |  | Dec 8 |
 | Ochsner Health | [RN - Specialty / Medsurg - PRN - Day Shift](https://nursingjobs.now/jobs/ochsner-health/rn-specialty-medsurg-prn-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Meridian, MS |  | Dec 8 |
-| Essentia Health | [Registered Nurse (RN) - Med/Surg - Casual - Detroit Lakes, MN](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-med-surg-casual-detroit-lakes-mn?utm_source=github&utm_medium=per-diem-jobs-list) | Detroit Lakes, MN |  | Dec 7 |
 | Presbyterian Healthcare Services | [RN PRN - Med Surg](https://nursingjobs.now/jobs/presbyterian-healthcare-services/rn-prn-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Española, NM |  | Dec 7 |
 | UAB Medicine | [RN - Registered Nurse - 3 Main - Med Surg - PRN Days](https://nursingjobs.now/jobs/uab-medicine/rn-registered-nurse-3-main-med-surg-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL |  | Dec 4 |
 | UAB Medicine | [RN - Registered Nurse - 3 West - Med Surg - PRN](https://nursingjobs.now/jobs/uab-medicine/rn-registered-nurse-3-west-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL |  | Dec 4 |
@@ -107,4 +106,3 @@ description: "95 open jobs whose title says Med-surg nurse, with the place and t
 | WVU Medicine | [Registered Nurse - Med Surg (PRN)](https://nursingjobs.now/jobs/wvu-medicine/registered-nurse-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Oakland, MD | $40.00/hr | Nov 30 |
 | Mile Bluff Medical Center | [Registered Nurse (RN) - MED/SURG/eICU](https://nursingjobs.now/jobs/mile-bluff-medical-center/registered-nurse-rn-med-surg-eicu?utm_source=github&utm_medium=per-diem-jobs-list) | Mauston, WI |  | Nov 25 |
 | Altru Health System | [Registered Nurse (RN) - 7E Medical Surgical - Grand Forks, As Needed Shift](https://nursingjobs.now/jobs/altru-health-system/registered-nurse-rn-7e-medical-surgical-grand-forks-as-needed-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Forks, ND | $33.80-$50.69/hr | Nov 19 |
-| Saint Bernards Medical Center | [RN - Med Surg - FRMC](https://nursingjobs.now/jobs/saint-bernards-medical-center/rn-med-surg-frmc?utm_source=github&utm_medium=per-diem-jobs-list) | Pocahontas, AR |  | Nov 18 |

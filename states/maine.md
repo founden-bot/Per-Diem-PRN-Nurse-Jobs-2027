@@ -1,27 +1,27 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Maine (2027)"
-description: "97 open per diem and PRN jobs in Maine, at Nursa, Northern Light Health, Covenant Health (New England) and others, with the pay each posting states. Updated every day."
+description: "101 open per diem and PRN jobs in Maine, at Nursa, Northern Light Health, Covenant Health (New England) and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Maine (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Maine by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=ME&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Bangor](../cities/bangor-me.md) (13), [Portland](../cities/portland-me.md) (12), [Lewiston](../cities/lewiston-me.md) (7), [Auburn](../cities/auburn-me.md) (6), [Gorham](../cities/gorham-me.md) (6)
+By city: [Bangor](../cities/bangor-me.md) (14), [Portland](../cities/portland-me.md) (12), [Lewiston](../cities/lewiston-me.md) (7), [Gorham](../cities/gorham-me.md) (6), [Auburn](../cities/auburn-me.md) (5)
 
 ## RNs and LPNs
 
-**59 open in Maine. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $45.56 and $52.21, with $49.90 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maine?utm_source=github&utm_medium=per-diem-jobs-list).
+**61 open in Maine. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $45.52 and $52.10, with $49.90 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maine?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Rockport, ME and 34 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, ME and 44 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Biddeford, ME and 19 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Rockport, ME and 29 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, ME and 43 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Biddeford, ME and 16 more |  | Jan 1 |
 | Northern Light Health | [Registered Nurse I](https://nursingjobs.now/jobs/northern-light-health/registered-nurse-i?utm_source=github&utm_medium=per-diem-jobs-list) | Ellsworth, ME and 2 more |  | Dec 31 |
 | Acadia Healthcare | [LPN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Rumford, ME and 21 more |  | Dec 30 |
 | Humana | [Home Health Registered Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, ME and 34 more | $69,500-$116,800/yr | Dec 30 |
@@ -36,8 +36,9 @@ By city: [Bangor](../cities/bangor-me.md) (13), [Portland](../cities/portland-me
 | Nursa | [Per Diem Registered Nurse RN - Skilled Nursing $51.31 per hour - Auburn, ME](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-51-31-per-hour-auburn-me?utm_source=github&utm_medium=per-diem-jobs-list) | Auburn, ME | $51.31/hr | Dec 29 |
 | Northern Light Health | [Licensed Practical Nurse](https://nursingjobs.now/jobs/northern-light-health/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, ME and 3 more |  | Dec 28 |
 | Northern Light Health | [Registered Nurse I - PICC Program](https://nursingjobs.now/jobs/northern-light-health/registered-nurse-i-picc-program?utm_source=github&utm_medium=per-diem-jobs-list) | Bangor, ME | $29.68-$45.55/hr | Dec 28 |
+| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $42.01 per hour - Gorham, ME](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-42-01-per-hour-gorham-me?utm_source=github&utm_medium=per-diem-jobs-list) | Gorham, ME | $42.01/hr | Dec 28 |
 | Nursa | [Per Diem Registered Nurse RN - Skilled Nursing $45.50 per hour - Gorham, ME](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-45-50-per-hour-gorham-me?utm_source=github&utm_medium=per-diem-jobs-list) | Gorham, ME | $45.50/hr | Dec 28 |
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $42.01 per hour - Gorham, ME](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-42-01-per-hour-gorham-me?utm_source=github&utm_medium=per-diem-jobs-list) | Gorham, ME | $42.01/hr | Dec 27 |
+| Affinity Hospice Management | [Hospice Registered Nurse per diem](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | South Portland, ME |  | Dec 26 |
 | Northern Light Health | [Registered Nurse II](https://nursingjobs.now/jobs/northern-light-health/registered-nurse-ii?utm_source=github&utm_medium=per-diem-jobs-list) | Ellsworth, ME and 7 more | $32.65-$50.11/hr | Dec 24 |
 | Northern Light Health | [Staff RN](https://nursingjobs.now/jobs/northern-light-health/staff-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Presque Isle, ME |  | Dec 24 |
 | Northern Light Health | [Care Manager- RN](https://nursingjobs.now/jobs/northern-light-health/care-manager-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Bangor, ME and 3 more | $35.92-$55.13/hr | Dec 23 |
@@ -63,7 +64,7 @@ By city: [Bangor](../cities/bangor-me.md) (13), [Portland](../cities/portland-me
 
 ## Nursing assistants and technicians
 
-**32 open in Maine. Updated Jan 1, 2027.** The 22 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maine?utm_source=github&utm_medium=per-diem-jobs-list).
+**34 open in Maine. Updated Jan 2, 2027.** The 22 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maine?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -73,14 +74,14 @@ By city: [Bangor](../cities/bangor-me.md) (13), [Portland](../cities/portland-me
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $25.99 per hour - Portland, ME](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-25-99-per-hour-portland-me?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, ME | $25.99/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $26.22 per hour - Portland, ME](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-26-22-per-hour-portland-me?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, ME | $26.22/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $26.45 per hour - Portland, ME](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-26-45-per-hour-portland-me?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, ME | $26.45/hr | Dec 30 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $23.00 per hour - Bangor, ME](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-23-00-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Bangor, ME | $23/hr | Dec 30 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $24.84 per hour - Bangor, ME](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-24-84-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Bangor, ME | $24.84/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $25.99 per hour - Bangor, ME](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-25-99-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Bangor, ME | $25.99/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $26.22 per hour - Bangor, ME](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-26-22-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Bangor, ME | $26.22/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $26.39 per hour - Bangor, ME](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-26-39-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Bangor, ME | $26.39/hr | Dec 30 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $26.45 per hour - Bangor, ME](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-26-45-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Bangor, ME | $26.45/hr | Dec 30 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $25.94 per hour - Auburn, ME](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-25-94-per-hour-auburn-me?utm_source=github&utm_medium=per-diem-jobs-list) | Auburn, ME | $25.94/hr | Dec 30 |
 | MaineGeneral Health | [Certified Nurse Assistant (CNA) - Gray Birch, per diem](https://nursingjobs.now/jobs/mainegeneral-health/certified-nurse-assistant-cna-gray-birch-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Augusta, ME |  | Dec 28 |
 | Northern Light Health | [Certified Nursing Assistant I](https://nursingjobs.now/jobs/northern-light-health/certified-nursing-assistant-i?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, ME and 3 more |  | Dec 28 |
-| Affinity Hospice Management | [Hospice CNA](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-cna?utm_source=github&utm_medium=per-diem-jobs-list) | York County, ME and 9 more |  | Dec 24 |
+| Affinity Hospice Management | [Hospice CNA](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-cna?utm_source=github&utm_medium=per-diem-jobs-list) | York County, ME and 9 more |  | Dec 26 |
 | Covenant Health (New England) | [Certified Nursing Assistant DYP](https://nursingjobs.now/jobs/covenant-health-new-england/certified-nursing-assistant-dyp?utm_source=github&utm_medium=per-diem-jobs-list) | Lewiston, ME |  | Dec 21 |
 | Northern Light Health | [Certified Nursing Assistant I-Med Surg](https://nursingjobs.now/jobs/northern-light-health/certified-nursing-assistant-i-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Bangor, ME and 1 more |  | Dec 21 |
 | Down East Community Hospital | [Certified Nursing Assistant MSP- PRN](https://nursingjobs.now/jobs/down-east-community-hospital/certified-nursing-assistant-msp-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Machias, ME |  | Dec 17 |
@@ -92,7 +93,7 @@ By city: [Bangor](../cities/bangor-me.md) (13), [Portland](../cities/portland-me
 
 ## Nurse practitioners, PAs and CRNAs
 
-**6 open in Maine. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $72.50 and $76.69, with $75.00 in the middle. The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maine?utm_source=github&utm_medium=per-diem-jobs-list).
+**6 open in Maine. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $72.50 and $76.69, with $75.00 in the middle. The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/maine?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

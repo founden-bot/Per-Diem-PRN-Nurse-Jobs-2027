@@ -1,28 +1,28 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Arkansas (2027)"
-description: "108 open per diem and PRN jobs in Arkansas, at Baptist Health (Arkansas), LifePoint Health, Baxter Health and others, with the pay each posting states. Updated every day."
+description: "109 open per diem and PRN jobs in Arkansas, at Baptist Health (Arkansas), LifePoint Health, Baxter Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Arkansas (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Arkansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=AR&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Little Rock](../cities/little-rock-ar.md) (18), [Mountain Home](../cities/mountain-home-ar.md) (11), [Fort Smith](../cities/fort-smith-ar.md) (8), [Jonesboro](../cities/jonesboro-ar.md) (7), [Benton](../cities/benton-ar.md) (5)
+By city: [Little Rock](../cities/little-rock-ar.md) (21), [Mountain Home](../cities/mountain-home-ar.md) (10), [Jonesboro](../cities/jonesboro-ar.md) (7), [Fort Smith](../cities/fort-smith-ar.md) (6), [Benton](../cities/benton-ar.md) (5)
 
 ## RNs and LPNs
 
-**84 open in Arkansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.00 and $52.50, with $46.60 in the middle. The 76 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/arkansas?utm_source=github&utm_medium=per-diem-jobs-list).
+**84 open in Arkansas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $40.00 and $52.50, with $46.60 in the middle. The 75 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/arkansas?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [RN Dialysis (PRN)](https://nursingjobs.now/jobs/mercy/rn-dialysis-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Smith, AR |  | Dec 31 |
 | Mercy | [Registered Nurse - ICU (PRN)](https://nursingjobs.now/jobs/mercy/registered-nurse-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rogers, AR |  | Dec 29 |
 | Mercy | [RN - Interventional Radiology - PRN](https://nursingjobs.now/jobs/mercy/rn-interventional-radiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rogers, AR |  | Dec 10 |
-| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Smith, AR and 61 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Bentonville, AR and 29 more |  | Jan 1 |
 | LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Hot Springs, AR and 28 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Benton, AR and 37 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) - Dialysis](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) | Russellville, AR and 2 more |  | Dec 31 |
@@ -32,6 +32,8 @@ By city: [Little Rock](../cities/little-rock-ar.md) (18), [Mountain Home](../cit
 | White River Health | [Licensed Practical Nurse-Clinic](https://nursingjobs.now/jobs/white-river-health/licensed-practical-nurse-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | AR and 1 more |  | Dec 31 |
 | RestorixHealth | [Wound Care Nurse - RN - PRN](https://nursingjobs.now/jobs/restorixhealth/wound-care-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, AR and 8 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN)Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Benton, AR and 35 more |  | Dec 31 |
+| Baptist Health (Arkansas) | [RN Specialty Critical Care](https://nursingjobs.now/jobs/baptist-health-arkansas/rn-specialty-critical-care?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR and 3 more |  | Dec 31 |
+| Baptist Health (Arkansas) | [RN Specialty Labor and Delivery](https://nursingjobs.now/jobs/baptist-health-arkansas/rn-specialty-labor-and-delivery?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR and 4 more |  | Dec 31 |
 | University of Arkansas for Medical Sciences | [RN PRN - One Day Surgery](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-prn-one-day-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Russellville, AR and 12 more |  | Dec 30 |
 | Unity Health | [In House Agency Nurse RN, PRN](https://nursingjobs.now/jobs/unity-health/in-house-agency-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Searcy, AR |  | Dec 30 |
@@ -48,7 +50,7 @@ By city: [Little Rock](../cities/little-rock-ar.md) (18), [Mountain Home](../cit
 | Arkansas Children's | [RN PRN Hematology/Oncology Clinic](https://nursingjobs.now/jobs/arkansas-childrens/rn-prn-hematology-oncology-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR |  | Dec 28 |
 | CVS Health | [Cardiopulmonary Patient Educator-Per Diem-Registered Nurse](https://nursingjobs.now/jobs/cvs-health/cardiopulmonary-patient-educator-per-diem-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR and 2 more | $26.01-$62.32/hr | Dec 28 |
 | LifePoint Health | [Registered Nurse (RN) - Wound Care](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-wound-care?utm_source=github&utm_medium=per-diem-jobs-list) | Hot Springs, AR and 3 more |  | Dec 24 |
-| University of Arkansas for Medical Sciences | [RN - Adult ICU, Med/Surg, Oncology - PRN](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-adult-icu-med-surg-oncology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR |  | Dec 23 |
+| University of Arkansas for Medical Sciences | [RN - Adult ICU, Med/Surg, Oncology - PRN](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-adult-icu-med-surg-oncology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR |  | Dec 24 |
 | Baptist Health (Arkansas) | [RN Med Surg](https://nursingjobs.now/jobs/baptist-health-arkansas/rn-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Conway, AR and 6 more |  | Dec 23 |
 | Baptist Memorial Health Care | [RN-PRN II - ED - Crittenden](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-ed-crittenden?utm_source=github&utm_medium=per-diem-jobs-list) | West Memphis, AR |  | Dec 22 |
 | Nightingale | [RN/LPN PRN](https://nursingjobs.now/jobs/nightingale/rn-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Ashley County, AR |  | Dec 22 |
@@ -81,7 +83,6 @@ By city: [Little Rock](../cities/little-rock-ar.md) (18), [Mountain Home](../cit
 | Baxter Health | [Registered Nurse (RN) Staff - Surgery](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 10 |
 | Baxter Health | [Registered Nurse (RN) Staff - 3 West Medical](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-3-west-medical?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 9 |
 | Baxter Health | [Registered Nurse (RN) Staff - 4 South Cardiac/Medical/Surgical Step Down](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-4-south-cardiac-medical-surgical-step-down?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 9 |
-| Baxter Health | [Registered Nurse (RN) Staff - Women's & Newborn Care Center](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-women-s-newborn-care-center?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 9 |
 | Enhabit Home Health & Hospice | [LPN - Home Health - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/lpn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Springdale, AR and 6 more |  | Dec 9 |
 | Baptist Health (Arkansas) | [Adjunct Clinical Faculty Nursing](https://nursingjobs.now/jobs/baptist-health-arkansas/adjunct-clinical-faculty-nursing?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR |  | Dec 8 |
 | University of Arkansas for Medical Sciences | [RN PRN - Medical Specialties Clinics](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-prn-medical-specialties-clinics?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR | $38/hr | Dec 4 |
@@ -92,16 +93,15 @@ By city: [Little Rock](../cities/little-rock-ar.md) (18), [Mountain Home](../cit
 | Baxter Health | [Registered Nurse (RN) Employee Health And Wellness - Employee Health And Wellness](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-employee-health-and-wellness-employee-health-and-wellness?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 2 |
 | Unity Health | [Perioperative Nurse RN PRN Days 630-1715 + Weekend Call](https://nursingjobs.now/jobs/unity-health/perioperative-nurse-rn-prn-days-630-1715-weekend-call?utm_source=github&utm_medium=per-diem-jobs-list) | AR |  | Nov 25 |
 | Enhabit Home Health & Hospice | [RN - Home Health - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Springdale, AR and 13 more |  | Nov 25 |
-| Baptist Health (Arkansas) | [Registered Nurse IHA Job 1 / Fort Smith-Resource Team MS](https://nursingjobs.now/jobs/baptist-health-arkansas/registered-nurse-iha-job-1-fort-smith-resource-team-ms?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Smith, AR |  | Nov 20 |
 | Saint Bernards Medical Center | [Advanced Heart Surgery & Cardiovascular RN](https://nursingjobs.now/jobs/saint-bernards-medical-center/advanced-heart-surgery-cardiovascular-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Jonesboro, AR |  | Nov 20 |
-| Saint Bernards Medical Center | [RN - Med Surg - FRMC](https://nursingjobs.now/jobs/saint-bernards-medical-center/rn-med-surg-frmc?utm_source=github&utm_medium=per-diem-jobs-list) | Pocahontas, AR |  | Nov 18 |
 
 ## Nursing assistants and technicians
 
-**18 open in Arkansas. Updated Jan 1, 2027.** The 18 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/arkansas?utm_source=github&utm_medium=per-diem-jobs-list).
+**19 open in Arkansas. Updated Jan 2, 2027.** The 19 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/arkansas?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Baptist Health (Arkansas) | [PCT RN Student](https://nursingjobs.now/jobs/baptist-health-arkansas/pct-rn-student?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR |  | Dec 31 |
 | LifePoint Health | [Nurse Technician](https://nursingjobs.now/jobs/lifepoint-health/nurse-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Russellville, AR and 11 more |  | Dec 30 |
 | Baptist Health (Arkansas) | [Patient Care Tech I](https://nursingjobs.now/jobs/baptist-health-arkansas/patient-care-tech-i?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR and 1 more |  | Dec 30 |
 | Baxter Health | [Patient Care Tech (PCT) - 4 South Cardiac/Medical/Surgical Step Down](https://nursingjobs.now/jobs/baxter-health/patient-care-tech-pct-4-south-cardiac-medical-surgical-step-down?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 30 |
@@ -123,7 +123,7 @@ By city: [Little Rock](../cities/little-rock-ar.md) (18), [Mountain Home](../cit
 
 ## Nurse practitioners, PAs and CRNAs
 
-**6 open in Arkansas. Updated Jan 1, 2027.** The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/arkansas?utm_source=github&utm_medium=per-diem-jobs-list).
+**6 open in Arkansas. Updated Jan 2, 2027.** The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/arkansas?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

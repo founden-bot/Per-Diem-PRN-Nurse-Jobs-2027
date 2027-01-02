@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Iowa (2027)"
-description: "99 open per diem and PRN jobs in Iowa, at Nursa, LifePoint Health, Trinity Health and others, with the pay each posting states. Updated every day."
+description: "98 open per diem and PRN jobs in Iowa, at Nursa, LifePoint Health, Trinity Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Iowa (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Iowa by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=IA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,12 +15,11 @@ By city: [Clive](../cities/clive-ia.md) (6), [Des Moines](../cities/des-moines-i
 
 ## RNs and LPNs
 
-**61 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $39.42 and $57.24, with $45.60 in the middle. The 55 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/iowa?utm_source=github&utm_medium=per-diem-jobs-list).
+**60 open in Iowa. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $39.42 and $57.24, with $45.60 in the middle. The 54 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/iowa?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Des Moines, IA and 61 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux City, IA and 19 more |  | Jan 1 |
+| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Des Moines, IA and 71 more |  | Jan 2 |
 | Nursa | [Per Diem Registered Nurse RN - Long Term Care $59.20 per hour - Eagle Grove, IA](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-long-term-care-59-20-per-hour-eagle-grove-ia?utm_source=github&utm_medium=per-diem-jobs-list) | Eagle Grove, IA | $59.20/hr | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Ottumwa, IA and 12 more |  | Dec 30 |
 | Concentric Healthcare Solutions | [LPNT IRF: PER DIEM - LPN - Rehab (DAYS)- MercyOne Rehab Hosp - Clive, IA](https://nursingjobs.now/jobs/concentric-healthcare-solutions/lpnt-irf-per-diem-lpn-rehab-days-mercyone-rehab-hosp-clive-ia?utm_source=github&utm_medium=per-diem-jobs-list) | Clive, IA |  | Dec 30 |
@@ -77,7 +76,7 @@ By city: [Clive](../cities/clive-ia.md) (6), [Des Moines](../cities/des-moines-i
 
 ## Nursing assistants and technicians
 
-**32 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.40 and $27.80, with $26.57 in the middle. The 28 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/iowa?utm_source=github&utm_medium=per-diem-jobs-list).
+**32 open in Iowa. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $23.40 and $27.80, with $26.57 in the middle. The 28 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/iowa?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -112,7 +111,7 @@ By city: [Clive](../cities/clive-ia.md) (6), [Des Moines](../cities/des-moines-i
 
 ## Nurse practitioners, PAs and CRNAs
 
-**6 open in Iowa. Updated Jan 1, 2027.** The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/iowa?utm_source=github&utm_medium=per-diem-jobs-list).
+**6 open in Iowa. Updated Jan 2, 2027.** The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/iowa?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

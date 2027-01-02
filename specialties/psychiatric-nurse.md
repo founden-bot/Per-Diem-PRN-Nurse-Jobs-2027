@@ -1,13 +1,13 @@
 ---
 title: "Per Diem (PRN) Psych Nurse Jobs (2027)"
-description: "49 open jobs whose title says Psych nurse, with the place and the pay each posting states. Updated every day."
+description: "48 open jobs whose title says Psych nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Psych Nurse Jobs (2027)
 
-**49 open jobs whose title names this work, in 35 states and Washington, DC. Updated Jan 1, 2027.**
+**48 open jobs whose title names this work, in 35 states and Washington, DC. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Psych nurse pay, state by state](https://nursingjobs.now/salaries/psychiatric-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -45,7 +45,6 @@ description: "49 open jobs whose title says Psych nurse, with the place and the 
 | Samaritan Health Services | [Registered Nurse (RN) - Mental Health](https://nursingjobs.now/jobs/samaritan-health-services/registered-nurse-rn-mental-health?utm_source=github&utm_medium=per-diem-jobs-list) | Corvallis, OR | $55.53-$85.29/hr | Dec 15 |
 | UNM Health | [RN per Diem III Psych](https://nursingjobs.now/jobs/unm-health/rn-per-diem-iii-psych?utm_source=github&utm_medium=per-diem-jobs-list) | Albuquerque, NM |  | Dec 15 |
 | Denver Health | [Registered Nurse (RN) - Adult Inpatient Psychiatry - PRN](https://nursingjobs.now/jobs/denver-health/registered-nurse-rn-adult-inpatient-psychiatry-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO | $36.00-$57.77/hr | Dec 14 |
-| Mary Washington Healthcare | [Registered Nurse (RN)-Behavioral Health (Psychiatric)-PRN Days](https://nursingjobs.now/jobs/mary-washington-healthcare/registered-nurse-rn-behavioral-health-psychiatric-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Fredericksburg, VA | $49.00/hr | Dec 14 |
 | Acadia Healthcare | [RN Admissions - Behavioral Health - PRN](https://nursingjobs.now/jobs/acadia-healthcare/rn-admissions-behavioral-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Detroit, MI |  | Dec 11 |
 | Universal Health Services | [Registered Nurse - Behavioral Health](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Boise, ID and 4 more |  | Dec 11 |
 | Hutchinson Regional Healthcare System | [RN - Behavioral Health - PRN - Nights](https://nursingjobs.now/jobs/hutchinson-regional-healthcare-system/rn-behavioral-health-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Hutchinson, KS |  | Dec 10 |

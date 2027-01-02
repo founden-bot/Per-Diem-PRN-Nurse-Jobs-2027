@@ -5,16 +5,16 @@ description: "11 open per diem and PRN jobs in Seattle, Washington, with the pay
 
 # Per Diem and PRN Nurse Jobs in Seattle, WA (2027)
 
-**11 open per diem and PRN jobs in Seattle, WA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Washington, with filters](https://nursingjobs.now/prn-jobs/washington?utm_source=github&utm_medium=per-diem-jobs-list).
+**11 open per diem and PRN jobs in Seattle, WA, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Washington, with filters](https://nursingjobs.now/prn-jobs/washington?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Washington](../states/washington.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=WA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 1 |
-| Favorite Healthcare Staffing | [Registered Nurse - Seattle, WA](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-seattle-wa?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 31 |
+| Favorite Healthcare Staffing | [Registered Nurse - Seattle, WA](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-seattle-wa?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 1 |
 | Concentric Healthcare Solutions | [SH 4543 Kindred Hospital Seattle - First Hill - Per Diem: RN LTAC Days](https://nursingjobs.now/jobs/concentric-healthcare-solutions/sh-4543-kindred-hospital-seattle-first-hill-per-diem-rn-ltac-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | Concentric Healthcare Solutions | [SH 4543 Kindred Hospital Seattle - First Hill - Per Diem: RN LTAC Nights](https://nursingjobs.now/jobs/concentric-healthcare-solutions/sh-4543-kindred-hospital-seattle-first-hill-per-diem-rn-ltac-nights?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | Health Advocates Network | [RN - Infusion](https://nursingjobs.now/jobs/health-advocates-network/rn-infusion?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |

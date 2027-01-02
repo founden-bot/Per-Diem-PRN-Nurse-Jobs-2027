@@ -5,9 +5,9 @@ description: "58 open jobs whose title says Tele nurse, with the place and the p
 
 # Per Diem (PRN) Tele Nurse Jobs (2027)
 
-**58 open jobs whose title names this work, in 26 states. Updated Jan 1, 2027.**
+**58 open jobs whose title names this work, in 26 states. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Tele nurse pay, state by state](https://nursingjobs.now/salaries/telemetry-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -39,12 +39,12 @@ description: "58 open jobs whose title says Tele nurse, with the place and the p
 | Nursa | [Per Diem Registered Nurse RN - Telemetry $56.70 per hour - Cincinnati, OH](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-telemetry-56-70-per-hour-cincinnati-oh?utm_source=github&utm_medium=per-diem-jobs-list) | Cincinnati, OH | $56.70/hr | Dec 29 |
 | Nursa | [Per Diem Registered Nurse RN - Telemetry $62.10 per hour - Cincinnati, OH](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-telemetry-62-10-per-hour-cincinnati-oh?utm_source=github&utm_medium=per-diem-jobs-list) | Cincinnati, OH | $62.10/hr | Dec 29 |
 | Atlantic Health | [Registered Nurse, Per Diem Days, 7a - 7p, 3 East Telemetry, Atlantic Health, Chilton Medical Center](https://nursingjobs.now/jobs/atlantic-health/registered-nurse-per-diem-days-7a-7p-3-east-telemetry-atlantic-health-chilton-medical?utm_source=github&utm_medium=per-diem-jobs-list) | Pompton Plains, NJ | $55.62/hr | Dec 23 |
+| TLC Nursing Associates | [Per Diem Tele Registered Nurse - Arlington, VA](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-tele-registered-nurse-arlington-va?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington, VA | $69/hr | Dec 23 |
 | TLC Nursing Associates | [Per Diem Tele Registered Nurse - Edmonds, WA](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-tele-registered-nurse-edmonds-wa?utm_source=github&utm_medium=per-diem-jobs-list) | Edmonds, WA | $77/hr | Dec 23 |
 | Virtua Health | [PCU - Registered Nurse (RN) - Per Diem](https://nursingjobs.now/jobs/virtua-health/pcu-registered-nurse-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Mount Holly Township, NJ |  | Dec 23 |
 | Advocate Health | [Registered Nurse (RN) - General Surgery/Trauma Step Down - PRN](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-general-surgery-trauma-step-down-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rome, GA | $38.20-$57.30/hr | Dec 22 |
 | CHRISTUS Health | [Registered Nurse - IMC Cardiac - Lake Charles, LA](https://nursingjobs.now/jobs/christus-health/registered-nurse-imc-cardiac-lake-charles-la?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Charles, LA |  | Dec 22 |
 | Guthrie | [Registered Nurse - Cardiac Telemetry - per diem](https://nursingjobs.now/jobs/guthrie/registered-nurse-cardiac-telemetry-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Sayre, PA and 1 more |  | Dec 22 |
-| St. Joseph's Health | [Per Diem Registered Nurse - Stepdown ICU Department](https://nursingjobs.now/jobs/st-josephs-health/per-diem-registered-nurse-stepdown-icu-department?utm_source=github&utm_medium=per-diem-jobs-list) | Paterson, NJ |  | Dec 22 |
 | University of Maryland Medical System | [PAM RN PRN Unit Based Tier IV- Cardiac Step Down](https://nursingjobs.now/jobs/university-of-maryland-medical-system/pam-rn-prn-unit-based-tier-iv-cardiac-step-down?utm_source=github&utm_medium=per-diem-jobs-list) | Towson, MD |  | Dec 22 |
 | CHS (Community Health Systems) | [RN Telemetry Per Diem Days](https://nursingjobs.now/jobs/chs-community-health-systems/rn-telemetry-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ |  | Dec 21 |
 | Concord Hospital | [Registered Nurse / 4 East/Telemetry Care Unit / Per Diem / Day](https://nursingjobs.now/jobs/concord-hospital/registered-nurse-4-east-telemetry-care-unit-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, New Hampshire |  | Dec 21 |
@@ -56,12 +56,12 @@ description: "58 open jobs whose title says Tele nurse, with the place and the p
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): Telemetry](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL and 11 more | $1,685-$2,735/wk | Dec 18 |
 | Baptist Health (Kentucky) | [PRN Registered Nurse Tele](https://nursingjobs.now/jobs/baptist-health-kentucky/prn-registered-nurse-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Elizabethtown, KY |  | Dec 17 |
 | Endeavor Health | [RN - Intermediate Care Unit - Per Diem - Days](https://nursingjobs.now/jobs/endeavor-health/rn-intermediate-care-unit-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington Heights, IL | $37.25-$57.74/hr | Dec 17 |
-| Northwestern Medicine | [Registered Nurse Float Intermediate CDH Resource Team Per Diem Nights](https://nursingjobs.now/jobs/northwestern-medicine/registered-nurse-float-intermediate-cdh-resource-team-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Winfield, IL |  | Dec 17 |
 | Corewell Health | [RN Critical Care Step Down PRN](https://nursingjobs.now/jobs/corewell-health/rn-critical-care-step-down-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Grosse Pointe, MI |  | Dec 16 |
 | WVU Medicine | [RN - Stepdown - PRN](https://nursingjobs.now/jobs/wvu-medicine/rn-stepdown-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Martinsburg, WV |  | Dec 16 |
 | CHS (Community Health Systems) | [RN Telemetry Per Diem Nights](https://nursingjobs.now/jobs/chs-community-health-systems/rn-telemetry-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ |  | Dec 15 |
 | Mass General Brigham | [RN - Critical Care Stepdown Unit - Per Diem - WDH](https://nursingjobs.now/jobs/mass-general-brigham/rn-critical-care-stepdown-unit-per-diem-wdh?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, NH | $38.71-$53.29/hr | Dec 15 |
 | Roper St. Francis Healthcare | [Registered Nurse (RN) - Cardiac Progressive Care Unit (PCU) - Berkeley Hospital - PRN](https://nursingjobs.now/jobs/roper-st-francis-healthcare/registered-nurse-rn-cardiac-progressive-care-unit-pcu-berkeley-hospital-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Summerville, SC |  | Dec 15 |
+| TLC Nursing Associates | [Per Diem PCU Registered Nurse - Metairie, LA](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-pcu-registered-nurse-metairie-la?utm_source=github&utm_medium=per-diem-jobs-list) | Metairie, LA | $68/hr | Dec 15 |
 | Baptist Memorial Health Care | [RN-PRN II- ICU Stepdown](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-icu-stepdown?utm_source=github&utm_medium=per-diem-jobs-list) | Southaven, MS |  | Dec 14 |
 | TLC Nursing Associates | [Per Diem PCU Registered Nurse - Olympia, WA](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-pcu-registered-nurse-olympia-wa?utm_source=github&utm_medium=per-diem-jobs-list) | Olympia, WA | $77/hr | Dec 13 |
 | Adventist HealthCare | [Registered Nurse (RN), Per Diem Night Shift, Progressive Care Unit](https://nursingjobs.now/jobs/adventist-healthcare/registered-nurse-rn-per-diem-night-shift-progressive-care-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Rockville, MD |  | Dec 11 |

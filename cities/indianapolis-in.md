@@ -5,9 +5,9 @@ description: "10 open per diem and PRN jobs in Indianapolis, Indiana, with the p
 
 # Per Diem and PRN Nurse Jobs in Indianapolis, IN (2027)
 
-**10 open per diem and PRN jobs in Indianapolis, IN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Indiana, with filters](https://nursingjobs.now/prn-jobs/indiana?utm_source=github&utm_medium=per-diem-jobs-list).
+**10 open per diem and PRN jobs in Indianapolis, IN, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Indiana, with filters](https://nursingjobs.now/prn-jobs/indiana?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Indiana](../states/indiana.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=IN&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -15,8 +15,8 @@ description: "10 open per diem and PRN jobs in Indianapolis, Indiana, with the p
 |---|---|---|---|
 | PurposeCare | [Home Health Registered Nurse](https://nursingjobs.now/jobs/purposecare/home-health-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 31 |
 | Recovery Centers of America | [Licensed Practical Nurse](https://nursingjobs.now/jobs/recovery-centers-of-america/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 31 |
+| Affinity Hospice Management | [Hospice CNA](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-cna?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 26 |
 | Affinity Hospice Management | [Hospice Nurse Practitioner NP prn](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-nurse-practitioner-np-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 26 |
-| Affinity Hospice Management | [Hospice CNA](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-cna?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 24 |
 | Recovery Centers of America | [Registered Nurse](https://nursingjobs.now/jobs/recovery-centers-of-america/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): Rehab](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-rehab?utm_source=github&utm_medium=per-diem-jobs-list) | $1,986-$2,582/wk | Dec 18 |
 | IU Health | [Nurse Scientist-PRN](https://nursingjobs.now/jobs/iu-health/nurse-scientist-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |

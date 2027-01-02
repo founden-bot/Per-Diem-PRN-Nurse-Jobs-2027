@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Mass General Brigham, with the pay e
 
 # Mass General Brigham: per diem and PRN jobs (2027)
 
-**25 open per diem and PRN jobs at Mass General Brigham, from its own job site. Updated Jan 1, 2027.** [Mass General Brigham on NursingJobs.Now](https://nursingjobs.now/employers/mass-general-brigham?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**25 open per diem and PRN jobs at Mass General Brigham, from its own job site. Updated Jan 2, 2027.** [Mass General Brigham on NursingJobs.Now](https://nursingjobs.now/employers/mass-general-brigham?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Registered Nurse - per diem day shift - Anesthesia Holding Room - WDH](https://nursingjobs.now/jobs/mass-general-brigham/registered-nurse-per-diem-day-shift-anesthesia-holding-room-wdh?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, NH and 1 more | $38.71-$53.29/hr | Jan 1 |
 | [Per Diem RN - Medical Infusion Center - MGH](https://nursingjobs.now/jobs/mass-general-brigham/per-diem-rn-medical-infusion-center-mgh?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $41.72-$108.29/hr | Dec 31 |
 | [Interventional Radiology/Nephrology Nurse - Per Diem- Faulkner](https://nursingjobs.now/jobs/mass-general-brigham/interventional-radiology-nephrology-nurse-per-diem-faulkner?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA and 1 more | $41.36-$100.00/hr | Dec 29 |
 | [Per Diem RN Supervisor](https://nursingjobs.now/jobs/mass-general-brigham/per-diem-rn-supervisor?utm_source=github&utm_medium=per-diem-jobs-list) | Cambridge, MA | $56.94-$82.81/hr | Dec 29 |
@@ -36,5 +37,4 @@ description: "Open per diem and PRN jobs at Mass General Brigham, with the pay e
 | [Registered Nurse - Per Diem Day Shift - Interventional Radiology - WDH](https://nursingjobs.now/jobs/mass-general-brigham/registered-nurse-per-diem-day-shift-interventional-radiology-wdh?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, NH | $38.71-$53.29/hr | Dec 9 |
 | [LNA Per Diem -Cardiac -Med surg -Tele](https://nursingjobs.now/jobs/mass-general-brigham/lna-per-diem-cardiac-med-surg-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, NH | $19.47-$24.40/hr | Dec 7 |
 | [Neonatal Nurse Practitioner NNP PNP Per Diem BWH](https://nursingjobs.now/jobs/mass-general-brigham/neonatal-nurse-practitioner-nnp-pnp-per-diem-bwh?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $50.70-$134.78/hr | Dec 2 |
-| [Certified Registered Nurse Anesthetist, Per Diem MGH](https://nursingjobs.now/jobs/mass-general-brigham/certified-registered-nurse-anesthetist-per-diem-mgh?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $200.00/hr | Nov 23 |
 | [Registered Nurse - per diem - Interventional Radiology](https://nursingjobs.now/jobs/mass-general-brigham/registered-nurse-per-diem-interventional-radiology?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, NH | $38.71-$53.29/hr | Nov 23 |

@@ -1,13 +1,13 @@
 ---
 title: "Per Diem (PRN) CRNA Jobs (2027)"
-description: "45 open jobs whose title says CRNA, with the place and the pay each posting states. Updated every day."
+description: "40 open jobs whose title says CRNA, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) CRNA Jobs (2027)
 
-**45 open jobs whose title names this work, in 19 states. Updated Jan 1, 2027.**
+**40 open jobs whose title names this work, in 18 states. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [CRNA pay, state by state](https://nursingjobs.now/salaries/crna?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -50,11 +50,6 @@ description: "45 open jobs whose title says CRNA, with the place and the pay eac
 | Essentia Health | [CRNA - Anesthesia (CASUAL) - Virginia, MN](https://nursingjobs.now/jobs/essentia-health/crna-anesthesia-casual-virginia-mn?utm_source=github&utm_medium=per-diem-jobs-list) | Virginia, MN |  | Dec 1 |
 | HealthPartners | [Anesthetist, Nurse Per Diem](https://nursingjobs.now/jobs/healthpartners/anesthetist-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | St. Paul, MN | $159/hr | Nov 24 |
 | Alameda Health System | [Nurse Anesthetist - Highland Hospital, Oakland, CA.](https://nursingjobs.now/jobs/alameda-health-system/nurse-anesthetist-highland-hospital-oakland-ca?utm_source=github&utm_medium=per-diem-jobs-list) | Oakland, CA | $139.74-$208.43/hr | Nov 23 |
-| Mass General Brigham | [Certified Registered Nurse Anesthetist, Per Diem MGH](https://nursingjobs.now/jobs/mass-general-brigham/certified-registered-nurse-anesthetist-per-diem-mgh?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $200.00/hr | Nov 23 |
 | North American Partners in Anesthesia | [CRNA - Lehigh Valley Hospital Pocono (Pocono Medical Center) - Per Diem](https://nursingjobs.now/jobs/napa-anesthesia/crna-lehigh-valley-hospital-pocono-pocono-medical-center-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | East Strousburg, PA | $177/hr | Nov 23 |
 | WVU Medicine | [CRNA - PRN](https://nursingjobs.now/jobs/wvu-medicine/crna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Buckhannon, WV |  | Nov 19 |
 | Baylor Scott & White Health | [CRNA PRN Temple Memorial](https://nursingjobs.now/jobs/baylor-scott-and-white-health/crna-prn-temple-memorial?utm_source=github&utm_medium=per-diem-jobs-list) | Temple, TX |  | Nov 18 |
-| North American Partners in Anesthesia | [CRNA - Baptist Memorial Hospital of Memphis - Per Diem](https://nursingjobs.now/jobs/napa-anesthesia/crna-baptist-memorial-hospital-of-memphis-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN | $135/hr | Nov 18 |
-| North American Partners in Anesthesia | [CRNA - Baptist Memorial Hospital of Memphis - Weekend Per Diem](https://nursingjobs.now/jobs/napa-anesthesia/crna-baptist-memorial-hospital-of-memphis-weekend-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Memphis, TN | $200/hr | Nov 18 |
-| North American Partners in Anesthesia | [CRNA - Turkey Creek Medical Center - Per Diem](https://nursingjobs.now/jobs/napa-anesthesia/crna-turkey-creek-medical-center-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Knoxville, TN | $175/hr | Nov 18 |
-| North American Partners in Anesthesia | [CRNA- North Knoxville Medical Center - Per Diem](https://nursingjobs.now/jobs/napa-anesthesia/crna-north-knoxville-medical-center-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Powell, TN | $175/hr | Nov 18 |

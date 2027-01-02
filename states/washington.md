@@ -1,38 +1,41 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Washington (2027)"
-description: "214 open per diem and PRN jobs in Washington, at Nursa, LifePoint Health, CVS Health and others, with the pay each posting states. Updated every day."
+description: "216 open per diem and PRN jobs in Washington, at Nursa, LifePoint Health, CVS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Washington (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Washington by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=WA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Seattle](../cities/seattle-wa.md) (11), [Spokane](../cities/spokane-wa.md) (9), [Edmonds](../cities/edmonds-wa.md) (7), [Kennewick](../cities/kennewick-wa.md) (7), [Tacoma](../cities/tacoma-wa.md) (6), [Yakima](../cities/yakima-wa.md) (6), [Kirkland](../cities/kirkland-wa.md) (5), [Spokane Valley](../cities/spokane-valley-wa.md) (5), [Vancouver](../cities/vancouver-wa.md) (5)
+By city: [Seattle](../cities/seattle-wa.md) (11), [Spokane](../cities/spokane-wa.md) (9), [Kennewick](../cities/kennewick-wa.md) (7), [Tacoma](../cities/tacoma-wa.md) (7), [Edmonds](../cities/edmonds-wa.md) (6), [Yakima](../cities/yakima-wa.md) (6), [Spokane Valley](../cities/spokane-valley-wa.md) (5), [Vancouver](../cities/vancouver-wa.md) (5)
 
 ## RNs and LPNs
 
-**114 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $49.22 and $65.47, with $56.71 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/washington?utm_source=github&utm_medium=per-diem-jobs-list).
+**115 open in Washington. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $49.00 and $63.75, with $56.67 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/washington?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Spokane, WA and 142 more |  | Dec 30 |
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Marysville, WA and 137 more |  | Dec 30 |
-| Health Advocates Network | [RN - Corrections](https://nursingjobs.now/jobs/health-advocates-network/rn-corrections?utm_source=github&utm_medium=per-diem-jobs-list) | Clallam Bay, WA and 29 more |  | Jan 1 |
-| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Bellingham, WA and 24 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Seattle, WA and 34 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Wenatchee, WA and 44 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Kennewick, WA and 19 more |  | Jan 1 |
+| Health Advocates Network | [RN - Corrections](https://nursingjobs.now/jobs/health-advocates-network/rn-corrections?utm_source=github&utm_medium=per-diem-jobs-list) | Clallam Bay, WA and 31 more |  | Jan 2 |
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Bellingham, WA and 26 more |  | Jan 2 |
+| Silverado | [Licensed Practical Nurse, LPN - PRN (Multiple Shifts Available)](https://nursingjobs.now/jobs/silverado/licensed-practical-nurse-lpn-prn-multiple-shifts-available?utm_source=github&utm_medium=per-diem-jobs-list) | Bellingham, Washington | $40-$47/hr | Jan 2 |
+| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Seattle, WA and 29 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Wenatchee, WA and 43 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Kennewick, WA and 16 more |  | Jan 1 |
+| Favorite Healthcare Staffing | [Registered Nurse - Richland, WA](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-richland-wa?utm_source=github&utm_medium=per-diem-jobs-list) | Richland, WA | $82/hr | Jan 1 |
+| Favorite Healthcare Staffing | [Registered Nurse - Seattle, WA](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-seattle-wa?utm_source=github&utm_medium=per-diem-jobs-list) | Seattle, WA |  | Jan 1 |
+| Favorite Healthcare Staffing | [Registered Nurse - Tacoma, WA](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-tacoma-wa?utm_source=github&utm_medium=per-diem-jobs-list) | Tacoma, WA | $58-$60/hr | Jan 1 |
 | LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Kennewick, WA and 28 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) - Medical/Surgical (PRN)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Pasco, WA and 6 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Kennewick, WA and 37 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) Surgery](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | Kennewick, WA and 8 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN)Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Vancouver, WA and 35 more |  | Dec 31 |
 | Favorite Healthcare Staffing | [Registered Nurse - Bremerton, WA](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-bremerton-wa?utm_source=github&utm_medium=per-diem-jobs-list) | Bremerton, WA | $58-$60/hr | Dec 31 |
-| Favorite Healthcare Staffing | [Registered Nurse - Seattle, WA](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-seattle-wa?utm_source=github&utm_medium=per-diem-jobs-list) | Seattle, WA |  | Dec 31 |
 | Favorite Healthcare Staffing | [Registered Nurse - Spokane, WA](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-spokane-wa?utm_source=github&utm_medium=per-diem-jobs-list) | Spokane, WA | $55-$65/hr | Dec 31 |
 | Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington, WA and 63 more | $34.95-$84.15/hr | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) House Supervisor PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-house-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Pasco, WA and 5 more |  | Dec 30 |
@@ -96,13 +99,10 @@ By city: [Seattle](../cities/seattle-wa.md) (11), [Spokane](../cities/spokane-wa
 | MultiCare Health System | [RN- OR Per Diem](https://nursingjobs.now/jobs/multicare-health-system/rn-or-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Auburn, Washington | $49.77-$93.53/hr | Dec 4 |
 | WhidbeyHealth | [RN Hospice Care](https://nursingjobs.now/jobs/whidbeyhealth/rn-hospice-care?utm_source=github&utm_medium=per-diem-jobs-list) | Coupeville, WA | $41.80-$75.24/hr | Dec 2 |
 | Proliance Surgeons | [Preop/PACU RN (part-time or PRN)](https://nursingjobs.now/jobs/proliance-surgeons/preop-pacu-rn-part-time-or-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Edmonds, WA |  | Dec 1 |
-| Providence | [Clinic RN - PER DIEM Heart and Vascular Swedish Edmonds](https://nursingjobs.now/jobs/providence/clinic-rn-per-diem-heart-and-vascular-swedish-edmonds?utm_source=github&utm_medium=per-diem-jobs-list) | Edmonds, WA | $43.82-$68.03/hr | Nov 26 |
-| Kaiser Permanente | [Advanced Urgent Care RN (Per Diem Bellevue)](https://nursingjobs.now/jobs/kaiser-permanente/advanced-urgent-care-rn-per-diem-bellevue?utm_source=github&utm_medium=per-diem-jobs-list) | Bellevue, WA | $53.54-$97.80/hr | Nov 24 |
-| EvergreenHealth | [RN - MSK Pain Center (Per Diem)](https://nursingjobs.now/jobs/evergreenhealth/rn-msk-pain-center-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Kirkland, WA | $45.19-$82.30/hr | Nov 19 |
 
 ## Nursing assistants and technicians
 
-**73 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.50 and $28.75, with $26.44 in the middle. The 49 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/washington?utm_source=github&utm_medium=per-diem-jobs-list).
+**74 open in Washington. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $23.50 and $28.73, with $26.47 in the middle. The 50 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/washington?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -119,7 +119,7 @@ By city: [Seattle](../cities/seattle-wa.md) (11), [Spokane](../cities/spokane-wa
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $28.40 per hour - Colfax, WA](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-28-40-per-hour-colfax-wa?utm_source=github&utm_medium=per-diem-jobs-list) | Colfax, WA | $28.40/hr | Dec 29 |
 | Snoqualmie Valley Health | [Certified Nursing Assistant](https://nursingjobs.now/jobs/snoqualmie-valley-health/certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Snoqualmie, WA | $24.30-$37.17/hr | Dec 29 |
 | LifePoint Health | [Certified Nurse Aide CNA (PRN)](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Tacoma, WA and 4 more |  | Dec 28 |
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=per-diem-jobs-list) | Gig Harbor, WA and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=per-diem-jobs-list) | Sedro-Woolley, WA and 18 more |  | Dec 28 |
 | Silverado | [PRN Certified Nursing Assistant (NOC)](https://nursingjobs.now/jobs/silverado/prn-certified-nursing-assistant-noc?utm_source=github&utm_medium=per-diem-jobs-list) | Bellevue, Washington | $25-$28/hr | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Medical Surgical, Long Term Care $37.57 per hour - Colville, WA](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-medical-surgical-long-term-care-37-57-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Colville, WA | $37.57/hr | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - RHB, Skilled Nursing, PT $25.61 per hour - Battle Ground, WA](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-rhb-skilled-nursing-pt-25-61-per-hour-battle?utm_source=github&utm_medium=per-diem-jobs-list) | Battle Ground, WA | $25.61/hr | Dec 28 |
@@ -146,6 +146,7 @@ By city: [Seattle](../cities/seattle-wa.md) (11), [Spokane](../cities/spokane-wa
 | Journey Nursing Services | [CNA/HCA Caregiver – 12-Hour Night Shifts](https://nursingjobs.now/jobs/journey-nursing-services/cna-hca-caregiver-12-hour-night-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Everett, WA | $21-$26/hr | Dec 16 |
 | Journey Nursing Services | [CNA/HCA Caregiver – Dedicated Care Services](https://nursingjobs.now/jobs/journey-nursing-services/cna-hca-caregiver-dedicated-care-services?utm_source=github&utm_medium=per-diem-jobs-list) | Bellingham, WA | $21-$24/hr | Dec 16 |
 | Journey Nursing Services | [CNA/HCA Caregiver – Flexible Shifts](https://nursingjobs.now/jobs/journey-nursing-services/cna-hca-caregiver-flexible-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Bellingham, WA | $21-$26/hr | Dec 16 |
+| ProCare USA | [Per diem CNA - Walla Walla, WA](https://nursingjobs.now/jobs/procare-usa/per-diem-cna-walla-walla-wa?utm_source=github&utm_medium=per-diem-jobs-list) | Walla Walla, WA | $28.07/hr | Dec 15 |
 | B'zoe Care | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/bzoe-care/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Seattle, WA and 1 more |  | Dec 11 |
 | Seattle Children's | [Dialysis Technician - Dialysis Clinic (Per-Diem, Day/Evening Shift)](https://nursingjobs.now/jobs/seattle-childrens/dialysis-technician-dialysis-clinic-per-diem-day-evening-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Seattle, WA | $23.73-$35.59/hr | Dec 11 |
 | EvergreenHealth | [Unit Tech (NAC)-Hospice Care Center (per diem)](https://nursingjobs.now/jobs/evergreenhealth/unit-tech-nac-hospice-care-center-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Kirkland, WA | $26.75-$41.06/hr | Dec 10 |
@@ -158,7 +159,7 @@ By city: [Seattle](../cities/seattle-wa.md) (11), [Spokane](../cities/spokane-wa
 
 ## Nurse practitioners, PAs and CRNAs
 
-**27 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $72.59 and $80.38, with $72.59 in the middle. The 27 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/washington?utm_source=github&utm_medium=per-diem-jobs-list).
+**27 open in Washington. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $72.59 and $80.38, with $72.59 in the middle. The 27 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/washington?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

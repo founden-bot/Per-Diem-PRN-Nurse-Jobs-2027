@@ -7,7 +7,7 @@ description: "24 open per diem and PRN jobs in District of Columbia, at Universa
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in District of Columbia by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=DC&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ By city: [Washington](../cities/washington-dc.md) (21)
 
 ## RNs and LPNs
 
-**19 open in District of Columbia. Updated Jan 1, 2027.** The 18 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/district-of-columbia?utm_source=github&utm_medium=per-diem-jobs-list).
+**19 open in District of Columbia. Updated Jan 2, 2027.** The 18 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/district-of-columbia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -40,7 +40,7 @@ By city: [Washington](../cities/washington-dc.md) (21)
 
 ## Nursing assistants and technicians
 
-**3 open in District of Columbia. Updated Jan 1, 2027.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/district-of-columbia?utm_source=github&utm_medium=per-diem-jobs-list).
+**3 open in District of Columbia. Updated Jan 2, 2027.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/district-of-columbia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -50,7 +50,7 @@ By city: [Washington](../cities/washington-dc.md) (21)
 
 ## Nurse practitioners, PAs and CRNAs
 
-**2 open in District of Columbia. Updated Jan 1, 2027.** The 2 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/district-of-columbia?utm_source=github&utm_medium=per-diem-jobs-list).
+**2 open in District of Columbia. Updated Jan 2, 2027.** The 2 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/district-of-columbia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

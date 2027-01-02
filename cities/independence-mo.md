@@ -1,18 +1,19 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Independence, MO (2027)"
-description: "12 open per diem and PRN jobs in Independence, Missouri, with the pay each posting states. Updated every day."
+description: "13 open per diem and PRN jobs in Independence, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Independence, MO (2027)
 
-**12 open per diem and PRN jobs in Independence, MO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
+**13 open per diem and PRN jobs in Independence, MO, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Missouri](../states/missouri.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MO&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $24.62 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-24-62-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | $24.62/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $21.60 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-21-60-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | $21.60/hr | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $23.33 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-23-33-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | $23.33/hr | Dec 28 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $37.00 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-37-00-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | $37/hr | Dec 28 |

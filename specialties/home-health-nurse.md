@@ -1,13 +1,13 @@
 ---
 title: "Per Diem (PRN) Home Health RN Jobs (2027)"
-description: "75 open jobs whose title says Home health RN, with the place and the pay each posting states. Updated every day."
+description: "73 open jobs whose title says Home health RN, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Home Health RN Jobs (2027)
 
-**75 open jobs whose title names this work, in 42 states. Updated Jan 1, 2027.**
+**73 open jobs whose title names this work, in 43 states. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Home health RN pay, state by state](https://nursingjobs.now/salaries/home-health-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -27,6 +27,7 @@ description: "75 open jobs whose title says Home health RN, with the place and t
 | Elara Caring | [Registered Nurse Home Health RN PRN](https://nursingjobs.now/jobs/elara-caring/registered-nurse-home-health-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Worthington, OH and 1 more |  | Dec 30 |
 | Humana | [Home Health Registered Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Colorado Springs, CO and 34 more | $69,500-$116,800/yr | Dec 30 |
 | Live Well Home Care | [$75 hrly Home Care PRN RN](https://nursingjobs.now/jobs/live-well-home-care/75-hrly-home-care-prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Cloud, MN and 1 more | $75/hr | Dec 30 |
+| Nursa | [Per Diem Registered Nurse RN - Home Health $44.26 per hour - Bountiful, UT](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-home-health-44-26-per-hour-bountiful-ut?utm_source=github&utm_medium=per-diem-jobs-list) | Bountiful, UT | $44.26/hr | Dec 30 |
 | Sanford Health | [RN - Home Health - PRN](https://nursingjobs.now/jobs/sanford-health/rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Canby, MN and 2 more | $32-$48/hr | Dec 30 |
 | UnitedHealth Group | [RN Home Health Moultrie GA PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-home-health-moultrie-ga-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Moultrie, GA | $30.83-$46.25/hr | Dec 30 |
 | Valley Health System (New Jersey) | [Community Health Nurse, Home Care Team 2, Per Diem, Day](https://nursingjobs.now/jobs/valley-health-system-nj/community-health-nurse-home-care-team-2-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list) | Paramus, NJ | $47.80-$59.75/hr | Dec 30 |
@@ -49,7 +50,6 @@ description: "75 open jobs whose title says Home health RN, with the place and t
 | Elara Caring | [Registered Nurse RN Home Health PRN](https://nursingjobs.now/jobs/elara-caring/registered-nurse-rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Winnsboro, LA and 4 more |  | Dec 23 |
 | McLeod Health | [Registered Nurse - PRN (As Needed) - Home Health (Horry County)](https://nursingjobs.now/jobs/mcleod-health/registered-nurse-prn-as-needed-home-health-horry-county?utm_source=github&utm_medium=per-diem-jobs-list) | Loris, SC |  | Dec 23 |
 | Right at Home East Atlanta | [RN VA Skilled Nursing Home Health Position](https://nursingjobs.now/jobs/right-at-home-east-atlanta/rn-va-skilled-nursing-home-health-position?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, GA | $50/hr | Dec 23 |
-| VNA Health Group | [Registered Nurse Homecare Per Diem](https://nursingjobs.now/jobs/vna-health-group/registered-nurse-homecare-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Rahway, NJ and 1 more | $42-$50/hr | Dec 23 |
 | Elara Caring | [Weekend RN PRN Home Health](https://nursingjobs.now/jobs/elara-caring/weekend-rn-prn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Ruston, LA |  | Dec 22 |
 | Erickson Senior Living | [Home Care RN- Per Diem](https://nursingjobs.now/jobs/erickson-senior-living/home-care-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Hingham, MA | $40/hr | Dec 22 |
 | Interim HealthCare - North Charleston, SC | [PRN/Full-Time Home Health RN](https://nursingjobs.now/jobs/interim-healthcare-north-charleston-sc/prn-full-time-home-health-rn?utm_source=github&utm_medium=per-diem-jobs-list) | North Charleston, SC | $75,000-$83,000/yr | Dec 22 |
@@ -58,10 +58,8 @@ description: "75 open jobs whose title says Home health RN, with the place and t
 | Blessing Hospital | [Registered Nurse - Home Care](https://nursingjobs.now/jobs/blessing-hospital/registered-nurse-home-care?utm_source=github&utm_medium=per-diem-jobs-list) | Quincy, IL | $32.28-$53.50/hr | Dec 21 |
 | BAYADA Home Health Care | [Registered Nurse, Per Diem Weekends, Home Health](https://nursingjobs.now/jobs/bayada/registered-nurse-per-diem-weekends-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MO and 1 more |  | Dec 18 |
 | Ballad Health | [Registered Nurse Home Health](https://nursingjobs.now/jobs/ballad-health/registered-nurse-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Johnson City, TN |  | Dec 18 |
-| PruittHealth | [RN Registered Nurse Home Health- Per Diem](https://nursingjobs.now/jobs/pruitthealth/rn-registered-nurse-home-health-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Leland, NC |  | Dec 18 |
 | Addus HomeCare | [PRN Home Care Registered Nurse](https://nursingjobs.now/jobs/addus-homecare/prn-home-care-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Dover, DE and 1 more |  | Dec 17 |
 | PurposeCare | [Home Health Registered Nurse RN](https://nursingjobs.now/jobs/purposecare/home-health-registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Aurora, IL and 3 more |  | Dec 17 |
-| Stand Out Home Care | [PRN RN Home Health Visits High Pay & True Flexibility](https://nursingjobs.now/jobs/stand-out-home-care/prn-rn-home-health-visits-high-pay-true-flexibility?utm_source=github&utm_medium=per-diem-jobs-list) | Knoxville, TN |  | Dec 17 |
 | Elara Caring | [PRN Home Health Registered Nurse](https://nursingjobs.now/jobs/elara-caring/prn-home-health-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Manhattan, KS and 4 more |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Registered Nurse (RN) - Home Health - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/registered-nurse-rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, AL and 74 more |  | Dec 16 |
 | Right at Home Birmingham | [In Home Care Registered Nurse - PRN](https://nursingjobs.now/jobs/right-at-home-birmingham/in-home-care-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Hoover, AL |  | Dec 16 |

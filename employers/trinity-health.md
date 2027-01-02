@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Trinity Health, with the pay each po
 
 # Trinity Health: per diem and PRN jobs (2027)
 
-**56 open per diem and PRN jobs at Trinity Health, from its own job site. Updated Jan 1, 2027.** [Trinity Health on NursingJobs.Now](https://nursingjobs.now/employers/trinity-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**53 open per diem and PRN jobs at Trinity Health, from its own job site. Updated Jan 2, 2027.** [Trinity Health on NursingJobs.Now](https://nursingjobs.now/employers/trinity-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -33,12 +33,10 @@ description: "Open per diem and PRN jobs at Trinity Health, with the pay each po
 | [Operating Room RN - Per Diem](https://nursingjobs.now/jobs/trinity-health/operating-room-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Hartford, CT | $37.25-$61.75/hr | Dec 28 |
 | [RN - Infusion Room - Per Diem Days](https://nursingjobs.now/jobs/trinity-health/rn-infusion-room-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Langhorne, PA |  | Dec 28 |
 | [Registered Nurse - RN - Orthopedics - Latham - Per Diem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-orthopedics-latham-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Latham, NY | $36.00-$47.50/hr | Dec 28 |
-| [Casual Float Pool RN - Med-Surg IMCU](https://nursingjobs.now/jobs/trinity-health/casual-float-pool-rn-med-surg-imcu?utm_source=github&utm_medium=per-diem-jobs-list) | Westerville, OH | $38.76-$54.02/hr | Dec 25 |
 | [ER Tech Newton Iowa PRN](https://nursingjobs.now/jobs/trinity-health/er-tech-newton-iowa-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Newton, IA |  | Dec 23 |
 | [Licensed Practical Nurse (LPN) - PRN](https://nursingjobs.now/jobs/trinity-health/licensed-practical-nurse-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Watkinsville, GA |  | Dec 23 |
 | [PCA (PRN)](https://nursingjobs.now/jobs/trinity-health/pca-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Watkinsville, GA |  | Dec 23 |
 | [RN - Endoscopy - Per Diem](https://nursingjobs.now/jobs/trinity-health/rn-endoscopy-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Langhorne, PA |  | Dec 23 |
-| [RN - Per diem- Albany Memorial Hospital Emergency Department](https://nursingjobs.now/jobs/trinity-health/rn-per-diem-albany-memorial-hospital-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Albany, NY | $36.50-$49.95/hr | Dec 23 |
 | [Registered Nurse (RN) - Wound Care (Per Diem)](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-wound-care-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Waterbury, CT |  | Dec 23 |
 | [Contingent Hospice RN](https://nursingjobs.now/jobs/trinity-health/contingent-hospice-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Watkinsville, GA |  | Dec 22 |
 | [Emergency Room Technician - PRN - New Hampton](https://nursingjobs.now/jobs/trinity-health/emergency-room-technician-prn-new-hampton?utm_source=github&utm_medium=per-diem-jobs-list) | New Hampton, IA |  | Dec 22 |
@@ -68,4 +66,3 @@ description: "Open per diem and PRN jobs at Trinity Health, with the pay each po
 | [Registered Nurse - Med/Surg/Tele (PRN)](https://nursingjobs.now/jobs/trinity-health/registered-nurse-med-surg-tele-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Germantown, MD | $40.09-$57.35/hr | Nov 24 |
 | [Registered Nurse, RN, Mother Baby, Per Diem](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-mother-baby-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Silver Spring, MD | $54.00-$57.00/hr | Nov 24 |
 | [Long Term Care CNA PRN](https://nursingjobs.now/jobs/trinity-health/long-term-care-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Centerville, IA |  | Nov 19 |
-| [RN SPAR PRN Days](https://nursingjobs.now/jobs/trinity-health/rn-spar-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Baker City, OR |  | Nov 18 |

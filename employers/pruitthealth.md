@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at PruittHealth, with the pay each post
 
 # PruittHealth: per diem and PRN jobs (2027)
 
-**13 open per diem and PRN jobs at PruittHealth, from its own job site. Updated Jan 1, 2027.** [PruittHealth on NursingJobs.Now](https://nursingjobs.now/employers/pruitthealth?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**12 open per diem and PRN jobs at PruittHealth, from its own job site. Updated Jan 2, 2027.** [PruittHealth on NursingJobs.Now](https://nursingjobs.now/employers/pruitthealth?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -23,6 +23,5 @@ description: "Open per diem and PRN jobs at PruittHealth, with the pay each post
 | [PRN CNA Home Health](https://nursingjobs.now/jobs/pruitthealth/prn-cna-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Charlotte, NC |  | Dec 23 |
 | [Registered Nurse - MDS Coordinator](https://nursingjobs.now/jobs/pruitthealth/registered-nurse-mds-coordinator?utm_source=github&utm_medium=per-diem-jobs-list) | Athens, GA and 7 more |  | Dec 23 |
 | [Licensed Practical Nurse- PRN](https://nursingjobs.now/jobs/pruitthealth/licensed-practical-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Franklin, GA and 10 more |  | Dec 22 |
-| [RN Registered Nurse Home Health- Per Diem](https://nursingjobs.now/jobs/pruitthealth/rn-registered-nurse-home-health-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Leland, NC |  | Dec 18 |
 | [Certified Nursing Assistant PRN](https://nursingjobs.now/jobs/pruitthealth/certified-nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Macon, GA |  | Dec 14 |
 | [Hospice Certified Nursing Assistant (CNA) PRN](https://nursingjobs.now/jobs/pruitthealth/hospice-certified-nursing-assistant-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Valdosta, GA |  | Dec 14 |

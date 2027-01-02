@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Paducah, KY (2027)"
-description: "14 open per diem and PRN jobs in Paducah, Kentucky, with the pay each posting states. Updated every day."
+description: "13 open per diem and PRN jobs in Paducah, Kentucky, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Paducah, KY (2027)
 
-**14 open per diem and PRN jobs in Paducah, KY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Kentucky, with filters](https://nursingjobs.now/prn-jobs/kentucky?utm_source=github&utm_medium=per-diem-jobs-list).
+**13 open per diem and PRN jobs in Paducah, KY, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Kentucky, with filters](https://nursingjobs.now/prn-jobs/kentucky?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Kentucky](../states/kentucky.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=KY&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -26,4 +26,3 @@ description: "14 open per diem and PRN jobs in Paducah, Kentucky, with the pay e
 | Mercy Health (Ohio and Kentucky) | [Registered Nurse (RN) - Clinical Site Float Pool - Lourdes Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/registered-nurse-rn-clinical-site-float-pool-lourdes-hospital?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 11 |
 | Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - 3rd Floor Renal/Vascular - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-3rd-floor-renal-vascular-lourdes-hospital-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 10 |
 | Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Progressive Care - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-progressive-care-lourdes-hospital-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 10 |
-| Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Orthopedics Neurology - 5th Floor - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-orthopedics-neurology-5th-floor-lourdes-hospital-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 18 |

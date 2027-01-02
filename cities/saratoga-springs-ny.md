@@ -1,19 +1,18 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Saratoga Springs, NY (2027)"
-description: "8 open per diem and PRN jobs in Saratoga Springs, New York, with the pay each posting states. Updated every day."
+description: "7 open per diem and PRN jobs in Saratoga Springs, New York, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Saratoga Springs, NY (2027)
 
-**8 open per diem and PRN jobs in Saratoga Springs, NY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in New York, with filters](https://nursingjobs.now/prn-jobs/new-york?utm_source=github&utm_medium=per-diem-jobs-list).
+**7 open per diem and PRN jobs in Saratoga Springs, NY, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in New York, with filters](https://nursingjobs.now/prn-jobs/new-york?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in New York](../states/new-york.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=NY&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 1 |
 | Favorite Healthcare Staffing | [Licensed Practical Nurse - Saratoga Springs, NY](https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-saratoga-springs-ny?utm_source=github&utm_medium=per-diem-jobs-list) | $36-$38/hr | Dec 31 |
 | Saratoga Hospital | [Patient Care Assistant / Float Pool](https://nursingjobs.now/jobs/saratoga-hospital/patient-care-assistant-float-pool?utm_source=github&utm_medium=per-diem-jobs-list) | $18.54-$30.44/hr | Dec 31 |
 | Saratoga Hospital | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/saratoga-hospital/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | $23.76-$40.19/hr | Dec 30 |

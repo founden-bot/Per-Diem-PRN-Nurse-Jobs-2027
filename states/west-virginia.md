@@ -7,23 +7,23 @@ description: "89 open per diem and PRN jobs in West Virginia, at WVU Medicine, M
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in West Virginia by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=WV&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Huntington](../cities/huntington-wv.md) (15), [Morgantown](../cities/morgantown-wv.md) (7), [Point Pleasant](../cities/point-pleasant-wv.md) (7), [Beckley](../cities/beckley-wv.md) (5), [Buckhannon](../cities/buckhannon-wv.md) (5), [Logan](../cities/logan-wv.md) (5), [Martinsburg](../cities/martinsburg-wv.md) (5)
+By city: [Huntington](../cities/huntington-wv.md) (15), [Point Pleasant](../cities/point-pleasant-wv.md) (7), [Morgantown](../cities/morgantown-wv.md) (6), [Beckley](../cities/beckley-wv.md) (5), [Buckhannon](../cities/buckhannon-wv.md) (5), [Logan](../cities/logan-wv.md) (5), [Martinsburg](../cities/martinsburg-wv.md) (5)
 
 ## RNs and LPNs
 
-**53 open in West Virginia. Updated Jan 1, 2027.** The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/west-virginia?utm_source=github&utm_medium=per-diem-jobs-list).
+**53 open in West Virginia. Updated Jan 2, 2027.** The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/west-virginia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [PRN LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/prn-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Morgantown, WV and 1 more | $23-$27/hr | Dec 29 |
 | Maxim Healthcare Services | [PRN RN](https://nursingjobs.now/jobs/maxim-healthcare-services/prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Morgantown, WV and 1 more | $28-$33/hr | Dec 29 |
 | UnitedHealth Group | [Registered Nurse - Per Diem](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Petersburg, WV | $34.46-$51.69/hr | Dec 8 |
-| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Elkins, WV and 35 more |  | Jan 1 |
-| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Morgantown, WV and 24 more |  | Jan 1 |
+| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Elkins, WV and 38 more |  | Jan 2 |
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Wheeling, WV and 26 more |  | Jan 2 |
 | LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Beckley, WV and 28 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Beckley, WV and 37 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) Surgery](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | Beckley, WV and 8 more |  | Dec 31 |
@@ -63,7 +63,7 @@ By city: [Huntington](../cities/huntington-wv.md) (15), [Morgantown](../cities/m
 
 ## Nursing assistants and technicians
 
-**22 open in West Virginia. Updated Jan 1, 2027.** The 22 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/west-virginia?utm_source=github&utm_medium=per-diem-jobs-list).
+**22 open in West Virginia. Updated Jan 2, 2027.** The 22 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/west-virginia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -92,7 +92,7 @@ By city: [Huntington](../cities/huntington-wv.md) (15), [Morgantown](../cities/m
 
 ## Nurse practitioners, PAs and CRNAs
 
-**14 open in West Virginia. Updated Jan 1, 2027.** The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/west-virginia?utm_source=github&utm_medium=per-diem-jobs-list).
+**14 open in West Virginia. Updated Jan 2, 2027.** The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/west-virginia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

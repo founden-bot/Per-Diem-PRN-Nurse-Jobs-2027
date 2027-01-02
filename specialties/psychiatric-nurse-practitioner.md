@@ -1,13 +1,13 @@
 ---
 title: "Per Diem (PRN) Psychiatric Nurse Practitioner (PMHNP) Jobs (2027)"
-description: "23 open jobs whose title says psychiatric nurse practitioner (PMHNP), with the place and the pay each posting states. Updated every day."
+description: "22 open jobs whose title says psychiatric nurse practitioner (PMHNP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Psychiatric Nurse Practitioner (PMHNP) Jobs (2027)
 
-**23 open jobs whose title names this work, in 16 states. Updated Jan 1, 2027.**
+**22 open jobs whose title names this work, in 16 states. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Psychiatric nurse practitioner (PMHNP) pay, state by state](https://nursingjobs.now/salaries/psychiatric-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -15,7 +15,6 @@ description: "23 open jobs whose title says psychiatric nurse practitioner (PMHN
 |---|---|---|---|---|
 | VitalCore Health Strategies | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/vitalcore-health-strategies/psychiatric-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Colorado Springs, CO and 1 more |  | Dec 30 |
 | EvergreenHealth | [Inpatient Weekend Coverage Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/evergreenhealth/inpatient-weekend-coverage-psychiatric-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Kirkland, WA | $83.33/hr | Dec 29 |
-| NewYork-Presbyterian | [Nurse Practitioner - Occupational Health WHS - Westchester Behavioral Health, Hudson Valley Hospital and Westchester Hospital - Per Diem - Day Shift](https://nursingjobs.now/jobs/newyork-presbyterian/nurse-practitioner-occupational-health-whs-westchester-behavioral-health-hudson-valley?utm_source=github&utm_medium=per-diem-jobs-list) | Bronxville, NY | $102.7389/hr | Dec 23 |
 | Downtown Emergency Service Center | [Per Diem Psychiatric ARNP](https://nursingjobs.now/jobs/downtown-emergency-service-center/per-diem-psychiatric-arnp?utm_source=github&utm_medium=per-diem-jobs-list) | Seattle, WA | $91.47/hr | Dec 17 |
 | Merakey | [Psychiatric Mental Health Nurse Practitioner (PMHNP) - PRN](https://nursingjobs.now/jobs/merakey/psychiatric-mental-health-nurse-practitioner-pmhnp-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Philadelphia, PA |  | Dec 17 |
 | One Behavioral | [Inpatient Psychiatric Mental Health Nurse Practitioner (PMHNP) – PRN](https://nursingjobs.now/jobs/one-behavioral/inpatient-psychiatric-mental-health-nurse-practitioner-pmhnp-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Austin, TX |  | Dec 17 |

@@ -5,15 +5,16 @@ description: "16 open per diem and PRN jobs in Tulsa, Oklahoma, with the pay eac
 
 # Per Diem and PRN Nurse Jobs in Tulsa, OK (2027)
 
-**16 open per diem and PRN jobs in Tulsa, OK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Oklahoma, with filters](https://nursingjobs.now/prn-jobs/oklahoma?utm_source=github&utm_medium=per-diem-jobs-list).
+**16 open per diem and PRN jobs in Tulsa, OK, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Oklahoma, with filters](https://nursingjobs.now/prn-jobs/oklahoma?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Oklahoma](../states/oklahoma.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=OK&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | UnitedHealth Group | [RN Hospice PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $75,620-$113,430/yr | Dec 23 |
+| Covenant Living | [CNA Per-Diem](https://nursingjobs.now/jobs/covenant-living/cna-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $15.51-$25/hr | Dec 31 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Assisted Living $36.64 per hour - Tulsa, OK](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-assisted-living-36-64-per-hour-tulsa-ok?utm_source=github&utm_medium=per-diem-jobs-list) | $36.64/hr | Dec 29 |
 | Ennoble Care | [Per Diem Hospice RN(Tulsa, OK)](https://nursingjobs.now/jobs/ennoble-care/per-diem-hospice-rn-tulsa-ok?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 18 |
 | Malone Healthcare | [Registered Nurse - 4544 (PRN - Night)](https://nursingjobs.now/jobs/malone-healthcare/registered-nurse-4544-prn-night?utm_source=github&utm_medium=per-diem-jobs-list) | $1,615/wk | Dec 18 |
@@ -28,4 +29,3 @@ description: "16 open per diem and PRN jobs in Tulsa, Oklahoma, with the pay eac
 | Covenant Living | [RN (Per Diem)](https://nursingjobs.now/jobs/covenant-living/rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $29.97-$42.91/hr | Dec 8 |
 | Oklahoma Surgical Hospital | [Inpatient Registered Nurse RN - 7a-7p - PRN - Days](https://nursingjobs.now/jobs/oklahoma-surgical-hospital/inpatient-registered-nurse-rn-7a-7p-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 7 |
 | Ardent Health | [PRN Hepato-Pancreato-Biliary Surgery / Colorectal Nurse Practitioner in Tulsa, OK](https://nursingjobs.now/jobs/ardent-health/prn-hepato-pancreato-biliary-surgery-colorectal-nurse-practitioner-in-tulsa-ok?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 2 |
-| Synergy HomeCare (Tulsa, OK) | [PRN-Tulsa - Children's Sitter/Companion](https://nursingjobs.now/jobs/synergy-homecare-tulsa-ok/prn-tulsa-children-s-sitter-companion?utm_source=github&utm_medium=per-diem-jobs-list) | $15/hr | Nov 18 |

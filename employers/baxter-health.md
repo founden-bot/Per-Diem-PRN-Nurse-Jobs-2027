@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Baxter Health, with the pay each pos
 
 # Baxter Health: per diem and PRN jobs (2027)
 
-**12 open per diem and PRN jobs at Baxter Health, from its own job site. Updated Jan 1, 2027.** [Baxter Health on NursingJobs.Now](https://nursingjobs.now/employers/baxter-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**11 open per diem and PRN jobs at Baxter Health, from its own job site. Updated Jan 2, 2027.** [Baxter Health on NursingJobs.Now](https://nursingjobs.now/employers/baxter-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -22,6 +22,5 @@ description: "Open per diem and PRN jobs at Baxter Health, with the pay each pos
 | [Patient Care Tech (PCT) - Emergency Department (ED/ER)](https://nursingjobs.now/jobs/baxter-health/patient-care-tech-pct-emergency-department-ed-er?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 9 |
 | [Registered Nurse (RN) Staff - 3 West Medical](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-3-west-medical?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 9 |
 | [Registered Nurse (RN) Staff - 4 South Cardiac/Medical/Surgical Step Down](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-4-south-cardiac-medical-surgical-step-down?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 9 |
-| [Registered Nurse (RN) Staff - Women's & Newborn Care Center](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-women-s-newborn-care-center?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 9 |
 | [Registered Nurse (RN) Staff - Emergency Department](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 3 |
 | [Registered Nurse (RN) Employee Health And Wellness - Employee Health And Wellness](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-employee-health-and-wellness-employee-health-and-wellness?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 2 |

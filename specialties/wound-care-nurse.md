@@ -5,9 +5,9 @@ description: "18 open jobs whose title says Wound nurse, with the place and the 
 
 # Per Diem (PRN) Wound Nurse Jobs (2027)
 
-**18 open jobs whose title names this work, in 22 states. Updated Jan 1, 2027.**
+**18 open jobs whose title names this work, in 22 states. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Wound nurse pay, state by state](https://nursingjobs.now/salaries/wound-care-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 

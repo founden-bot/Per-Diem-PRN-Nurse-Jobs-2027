@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Universal Health Services, with the 
 
 # Universal Health Services: per diem and PRN jobs (2027)
 
-**54 open per diem and PRN jobs at Universal Health Services, from its own job site. Updated Jan 1, 2027.** [Universal Health Services on NursingJobs.Now](https://nursingjobs.now/employers/universal-health-services?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**53 open per diem and PRN jobs at Universal Health Services, from its own job site. Updated Jan 2, 2027.** [Universal Health Services on NursingJobs.Now](https://nursingjobs.now/employers/universal-health-services?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -66,4 +66,3 @@ description: "Open per diem and PRN jobs at Universal Health Services, with the 
 | [Registered Nurse - Labor & Delivery](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-labor-delivery?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, DC | $41.38-$55.68/hr | Nov 20 |
 | [RN - Per Diem - DAY/SWING SHIFTS](https://nursingjobs.now/jobs/universal-health-services/rn-per-diem-day-swing-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Orem, UT |  | Nov 18 |
 | [RN - Per Diem - GRAVE SHIFTS](https://nursingjobs.now/jobs/universal-health-services/rn-per-diem-grave-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Orem, UT |  | Nov 18 |
-| [CNA, Float Pool, Per Diem](https://nursingjobs.now/jobs/universal-health-services/cna-float-pool-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Reno, NV | $18.13-$27.20/hr | Nov 17 |

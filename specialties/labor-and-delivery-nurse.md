@@ -5,21 +5,22 @@ description: "52 open jobs whose title says L&D nurse, with the place and the pa
 
 # Per Diem (PRN) L&D Nurse Jobs (2027)
 
-**52 open jobs whose title names this work, in 28 states and Washington, DC. Updated Jan 1, 2027.**
+**52 open jobs whose title names this work, in 30 states and Washington, DC. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [L&D nurse pay, state by state](https://nursingjobs.now/salaries/labor-and-delivery-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Methodist Health System (Dallas) | [Registered Nurse - PRN Tier 1 - Nights - Labor & Delivery](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-prn-tier-1-nights-labor-delivery?utm_source=github&utm_medium=per-diem-jobs-list) | Celina, Texas |  | Dec 24 |
-| Texas Children's | [Registered Nurse (RN), Inpatient - AUSTIN LDRP, Per Diem Nights](https://nursingjobs.now/jobs/texas-childrens/registered-nurse-rn-inpatient-austin-ldrp-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Austin, TX |  | Dec 24 |
 | Wellstar Health System | [Registered Nurse (RN) - Labor & Delivery - PRN - Nights](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-labor-delivery-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | LaGrange, GA |  | Dec 10 |
 | Mercy | [Registered Nurse - Labor & Birth / Nights, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-labor-birth-nights-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK |  | Dec 4 |
+| Northwell Health | [Registered Nurse (RN), Labor & Delivery Per-Diem - FlexStaff](https://nursingjobs.now/jobs/northwell-health/registered-nurse-rn-labor-delivery-per-diem-flexstaff?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Success, NY | $85-$95/hr | Jan 1 |
 | Adventist Health | [RN, Obstetrics Acute (Per Diem, Variable Shift)](https://nursingjobs.now/jobs/adventist-health/rn-obstetrics-acute-per-diem-variable-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Hanford, CA and 1 more | $49.60-$73.67/hr | Dec 31 |
+| Baptist Health (Arkansas) | [RN Specialty Labor and Delivery](https://nursingjobs.now/jobs/baptist-health-arkansas/rn-specialty-labor-and-delivery?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR and 4 more |  | Dec 31 |
 | Baptist Health South Florida | [Tier 2 Registered Nurse Seasonal Contract, Labor & Delivery, Bethesda East, Per Diem, 7A-7:30P, Specialized](https://nursingjobs.now/jobs/baptist-health-south-florida/tier-2-registered-nurse-seasonal-contract-labor-delivery-bethesda-east-per-diem-7a-7-30p?utm_source=github&utm_medium=per-diem-jobs-list) | Boynton Beach, FL |  | Dec 30 |
-| Concentric Healthcare Solutions | [Labor and Delivery Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/labor-and-delivery-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Burbank, CA |  | Dec 30 |
+| Concentric Healthcare Solutions | [Labor and Delivery Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/labor-and-delivery-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Burbank, CA and 2 more |  | Dec 30 |
 | Houston Methodist | [System Float Pool - Labor & Delivery RN - Multiple Openings - Houston, TX](https://nursingjobs.now/jobs/houston-methodist/system-float-pool-labor-delivery-rn-multiple-openings-houston-tx?utm_source=github&utm_medium=per-diem-jobs-list) | Houston, TX |  | Dec 30 |
 | RWJBarnabas Health | [Per Diem Registered Nurse (RN). Labor & Delivery](https://nursingjobs.now/jobs/rwjbarnabas-health/per-diem-registered-nurse-rn-labor-delivery?utm_source=github&utm_medium=per-diem-jobs-list) | Elizabeth, NJ and 1 more | $46.90-$67.04/hr | Dec 30 |
 | AdventHealth | [RN Labor & Delivery - PRN Nights](https://nursingjobs.now/jobs/adventhealth/rn-labor-delivery-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Killeen, TX | $33.61-$62.53/hr | Dec 29 |
@@ -38,7 +39,6 @@ description: "52 open jobs whose title says L&D nurse, with the place and the pa
 | Williamson Health | [Registered Nurse 3 - Labor & Delivery - PRN - nights](https://nursingjobs.now/jobs/williamson-health/registered-nurse-3-labor-delivery-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Franklin, TN |  | Dec 24 |
 | Atlantic Health | [Registered Nurse- Per Diem, Nights, Labor & Delivery, 7P-7A, Pompton Plains NJ](https://nursingjobs.now/jobs/atlantic-health/registered-nurse-per-diem-nights-labor-delivery-7p-7a-pompton-plains-nj?utm_source=github&utm_medium=per-diem-jobs-list) | Pompton Plains, NJ | $55.62/hr | Dec 23 |
 | Boston Medical Center | [Labor & Delivery Registered Nurse Per Diem](https://nursingjobs.now/jobs/boston-medical-center/labor-delivery-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $39.80-$93.69/hr | Dec 23 |
-| RWJBarnabas Health | [Registered Nurse (RN) Labor and Delivery Per Diem Night](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-labor-and-delivery-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list) | Jersey City, NJ and 1 more | $47.62-$67.04/hr | Dec 23 |
 | Virtua Health | [Birth Assistant RN, Per Diem, Voorhees](https://nursingjobs.now/jobs/virtua-health/birth-assistant-rn-per-diem-voorhees?utm_source=github&utm_medium=per-diem-jobs-list) | Voorhees Township, NJ |  | Dec 23 |
 | Alaska Native Tribal Health Consortium | [Registered Nurse - Labor & Delivery - PRN](https://nursingjobs.now/jobs/alaska-native-tribal-health-consortium/registered-nurse-labor-delivery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Anchorage, AK |  | Dec 22 |
 | CHS (Community Health Systems) | [RN Labor and Delivery PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-labor-and-delivery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Durant, OK |  | Dec 22 |

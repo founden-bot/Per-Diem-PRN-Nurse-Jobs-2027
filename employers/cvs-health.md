@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at CVS Health, with the pay each postin
 
 # CVS Health: per diem and PRN jobs (2027)
 
-**47 open per diem and PRN jobs at CVS Health, from its own job site. Updated Jan 1, 2027.** [CVS Health on NursingJobs.Now](https://nursingjobs.now/employers/cvs-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**45 open per diem and PRN jobs at CVS Health, from its own job site. Updated Jan 2, 2027.** [CVS Health on NursingJobs.Now](https://nursingjobs.now/employers/cvs-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -20,7 +20,6 @@ description: "Open per diem and PRN jobs at CVS Health, with the pay each postin
 | [In-Home Health - Nurse Practitioner or Physician Assistant (Per Diem)- Springfield MA](https://nursingjobs.now/jobs/cvs-health/in-home-health-nurse-practitioner-or-physician-assistant-per-diem-springfield-ma?utm_source=github&utm_medium=per-diem-jobs-list) | MA | $46.03-$99.14/hr | Dec 29 |
 | [Cardiopulmonary Patient Educator-Per Diem-Registered Nurse](https://nursingjobs.now/jobs/cvs-health/cardiopulmonary-patient-educator-per-diem-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR and 2 more | $26.01-$62.32/hr | Dec 28 |
 | [Registered Nurse - RN - Home Infusion - PRN](https://nursingjobs.now/jobs/cvs-health/registered-nurse-rn-home-infusion-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Des Moines, IA | $26.01-$56.14/hr | Dec 20 |
-| [In-Home Nurse Practitioner or Physician Assistant Per Diem - Price](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-price?utm_source=github&utm_medium=per-diem-jobs-list) | UT | $37.66-$81.11/hr | Dec 17 |
 | [In-Home Nurse Practitioner or Physician Assistant Per Diem - State College](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-state-college?utm_source=github&utm_medium=per-diem-jobs-list) | PA | $41.85-$90.13/hr | Dec 17 |
 | [In-Home Nurse Practitioner or Physician Assistant Per Diem - Mansfield](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-mansfield?utm_source=github&utm_medium=per-diem-jobs-list) | OH | $41.85-$90.13/hr | Dec 16 |
 | [In-Home Nurse Practitioner or Physician Assistant (Per Diem) - Huron County, MI](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-huron-county-mi?utm_source=github&utm_medium=per-diem-jobs-list) | MI | $41.85-$90.13/hr | Dec 15 |
@@ -33,8 +32,6 @@ description: "Open per diem and PRN jobs at CVS Health, with the pay each postin
 | [In-Home Health - Nurse Practitioner or Physician Assistant (Per Diem) - Penobscot ME](https://nursingjobs.now/jobs/cvs-health/in-home-health-nurse-practitioner-or-physician-assistant-per-diem-penobscot-me?utm_source=github&utm_medium=per-diem-jobs-list) | ME | $37.66-$81.11/hr | Dec 11 |
 | [In-Home Nurse Practitioner (Per Diem) - Kailua Kona, HI](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-per-diem-kailua-kona-hi?utm_source=github&utm_medium=per-diem-jobs-list) | HI | $50.22-$108.15/hr | Dec 11 |
 | [In-Home Nurse Practitioner (Per Diem) - Maui, HI](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-per-diem-maui-hi?utm_source=github&utm_medium=per-diem-jobs-list) | HI | $50.22-$108.15/hr | Dec 11 |
-| [In-Home Nurse Practitioner or Physician Assistant Per Diem - Lansing](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-lansing?utm_source=github&utm_medium=per-diem-jobs-list) | MI | $41.85-$90.13/hr | Dec 11 |
-| [In-Home Nurse Practitioner or Physician Assistant Per Diem - Williamsport](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-williamsport?utm_source=github&utm_medium=per-diem-jobs-list) | PA | $41.85-$90.13/hr | Dec 10 |
 | [In-Home Nurse Practitioner or Physician Assistant Per Diem - Columbus](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-columbus?utm_source=github&utm_medium=per-diem-jobs-list) | OH | $41.85-$90.13/hr | Dec 9 |
 | [In-Home Nurse Practitioner or Physician Assistant Per Diem - Kanab](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-kanab?utm_source=github&utm_medium=per-diem-jobs-list) | UT | $37.66-$81.11/hr | Dec 9 |
 | [In-Home Nurse Practitioner or Physician Assistant Per Diem - Sunbury](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-sunbury?utm_source=github&utm_medium=per-diem-jobs-list) | PA | $41.85-$90.13/hr | Dec 7 |
@@ -60,3 +57,4 @@ description: "Open per diem and PRN jobs at CVS Health, with the pay each postin
 | [In-Home Health - Nurse Practitioner or Physician Assistant (Per Diem) - Duluth, MN](https://nursingjobs.now/jobs/cvs-health/in-home-health-nurse-practitioner-or-physician-assistant-per-diem-duluth-mn?utm_source=github&utm_medium=per-diem-jobs-list) | MN | $41.85-$90.13/hr | Nov 24 |
 | [In-Home Health - Nurse Practitioner or Physician Assistant (Per Diem) - Minneapolis, MN](https://nursingjobs.now/jobs/cvs-health/in-home-health-nurse-practitioner-or-physician-assistant-per-diem-minneapolis-mn?utm_source=github&utm_medium=per-diem-jobs-list) | MN | $41.85-$90.13/hr | Nov 24 |
 | [In-Home Nurse Practitioner or Physician Assistant Per Diem - Kalamazoo](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-kalamazoo?utm_source=github&utm_medium=per-diem-jobs-list) | MI | $41.85-$90.13/hr | Nov 24 |
+| [In-Home Nurse Practitioner or Physician Assistant Per Diem - Lansing](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-lansing?utm_source=github&utm_medium=per-diem-jobs-list) | MI | $41.85-$90.13/hr | Nov 24 |

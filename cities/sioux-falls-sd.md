@@ -1,20 +1,19 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Sioux Falls, SD (2027)"
-description: "20 open per diem and PRN jobs in Sioux Falls, South Dakota, with the pay each posting states. Updated every day."
+description: "19 open per diem and PRN jobs in Sioux Falls, South Dakota, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Sioux Falls, SD (2027)
 
-**20 open per diem and PRN jobs in Sioux Falls, SD, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in South Dakota, with filters](https://nursingjobs.now/prn-jobs/south-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
+**19 open per diem and PRN jobs in Sioux Falls, SD, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in South Dakota, with filters](https://nursingjobs.now/prn-jobs/south-dakota?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in South Dakota](../states/south-dakota.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=SD&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Sanford Health | [RN - Home Health - PRN](https://nursingjobs.now/jobs/sanford-health/rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $32-$48/hr | Dec 30 |
-| Avera Health | [Patient Care Technician (PCT) / Neuro / PRN](https://nursingjobs.now/jobs/avera-health/patient-care-technician-pct-neuro-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $18.25-$23.75/hr | Dec 29 |
 | Avera Health | [Patient Care Technician (PCT) / Short Stay 3 Medical / PRN](https://nursingjobs.now/jobs/avera-health/patient-care-technician-pct-short-stay-3-medical-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $18.25-$23.75/hr | Dec 28 |
 | Avera Health | [Patient Care Technician / Orthopedic Trauma / PRN](https://nursingjobs.now/jobs/avera-health/patient-care-technician-orthopedic-trauma-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $18.25-$23.75/hr | Dec 28 |
 | Avera Health | [Registered Nurse (RN) / Surgery PRN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-surgery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $31.50-$49.50/hr | Dec 28 |

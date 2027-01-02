@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Baptist Health Montgomery, with the 
 
 # Baptist Health Montgomery: per diem and PRN jobs (2027)
 
-**14 open per diem and PRN jobs at Baptist Health Montgomery, from its own job site. Updated Jan 1, 2027.** [Baptist Health Montgomery on NursingJobs.Now](https://nursingjobs.now/employers/baptist-health-montgomery?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**13 open per diem and PRN jobs at Baptist Health Montgomery, from its own job site. Updated Jan 2, 2027.** [Baptist Health Montgomery on NursingJobs.Now](https://nursingjobs.now/employers/baptist-health-montgomery?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -26,4 +26,3 @@ description: "Open per diem and PRN jobs at Baptist Health Montgomery, with the 
 | [Neonatal ICU RN PRN](https://nursingjobs.now/jobs/baptist-health-montgomery/neonatal-icu-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Montgomery, AL |  | Dec 8 |
 | [RN - Patient Accommodation PRN](https://nursingjobs.now/jobs/baptist-health-montgomery/rn-patient-accommodation-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Montgomery, AL |  | Dec 4 |
 | [Student Nurse Apprentice I PRN CDU](https://nursingjobs.now/jobs/baptist-health-montgomery/student-nurse-apprentice-i-prn-cdu?utm_source=github&utm_medium=per-diem-jobs-list) | Montgomery, AL |  | Nov 23 |
-| [LDR PRN RN 7a](https://nursingjobs.now/jobs/baptist-health-montgomery/ldr-prn-rn-7a?utm_source=github&utm_medium=per-diem-jobs-list) | Montgomery, AL |  | Nov 18 |

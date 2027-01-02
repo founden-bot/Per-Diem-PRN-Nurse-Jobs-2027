@@ -7,7 +7,7 @@ description: "74 open per diem and PRN jobs in Montana, at Nursa, Intermountain 
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Montana by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MT&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,18 +15,19 @@ By city: [Helena](../cities/helena-mt.md) (15), [Missoula](../cities/missoula-mt
 
 ## RNs and LPNs
 
-**39 open in Montana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $44.40 and $55.89, with $50.00 in the middle. The 34 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/montana?utm_source=github&utm_medium=per-diem-jobs-list).
+**39 open in Montana. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $44.40 and $55.89, with $50.00 in the middle. The 34 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/montana?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Missoula, MT and 19 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Missoula, MT and 16 more |  | Jan 1 |
 | LifePoint Health | [Registered Nurse (RN) - Medical/Surgical (PRN)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Missoula, MT and 6 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Missoula, MT and 37 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN), ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Missoula, MT and 33 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Billings, MT and 43 more |  | Dec 30 |
 | Intermountain Health | [Registered Nurse Endoscopy PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-endoscopy-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Billings, MT and 1 more | $35.22-$57.29/hr | Dec 30 |
-| Intermountain Health | [RN Care Manager PRN](https://nursingjobs.now/jobs/intermountain-health/rn-care-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Miles City, MT and 4 more | $36.92-$62.17/hr | Dec 30 |
+| Intermountain Health | [RN Care Manager PRN](https://nursingjobs.now/jobs/intermountain-health/rn-care-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Miles City, MT and 2 more | $36.92-$62.17/hr | Dec 30 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $55.85 per hour - Butte, MT](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-55-85-per-hour-butte-mt?utm_source=github&utm_medium=per-diem-jobs-list) | Butte, MT | $55.85/hr | Dec 30 |
+| Nursa | [Per Diem Registered Nurse RN - Acute Care $55.89 per hour - Helena, MT](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-acute-care-55-89-per-hour-helena-mt?utm_source=github&utm_medium=per-diem-jobs-list) | Helena, MT | $55.89/hr | Dec 30 |
 | Nursa | [Per Diem Registered Nurse RN - Skilled Nursing $57.44 per hour - Butte, MT](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-57-44-per-hour-butte-mt?utm_source=github&utm_medium=per-diem-jobs-list) | Butte, MT | $57.44/hr | Dec 30 |
 | Nursa | [Per Diem Registered Nurse RN - Skilled Nursing $64.69 per hour - Butte, MT](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-64-69-per-hour-butte-mt?utm_source=github&utm_medium=per-diem-jobs-list) | Butte, MT | $64.69/hr | Dec 30 |
 | Nursa | [Per Diem Registered Nurse RN - Skilled Nursing $65.39 per hour - Butte, MT](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-65-39-per-hour-butte-mt?utm_source=github&utm_medium=per-diem-jobs-list) | Butte, MT | $65.39/hr | Dec 30 |
@@ -36,7 +37,6 @@ By city: [Helena](../cities/helena-mt.md) (15), [Missoula](../cities/missoula-mt
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care, RHB, Skilled Nursing $40.60 per hour - Helena, MT](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-rhb-skilled-nursing-40-60-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Helena, MT | $40.60/hr | Dec 28 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care, RHB, Skilled Nursing $43.85 per hour - Helena, MT](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-rhb-skilled-nursing-43-85-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Helena, MT | $43.85/hr | Dec 28 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care, RHB, Skilled Nursing $45.07 per hour - Helena, MT](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-rhb-skilled-nursing-45-07-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Helena, MT | $45.07/hr | Dec 28 |
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care, RHB, Skilled Nursing $51.29 per hour - Helena, MT](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-rhb-skilled-nursing-51-29-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Helena, MT | $51.29/hr | Dec 28 |
 | Intermountain Health | [Registered Nurse Med Surg Peds Temp PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-med-surg-peds-temp-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Butte, MT | $50/hr | Dec 22 |
 | Intermountain Health | [Registered Nurse Neurology Infusion PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-neurology-infusion-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Billings, MT | $38.37-$57.29/hr | Dec 22 |
 | Lucid Staffing Solutions | [Per Diem Registered Nurse (RN): Rehab](https://nursingjobs.now/jobs/lucid-staffing-solutions/per-diem-registered-nurse-rn-rehab?utm_source=github&utm_medium=per-diem-jobs-list) | Billings, MT and 9 more | $1,986-$2,582/wk | Dec 18 |
@@ -56,7 +56,7 @@ By city: [Helena](../cities/helena-mt.md) (15), [Missoula](../cities/missoula-mt
 
 ## Nursing assistants and technicians
 
-**30 open in Montana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.16 and $26.72, with $24.08 in the middle. The 28 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/montana?utm_source=github&utm_medium=per-diem-jobs-list).
+**30 open in Montana. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.16 and $26.72, with $24.08 in the middle. The 28 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/montana?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -91,7 +91,7 @@ By city: [Helena](../cities/helena-mt.md) (15), [Missoula](../cities/missoula-mt
 
 ## Nurse practitioners, PAs and CRNAs
 
-**5 open in Montana. Updated Jan 1, 2027.** The 5 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/montana?utm_source=github&utm_medium=per-diem-jobs-list).
+**5 open in Montana. Updated Jan 2, 2027.** The 5 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/montana?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Cross Country Healthcare, with the p
 
 # Cross Country Healthcare: per diem and PRN jobs (2027)
 
-**31 open per diem and PRN jobs at Cross Country Healthcare, from its own job site. Updated Jan 1, 2027.** [Cross Country Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**30 open per diem and PRN jobs at Cross Country Healthcare, from its own job site. Updated Jan 2, 2027.** [Cross Country Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -30,7 +30,6 @@ description: "Open per diem and PRN jobs at Cross Country Healthcare, with the p
 | [Per Diem Registered Nurse - Intensive Care Unit - Banning, CA](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-registered-nurse-intensive-care-unit-banning-ca?utm_source=github&utm_medium=per-diem-jobs-list) | Banning, CA |  | Dec 25 |
 | [Per Diem Licensed Practical Nurse - Long Term Care - Allentown, PA](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-licensed-practical-nurse-long-term-care-allentown-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Allentown, PA |  | Dec 24 |
 | [Per Diem Certified Nurse Assistant - Acute Care - Los Angeles, CA](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-certified-nurse-assistant-acute-care-los-angeles-ca?utm_source=github&utm_medium=per-diem-jobs-list) | Los Angeles, CA |  | Dec 23 |
-| [Per Diem Licensed Practical Nurse - Long Term Care - Williamsville, NY](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-licensed-practical-nurse-long-term-care-williamsville-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Williamsville, NY |  | Dec 23 |
 | [Per Diem Certified Nurse Assistant - Acute Care - Oklahoma City, OK](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-certified-nurse-assistant-acute-care-oklahoma-city-ok?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK |  | Dec 21 |
 | [Per Diem Certified Nurse Assistant - Long Term Care - Sanborn, NY](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-certified-nurse-assistant-long-term-care-sanborn-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Sanborn, NY |  | Dec 21 |
 | [Per Diem Certified Nurse Assistant - Long Term Care - Troy, NY](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-certified-nurse-assistant-long-term-care-troy-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Troy, NY |  | Dec 17 |

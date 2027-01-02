@@ -1,11 +1,11 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2027-01-01",
- "note": "\"Posted on\" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.",
+ "updated": "2027-01-02",
+ "note": "\"Posted on\" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.",
  "open_jobs_by_state": {
   "Alabama": {
-   "nurses": 77,
+   "nurses": 73,
    "nursing-assistants": 16,
    "nurse-practitioners": 4
   },
@@ -15,27 +15,27 @@
    "nurse-practitioners": 1
   },
   "Arizona": {
-   "nurses": 148,
-   "nursing-assistants": 46,
+   "nurses": 155,
+   "nursing-assistants": 49,
    "nurse-practitioners": 10
   },
   "Arkansas": {
    "nurses": 84,
-   "nursing-assistants": 18,
+   "nursing-assistants": 19,
    "nurse-practitioners": 6
   },
   "California": {
-   "nurses": 344,
-   "nursing-assistants": 151,
-   "nurse-practitioners": 35
+   "nurses": 347,
+   "nursing-assistants": 149,
+   "nurse-practitioners": 34
   },
   "Colorado": {
-   "nurses": 219,
-   "nursing-assistants": 78,
-   "nurse-practitioners": 14
+   "nurses": 222,
+   "nursing-assistants": 82,
+   "nurse-practitioners": 16
   },
   "Connecticut": {
-   "nurses": 89,
+   "nurses": 88,
    "nursing-assistants": 39,
    "nurse-practitioners": 14
   },
@@ -50,14 +50,14 @@
    "nurse-practitioners": 2
   },
   "Florida": {
-   "nurses": 597,
-   "nursing-assistants": 143,
+   "nurses": 593,
+   "nursing-assistants": 138,
    "nurse-practitioners": 29
   },
   "Georgia": {
-   "nurses": 250,
-   "nursing-assistants": 58,
-   "nurse-practitioners": 15
+   "nurses": 248,
+   "nursing-assistants": 57,
+   "nurse-practitioners": 14
   },
   "Hawaii": {
    "nurses": 8,
@@ -65,74 +65,74 @@
    "nurse-practitioners": 3
   },
   "Idaho": {
-   "nurses": 23,
+   "nurses": 22,
    "nursing-assistants": 25,
    "nurse-practitioners": 2
   },
   "Illinois": {
-   "nurses": 172,
+   "nurses": 170,
    "nursing-assistants": 49,
    "nurse-practitioners": 25
   },
   "Indiana": {
-   "nurses": 112,
+   "nurses": 109,
    "nursing-assistants": 37,
    "nurse-practitioners": 18
   },
   "Iowa": {
-   "nurses": 61,
+   "nurses": 60,
    "nursing-assistants": 32,
    "nurse-practitioners": 6
   },
   "Kansas": {
-   "nurses": 86,
+   "nurses": 89,
    "nursing-assistants": 24,
    "nurse-practitioners": 11
   },
   "Kentucky": {
-   "nurses": 117,
-   "nursing-assistants": 37,
+   "nurses": 116,
+   "nursing-assistants": 35,
    "nurse-practitioners": 9
   },
   "Louisiana": {
-   "nurses": 140,
-   "nursing-assistants": 14,
-   "nurse-practitioners": 9
+   "nurses": 141,
+   "nursing-assistants": 12,
+   "nurse-practitioners": 8
   },
   "Maine": {
-   "nurses": 59,
-   "nursing-assistants": 32,
+   "nurses": 61,
+   "nursing-assistants": 34,
    "nurse-practitioners": 6
   },
   "Maryland": {
-   "nurses": 83,
+   "nurses": 84,
    "nursing-assistants": 21,
    "nurse-practitioners": 10
   },
   "Massachusetts": {
-   "nurses": 234,
+   "nurses": 232,
    "nursing-assistants": 65,
-   "nurse-practitioners": 25
+   "nurse-practitioners": 24
   },
   "Michigan": {
    "nurses": 99,
-   "nursing-assistants": 28,
+   "nursing-assistants": 27,
    "nurse-practitioners": 14
   },
   "Minnesota": {
-   "nurses": 61,
+   "nurses": 58,
    "nursing-assistants": 22,
    "nurse-practitioners": 28
   },
   "Mississippi": {
-   "nurses": 87,
-   "nursing-assistants": 17,
-   "nurse-practitioners": 7
+   "nurses": 88,
+   "nursing-assistants": 15,
+   "nurse-practitioners": 5
   },
   "Missouri": {
    "nurses": 159,
-   "nursing-assistants": 41,
-   "nurse-practitioners": 14
+   "nursing-assistants": 42,
+   "nurse-practitioners": 13
   },
   "Montana": {
    "nurses": 39,
@@ -140,38 +140,38 @@
    "nurse-practitioners": 5
   },
   "Nebraska": {
-   "nurses": 29,
+   "nurses": 28,
    "nursing-assistants": 18,
    "nurse-practitioners": 3
   },
   "Nevada": {
-   "nurses": 60,
+   "nurses": 61,
    "nursing-assistants": 23,
    "nurse-practitioners": 8
   },
   "New Hampshire": {
    "nurses": 62,
-   "nursing-assistants": 28,
+   "nursing-assistants": 27,
    "nurse-practitioners": 1
   },
   "New Jersey": {
-   "nurses": 309,
-   "nursing-assistants": 67,
+   "nurses": 315,
+   "nursing-assistants": 69,
    "nurse-practitioners": 17
   },
   "New Mexico": {
-   "nurses": 62,
+   "nurses": 61,
    "nursing-assistants": 5,
    "nurse-practitioners": 5
   },
   "New York": {
-   "nurses": 286,
-   "nursing-assistants": 54,
-   "nurse-practitioners": 22
+   "nurses": 283,
+   "nursing-assistants": 53,
+   "nurse-practitioners": 21
   },
   "North Carolina": {
-   "nurses": 193,
-   "nursing-assistants": 51,
+   "nurses": 191,
+   "nursing-assistants": 53,
    "nurse-practitioners": 21
   },
   "North Dakota": {
@@ -180,68 +180,68 @@
    "nurse-practitioners": 4
   },
   "Ohio": {
-   "nurses": 313,
+   "nurses": 314,
    "nursing-assistants": 61,
-   "nurse-practitioners": 31
+   "nurse-practitioners": 30
   },
   "Oklahoma": {
-   "nurses": 67,
+   "nurses": 68,
    "nursing-assistants": 25,
-   "nurse-practitioners": 7
+   "nurse-practitioners": 6
   },
   "Oregon": {
    "nurses": 95,
-   "nursing-assistants": 70,
+   "nursing-assistants": 75,
    "nurse-practitioners": 8
   },
   "Pennsylvania": {
-   "nurses": 289,
-   "nursing-assistants": 129,
-   "nurse-practitioners": 47
+   "nurses": 291,
+   "nursing-assistants": 131,
+   "nurse-practitioners": 46
   },
   "Rhode Island": {
    "nurses": 16,
-   "nursing-assistants": 8,
+   "nursing-assistants": 7,
    "nurse-practitioners": 2
   },
   "South Carolina": {
-   "nurses": 190,
-   "nursing-assistants": 65,
+   "nurses": 184,
+   "nursing-assistants": 68,
    "nurse-practitioners": 12
   },
   "South Dakota": {
    "nurses": 53,
-   "nursing-assistants": 16,
+   "nursing-assistants": 15,
    "nurse-practitioners": 10
   },
   "Tennessee": {
-   "nurses": 188,
-   "nursing-assistants": 58,
-   "nurse-practitioners": 18
+   "nurses": 185,
+   "nursing-assistants": 57,
+   "nurse-practitioners": 14
   },
   "Texas": {
-   "nurses": 567,
+   "nurses": 552,
    "nursing-assistants": 118,
-   "nurse-practitioners": 36
+   "nurse-practitioners": 34
   },
   "Utah": {
-   "nurses": 76,
-   "nursing-assistants": 65,
-   "nurse-practitioners": 9
+   "nurses": 81,
+   "nursing-assistants": 69,
+   "nurse-practitioners": 8
   },
   "Vermont": {
-   "nurses": 16,
+   "nurses": 15,
    "nursing-assistants": 9,
    "nurse-practitioners": 1
   },
   "Virginia": {
    "nurses": 160,
-   "nursing-assistants": 50,
+   "nursing-assistants": 49,
    "nurse-practitioners": 16
   },
   "Washington": {
-   "nurses": 114,
-   "nursing-assistants": 73,
+   "nurses": 115,
+   "nursing-assistants": 74,
    "nurse-practitioners": 27
   },
   "West Virginia": {
@@ -250,8 +250,8 @@
    "nurse-practitioners": 14
   },
   "Wisconsin": {
-   "nurses": 55,
-   "nursing-assistants": 12,
+   "nurses": 53,
+   "nursing-assistants": 11,
    "nurse-practitioners": 7
   },
   "Wyoming": {
@@ -264,57 +264,32 @@
   {
    "title": "LPN - LTC",
    "employer": "Health Advocates Network",
-   "where": "Florence, AL and 35 more",
+   "where": "Florence, AL and 38 more",
    "states": [
     "AL",
     "AK",
+    "CA",
     "IN",
     "KY",
     "NM",
     "NY",
     "NC",
-    "PA",
     "TN",
-    "TX",
     "VT",
     "WV"
    ],
    "specialty": "LPN",
-   "posted_on": "2027-01-01",
+   "posted_on": "2027-01-02",
    "url": "https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "RN - PACU",
-   "employer": "Health Advocates Network",
-   "where": "Gadsden, AL and 24 more",
-   "states": [
-    "AL",
-    "AK",
-    "AZ",
-    "CA",
-    "CO",
-    "MD",
-    "NC",
-    "OH",
-    "OR",
-    "TN",
-    "TX",
-    "VA",
-    "WA",
-    "WV",
-    "WI"
-   ],
-   "specialty": "PACU nurse",
-   "posted_on": "2027-01-01",
-   "url": "https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse - ICU",
    "employer": "Concentric Healthcare Solutions",
-   "where": "Dothan, AL and 34 more",
+   "where": "Dothan, AL and 29 more",
    "states": [
     "AL",
     "AZ",
+    "AR",
     "CA",
     "CO",
     "GA",
@@ -322,6 +297,7 @@
     "KY",
     "ME",
     "MA",
+    "MS",
     "MO",
     "NY",
     "NC",
@@ -337,7 +313,7 @@
   {
    "title": "Registered Nurse - MedSurg",
    "employer": "Concentric Healthcare Solutions",
-   "where": "Florence, AL and 44 more",
+   "where": "Florence, AL and 43 more",
    "states": [
     "AL",
     "KS",
@@ -348,7 +324,6 @@
     "NV",
     "NM",
     "NY",
-    "NC",
     "PA",
     "TN",
     "TX",
@@ -1199,16 +1174,6 @@
    "url": "https://nursingjobs.now/jobs/alabama-oncology/prn-registered-nurse-multiple-locations?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "LDR PRN RN 7a",
-   "employer": "Baptist Health Montgomery",
-   "where": "Montgomery, AL",
-   "states": [
-    "AL"
-   ],
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/baptist-health-montgomery/ldr-prn-rn-7a?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "RN - Long Term Care Per Diem - Kodiak",
    "employer": "Providence",
    "where": "Kodiak, AK",
@@ -1230,6 +1195,31 @@
    "specialty": "LPN",
    "posted_on": "2026-11-18",
    "url": "https://nursingjobs.now/jobs/providence/lpn-long-term-care-per-diem-seward?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "RN - PACU",
+   "employer": "Health Advocates Network",
+   "where": "Anchorage, AK and 26 more",
+   "states": [
+    "AK",
+    "AZ",
+    "CA",
+    "CO",
+    "KY",
+    "MD",
+    "NC",
+    "OH",
+    "OR",
+    "SC",
+    "TN",
+    "TX",
+    "VA",
+    "WA",
+    "WV"
+   ],
+   "specialty": "PACU nurse",
+   "posted_on": "2027-01-02",
+   "url": "https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "RN Forensic PRN",
@@ -1433,7 +1423,6 @@
     "NC",
     "OK",
     "PA",
-    "TN",
     "VA"
    ],
    "posted_on": "2026-12-29",
@@ -1464,33 +1453,36 @@
   {
    "title": "RN - M/S Tele",
    "employer": "Health Advocates Network",
-   "where": "Lake Havasu City, AZ and 61 more",
+   "where": "Tucson, AZ and 71 more",
    "states": [
     "AZ",
-    "AR",
-    "CA",
+    "FL",
+    "IL",
     "IA",
+    "KY",
     "MD",
+    "MA",
+    "NE",
+    "NJ",
     "NY",
+    "NC",
     "OH",
-    "OR",
+    "SC",
     "TN",
     "TX",
-    "VT",
     "VA"
    ],
-   "posted_on": "2027-01-01",
+   "posted_on": "2027-01-02",
    "url": "https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse - MedSurg / Telemetry",
    "employer": "Concentric Healthcare Solutions",
-   "where": "Sierra Vista, AZ and 19 more",
+   "where": "Sierra Vista, AZ and 16 more",
    "states": [
     "AZ",
     "GA",
     "IL",
-    "IA",
     "ME",
     "MA",
     "MT",
@@ -1575,6 +1567,19 @@
    "url": "https://nursingjobs.now/jobs/angels-of-care-pediatric-home-health/private-duty-registered-nurse-prn-private-duty-licensed-vocational-nurse-lvn-pediatric?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $43.03 per hour - Denver, CO",
+   "employer": "Nursa",
+   "where": "Tucson, AZ and 1 more",
+   "states": [
+    "AZ",
+    "CO"
+   ],
+   "pay": "$43.03/hr",
+   "specialty": "LPN",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-43-03-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing $35.01 per hour - Tucson, AZ",
    "employer": "Nursa",
    "where": "Tucson, AZ",
@@ -1587,6 +1592,42 @@
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-35-01-per-hour-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing $37.19 per hour - Tucson, AZ",
+   "employer": "Nursa",
+   "where": "Tucson, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$37.19/hr",
+   "specialty": "LPN",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-37-19-per-hour-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing $37.81 per hour - Tucson, AZ",
+   "employer": "Nursa",
+   "where": "Tucson, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$37.81/hr",
+   "specialty": "LPN",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-37-81-per-hour-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing $39.07 per hour - Tucson, AZ",
+   "employer": "Nursa",
+   "where": "Tucson, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$39.07/hr",
+   "specialty": "LPN",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-39-07-per-hour-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Per Diem Registered Nurse RN - Skilled Nursing $44.91 per hour - Tucson, AZ",
    "employer": "Nursa",
    "where": "Tucson, AZ",
@@ -1596,6 +1637,17 @@
    "pay": "$44.91/hr",
    "posted_on": "2026-12-31",
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-44-91-per-hour-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Registered Nurse RN - Skilled Nursing $48.50 per hour - Tucson, AZ",
+   "employer": "Nursa",
+   "where": "Tucson, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$48.50/hr",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-48-50-per-hour-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "RN- PRN",
@@ -1668,16 +1720,16 @@
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-32-50-per-hour-glendale-az?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing $36.08 per hour - Glendale, AZ",
+   "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing $35.10 per hour - Glendale, AZ",
    "employer": "Nursa",
    "where": "Glendale, AZ",
    "states": [
     "AZ"
    ],
-   "pay": "$36.08/hr",
+   "pay": "$35.10/hr",
    "specialty": "LPN",
    "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-36-08-per-hour-glendale-az?utm_source=github&utm_medium=per-diem-jobs-list"
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-35-10-per-hour-glendale-az?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "ED Registered Nurse (PRN)",
@@ -1723,66 +1775,6 @@
    "specialty": "Home health RN",
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/humana/home-health-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $35.01 per hour - Tucson, AZ",
-   "employer": "Nursa",
-   "where": "Tucson, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$35.01/hr",
-   "specialty": "LPN",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-35-01-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $37.81 per hour - Tucson, AZ",
-   "employer": "Nursa",
-   "where": "Tucson, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$37.81/hr",
-   "specialty": "LPN",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-37-81-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $39.56 per hour - Tucson, AZ",
-   "employer": "Nursa",
-   "where": "Tucson, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$39.56/hr",
-   "specialty": "LPN",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-39-56-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $39.91 per hour - Tucson, AZ",
-   "employer": "Nursa",
-   "where": "Tucson, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$39.91/hr",
-   "specialty": "LPN",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-39-91-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $43.03 per hour - Tucson, AZ",
-   "employer": "Nursa",
-   "where": "Tucson, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$43.03/hr",
-   "specialty": "LPN",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-43-03-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "LPN-PRN",
@@ -2342,6 +2334,28 @@
    "url": "https://nursingjobs.now/jobs/restorixhealth/wound-care-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "RN Specialty Critical Care",
+   "employer": "Baptist Health (Arkansas)",
+   "where": "Little Rock, AR and 3 more",
+   "states": [
+    "AR"
+   ],
+   "specialty": "ICU nurse",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/baptist-health-arkansas/rn-specialty-critical-care?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "RN Specialty Labor and Delivery",
+   "employer": "Baptist Health (Arkansas)",
+   "where": "Little Rock, AR and 4 more",
+   "states": [
+    "AR"
+   ],
+   "specialty": "L&D nurse",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/baptist-health-arkansas/rn-specialty-labor-and-delivery?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "RN PRN - One Day Surgery",
    "employer": "University of Arkansas for Medical Sciences",
    "where": "Little Rock, AR",
@@ -2497,7 +2511,7 @@
    "states": [
     "AR"
    ],
-   "posted_on": "2026-12-23",
+   "posted_on": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-adult-icu-med-surg-oncology-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
@@ -2831,16 +2845,6 @@
    "url": "https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-4-south-cardiac-medical-surgical-step-down?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Registered Nurse (RN) Staff - Women's & Newborn Care Center",
-   "employer": "Baxter Health",
-   "where": "Mountain Home, AR",
-   "states": [
-    "AR"
-   ],
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-women-s-newborn-care-center?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "LPN - Home Health - PRN",
    "employer": "Enhabit Home Health & Hospice",
    "where": "Springdale, AR and 6 more",
@@ -2952,16 +2956,6 @@
    "url": "https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Registered Nurse IHA Job 1 | Fort Smith-Resource Team MS",
-   "employer": "Baptist Health (Arkansas)",
-   "where": "Fort Smith, AR",
-   "states": [
-    "AR"
-   ],
-   "posted_on": "2026-11-20",
-   "url": "https://nursingjobs.now/jobs/baptist-health-arkansas/registered-nurse-iha-job-1-fort-smith-resource-team-ms?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Advanced Heart Surgery & Cardiovascular RN",
    "employer": "Saint Bernards Medical Center",
    "where": "Jonesboro, AR",
@@ -2972,15 +2966,15 @@
    "url": "https://nursingjobs.now/jobs/saint-bernards-medical-center/advanced-heart-surgery-cardiovascular-rn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "RN - Med Surg - FRMC",
-   "employer": "Saint Bernards Medical Center",
-   "where": "Pocahontas, AR",
+   "title": "RN - Recovery Per Diem - Variable shift",
+   "employer": "Providence",
+   "where": "Santa Monica, CA",
    "states": [
-    "AR"
+    "CA"
    ],
-   "specialty": "Med-surg nurse",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/saint-bernards-medical-center/rn-med-surg-frmc?utm_source=github&utm_medium=per-diem-jobs-list"
+   "pay": "$56.50–$90.33/hr",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/providence/rn-recovery-per-diem-variable-shift?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Care Manager RN - Per Diem - Day",
@@ -3042,6 +3036,53 @@
    "url": "https://nursingjobs.now/jobs/providence/rn-emergency-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "RN - Corrections",
+   "employer": "Health Advocates Network",
+   "where": "California City, CA and 31 more",
+   "states": [
+    "CA",
+    "CO",
+    "NJ",
+    "NC",
+    "SC",
+    "TN",
+    "VT",
+    "VA",
+    "WA",
+    "WI"
+   ],
+   "posted_on": "2027-01-02",
+   "url": "https://nursingjobs.now/jobs/health-advocates-network/rn-corrections?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "RN - Dialysis",
+   "employer": "Health Advocates Network",
+   "where": "Torrance, CA and 7 more",
+   "states": [
+    "CA",
+    "FL",
+    "MO",
+    "OK",
+    "TX",
+    "UT"
+   ],
+   "specialty": "Dialysis nurse",
+   "posted_on": "2027-01-02",
+   "url": "https://nursingjobs.now/jobs/health-advocates-network/rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "RN II-Case Management/ Utilization Review, Per Diem, Day Shift",
+   "employer": "Adventist Health",
+   "where": "San Luis Obispo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$74.48/hr",
+   "specialty": "RN case manager",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/adventist-health/rn-ii-case-management-utilization-review-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "LPN - Clinic",
    "employer": "Health Advocates Network",
    "where": "Torrance, CA and 1 more",
@@ -3065,39 +3106,6 @@
    "url": "https://nursingjobs.now/jobs/health-advocates-network/lpn-hospice?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "RN - Corrections",
-   "employer": "Health Advocates Network",
-   "where": "California City, CA and 29 more",
-   "states": [
-    "CA",
-    "CO",
-    "NJ",
-    "NC",
-    "SC",
-    "VT",
-    "VA",
-    "WA",
-    "WI"
-   ],
-   "posted_on": "2027-01-01",
-   "url": "https://nursingjobs.now/jobs/health-advocates-network/rn-corrections?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "RN - Dialysis",
-   "employer": "Health Advocates Network",
-   "where": "Torrance, CA and 6 more",
-   "states": [
-    "CA",
-    "FL",
-    "OK",
-    "TX",
-    "UT"
-   ],
-   "specialty": "Dialysis nurse",
-   "posted_on": "2027-01-01",
-   "url": "https://nursingjobs.now/jobs/health-advocates-network/rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Neonatal Registered Nurse",
    "employer": "Concentric Healthcare Solutions",
    "where": "Burbank, CA and 1 more",
@@ -3119,17 +3127,6 @@
    ],
    "posted_on": "2027-01-01",
    "url": "https://nursingjobs.now/jobs/merakey/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "RN - Recovery Per Diem - Variable shift",
-   "employer": "Providence",
-   "where": "Santa Monica, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$56.50–$90.33/hr",
-   "posted_on": "2027-01-01",
-   "url": "https://nursingjobs.now/jobs/providence/rn-recovery-per-diem-variable-shift?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Licensed Vocational Nurse",
@@ -3361,7 +3358,7 @@
   {
    "title": "Emergency Room Registered Nurse",
    "employer": "Concentric Healthcare Solutions",
-   "where": "Burbank, CA",
+   "where": "Burbank, CA and 1 more",
    "states": [
     "CA"
    ],
@@ -3372,9 +3369,10 @@
   {
    "title": "Intensive Care Unit Registered Nurse",
    "employer": "Concentric Healthcare Solutions",
-   "where": "Torrance, CA and 1 more",
+   "where": "Torrance, CA and 3 more",
    "states": [
-    "CA"
+    "CA",
+    "OH"
    ],
    "specialty": "ICU nurse",
    "posted_on": "2026-12-30",
@@ -3383,9 +3381,10 @@
   {
    "title": "Labor and Delivery Registered Nurse",
    "employer": "Concentric Healthcare Solutions",
-   "where": "Burbank, CA",
+   "where": "Burbank, CA and 2 more",
    "states": [
-    "CA"
+    "CA",
+    "OR"
    ],
    "specialty": "L&D nurse",
    "posted_on": "2026-12-30",
@@ -3394,9 +3393,10 @@
   {
    "title": "Medical-Surgical Registered Nurse",
    "employer": "Concentric Healthcare Solutions",
-   "where": "Los Angeles, CA and 3 more",
+   "where": "Los Angeles, CA and 4 more",
    "states": [
     "CA",
+    "NJ",
     "SC",
     "WI"
    ],
@@ -3407,11 +3407,14 @@
   {
    "title": "Medical/Surgical/Telemetry Registered Nurse",
    "employer": "Concentric Healthcare Solutions",
-   "where": "Burbank, CA and 3 more",
+   "where": "Burbank, CA and 7 more",
    "states": [
     "CA",
     "KY",
+    "NJ",
     "NC",
+    "OH",
+    "PA",
     "TN"
    ],
    "posted_on": "2026-12-30",
@@ -3438,18 +3441,6 @@
    "specialty": "ICU nurse",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/restorixhealth/registered-nurse-rn-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Staff RN - Hospital Y5 - MS Oncology - Per Diem Nights",
-   "employer": "Kaiser Permanente",
-   "where": "Downey, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$71.63–$98.28/hr",
-   "specialty": "Oncology nurse",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/kaiser-permanente/staff-rn-hospital-y5-ms-oncology-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing $35.50 per hour - Sacramento, CA",
@@ -3711,6 +3702,18 @@
    "url": "https://nursingjobs.now/jobs/scionhealth/registered-nurse-rn-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem ICU Registered Nurse - Mission Viejo, CA",
+   "employer": "TLC Nursing Associates",
+   "where": "Mission Viejo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$110/hr",
+   "specialty": "ICU nurse",
+   "posted_on": "2026-12-27",
+   "url": "https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-icu-registered-nurse-mission-viejo-ca?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Per Diem Registered Nurse - Emergency Room - Banning, CA",
    "employer": "Cross Country Healthcare",
    "where": "Banning, CA",
@@ -3871,17 +3874,6 @@
    "specialty": "ICU nurse",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/pih-health/registered-nurse-rn-icu-ccu-per-diem-7-00-pm-7-30-am?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse (RN), Radiation Oncology, Per diem, 8:30am-5pm",
-   "employer": "PIH Health",
-   "where": "Whittier, CA",
-   "states": [
-    "CA"
-   ],
-   "specialty": "Oncology nurse",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/pih-health/registered-nurse-rn-radiation-oncology-per-diem-8-30am-5pm?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "RN Registered Nurse",
@@ -4080,7 +4072,7 @@
   {
    "title": "RN Care Manager PRN",
    "employer": "Intermountain Health",
-   "where": "Lafayette, CO and 4 more",
+   "where": "Lafayette, CO and 2 more",
    "states": [
     "CO",
     "MT",
@@ -4164,28 +4156,16 @@
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-rhb-39-10-per-hour-lakewood-co?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Per Diem Licensed Practical Nurse LPN - RHB $42.12 per hour - Golden, CO",
+   "title": "Per Diem Licensed Practical Nurse LPN - RHB $41.16 per hour - Golden, CO",
    "employer": "Nursa",
    "where": "Golden, CO",
    "states": [
     "CO"
    ],
-   "pay": "$42.12/hr",
+   "pay": "$41.16/hr",
    "specialty": "LPN",
    "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-rhb-42-12-per-hour-golden-co?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Licensed Practical Nurse LPN - RHB $43.29 per hour - Golden, CO",
-   "employer": "Nursa",
-   "where": "Golden, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$43.29/hr",
-   "specialty": "LPN",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-rhb-43-29-per-hour-golden-co?utm_source=github&utm_medium=per-diem-jobs-list"
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-rhb-41-16-per-hour-golden-co?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Nurse (PRN)",
@@ -4525,6 +4505,17 @@
    "url": "https://nursingjobs.now/jobs/panorama-eye-care/prn-registered-nurse-pre-op-and-recovery-pacu?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Flexible Registered Nurse (RN) Position",
+   "employer": "Flat Irons Flex Care",
+   "where": "Westminster, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$38–$42/hr",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/flat-irons-flex-care/flexible-registered-nurse-rn-position?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Part-Time IHSS Oversight Nurse",
    "employer": "Flat Irons Flex Care",
    "where": "Westminster, CO",
@@ -4722,16 +4713,16 @@
    "url": "https://nursingjobs.now/jobs/intermountain-health/registered-nurse-heart-and-vascular-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Licensed Practical Nurse - PRN - Fort Collins, CO",
-   "employer": "CorrHealth",
-   "where": "Fort Collins, CO",
+   "title": "Per Diem LPN",
+   "employer": "Benchmark Senior Living",
+   "where": "Newtown, CT and 2 more",
    "states": [
-    "CO"
+    "CT",
+    "NH"
    ],
-   "pay": "$30–$35/hr",
    "specialty": "LPN",
-   "posted_on": "2026-12-13",
-   "url": "https://nursingjobs.now/jobs/corrhealth/licensed-practical-nurse-prn-fort-collins-co?utm_source=github&utm_medium=per-diem-jobs-list"
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-lpn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse (RN) PDm - OR General Surgery",
@@ -4835,18 +4826,6 @@
    "specialty": "OR nurse",
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/trinity-health/operating-room-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem LPN",
-   "employer": "Benchmark Senior Living",
-   "where": "South Windsor, CT and 1 more",
-   "states": [
-    "CT",
-    "NH"
-   ],
-   "specialty": "LPN",
-   "posted_on": "2026-12-27",
-   "url": "https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-lpn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "RN Supervisor PT or Per Diem New Increased Pay Rates",
@@ -5292,17 +5271,6 @@
    "specialty": "Home health RN",
    "posted_on": "2026-12-01",
    "url": "https://nursingjobs.now/jobs/pathwell-health/home-health-weekend-rn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem LPN - Care Nurse Supervisor Traditional",
-   "employer": "Benchmark Senior Living",
-   "where": "Newtown, CT",
-   "states": [
-    "CT"
-   ],
-   "specialty": "LPN",
-   "posted_on": "2026-11-30",
-   "url": "https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-lpn-care-nurse-supervisor-traditional?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Home Health Licensed Practical Nurse LPN",
@@ -6452,17 +6420,6 @@
    "url": "https://nursingjobs.now/jobs/vna-of-florida/rn-needed-trach-vent-home-care-case-palm-city-prn-overnight-shifts?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Licensed Practical Nurse",
-   "employer": "Trilogy Home Healthcare Tampa Office",
-   "where": "Tampa, FL",
-   "states": [
-    "FL"
-   ],
-   "specialty": "LPN",
-   "posted_on": "2026-12-27",
-   "url": "https://nursingjobs.now/jobs/trilogy-home-healthcare-tampa-office/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Registered Nurse (RN) - Outpatient Oncology Infusions (Dtwn) PRN",
    "employer": "Wellstar Health System",
    "where": "Augusta, GA",
@@ -6671,6 +6628,16 @@
    "specialty": "Tele nurse",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/concentric-healthcare-solutions/telemetry-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Surgical - PRN day",
+   "employer": "Grady Health System",
+   "where": "Atlanta, GA",
+   "states": [
+    "GA"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/grady-health-system/registered-nurse-surgical-prn-day?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse - Medical Acute Care - PRN",
@@ -7222,16 +7189,6 @@
    "url": "https://nursingjobs.now/jobs/eye-health-america/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Registered Nurse (Care Center) - PRN",
-   "employer": "Effingham Hospital",
-   "where": "Springfield, GA",
-   "states": [
-    "GA"
-   ],
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/effingham-hospital/registered-nurse-care-center-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Per Diem Nurse-Intensive Care Unit",
    "employer": "Hawaii Health Systems",
    "where": "Big Island, HI",
@@ -7486,17 +7443,6 @@
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-north-idaho-home-health-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "CMA/LPN/RN - Rural Health Clinic - DAYS - PRN",
-   "employer": "Minidoka Memorial Hospital",
-   "where": "Rupert, ID",
-   "states": [
-    "ID"
-   ],
-   "specialty": "LPN",
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/minidoka-memorial-hospital/cma-lpn-rn-rural-health-clinic-days-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "RN - HOA - Per Diem Night shift",
    "employer": "Endeavor Health",
    "where": "Glenview, IL",
@@ -7532,16 +7478,24 @@
    "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-or-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Registered Nurse - Per Diem Level 1 - 5EN Medical Surgical Unit- Nights",
-   "employer": "Endeavor Health",
-   "where": "Arlington Heights, IL",
+   "title": "Registered Nurse - Chicago, IL",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Chicago, IL",
    "states": [
     "IL"
    ],
-   "pay": "$37.25–$57.74/hr",
-   "specialty": "Med-surg nurse",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/endeavor-health/registered-nurse-per-diem-level-1-5en-medical-surgical-unit-nights?utm_source=github&utm_medium=per-diem-jobs-list"
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-chicago-il?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Evanston, IL",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Evanston, IL",
+   "states": [
+    "IL"
+   ],
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-evanston-il?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Home Health Registered Nurse",
@@ -7839,8 +7793,7 @@
    "states": [
     "IL",
     "IN",
-    "MI",
-    "OH"
+    "MI"
    ],
    "posted_on": "2026-12-25",
    "url": "https://nursingjobs.now/jobs/purposecare/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list"
@@ -7901,7 +7854,6 @@
     "IN",
     "MD",
     "MA",
-    "NJ",
     "PA"
    ],
    "posted_on": "2026-12-22",
@@ -8349,28 +8301,6 @@
    "specialty": "Tele nurse",
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/endeavor-health/rn-intermediate-care-unit-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Nurse PRN",
-   "employer": "Jacksonville Skilled Nursing and Rehab",
-   "where": "Jacksonville, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$32–$47/hr",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/jacksonville-skilled-nursing-and-rehab/nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse Float Intermediate CDH Resource Team Per Diem Nights",
-   "employer": "Northwestern Medicine",
-   "where": "Winfield, IL",
-   "states": [
-    "IL"
-   ],
-   "specialty": "Tele nurse",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/northwestern-medicine/registered-nurse-float-intermediate-cdh-resource-team-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse - Radiation Oncology - Ambulatory - PRN Days",
@@ -9537,6 +9467,40 @@
    "url": "https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-spencer-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Licensed Practical Nurse - Tonganoxie, KS",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Tonganoxie, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$41–$45/hr",
+   "specialty": "LPN",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-tonganoxie-ks?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Lawrence, KS",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Lawrence, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$57–$60/hr",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-lawrence-ks?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Leavenworth, KS",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Leavenworth, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$50–$53/hr",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-leavenworth-ks?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Licensed Practical Nurse - Abilene, KS",
    "employer": "Favorite Healthcare Staffing",
    "where": "Abilene, KS",
@@ -9547,17 +9511,6 @@
    "specialty": "LPN",
    "posted_on": "2026-12-31",
    "url": "https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-abilene-ks?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Lawrence, KS",
-   "employer": "Favorite Healthcare Staffing",
-   "where": "Lawrence, KS",
-   "states": [
-    "KS"
-   ],
-   "pay": "$57/hr",
-   "posted_on": "2026-12-31",
-   "url": "https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-lawrence-ks?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse (PRN)",
@@ -9579,6 +9532,29 @@
    "specialty": "ICU nurse",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/adventhealth/staffflex-13-weeks-contract-rn-icu-nights-70-hr-36hrs-per-week?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing $35.75 per hour - Overland Park, KS",
+   "employer": "Nursa",
+   "where": "Overland Park, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$35.75/hr",
+   "specialty": "LPN",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-35-75-per-hour-overland-park-ks?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Registered Nurse RN - Skilled Nursing $48.32 per hour - Overland Park, KS",
+   "employer": "Nursa",
+   "where": "Overland Park, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$48.32/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-48-32-per-hour-overland-park-ks?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse (RN) - PRN",
@@ -10190,49 +10166,19 @@
    "url": "https://nursingjobs.now/jobs/stormont-vail-health/ambulatory-registered-nurse-remote-flint-hills-rhc-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Hospice Per Diem RN (Wichita, KS)",
-   "employer": "Ennoble Care",
-   "where": "Wichita, KS",
+   "title": "PRN Registered Nurse",
+   "employer": "Village Caregiving",
+   "where": "Winchester, KY and 8 more",
    "states": [
-    "KS"
+    "KY",
+    "MN",
+    "PA",
+    "TN",
+    "WY"
    ],
-   "specialty": "Hospice nurse",
-   "posted_on": "2026-11-23",
-   "url": "https://nursingjobs.now/jobs/ennoble-care/hospice-per-diem-rn-wichita-ks?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "RN - Emergency Department - PRN",
-   "employer": "LMH Health",
-   "where": "Lawrence, KS",
-   "states": [
-    "KS"
-   ],
-   "specialty": "ER nurse",
-   "posted_on": "2026-11-23",
-   "url": "https://nursingjobs.now/jobs/lmh-health/rn-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "LPN - Licensed Practical Nurse - PRN Nights",
-   "employer": "Sanford Health",
-   "where": "Wamego, KS",
-   "states": [
-    "KS"
-   ],
-   "pay": "$24.00–$36.00/hr",
-   "specialty": "LPN",
-   "posted_on": "2026-11-20",
-   "url": "https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse- Emergency Department, PRN",
-   "employer": "Saint Luke's Health System",
-   "where": "Iola, KS",
-   "states": [
-    "KS"
-   ],
-   "specialty": "ER nurse",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+   "pay": "$60/hr",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/village-caregiving/prn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse (RN)",
@@ -10616,17 +10562,6 @@
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/rn-full-time-and-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "RN Navigator Heart Failure, Jewish Hospital, PRN - Louisville, KY",
-   "employer": "UofL Health",
-   "where": "Louisville, KY",
-   "states": [
-    "KY"
-   ],
-   "specialty": "Nurse navigator",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/uofl-health/rn-navigator-heart-failure-jewish-hospital-prn-louisville-ky?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Registered Nurse Home Health - PRN",
    "employer": "Compassus",
    "where": "Paducah, KY and 3 more",
@@ -10750,19 +10685,6 @@
    "url": "https://nursingjobs.now/jobs/st-elizabeth-healthcare/registered-nurse-rn-hospice-care-coordinator?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "PRN Registered Nurse",
-   "employer": "Village Caregiving",
-   "where": "Winchester, KY and 7 more",
-   "states": [
-    "KY",
-    "MN",
-    "WY"
-   ],
-   "pay": "$60/hr",
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/village-caregiving/prn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Registered Nurse (RN)- Behavioral Health PRN",
    "employer": "Universal Health Services",
    "where": "Murray, KY",
@@ -10826,16 +10748,6 @@
    "specialty": "LPN",
    "posted_on": "2026-12-01",
    "url": "https://nursingjobs.now/jobs/signature-healthcare-snf/mds-lpn-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "RN- Part Time/PRN",
-   "employer": "PACS Group",
-   "where": "Lexington, KY and 1 more",
-   "states": [
-    "KY"
-   ],
-   "posted_on": "2026-11-29",
-   "url": "https://nursingjobs.now/jobs/pacs-group/rn-part-time-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "LPN Per Diem - Marthaville",
@@ -11368,6 +11280,18 @@
    "url": "https://nursingjobs.now/jobs/vitalcaring/licensed-practical-nurse-lpn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem PCU Registered Nurse - Metairie, LA",
+   "employer": "TLC Nursing Associates",
+   "where": "Metairie, LA",
+   "states": [
+    "LA"
+   ],
+   "pay": "$68/hr",
+   "specialty": "Tele nurse",
+   "posted_on": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-pcu-registered-nurse-metairie-la?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "RN - Emergency Medicine - St. Mary Campus - PRN - Night Shift",
    "employer": "Ochsner Health",
    "where": "Morgan City, LA",
@@ -11420,6 +11344,18 @@
    ],
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/christus-health/registered-nurse-imc-psychiatric-adult-alexandria-la?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Med Surg Registered Nurse - New Orleans, LA",
+   "employer": "TLC Nursing Associates",
+   "where": "New Orleans, LA",
+   "states": [
+    "LA"
+   ],
+   "pay": "$68/hr",
+   "specialty": "Med-surg nurse",
+   "posted_on": "2026-12-11",
+   "url": "https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-med-surg-registered-nurse-new-orleans-la?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse PRN - Imaging",
@@ -11584,27 +11520,6 @@
    "url": "https://nursingjobs.now/jobs/st-tammany-health-system/lpn-per-diem-emergency-care-services-night-shift?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "RN Staff Per Diem - Emergency Services (Day Shift)",
-   "employer": "St. Tammany Health System",
-   "where": "Covington, LA",
-   "states": [
-    "LA"
-   ],
-   "specialty": "ER nurse",
-   "posted_on": "2026-12-02",
-   "url": "https://nursingjobs.now/jobs/st-tammany-health-system/rn-staff-per-diem-emergency-services-day-shift?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "RN Staff Per Diem - New Family Center",
-   "employer": "St. Tammany Health System",
-   "where": "Covington, LA",
-   "states": [
-    "LA"
-   ],
-   "posted_on": "2026-12-02",
-   "url": "https://nursingjobs.now/jobs/st-tammany-health-system/rn-staff-per-diem-new-family-center?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Registered Nurse I",
    "employer": "Northern Light Health",
    "where": "Ellsworth, ME and 2 more",
@@ -11731,6 +11646,18 @@
    "url": "https://nursingjobs.now/jobs/northern-light-health/registered-nurse-i-picc-program?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing $42.01 per hour - Gorham, ME",
+   "employer": "Nursa",
+   "where": "Gorham, ME",
+   "states": [
+    "ME"
+   ],
+   "pay": "$42.01/hr",
+   "specialty": "LPN",
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-42-01-per-hour-gorham-me?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Per Diem Registered Nurse RN - Skilled Nursing $45.50 per hour - Gorham, ME",
    "employer": "Nursa",
    "where": "Gorham, ME",
@@ -11742,16 +11669,15 @@
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-45-50-per-hour-gorham-me?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing $42.01 per hour - Gorham, ME",
-   "employer": "Nursa",
-   "where": "Gorham, ME",
+   "title": "Hospice Registered Nurse per diem",
+   "employer": "Affinity Hospice Management",
+   "where": "South Portland, ME",
    "states": [
     "ME"
    ],
-   "pay": "$42.01/hr",
-   "specialty": "LPN",
-   "posted_on": "2026-12-27",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-42-01-per-hour-gorham-me?utm_source=github&utm_medium=per-diem-jobs-list"
+   "specialty": "Hospice nurse",
+   "posted_on": "2026-12-26",
+   "url": "https://nursingjobs.now/jobs/affinity-hospice-management/hospice-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse II",
@@ -11990,6 +11916,17 @@
    "url": "https://nursingjobs.now/jobs/interim-healthcare-nh-and-maine/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Local Travel RN, UMMS Staffing Center (PRN and Long-Term Assignments)",
+   "employer": "University of Maryland Medical System",
+   "where": "Baltimore, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$55/hr",
+   "posted_on": "2026-12-01",
+   "url": "https://nursingjobs.now/jobs/university-of-maryland-medical-system/local-travel-rn-umms-staffing-center-prn-and-long-term-assignments?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Licensed Practical Nurse (LPN)",
    "employer": "Marquis Health Consulting Services",
    "where": "Rockville, MD and 31 more",
@@ -12176,6 +12113,18 @@
    "url": "https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-long-term-care-licensed-practical-nurse-essex-md?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem Long Term Care Licensed Practical Nurse - Catonsville, MD",
+   "employer": "TLC Nursing Associates",
+   "where": "Catonsville, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$51–$54/hr",
+   "specialty": "LPN",
+   "posted_on": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-long-term-care-licensed-practical-nurse-catonsville-md?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Per Diem Long Term Care Licensed Practical Nurse - Rising Sun, MD",
    "employer": "TLC Nursing Associates",
    "where": "Rising Sun, MD",
@@ -12186,6 +12135,18 @@
    "specialty": "LPN",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-long-term-care-licensed-practical-nurse-rising-sun-md?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Long Term Care Licensed Practical Nurse - Burtonsville, MD",
+   "employer": "TLC Nursing Associates",
+   "where": "Burtonsville, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$51/hr",
+   "specialty": "LPN",
+   "posted_on": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-long-term-care-licensed-practical-nurse-burtonsville-md?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Per Diem Long Term Care Licensed Practical Nurse - Frederick, MD",
@@ -12637,6 +12598,27 @@
    "pay": "$31.31–$52.19/hr",
    "posted_on": "2026-11-20",
    "url": "https://nursingjobs.now/jobs/childrens-national-hospital/cnpa-clinical-rn-ii-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Haverhill, MA",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Haverhill, MA",
+   "states": [
+    "MA"
+   ],
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-haverhill-ma?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - weston, MA",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Weston, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$66–$76/hr",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-weston-ma?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Per Diem Registered Nurse",
@@ -13365,40 +13347,6 @@
    "url": "https://nursingjobs.now/jobs/merrimackhealth/registered-nurse-care-coordinator?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Licensed Practical Nurse (LPN), Per Diem",
-   "employer": "TaraVista Behavioral Health",
-   "where": "Devens, MA",
-   "states": [
-    "MA"
-   ],
-   "pay": "$32.95–$44.99/hr",
-   "specialty": "LPN",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/taravista-behavioral-health/licensed-practical-nurse-lpn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Nursing Supervisor, Per diem",
-   "employer": "TaraVista Behavioral Health",
-   "where": "Devens, MA",
-   "states": [
-    "MA"
-   ],
-   "pay": "$50.43–$62.68/hr",
-   "specialty": "Nurse supervisor",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/taravista-behavioral-health/nursing-supervisor-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse (RN), Per Diem",
-   "employer": "TaraVista Behavioral Health",
-   "where": "Devens, MA",
-   "states": [
-    "MA"
-   ],
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/taravista-behavioral-health/registered-nurse-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "PRN Registered Nurse - PACU",
    "employer": "Munson Healthcare",
    "where": "Cadillac, Michigan",
@@ -13991,6 +13939,16 @@
    "url": "https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-prn-woodland?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Registered Nurse (RN) - Med - Surg - Casual - Detroit Lakes, MN",
+   "employer": "Essentia Health",
+   "where": "Detroit Lakes, MN",
+   "states": [
+    "MN"
+   ],
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-med-surg-casual-detroit-lakes-mn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Licensed Practical Nurse (LPN) - Casual",
    "employer": "Interim HealthCare of the Twin Cities",
    "where": "Roseville, MN",
@@ -14287,17 +14245,6 @@
    "url": "https://nursingjobs.now/jobs/option-care-health/infusion-rn-per-diem-kissimmee?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Registered Nurse (RN)- Endoscopy - PRN - Detroit Lakes, MN",
-   "employer": "Essentia Health",
-   "where": "Detroit Lakes, MN",
-   "states": [
-    "MN"
-   ],
-   "specialty": "Endo nurse",
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-endoscopy-prn-detroit-lakes-mn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Registered Nurse - (RN) - PACU PRN - Detroit Lakes, MN",
    "employer": "Essentia Health",
    "where": "Detroit Lakes, MN",
@@ -14330,17 +14277,6 @@
    "specialty": "LPN",
    "posted_on": "2026-12-07",
    "url": "https://nursingjobs.now/jobs/healthpartners/licensed-practical-nurse-cardiology-clinic-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse (RN) - Med/Surg - Casual - Detroit Lakes, MN",
-   "employer": "Essentia Health",
-   "where": "Detroit Lakes, MN",
-   "states": [
-    "MN"
-   ],
-   "specialty": "Med-surg nurse",
-   "posted_on": "2026-12-07",
-   "url": "https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-med-surg-casual-detroit-lakes-mn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "RN - Registered Nurse - PRN - Bethany",
@@ -14546,29 +14482,6 @@
    ],
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/team-select-home-care/registered-nurse-rn-pediatric-adult-home-health-private-duty-nursing?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "PRN RN/LPN",
-   "employer": "Homewatch Caregivers of St Cloud Minneapolis St Paul",
-   "where": "Minneapolis, MN",
-   "states": [
-    "MN"
-   ],
-   "pay": "$39/hr",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/homewatch-caregivers-of-st-cloud-minneapolis-st-paul/prn-rn-lpn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "PRN Registered Nurse",
-   "employer": "Nexus Family Healing",
-   "where": "Minneapolis, MN and 1 more",
-   "states": [
-    "MN",
-    "OR"
-   ],
-   "pay": "$40–$52/hr",
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/nexus-family-healing/prn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "RN PRN 2E Med Surg",
@@ -15838,17 +15751,6 @@
    "url": "https://nursingjobs.now/jobs/citizens-memorial/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "PRN LPN Licensed Practical Nurse",
-   "employer": "Crown Care Center",
-   "where": "Harrisonville, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "LPN",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/crown-care-center/prn-lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Registered Nurse Endoscopy PRN",
    "employer": "Intermountain Health",
    "where": "Billings, MT and 1 more",
@@ -15872,6 +15774,17 @@
    "specialty": "LPN",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-55-85-per-hour-butte-mt?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Registered Nurse RN - Acute Care $55.89 per hour - Helena, MT",
+   "employer": "Nursa",
+   "where": "Helena, MT",
+   "states": [
+    "MT"
+   ],
+   "pay": "$55.89/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-acute-care-55-89-per-hour-helena-mt?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Per Diem Registered Nurse RN - Skilled Nursing $57.44 per hour - Butte, MT",
@@ -15964,18 +15877,6 @@
    "specialty": "LPN",
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-rhb-skilled-nursing-45-07-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Licensed Practical Nurse LPN - Long Term Care, RHB, Skilled Nursing $51.29 per hour - Helena, MT",
-   "employer": "Nursa",
-   "where": "Helena, MT",
-   "states": [
-    "MT"
-   ],
-   "pay": "$51.29/hr",
-   "specialty": "LPN",
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-rhb-skilled-nursing-51-29-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse Med Surg Peds Temp PRN",
@@ -16361,25 +16262,15 @@
    "url": "https://nursingjobs.now/jobs/childrens-nebraska/rn-behavioral-health-bh-crisis-assessment-casual?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Staff RN - Outpatient Surgery",
-   "employer": "Bryan Health",
-   "where": "Lincoln, NE",
+   "title": "Licensed Practical Nurse Float Pool",
+   "employer": "Carson Tahoe Health",
+   "where": "Carson City, NV",
    "states": [
-    "NE"
+    "NV"
    ],
-   "specialty": "Clinic RN",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/bryan-health/staff-rn-outpatient-surgery?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Imaging CT Scan - PRN Casual",
-   "employer": "Nebraska Methodist Health System",
-   "where": "Omaha, NE",
-   "states": [
-    "NE"
-   ],
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/nebraska-methodist-health-system/registered-nurse-imaging-ct-scan-prn-casual?utm_source=github&utm_medium=per-diem-jobs-list"
+   "specialty": "LPN",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/carson-tahoe-health/licensed-practical-nurse-float-pool?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Per Diem Licensed Practical Nurse LPN - Acute Care $39.39 per hour - Las Vegas, NV",
@@ -16689,6 +16580,17 @@
    "pay": "$37.19–$55.61/hr",
    "posted_on": "2026-11-30",
    "url": "https://nursingjobs.now/jobs/renown-health/registered-nurse-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - per diem day shift - Anesthesia Holding Room - WDH",
+   "employer": "Mass General Brigham",
+   "where": "Dover, NH and 1 more",
+   "states": [
+    "NH"
+   ],
+   "pay": "$38.71–$53.29/hr",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/mass-general-brigham/registered-nurse-per-diem-day-shift-anesthesia-holding-room-wdh?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Lic Nursing Asst",
@@ -17201,17 +17103,6 @@
    "url": "https://nursingjobs.now/jobs/benchmark-senior-living/lpn-licensed-practical-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Registered Nurse (RN) - Stress Vascular, per diem, day shift",
-   "employer": "Beth Israel Lahey Health",
-   "where": "Exeter, NH",
-   "states": [
-    "NH"
-   ],
-   "pay": "$35.00–$63.15/hr",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-rn-stress-vascular-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "RN Hospice Nurse PRN",
    "employer": "UnitedHealth Group",
    "where": "Burlington, NJ and 1 more",
@@ -17223,6 +17114,18 @@
    "specialty": "Hospice nurse",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (RN) Pediatric Unit Per Diem Day",
+   "employer": "RWJBarnabas Health",
+   "where": "Newark, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$49.28–$67.04/hr",
+   "specialty": "Peds nurse",
+   "posted_on": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-pediatric-unit-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse Hospice PRN",
@@ -17237,6 +17140,16 @@
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Registered Nurse - Newark, NJ",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Newark, NJ",
+   "states": [
+    "NJ"
+   ],
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-newark-nj?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Registered Nurse Per Diem Varying Hours ED Atlantic Health Overlook Medical Center",
    "employer": "Atlantic Health",
    "where": "Summit, NJ",
@@ -17247,16 +17160,6 @@
    "specialty": "ER nurse",
    "posted_on": "2026-12-31",
    "url": "https://nursingjobs.now/jobs/atlantic-health/registered-nurse-per-diem-varying-hours-ed-atlantic-health-overlook-medical-center?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Newark, NJ",
-   "employer": "Favorite Healthcare Staffing",
-   "where": "Newark, NJ",
-   "states": [
-    "NJ"
-   ],
-   "posted_on": "2026-12-31",
-   "url": "https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-newark-nj?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Mother/Baby Registered Nurse- Per Diem Nights",
@@ -17392,7 +17295,7 @@
    "states": [
     "NJ"
    ],
-   "pay": "$56/hr",
+   "pay": "$53–$56/hr",
    "specialty": "LPN",
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-long-term-care-licensed-practical-nurse-vineland-nj?utm_source=github&utm_medium=per-diem-jobs-list"
@@ -17585,6 +17488,18 @@
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-assisted-living-38-01-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing, Assisted Living $39.58 per hour - Basking Ridge, NJ",
+   "employer": "Nursa",
+   "where": "Basking Ridge, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$39.58/hr",
+   "specialty": "LPN",
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-assisted-living-39-58-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Registered Nurse (RN) - Med Surg",
    "employer": "RWJBarnabas Health",
    "where": "Somerville, NJ",
@@ -17607,6 +17522,18 @@
    "specialty": "ICU nurse",
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-post-intensive-care-unit-ii?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Weekend RN Supervisor",
+   "employer": "Complete Care at Clark",
+   "where": "Clark Township, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$47–$50/hr",
+   "specialty": "Nurse supervisor",
+   "posted_on": "2026-12-27",
+   "url": "https://nursingjobs.now/jobs/complete-care-at-clark/weekend-rn-supervisor?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "RN Nurse Supervisor Inpatient Behavioral Health Per Diem",
@@ -17644,6 +17571,42 @@
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-assisted-living-62-40-per-hour-hackettstown-nj?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem Registered Nurse (RN), Medical/Surgical Float Pool",
+   "employer": "RWJBarnabas Health",
+   "where": "Livingston Township, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$67.79–$77.52/hr",
+   "specialty": "Med-surg nurse",
+   "posted_on": "2026-12-25",
+   "url": "https://nursingjobs.now/jobs/rwjbarnabas-health/per-diem-registered-nurse-rn-medical-surgical-float-pool?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Registered Nurse (RN), Mother/Baby Nursery",
+   "employer": "RWJBarnabas Health",
+   "where": "Livingston Township, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$67.79–$77.52/hr",
+   "specialty": "Mother-baby nurse",
+   "posted_on": "2026-12-25",
+   "url": "https://nursingjobs.now/jobs/rwjbarnabas-health/per-diem-registered-nurse-rn-mother-baby-nursery?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (RN) Per Diem-Oncology",
+   "employer": "RWJBarnabas Health",
+   "where": "Livingston Township, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$67.79–$77.52/hr",
+   "specialty": "Oncology nurse",
+   "posted_on": "2026-12-25",
+   "url": "https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-per-diem-oncology?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "RN RECOVERY - Per Diem Evenings",
    "employer": "Hudson Regional Health",
    "where": "Hoboken, NJ",
@@ -17665,18 +17628,6 @@
    "specialty": "RN case manager",
    "posted_on": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/boldage-pace/rn-care-manager-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing $42.24 per hour - Park Ridge, NJ",
-   "employer": "Nursa",
-   "where": "Park Ridge, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$42.24/hr",
-   "specialty": "LPN",
-   "posted_on": "2026-12-24",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-42-24-per-hour-park-ridge-nj?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Nursing Supervisor (RN) – Per Diem, Day Shift",
@@ -17773,6 +17724,18 @@
    "url": "https://nursingjobs.now/jobs/hudson-regional-health/ir-rn-radiology?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem LPN Home Health Care",
+   "employer": "Ocean Healthcare",
+   "where": "Mercer County, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$40–$45/hr",
+   "specialty": "LPN",
+   "posted_on": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/ocean-healthcare/per-diem-lpn-home-health-care?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "RN Case Manager",
    "employer": "Ocean Healthcare",
    "where": "Bordentown, NJ and 7 more",
@@ -17793,42 +17756,6 @@
    "pay": "$52.96–$68.84/hr",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/rwjbarnabas-health/per-diem-lactation-consultant-registered-nurse-ob-support-center?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse (RN) Labor and Delivery Per Diem Night",
-   "employer": "RWJBarnabas Health",
-   "where": "Jersey City, NJ and 1 more",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$47.62–$67.04/hr",
-   "specialty": "L&D nurse",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-labor-and-delivery-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse (RN) Pediatric Intensive Care Unit Per Diem Day",
-   "employer": "RWJBarnabas Health",
-   "where": "Newark, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$49.28–$67.04/hr",
-   "specialty": "ICU nurse",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-pediatric-intensive-care-unit-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse (RN) Pediatric Unit Per Diem Day",
-   "employer": "RWJBarnabas Health",
-   "where": "Newark, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$49.28–$67.04/hr",
-   "specialty": "Peds nurse",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-pediatric-unit-per-diem-day?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Per Diem Long Term Care Licensed Practical Nurse - Ocean View, NJ",
@@ -17942,62 +17869,6 @@
    "specialty": "Tele nurse",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/virtua-health/pcu-registered-nurse-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Reg Nurse - Per Diem - Level 1 - Pediatric Emergency Dept",
-   "employer": "Virtua Health",
-   "where": "Voorhees Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "specialty": "ER nurse",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/virtua-health/reg-nurse-per-diem-level-1-pediatric-emergency-dept?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse Lactation Consultant - Per Diem",
-   "employer": "Virtua Health",
-   "where": "Mount Holly Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/virtua-health/registered-nurse-lactation-consultant-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse Homecare Per Diem",
-   "employer": "VNA Health Group",
-   "where": "Rahway, NJ and 1 more",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$42–$50/hr",
-   "specialty": "Home health RN",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/vna-health-group/registered-nurse-homecare-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Registered Nurse - Stepdown ICU Department",
-   "employer": "St. Joseph's Health",
-   "where": "Paterson, NJ",
-   "states": [
-    "NJ"
-   ],
-   "specialty": "Tele nurse",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/st-josephs-health/per-diem-registered-nurse-stepdown-icu-department?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Wellness Nurse (LPN) Part time/ Perdiem",
-   "employer": "Monarch Communities",
-   "where": "Jackson Township, New Jersey",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$35–$37/hr",
-   "specialty": "LPN",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/monarch-communities/wellness-nurse-lpn-part-time-perdiem?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "PRN RN Home Care",
@@ -18488,14 +18359,51 @@
    "url": "https://nursingjobs.now/jobs/three-crosses-regional-hospital/registered-nurse-med-surg-tele-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "House Supervisor - PRN Days/Nights",
-   "employer": "Three Crosses Regional Hospital",
-   "where": "Las Cruces, NM",
+   "title": "Licensed Practical Nurse (LPN) Per Diem - NY",
+   "employer": "Centers Health Care",
+   "where": "NY",
    "states": [
-    "NM"
+    "NY"
    ],
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/three-crosses-regional-hospital/house-supervisor-prn-days-nights?utm_source=github&utm_medium=per-diem-jobs-list"
+   "specialty": "LPN",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/centers-health-care/licensed-practical-nurse-lpn-per-diem-ny?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Clinical Nurse-Greenwich Village Clinic Nursing-Mount Sinai Hospital-Days",
+   "employer": "Mount Sinai Health System",
+   "where": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$85.94/hr",
+   "specialty": "Clinic RN",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/mount-sinai-health-system/per-diem-clinical-nurse-greenwich-village-clinic-nursing-mount-sinai-hospital-days?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (RN), Labor & Delivery Per-Diem - FlexStaff",
+   "employer": "Northwell Health",
+   "where": "Lake Success, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$85–$95/hr",
+   "specialty": "L&D nurse",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/northwell-health/registered-nurse-rn-labor-delivery-per-diem-flexstaff?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Licensed Practical Nurse - Goshen, NY",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Goshen, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$38/hr",
+   "specialty": "LPN",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-goshen-ny?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Per Diem LPN - NYU Langone Dialysis Center - Mineola, Days",
@@ -19248,52 +19156,6 @@
    "url": "https://nursingjobs.now/jobs/catholic-health-buffalo/registered-nurse-emergency-dept-ip-lmh?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Per Diem Licensed Practical Nurse - Long Term Care - Williamsville, NY",
-   "employer": "Cross Country Healthcare",
-   "where": "Williamsville, NY",
-   "states": [
-    "NY"
-   ],
-   "specialty": "LPN",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-licensed-practical-nurse-long-term-care-williamsville-ny?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse (RN), (PRN)",
-   "employer": "Proactive MD",
-   "where": "New York, NY and 1 more",
-   "states": [
-    "NY",
-    "SC"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/proactive-md/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "RN - Per diem- Albany Memorial Hospital Emergency Department",
-   "employer": "Trinity Health",
-   "where": "Albany, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$36.50–$49.95/hr",
-   "specialty": "ER nurse",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/trinity-health/rn-per-diem-albany-memorial-hospital-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "RN Registered Nurse - ICU - Per Diem",
-   "employer": "Guthrie",
-   "where": "Cortland, NY and 1 more",
-   "states": [
-    "NY"
-   ],
-   "pay": "$40.00–$54.12/hr",
-   "specialty": "ICU nurse",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/guthrie/rn-registered-nurse-icu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "RN Float PRN Days 47.70 hour",
    "employer": "Cone Health",
    "where": "Greensboro, NC",
@@ -19336,15 +19198,27 @@
    "url": "https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-medical-surgical-2nd-medical?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Registered Nurse (RN) | OR Circulator | Surgery Center on Bluefield Road | PRN",
-   "employer": "Iredell Memorial Hospital",
-   "where": "Mooresville, NC",
+   "title": "Licensed Practical Nurse - Ayden, NC",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Ayden, NC",
    "states": [
     "NC"
    ],
-   "specialty": "OR nurse",
-   "posted_on": "2026-12-31",
-   "url": "https://nursingjobs.now/jobs/iredell-memorial-hospital/registered-nurse-rn-or-circulator-surgery-center-on-bluefield-road-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+   "pay": "$36.75/hr",
+   "specialty": "LPN",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-ayden-nc?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Licensed Practical Nurse - Goldsboro, NC",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Goldsboro, NC",
+   "states": [
+    "NC"
+   ],
+   "specialty": "LPN",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-goldsboro-nc?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse (RN) | PreOp/PACU | Surgery Center on Bluefield Road | PRN",
@@ -19357,15 +19231,15 @@
    "url": "https://nursingjobs.now/jobs/iredell-memorial-hospital/registered-nurse-rn-preop-pacu-surgery-center-on-bluefield-road-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Licensed Practical Nurse - Goldsboro, NC",
-   "employer": "Favorite Healthcare Staffing",
-   "where": "Goldsboro, NC",
+   "title": "Registered Nurse (RN) - Emergency Department (PRN)",
+   "employer": "ECU Health",
+   "where": "Roanoke Rapids, NC",
    "states": [
     "NC"
    ],
-   "specialty": "LPN",
+   "specialty": "ER nurse",
    "posted_on": "2026-12-31",
-   "url": "https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-goldsboro-nc?utm_source=github&utm_medium=per-diem-jobs-list"
+   "url": "https://nursingjobs.now/jobs/ecu-health/registered-nurse-rn-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse - Goldsboro, NC",
@@ -19399,6 +19273,17 @@
    "specialty": "Clinic RN",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/cone-health/urgent-care-greensboro-prn-rn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (RN) - Cardiac Catheterization Lab (PRN)",
+   "employer": "ECU Health",
+   "where": "Greenville, NC",
+   "states": [
+    "NC"
+   ],
+   "specialty": "Cath lab nurse",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/ecu-health/registered-nurse-rn-cardiac-catheterization-lab-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Licensed Practical Nurse - Charlotte, NC",
@@ -19799,28 +19684,6 @@
    "url": "https://nursingjobs.now/jobs/eden-rehabilitation-and-healthcare/rn-registered-nurse-part-time-and-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "RN Registered Nurse Home Health- Per Diem",
-   "employer": "PruittHealth",
-   "where": "Leland, NC",
-   "states": [
-    "NC"
-   ],
-   "specialty": "Home health RN",
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/pruitthealth/rn-registered-nurse-home-health-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "PRN Licensed Practical Nurse (LPN)",
-   "employer": "Saber Health Group",
-   "where": "Sanford, NC and 3 more",
-   "states": [
-    "NC"
-   ],
-   "specialty": "LPN",
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/saber-health-group/prn-licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "RN - Registered Nurse - PRN - St. Vincent's",
    "employer": "Sanford Health",
    "where": "ND",
@@ -20121,6 +19984,38 @@
    "specialty": "ER nurse",
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/ohiohealth/staff-rn-part-time-casual-emergency-department-grady-memorial-hospital?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Kettering, OH",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Kettering, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": "$41–$42.50/hr",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-kettering-oh?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "RN PRN - Jail Services - Portage",
+   "employer": "University Hospitals",
+   "where": "Ravenna, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/university-hospitals/rn-prn-jail-services-portage?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "RN - OP/PACU",
+   "employer": "Avita Health System",
+   "where": "Bucyrus, OH and 1 more",
+   "states": [
+    "OH"
+   ],
+   "specialty": "PACU nurse",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/avita-health-system/rn-op-pacu?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "LPN PT/PRN",
@@ -20478,50 +20373,6 @@
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-acute-care-54-00-per-hour-wilmington-oh?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Nurse Mentor- Nursing Education PRN - Cleveland, OH",
-   "employer": "The MetroHealth System",
-   "where": "Cleveland, OH",
-   "states": [
-    "OH"
-   ],
-   "specialty": "Nurse educator",
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/the-metrohealth-system/nurse-mentor-nursing-education-prn-cleveland-oh?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "RN PRN Emergency Services",
-   "employer": "University Hospitals",
-   "where": "Westlake, OH and 1 more",
-   "states": [
-    "OH"
-   ],
-   "specialty": "ER nurse",
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/university-hospitals/rn-prn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "RN PRN ICU",
-   "employer": "University Hospitals",
-   "where": "Parma, OH",
-   "states": [
-    "OH"
-   ],
-   "specialty": "ICU nurse",
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/university-hospitals/rn-prn-icu?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Casual Float Pool RN - Med-Surg IMCU",
-   "employer": "Trinity Health",
-   "where": "Westerville, OH",
-   "states": [
-    "OH"
-   ],
-   "pay": "$38.76–$54.02/hr",
-   "posted_on": "2026-12-25",
-   "url": "https://nursingjobs.now/jobs/trinity-health/casual-float-pool-rn-med-surg-imcu?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "RN – Emergency Department (ED) – GIG/PRN | $40/Hr + Shift Incentives",
    "employer": "Mercy",
    "where": "Ada, OK",
@@ -20565,6 +20416,29 @@
    ],
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-ob-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Licensed Practical Nurse - pawhuska, OK",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Pawhuska, OK",
+   "states": [
+    "OK"
+   ],
+   "pay": "$34.50/hr",
+   "specialty": "LPN",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-pawhuska-ok?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Oklahoma City, OK",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Oklahoma City, OK",
+   "states": [
+    "OK"
+   ],
+   "pay": "$49/hr",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-oklahoma-city-ok?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Per Diem Registered Nurse - Medical Surgical - Oklahoma City, OK",
@@ -21044,17 +20918,6 @@
    "url": "https://nursingjobs.now/jobs/stillwater-medical/registered-nurse-hospital-float?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Licensed Practical Nurse - PRN",
-   "employer": "Elara Caring",
-   "where": "Lawton, OK",
-   "states": [
-    "OK"
-   ],
-   "specialty": "LPN",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/elara-caring/licensed-practical-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Registered Nurse (RN)",
    "employer": "Interim HealthCare of Central Oregon",
    "where": "Corvallis, OR and 1 more",
@@ -21196,6 +21059,18 @@
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-50-40-per-hour-tigard-or?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing $51.20 per hour - Albany, OR",
+   "employer": "Nursa",
+   "where": "Albany, OR",
+   "states": [
+    "OR"
+   ],
+   "pay": "$51.20/hr",
+   "specialty": "LPN",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-51-20-per-hour-albany-or?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing $57.52 per hour - Tigard, OR",
    "employer": "Nursa",
    "where": "Tigard, OR",
@@ -21218,18 +21093,6 @@
    "specialty": "LPN",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-59-99-per-hour-portland-or?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing, Acute Care $48.80 per hour - Portland Powellhurst-Gilbert, OR",
-   "employer": "Nursa",
-   "where": "Portland Powellhurst-Gilbert, OR",
-   "states": [
-    "OR"
-   ],
-   "pay": "$48.80/hr",
-   "specialty": "LPN",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-acute-care-48-80-per-hour-portland?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Pediatric RN, Surgical Services",
@@ -21366,6 +21229,18 @@
    "pay": "$40.01–$67.45/hr",
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/ohsu/school-of-nursing-undergraduate-faculty-instructor-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per diem ICU RN - Seaside, OR",
+   "employer": "ProCare USA",
+   "where": "Seaside, OR",
+   "states": [
+    "OR"
+   ],
+   "pay": "$56.79/hr",
+   "specialty": "ICU nurse",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/procare-usa/per-diem-icu-rn-seaside-or?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse (RN) - Mental Health",
@@ -21531,16 +21406,6 @@
    "specialty": "OR nurse",
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/sca-health/registered-nurse-operating-room-ii-per-diem-northbank-surgical-center?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "RN SPAR PRN Days",
-   "employer": "Trinity Health",
-   "where": "Baker City, OR",
-   "states": [
-    "OR"
-   ],
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/trinity-health/rn-spar-prn-days?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "RN - Registered Nurse Per Diem - NEW NICU",
@@ -22136,25 +22001,14 @@
    "url": "https://nursingjobs.now/jobs/option-care-health/clinical-care-transition-educator-registered-nurse-per-diem-philadelphia?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Registered Nurse, Per Diem, 3C Med Surg, Jeanes Campus",
-   "employer": "Temple Health",
-   "where": "Philadelphia, PA",
-   "states": [
-    "PA"
-   ],
-   "specialty": "Med-surg nurse",
-   "posted_on": "2026-12-20",
-   "url": "https://nursingjobs.now/jobs/temple-health/registered-nurse-per-diem-3c-med-surg-jeanes-campus?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Registered Nurse - Kingstown, RI",
    "employer": "Favorite Healthcare Staffing",
    "where": "Kingstown, RI",
    "states": [
     "RI"
    ],
-   "pay": "$49.50/hr",
-   "posted_on": "2026-12-31",
+   "pay": "$49.50–$52.50/hr",
+   "posted_on": "2027-01-01",
    "url": "https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-kingstown-ri?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
@@ -22257,17 +22111,6 @@
    "specialty": "LPN",
    "posted_on": "2026-11-25",
    "url": "https://nursingjobs.now/jobs/care-new-england/lpn-homecare-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Licensed Practical Nurse - PRN - 6pm to 6am",
-   "employer": "Presbyterian Communities of South Carolina",
-   "where": "Summerville, SC",
-   "states": [
-    "SC"
-   ],
-   "specialty": "LPN",
-   "posted_on": "2026-12-31",
-   "url": "https://nursingjobs.now/jobs/presbyterian-communities-of-south-carolina/licensed-practical-nurse-prn-6pm-to-6am?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse - Critical Care",
@@ -22671,6 +22514,16 @@
    "url": "https://nursingjobs.now/jobs/pacs-group/rn-prn-days?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Registered Nurse (RN), (PRN)",
+   "employer": "Proactive MD",
+   "where": "North Myrtle Beach, SC and 1 more",
+   "states": [
+    "SC"
+   ],
+   "posted_on": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/proactive-md/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "RN-Imaging Services (Stress Lab) PRN",
    "employer": "ScionHealth",
    "where": "Hartsville, SC",
@@ -22899,18 +22752,6 @@
    "specialty": "Hospice nurse",
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/interim-healthcare-north-charleston-sc/prn-hospice-rn-on-call?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "PRN Hospice RN Case Manager",
-   "employer": "Interim HealthCare - North Charleston, SC",
-   "where": "Walterboro, SC",
-   "states": [
-    "SC"
-   ],
-   "pay": "$45/hr",
-   "specialty": "Hospice nurse",
-   "posted_on": "2026-12-14",
-   "url": "https://nursingjobs.now/jobs/interim-healthcare-north-charleston-sc/prn-hospice-rn-case-manager?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "PRN On-Call RN/LPN - Rapid City, SD",
@@ -23654,17 +23495,6 @@
    "url": "https://nursingjobs.now/jobs/addus-homecare/rn-prn-weekends?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "PRN RN Home Health Visits High Pay & True Flexibility",
-   "employer": "Stand Out Home Care",
-   "where": "Knoxville, TN",
-   "states": [
-    "TN"
-   ],
-   "specialty": "Home health RN",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/stand-out-home-care/prn-rn-home-health-visits-high-pay-true-flexibility?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Registered Nurse - PACU - PRN Tier 2",
    "employer": "Methodist Health System (Dallas)",
    "where": "Dallas, Texas",
@@ -23674,17 +23504,6 @@
    "specialty": "PACU nurse",
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-pacu-prn-tier-2?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse (RN), Inpatient - AUSTIN LDRP, Per Diem Nights",
-   "employer": "Texas Children's",
-   "where": "Austin, TX",
-   "states": [
-    "TX"
-   ],
-   "specialty": "L&D nurse",
-   "posted_on": "2026-12-24",
-   "url": "https://nursingjobs.now/jobs/texas-childrens/registered-nurse-rn-inpatient-austin-ldrp-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse - PRN Tier 1 - Mother Baby",
@@ -24266,6 +24085,41 @@
    "url": "https://nursingjobs.now/jobs/scionhealth/icu-rn-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Registered Nurse, RN Care Transition Manager – PRN",
+   "employer": "Texas Health Resources",
+   "where": "TX and 1 more",
+   "states": [
+    "TX"
+   ],
+   "specialty": "Nurse manager",
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/texas-health-resources/registered-nurse-rn-care-transition-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Afterhours RN Hospice - Round Rock, TX - PRN",
+   "employer": "UnitedHealth Group",
+   "where": "Round Rock, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$41.35–$62.03/hr",
+   "specialty": "Hospice nurse",
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/unitedhealth-group/afterhours-rn-hospice-round-rock-tx-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $40.50 per hour - Salt Lake City, UT",
+   "employer": "Nursa",
+   "where": "Salt Lake City, UT",
+   "states": [
+    "UT"
+   ],
+   "pay": "$40.50/hr",
+   "specialty": "LPN",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-40-50-per-hour-salt?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Per Diem Registered Nurse RN - Long Term Care, Skilled Nursing $49.13 per hour - Salt Lake City, UT",
    "employer": "Nursa",
    "where": "Salt Lake City, UT",
@@ -24322,6 +24176,53 @@
    "url": "https://nursingjobs.now/jobs/intermountain-health/registered-nurse-intensive-care-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem Licensed Practical Nurse LPN - Long Term Care $43.24 per hour - West Valley City, UT",
+   "employer": "Nursa",
+   "where": "West Valley City, UT",
+   "states": [
+    "UT"
+   ],
+   "pay": "$43.24/hr",
+   "specialty": "LPN",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-43-24-per-hour-west-valley-city-ut?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing, Assisted Living $40.69 per hour - Salt Lake City, UT",
+   "employer": "Nursa",
+   "where": "Salt Lake City, UT",
+   "states": [
+    "UT"
+   ],
+   "pay": "$40.69/hr",
+   "specialty": "LPN",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-assisted-living-40-69-per-hour-salt?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Registered Nurse RN - Home Health $44.26 per hour - Bountiful, UT",
+   "employer": "Nursa",
+   "where": "Bountiful, UT",
+   "states": [
+    "UT"
+   ],
+   "pay": "$44.26/hr",
+   "specialty": "Home health RN",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-home-health-44-26-per-hour-bountiful-ut?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Registered Nurse RN - Long Term Care $51.87 per hour - West Valley City, UT",
+   "employer": "Nursa",
+   "where": "West Valley City, UT",
+   "states": [
+    "UT"
+   ],
+   "pay": "$51.87/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-long-term-care-51-87-per-hour-west-valley-city-ut?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Per Diem Registered Nurse RN - LTACH $47.80 per hour - Murray, UT",
    "employer": "Nursa",
    "where": "Murray, UT",
@@ -24331,64 +24232,6 @@
    "pay": "$47.80/hr",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-ltach-47-80-per-hour-murray-ut?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Registered Nurse RN - LTACH $49.13 per hour - Murray, UT",
-   "employer": "Nursa",
-   "where": "Murray, UT",
-   "states": [
-    "UT"
-   ],
-   "pay": "$49.13/hr",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-ltach-49-13-per-hour-murray-ut?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Registered Nurse RN - Skilled Nursing, Assisted Living $44.26 per hour - Salt Lake City, UT",
-   "employer": "Nursa",
-   "where": "Salt Lake City, UT",
-   "states": [
-    "UT"
-   ],
-   "pay": "$44.26/hr",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-assisted-living-44-26-per-hour-salt-lake?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Licensed Practical Nurse LPN - Long Term Care $37.00 per hour - Clearfield, UT",
-   "employer": "Nursa",
-   "where": "Clearfield, UT",
-   "states": [
-    "UT"
-   ],
-   "pay": "$37/hr",
-   "specialty": "LPN",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-37-00-per-hour-clearfield-ut?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Licensed Practical Nurse LPN - Long Term Care $39.90 per hour - Clearfield, UT",
-   "employer": "Nursa",
-   "where": "Clearfield, UT",
-   "states": [
-    "UT"
-   ],
-   "pay": "$39.90/hr",
-   "specialty": "LPN",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-39-90-per-hour-clearfield-ut?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Licensed Practical Nurse LPN - Long Term Care $42.80 per hour - Clearfield, UT",
-   "employer": "Nursa",
-   "where": "Clearfield, UT",
-   "states": [
-    "UT"
-   ],
-   "pay": "$42.80/hr",
-   "specialty": "LPN",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-42-80-per-hour-clearfield-ut?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse Layton Parkway InstaCare PRN",
@@ -24598,6 +24441,18 @@
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-per-diem-hospice?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Licensed Practical Nurse - Norfolk, VA",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Norfolk, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$35/hr",
+   "specialty": "LPN",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-norfolk-va?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "PRN Infusion Registered Nurse",
    "employer": "American Oncology Network",
    "where": "Lansdowne, VA",
@@ -24772,6 +24627,18 @@
    "specialty": "Hospice nurse",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/centra-health/clinical-registered-nurse-ii-specialty-a-lynchburg-hospice-prn-8a-8p-every-other-weekend?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Tele Registered Nurse - Arlington, VA",
+   "employer": "TLC Nursing Associates",
+   "where": "Arlington, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$69/hr",
+   "specialty": "Tele nurse",
+   "posted_on": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-tele-registered-nurse-arlington-va?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse (RN) PCICU-PRN",
@@ -25027,27 +24894,48 @@
    "url": "https://nursingjobs.now/jobs/inova/registered-nurse-rn-nicu-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Registered Nurse (RN), PRN/Resource - Valley Health/Mary Free Bed",
-   "employer": "Mary Free Bed Rehabilitation Hospital",
-   "where": "Winchester, VA",
+   "title": "Licensed Practical Nurse, LPN - PRN (Multiple Shifts Available)",
+   "employer": "Silverado",
+   "where": "Bellingham, Washington",
    "states": [
-    "VA"
+    "WA"
    ],
-   "pay": "$46.00/hr",
-   "posted_on": "2026-12-14",
-   "url": "https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/registered-nurse-rn-prn-resource-valley-health-mary-free-bed?utm_source=github&utm_medium=per-diem-jobs-list"
+   "pay": "$40–$47/hr",
+   "specialty": "LPN",
+   "posted_on": "2027-01-02",
+   "url": "https://nursingjobs.now/jobs/silverado/licensed-practical-nurse-lpn-prn-multiple-shifts-available?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Registered Nurse (RN)-Behavioral Health (Psychiatric)-PRN Days",
-   "employer": "Mary Washington Healthcare",
-   "where": "Fredericksburg, VA",
+   "title": "Registered Nurse - Richland, WA",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Richland, WA",
    "states": [
-    "VA"
+    "WA"
    ],
-   "pay": "$49.00/hr",
-   "specialty": "Psych nurse",
-   "posted_on": "2026-12-14",
-   "url": "https://nursingjobs.now/jobs/mary-washington-healthcare/registered-nurse-rn-behavioral-health-psychiatric-prn-days?utm_source=github&utm_medium=per-diem-jobs-list"
+   "pay": "$82/hr",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-richland-wa?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Seattle, WA",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Seattle, WA",
+   "states": [
+    "WA"
+   ],
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-seattle-wa?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Tacoma, WA",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Tacoma, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$58–$60/hr",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-tacoma-wa?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse - Bremerton, WA",
@@ -25059,16 +24947,6 @@
    "pay": "$58–$60/hr",
    "posted_on": "2026-12-31",
    "url": "https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-bremerton-wa?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Seattle, WA",
-   "employer": "Favorite Healthcare Staffing",
-   "where": "Seattle, WA",
-   "states": [
-    "WA"
-   ],
-   "posted_on": "2026-12-31",
-   "url": "https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-seattle-wa?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Nurse - Spokane, WA",
@@ -25622,41 +25500,6 @@
    "specialty": "PACU nurse",
    "posted_on": "2026-12-01",
    "url": "https://nursingjobs.now/jobs/proliance-surgeons/preop-pacu-rn-part-time-or-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Clinic RN - PER DIEM Heart and Vascular Swedish Edmonds",
-   "employer": "Providence",
-   "where": "Edmonds, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$43.82–$68.03/hr",
-   "specialty": "Clinic RN",
-   "posted_on": "2026-11-26",
-   "url": "https://nursingjobs.now/jobs/providence/clinic-rn-per-diem-heart-and-vascular-swedish-edmonds?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Advanced Urgent Care RN (Per Diem Bellevue)",
-   "employer": "Kaiser Permanente",
-   "where": "Bellevue, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$53.54–$97.80/hr",
-   "specialty": "Clinic RN",
-   "posted_on": "2026-11-24",
-   "url": "https://nursingjobs.now/jobs/kaiser-permanente/advanced-urgent-care-rn-per-diem-bellevue?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "RN - MSK Pain Center (Per Diem)",
-   "employer": "EvergreenHealth",
-   "where": "Kirkland, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$45.19–$82.30/hr",
-   "posted_on": "2026-11-19",
-   "url": "https://nursingjobs.now/jobs/evergreenhealth/rn-msk-pain-center-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "PRN LPN",
@@ -26427,16 +26270,6 @@
    "url": "https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-inpatient-care-manager-casual?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Registered Nurse, RN Night Shift , PRN",
-   "employer": "ClearSky Health",
-   "where": "Eau Claire, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/clearsky-health/registered-nurse-rn-night-shift-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Clinic Registered Nurse",
    "employer": "Sheridan Memorial Hospital",
    "where": "Sheridan, WY",
@@ -26809,6 +26642,42 @@
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-18-85-per-hour-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $20.36 per hour - Tucson, AZ",
+   "employer": "Nursa",
+   "where": "Tucson, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$20.36/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-20-36-per-hour-tucson-az?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $19.21 per hour - Glendale, AZ",
+   "employer": "Nursa",
+   "where": "Glendale, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$19.21/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-19-21-per-hour-glendale-az?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $20.75 per hour - Glendale, AZ",
+   "employer": "Nursa",
+   "where": "Glendale, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$20.75/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-20-75-per-hour-glendale-az?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Certified Medication Aide (CMA)",
    "employer": "Life Care Centers of America",
    "where": "Sierra Vista, AZ and 7 more",
@@ -26908,21 +26777,9 @@
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-rhb-24-44-per-hour-phoenix-az?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $26.33 per hour - Phoenix, AZ",
-   "employer": "Nursa",
-   "where": "Phoenix, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$26.33/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-26-33-per-hour-phoenix-az?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "CNA PRN",
    "employer": "PACS Group",
-   "where": "Mesa, AZ and 17 more",
+   "where": "Mesa, AZ and 16 more",
    "states": [
     "AZ",
     "CO",
@@ -26935,30 +26792,6 @@
    "specialty": "CNA",
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/pacs-group/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $20.36 per hour - Tucson, AZ",
-   "employer": "Nursa",
-   "where": "Tucson, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$20.36/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-20-36-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $21.30 per hour - Tucson, AZ",
-   "employer": "Nursa",
-   "where": "Tucson, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$21.30/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-21-30-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Certified Nurse Aide CNA",
@@ -27110,6 +26943,16 @@
    "specialty": "CNA",
    "posted_on": "2026-11-25",
    "url": "https://nursingjobs.now/jobs/pacs-group/cna-part-time-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "PCT RN Student",
+   "employer": "Baptist Health (Arkansas)",
+   "where": "Little Rock, AR",
+   "states": [
+    "AR"
+   ],
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/baptist-health-arkansas/pct-rn-student?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Nurse Technician",
@@ -27303,17 +27146,6 @@
    "url": "https://nursingjobs.now/jobs/unity-health/patient-care-associate-3-south-post-op-pediatrics-prn-6a-6p?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Nursing Assistant Student - Orthopedic - Per Diem - Night",
-   "employer": "Providence",
-   "where": "Santa Monica, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$24/hr",
-   "posted_on": "2026-12-20",
-   "url": "https://nursingjobs.now/jobs/providence/nursing-assistant-student-orthopedic-per-diem-night?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Patient Care Assistant II (PCA) - Neonatal Intensive Care (NICU) (Per Diem)",
    "employer": "Rady Children's Health",
    "where": "San Diego, CA",
@@ -27362,6 +27194,19 @@
    "specialty": "PCT",
    "posted_on": "2026-12-31",
    "url": "https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "CNA Per-Diem",
+   "employer": "Covenant Living",
+   "where": "Turlock, CA and 1 more",
+   "states": [
+    "CA",
+    "OK"
+   ],
+   "pay": "$15.51–$25/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/covenant-living/cna-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Patient Care Technician, Variable Shift, Per Diem",
@@ -27883,17 +27728,6 @@
    "url": "https://nursingjobs.now/jobs/kpc-health/patient-sitter-per-diem-12-hr-shifts-nights?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Nurse Intern Neo-Natal ICU",
-   "employer": "Pioneers Memorial Healthcare District",
-   "where": "CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$30/hr",
-   "posted_on": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/pioneers-memorial-healthcare-district/nurse-intern-neo-natal-icu?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Patient Care Technician - FT/PT/Per diem",
    "employer": "Innovative Renal Care",
    "where": "Madera, CA",
@@ -27926,18 +27760,6 @@
    "specialty": "CNA",
    "posted_on": "2026-11-24",
    "url": "https://nursingjobs.now/jobs/san-francisco-campus-for-jewish-living/certified-nurse-assistant-per-diem-on-call-sundays-mondays-and-or-thursdays-needed-unit-k2?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "CNA",
-   "employer": "Pioneers Memorial Healthcare District",
-   "where": "CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$20.71–$23.81/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-11-24",
-   "url": "https://nursingjobs.now/jobs/pioneers-memorial-healthcare-district/cna?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Certified Nursing Assistant (CNA) - PRN",
@@ -27975,6 +27797,30 @@
    "specialty": "CNA",
    "posted_on": "2026-12-31",
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-20-80-per-hour-lakewood-molholm?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $20.80 per hour - Lakewood Lasley, CO",
+   "employer": "Nursa",
+   "where": "Lakewood Lasley, CO and 2 more",
+   "states": [
+    "CO"
+   ],
+   "pay": "$20.80/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-20-80-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $21.37 per hour - Fort Collins, CO",
+   "employer": "Nursa",
+   "where": "Fort Collins, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$21.37/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-21-37-per-hour-fort-collins-co?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $24.58 per hour - Fort Collins, CO",
@@ -28073,30 +27919,6 @@
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-24-21-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $26.31 per hour - Denver, CO",
-   "employer": "Nursa",
-   "where": "Denver, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$26.31/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-26-31-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Certified Nursing Assistant CNA - RHB $23.37 per hour - Lakewood, CO",
-   "employer": "Nursa",
-   "where": "Lakewood, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$23.37/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-rhb-23-37-per-hour-lakewood-co?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "QMAP - PRN",
    "employer": "Sanford Health",
    "where": "Windsor, CO",
@@ -28111,7 +27933,7 @@
   {
    "title": "Nurse Aide in Training - Non-Certified",
    "employer": "Life Care Centers of America",
-   "where": "Carbondale, CO and 19 more",
+   "where": "Carbondale, CO and 18 more",
    "states": [
     "CO",
     "FL",
@@ -28354,18 +28176,6 @@
    "url": "https://nursingjobs.now/jobs/christian-living-communities/flex-team-certified-nurse-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "2-10 qmap PRN - Pueblo, CO",
-   "employer": "Integral Senior Living",
-   "where": "Pueblo, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$18.28–$20.58/hr",
-   "specialty": "Med aide",
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/integral-senior-living/2-10-qmap-prn-pueblo-co?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "CNA - Certified Nursing Assistant (PER DIEM)",
    "employer": "Masonicare",
    "where": "Newington, CT and 4 more",
@@ -28488,7 +28298,7 @@
     "PA"
    ],
    "specialty": "CNA",
-   "posted_on": "2026-12-24",
+   "posted_on": "2026-12-26",
    "url": "https://nursingjobs.now/jobs/affinity-hospice-management/hospice-cna?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
@@ -28839,6 +28649,17 @@
    "specialty": "Dialysis tech",
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/innovative-renal-care/certified-clinical-hemodialysis-technician?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Home Health Aide HHA/CNA",
+   "employer": "Acute Home Healthcare",
+   "where": "Orange County, FL and 1 more",
+   "states": [
+    "FL"
+   ],
+   "specialty": "CNA",
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/acute-home-healthcare/home-health-aide-hha-cna?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "In Home Caregiver (HHA or CNA)",
@@ -29323,6 +29144,18 @@
    "url": "https://nursingjobs.now/jobs/blountstown-center-for-rehabilitation-and-healing/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "HHA CNA Home Health (West Central Broward County)",
+   "employer": "Actify Home Care",
+   "where": "Sunrise, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$16/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/actify-home-care/hha-cna-home-health-west-central-broward-county?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "CNA Field PRN - Port Charlotte",
    "employer": "Empath Health",
    "where": "Port Charlotte, FL and 1 more",
@@ -29595,28 +29428,6 @@
    "specialty": "CNA",
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/adventhealth/hha-cna?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Certified Nursing Assistant, Cardiovascular Intensive Care Unit (CVICU), Per Diem (PD)",
-   "employer": "University of Miami",
-   "where": "Miami, FL",
-   "states": [
-    "FL"
-   ],
-   "specialty": "CNA",
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/university-of-miami/certified-nursing-assistant-cardiovascular-intensive-care-unit-cvicu-per-diem-pd?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "CNA/HHA - Private Duty - PRN- Fort Lauderdale and Broward County",
-   "employer": "Complete Home Care",
-   "where": "Fort Lauderdale, FL",
-   "states": [
-    "FL"
-   ],
-   "specialty": "CNA",
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/complete-home-care/cna-hha-private-duty-prn-fort-lauderdale-and-broward-county?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Patient Care Technician, PRN Nights",
@@ -30191,17 +30002,6 @@
    "url": "https://nursingjobs.now/jobs/comforcare/experienced-pca-cna-prn-for-dawsonville-ga?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Certified Nursing Assistant PRN",
-   "employer": "Morgan Medical Center",
-   "where": "Madison, GA",
-   "states": [
-    "GA"
-   ],
-   "specialty": "CNA",
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/morgan-medical-center/certified-nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "CNA - Certified Nursing Assistant - PRN",
    "employer": "Sanford Health",
    "where": "Kaneohe, HI and 5 more",
@@ -30250,6 +30050,18 @@
    "specialty": "CNA",
    "posted_on": "2026-12-03",
    "url": "https://nursingjobs.now/jobs/adventist-health/unit-associate-nursing-assistant-monitor-technician-academy-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Assisted Living $24.00 per hour - Boise, ID",
+   "employer": "Nursa",
+   "where": "Boise, ID",
+   "states": [
+    "ID"
+   ],
+   "pay": "$24/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-assisted-living-24-00-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "CNA - Certified Nursing Assistant",
@@ -30357,18 +30169,6 @@
    "specialty": "CNA",
    "posted_on": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-psychiatric-unit-30-09-per-hour-boise-id?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Assisted Living $24.00 per hour - Boise, ID",
-   "employer": "Nursa",
-   "where": "Boise, ID",
-   "states": [
-    "ID"
-   ],
-   "pay": "$24/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-24",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-assisted-living-24-00-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $24.66 per hour - Emmett, ID",
@@ -30998,6 +30798,17 @@
    "url": "https://nursingjobs.now/jobs/sinai-chicago/hemo-dialysis-tech-i-registry-weekend-shift?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Patient Care Tech - Med/Surg - PRN",
+   "employer": "CHS (Community Health Systems)",
+   "where": "Fort Wayne, IN",
+   "states": [
+    "IN"
+   ],
+   "specialty": "PCT",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-tech-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Patient Care Technician - Med/Surg - PRN Nights",
    "employer": "CHS (Community Health Systems)",
    "where": "Fort Wayne, IN",
@@ -31252,20 +31063,6 @@
    "specialty": "Transporter",
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/ambassador-healthcare/transporter?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Patient Care Technician II",
-   "employer": "Innovative Renal Care",
-   "where": "Valparaiso, IN and 3 more",
-   "states": [
-    "IN",
-    "NY",
-    "RI"
-   ],
-   "pay": "$19.99–$31.69/hr",
-   "specialty": "PCT",
-   "posted_on": "2026-12-02",
-   "url": "https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician-ii?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "PRN Qualified Medication Aide (QMA)",
@@ -32212,27 +32009,6 @@
    "url": "https://nursingjobs.now/jobs/signature-healthcare-snf/virtual-sitter-cna-prn-days?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "PRN Certified Nursing Assistant (CNA)",
-   "employer": "Glenview Health and Rehab",
-   "where": "Glasgow, KY",
-   "states": [
-    "KY"
-   ],
-   "specialty": "CNA",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/glenview-health-and-rehab/prn-certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Clinical Nursing Student - Orthopedics Neurology - 5th Floor - Lourdes Hospital - PRN",
-   "employer": "Mercy Health (Ohio and Kentucky)",
-   "where": "Paducah, KY",
-   "states": [
-    "KY"
-   ],
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-orthopedics-neurology-5th-floor-lourdes-hospital-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Nursing Assistant PRN Premium",
    "employer": "FMOL Health",
    "where": "Lafayette, LA and 1 more",
@@ -32265,17 +32041,6 @@
    "specialty": "Dialysis tech",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/lcmc-health/dialysis-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Patient Care Technician Certified Acute Medicine PRN Days",
-   "employer": "LCMC Health",
-   "where": "New Orleans, LA",
-   "states": [
-    "LA"
-   ],
-   "specialty": "PCT",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/lcmc-health/patient-care-technician-certified-acute-medicine-prn-days?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Nursing Assistant - CSR PRN Premium",
@@ -32365,17 +32130,6 @@
    "url": "https://nursingjobs.now/jobs/ochsner-health/certified-nursing-assistant-cna-float-pool-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "CNA / PCA - Cardiac Unit - Kings Hwy - PRN",
-   "employer": "Ochsner LSU Health System of North Louisiana",
-   "where": "Shreveport, Louisiana",
-   "states": [
-    "LA"
-   ],
-   "specialty": "CNA",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/cna-pca-cardiac-unit-kings-hwy-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Certified Nursing Assistant",
    "employer": "Northern Light Health",
    "where": "Ellsworth, ME",
@@ -32447,6 +32201,30 @@
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-26-45-per-hour-portland-me?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $23.00 per hour - Bangor, ME",
+   "employer": "Nursa",
+   "where": "Bangor, ME",
+   "states": [
+    "ME"
+   ],
+   "pay": "$23/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-23-00-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $24.84 per hour - Bangor, ME",
+   "employer": "Nursa",
+   "where": "Bangor, ME",
+   "states": [
+    "ME"
+   ],
+   "pay": "$24.84/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-24-84-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $25.99 per hour - Bangor, ME",
    "employer": "Nursa",
    "where": "Bangor, ME",
@@ -32481,30 +32259,6 @@
    "specialty": "CNA",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-26-39-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $26.45 per hour - Bangor, ME",
-   "employer": "Nursa",
-   "where": "Bangor, ME",
-   "states": [
-    "ME"
-   ],
-   "pay": "$26.45/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-26-45-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $25.94 per hour - Auburn, ME",
-   "employer": "Nursa",
-   "where": "Auburn, ME",
-   "states": [
-    "ME"
-   ],
-   "pay": "$25.94/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-25-94-per-hour-auburn-me?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Certified Nurse Assistant (CNA) - Gray Birch, per diem",
@@ -32836,6 +32590,30 @@
    "url": "https://nursingjobs.now/jobs/university-of-maryland-medical-system/patient-care-technician-union-prn-rotating?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "CNA",
+   "employer": "Wingate Living",
+   "where": "Haverhill, MA and 4 more",
+   "states": [
+    "MA",
+    "RI"
+   ],
+   "specialty": "CNA",
+   "posted_on": "2027-01-02",
+   "url": "https://nursingjobs.now/jobs/wingate-living/cna?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Certified Nursing Assistant - Milford, MA",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Milford, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$22–$24/hr",
+   "specialty": "CNA",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/certified-nursing-assistant-milford-ma?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "ED TECH - Per diem evening shifts",
    "employer": "Beth Israel Lahey Health",
    "where": "Newburyport, MA",
@@ -33157,19 +32935,6 @@
    "url": "https://nursingjobs.now/jobs/professional-care-match/certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "CNA",
-   "employer": "Wingate Living",
-   "where": "Brewster, MA and 3 more",
-   "states": [
-    "MA",
-    "RI"
-   ],
-   "pay": "$18.50–$25/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/wingate-living/cna?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Certified Medication Aide",
    "employer": "CareOne",
    "where": "Peabody, MA and 7 more",
@@ -33383,18 +33148,6 @@
    "specialty": "CNA",
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/notre-dame-health-care/hospice-aide-cna-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Certified Nursing Assistant (CNA) CNA FT/PT/PRN",
-   "employer": "Life Care Centers of America",
-   "where": "Attleboro, MA",
-   "states": [
-    "MA"
-   ],
-   "pay": "$19.25–$27/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna-cna-ft-pt-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "PRN Nursing Assistant - A7-Stroke unit",
@@ -33664,17 +33417,6 @@
    "url": "https://nursingjobs.now/jobs/corewell-health/nurse-assistant-prn-2ne-progressive-care-unit?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Med Surg Nursing Assistant - PRN - Charlevoix, MI",
-   "employer": "Munson Healthcare",
-   "where": "Charlevoix, Michigan",
-   "states": [
-    "MI"
-   ],
-   "specialty": "CNA",
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/munson-healthcare/med-surg-nursing-assistant-prn-charlevoix-mi?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Nursing Assistant, Certified Woodland LTC PRN",
    "employer": "Sanford Health",
    "where": "Brainerd, MN",
@@ -33732,6 +33474,17 @@
    "specialty": "Med aide",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/sanford-health/resident-assistant-medication-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Caregiver/CNA",
+   "employer": "Homewatch Caregivers of St Cloud Minneapolis St Paul",
+   "where": "Waite Park, MN and 1 more",
+   "states": [
+    "MN"
+   ],
+   "specialty": "CNA",
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/homewatch-caregivers-of-st-cloud-minneapolis-st-paul/caregiver-cna?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Caregiver or CNA Part Time and Casual Days",
@@ -33851,17 +33604,6 @@
    "specialty": "CNA",
    "posted_on": "2026-12-10",
    "url": "https://nursingjobs.now/jobs/commonspirit-health/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Caregiver/CNA",
-   "employer": "Homewatch Caregivers of St Cloud Minneapolis St Paul",
-   "where": "Edina, MN and 1 more",
-   "states": [
-    "MN"
-   ],
-   "specialty": "CNA",
-   "posted_on": "2026-12-08",
-   "url": "https://nursingjobs.now/jobs/homewatch-caregivers-of-st-cloud-minneapolis-st-paul/caregiver-cna?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Nurse Assistant Certified, Per Diem - Allina Health Surgery Center",
@@ -34044,28 +33786,6 @@
    "url": "https://nursingjobs.now/jobs/vitalcaring/certified-nursing-assistant-cna-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Assistant-Patient Care-PRN-MedSurg/CCU",
-   "employer": "Baptist Memorial Health Care",
-   "where": "Booneville, MS",
-   "states": [
-    "MS"
-   ],
-   "specialty": "PCT",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/baptist-memorial-health-care/assistant-patient-care-prn-medsurg-ccu?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Patient Transporter",
-   "employer": "Forrest General Hospital",
-   "where": "Hattiesburg, MS",
-   "states": [
-    "MS"
-   ],
-   "specialty": "Transporter",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/forrest-general-hospital/patient-transporter?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Certified Medication Technician-PRN",
    "employer": "StoneBridge Senior Living",
    "where": "De Soto, MO",
@@ -34075,6 +33795,18 @@
    "specialty": "Med aide",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/stonebridge-senior-living/certified-medication-technician-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $24.62 per hour - Independence, MO",
+   "employer": "Nursa",
+   "where": "Independence, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": "$24.62/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-24-62-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Certified Medication Technician- PT/PRN",
@@ -34948,6 +34680,17 @@
    "url": "https://nursingjobs.now/jobs/sanford-health/cma-certified-medication-assistant-prn-evenings?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Patient Care Sitter",
+   "employer": "Carson Tahoe Health",
+   "where": "Carson City, NV",
+   "states": [
+    "NV"
+   ],
+   "specialty": "Sitter",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/carson-tahoe-health/patient-care-sitter?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Per Diem Certified Nurse Assistant - Long Term Care - Boulder City, NV",
    "employer": "Cross Country Healthcare",
    "where": "Boulder City, NV",
@@ -35169,18 +34912,6 @@
    "url": "https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-ms-tele-4e-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "CNA, Float Pool, Per Diem",
-   "employer": "Universal Health Services",
-   "where": "Reno, NV",
-   "states": [
-    "NV"
-   ],
-   "pay": "$18.13–$27.20/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/universal-health-services/cna-float-pool-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Licensed Nurse Assistant",
    "employer": "Northeast Rehabilitation Hospital Network",
    "where": "Manchester, NH and 2 more",
@@ -35224,6 +34955,18 @@
    "specialty": "CNA",
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/concord-hospital/lna-pre-surgical-testing-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Licensed Nursing Assistant (LNA)",
+   "employer": "Whole Hearted Home Care",
+   "where": "Nashua, NH and 1 more",
+   "states": [
+    "NH"
+   ],
+   "pay": "$20–$25/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/whole-hearted-home-care/licensed-nursing-assistant-lna?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Medication Nursing Assistant (MNA) at Assisted Living Facility (PRN)",
@@ -35437,18 +35180,6 @@
    "url": "https://nursingjobs.now/jobs/alpine-healthcare-center/lna-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Licensed Nursing Assistant (LNA)",
-   "employer": "Whole Hearted Home Care",
-   "where": "Rochester, NH and 1 more",
-   "states": [
-    "NH"
-   ],
-   "pay": "$20–$25/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/whole-hearted-home-care/licensed-nursing-assistant-lna?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Licensed Nursing Assistant (LNA) - Med/Surg Neuro/Orthopedics - Per Diem",
    "employer": "SolutionHealth",
    "where": "Nashua, NH",
@@ -35483,18 +35214,6 @@
    "url": "https://nursingjobs.now/jobs/cheshire-medical-center/patient-transporter-internal-transportation-varied-shifts?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "LNA Per Diem (PRN)",
-   "employer": "Cedar Healthcare Center -",
-   "where": "Portsmouth, NH",
-   "states": [
-    "NH"
-   ],
-   "pay": "$23–$30/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/cedar-healthcare-center/lna-per-diem-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Patient Care Technician I - Per Diem, Days 7a-7p, Mother Baby, Atlantic Health Overlook Medical Center",
    "employer": "Atlantic Health",
    "where": "Summit, NJ",
@@ -35517,6 +35236,42 @@
    "specialty": "CNA",
    "posted_on": "2026-12-31",
    "url": "https://nursingjobs.now/jobs/favorite-staffing/certified-nursing-assistant-northfield-nj?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $22.40 per hour - Park Ridge, NJ",
+   "employer": "Nursa",
+   "where": "Park Ridge, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$22.40/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-22-40-per-hour-park-ridge-nj?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $22.96 per hour - Park Ridge, NJ",
+   "employer": "Nursa",
+   "where": "Park Ridge, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$22.96/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-22-96-per-hour-park-ridge-nj?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $24.64 per hour - Park Ridge, NJ",
+   "employer": "Nursa",
+   "where": "Park Ridge, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$24.64/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-24-64-per-hour-park-ridge-nj?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Patient Care Technician- Med Surg Oncology, Per Diem Days, Mt. Holly",
@@ -35562,18 +35317,6 @@
    "specialty": "PCT",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/lifepoint-health/nurse-technician-nt-rehab?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Nursing Assistant Per Diem, Days 7a-7p, Kahn 4, Atlantic Health Morristown Medical Center 32028",
-   "employer": "Atlantic Health",
-   "where": "Morristown, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$21.58/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/atlantic-health/nursing-assistant-per-diem-days-7a-7p-kahn-4-atlantic-health-morristown-medical-center?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Care Manager (CNA/CHHA) PT & Per Diem",
@@ -36800,6 +36543,18 @@
    "url": "https://nursingjobs.now/jobs/cape-fear-valley-health/certified-nursing-assistant-3-north-medical-telemetry-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Nursing Assistant (NA) - Medical Surgical (PRN)",
+   "employer": "ECU Health",
+   "where": "Edenton, NC",
+   "states": [
+    "NC"
+   ],
+   "pay": "$18.00–$21.97/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/ecu-health/nursing-assistant-na-medical-surgical-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Certified Nursing Assistant - Jackson, NC",
    "employer": "Favorite Healthcare Staffing",
    "where": "Jackson, NC",
@@ -36812,18 +36567,40 @@
    "url": "https://nursingjobs.now/jobs/favorite-staffing/certified-nursing-assistant-jackson-nc?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Certified Nursing Assistant (CNA)",
-   "employer": "Saber Health Group",
-   "where": "Ash, NC and 193 more",
+   "title": "Per Diem Certified Nursing Assistant CNA - Assisted Living $20.14 per hour - Durham Croasdaile Farm Master, NC",
+   "employer": "Nursa",
+   "where": "Durham Croasdaile Farm Master, NC",
    "states": [
-    "NC",
-    "PA",
-    "SC",
-    "VA"
+    "NC"
    ],
+   "pay": "$20.14/hr",
    "specialty": "CNA",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/saber-health-group/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list"
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-20-14-per-hour-durham-croasdaile?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Certified Nursing Assistant CNA - Assisted Living $21.75 per hour - Durham Croasdaile Farm Master, NC",
+   "employer": "Nursa",
+   "where": "Durham Croasdaile Farm Master, NC",
+   "states": [
+    "NC"
+   ],
+   "pay": "$21.75/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-21-75-per-hour-durham-croasdaile?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Certified Nursing Assistant CNA - Assisted Living $22.36 per hour - Durham Croasdaile Farm Master, NC",
+   "employer": "Nursa",
+   "where": "Durham Croasdaile Farm Master, NC",
+   "states": [
+    "NC"
+   ],
+   "pay": "$22.36/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-22-36-per-hour-durham-croasdaile?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Operative Clinical Technician-Operating Room",
@@ -36903,6 +36680,20 @@
    "url": "https://nursingjobs.now/jobs/lifepoint-health/patient-sitter-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Certified Nursing Assistant (CNA)",
+   "employer": "Saber Health Group",
+   "where": "Ash, NC and 193 more",
+   "states": [
+    "NC",
+    "PA",
+    "SC",
+    "VA"
+   ],
+   "specialty": "CNA",
+   "posted_on": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/saber-health-group/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Certified Nursing Assistant - The Oaks",
    "employer": "Liberty Healthcare Management",
    "where": "Winston-Salem, NC",
@@ -36912,18 +36703,6 @@
    "specialty": "CNA",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-the-oaks?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Certified Nursing Assistant CNA - Assisted Living $20.14 per hour - Durham Croasdaile Farm Master, NC",
-   "employer": "Nursa",
-   "where": "Durham Croasdaile Farm Master, NC",
-   "states": [
-    "NC"
-   ],
-   "pay": "$20.14/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-20-14-per-hour-durham-croasdaile?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "PRN CNA Home Health",
@@ -37270,17 +37049,6 @@
    "specialty": "PCT",
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/duke-health/clinical-technician-ii-pathology-record-control-prn-as-needed?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Certified Nursing Assistant - Woodlands Nursing and Rehabilitation Center",
-   "employer": "Liberty Healthcare Management",
-   "where": "Fayetteville, NC",
-   "states": [
-    "NC"
-   ],
-   "specialty": "CNA",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-woodlands-nursing-and-rehabilitation-center?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "CNA - Certified Nursing Assistant - PRN - St. Vincent's",
@@ -38124,16 +37892,14 @@
    "url": "https://nursingjobs.now/jobs/synergy-homecare-oklahoma-city-ok/prn-sitter?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "PRN-Tulsa - Children's Sitter/Companion",
-   "employer": "Synergy HomeCare (Tulsa, OK)",
-   "where": "Tulsa, OK",
+   "title": "Med Tech - Assisted Living (AL) Full Time/Day/Swing/NOC Shift and PRN (as needed)",
+   "employer": "Senior Lifestyle",
+   "where": "Beaverton, Oregon",
    "states": [
-    "OK"
+    "OR"
    ],
-   "pay": "$15/hr",
-   "specialty": "Sitter",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/synergy-homecare-tulsa-ok/prn-tulsa-children-s-sitter-companion?utm_source=github&utm_medium=per-diem-jobs-list"
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/senior-lifestyle/med-tech-assisted-living-al-full-time-day-swing-noc-shift-and-prn-as-needed?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Skilled Nursing Certified Nursing Assistant (CNA) - PRN",
@@ -38324,6 +38090,54 @@
    "url": "https://nursingjobs.now/jobs/the-goodman-group/med-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per diem CNA - Seaside, OR",
+   "employer": "ProCare USA",
+   "where": "Seaside, OR",
+   "states": [
+    "OR"
+   ],
+   "pay": "$27.27/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/procare-usa/per-diem-cna-seaside-or?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per diem EMT - ER Tech - Milwaukie, OR",
+   "employer": "ProCare USA",
+   "where": "Milwaukie, OR",
+   "states": [
+    "OR"
+   ],
+   "pay": "$28.07/hr",
+   "specialty": "ER tech",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/procare-usa/per-diem-emt-er-tech-milwaukie-or?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per diem EMT - ER Tech - West Haven-Sylvan, OR",
+   "employer": "ProCare USA",
+   "where": "West Haven-Sylvan, OR",
+   "states": [
+    "OR"
+   ],
+   "pay": "$28.07/hr",
+   "specialty": "ER tech",
+   "posted_on": "2026-12-16",
+   "url": "https://nursingjobs.now/jobs/procare-usa/per-diem-emt-er-tech-west-haven-sylvan-or?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per diem CNA - Medford, OR",
+   "employer": "ProCare USA",
+   "where": "Medford, OR",
+   "states": [
+    "OR"
+   ],
+   "pay": "$27.27/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/procare-usa/per-diem-cna-medford-or?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Pool - Patient Care Technician (PRN/Pickup Position)",
    "employer": "Community Bridges",
    "where": "Portland, OR",
@@ -38391,6 +38205,18 @@
    "specialty": "CNA",
    "posted_on": "2026-11-20",
    "url": "https://nursingjobs.now/jobs/bay-area-hospital/mcu-cna-prn-days?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Certified Nursing Assistant - Bethel Park, PA",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Bethel Park, PA",
+   "states": [
+    "PA"
+   ],
+   "pay": "$20–$21/hr",
+   "specialty": "CNA",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/certified-nursing-assistant-bethel-park-pa?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Certified Nursing Assistant - Wellsboro, PA",
@@ -38522,18 +38348,6 @@
    "url": "https://nursingjobs.now/jobs/allegheny-health-network/patient-care-technician-i-3r-behavior-health-casual-svh-erie-pa?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Patient Care Technician Resource Pool, UPMC Community Osteopathic",
-   "employer": "UPMC",
-   "where": "Harrisburg, PA",
-   "states": [
-    "PA"
-   ],
-   "pay": "$20.38–$30.61/hr",
-   "specialty": "PCT",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/upmc/patient-care-technician-resource-pool-upmc-community-osteopathic?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Patient Care Technician",
    "employer": "UPMC",
    "where": "Pittsburgh, PA and 1 more",
@@ -38631,6 +38445,17 @@
    "url": "https://nursingjobs.now/jobs/jefferson-health/patient-transporter-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Hospice CNA per diem",
+   "employer": "Affinity Hospice Management",
+   "where": "Bethlehem, PA",
+   "states": [
+    "PA"
+   ],
+   "specialty": "CNA",
+   "posted_on": "2026-12-26",
+   "url": "https://nursingjobs.now/jobs/affinity-hospice-management/hospice-cna-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "CNA or Caregiver in West Chester and Exton",
    "employer": "Clementine Home Care",
    "where": "West Chester, PA",
@@ -38663,18 +38488,6 @@
    "specialty": "PCT",
    "posted_on": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/pleasant-view-retirement-community/prn-pca?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Patient Care Technician, Casual - med/surg E4 (Hanover)",
-   "employer": "UPMC",
-   "where": "Hanover, PA",
-   "states": [
-    "PA"
-   ],
-   "pay": "$20.38–$30.61/hr",
-   "specialty": "PCT",
-   "posted_on": "2026-12-24",
-   "url": "https://nursingjobs.now/jobs/upmc/patient-care-technician-casual-med-surg-e4-hanover?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Patient Care Technician I, Float, Casual, AVH - Natrona Heights, PA",
@@ -38893,16 +38706,16 @@
    "url": "https://nursingjobs.now/jobs/clementine-home-care/clementine-home-care-looking-for-cnas-for-a-evening-shift-case-in-gladwyne-pa?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Clementine Home Care Looking for CNAs in Arcola PA",
+   "title": "Clementine Home Care Looking for CNAs for a Morning Shift case in Gladwyne PA",
    "employer": "Clementine Home Care",
-   "where": "Arcola, PA",
+   "where": "Gladwyne, PA",
    "states": [
     "PA"
    ],
    "pay": "$19–$20/hr",
    "specialty": "CNA",
    "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/clementine-home-care/clementine-home-care-looking-for-cnas-in-arcola-pa?utm_source=github&utm_medium=per-diem-jobs-list"
+   "url": "https://nursingjobs.now/jobs/clementine-home-care/clementine-home-care-looking-for-cnas-for-a-morning-shift-case-in-gladwyne-pa?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "PCA- PRN",
@@ -39117,6 +38930,30 @@
    "url": "https://nursingjobs.now/jobs/upmc/patient-care-technician-nursing-student-t14-surgical-trauma-oncology?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Patient Care Technician - Senior, NS - 6 E Rehab",
+   "employer": "UPMC",
+   "where": "Monroeville, PA",
+   "states": [
+    "PA"
+   ],
+   "pay": "$20.19–$29.65/hr",
+   "specialty": "PCT",
+   "posted_on": "2026-12-09",
+   "url": "https://nursingjobs.now/jobs/upmc/patient-care-technician-senior-ns-6-e-rehab?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Casual Nursing Assistant - 3 Main",
+   "employer": "UPMC",
+   "where": "Pittsburgh, PA",
+   "states": [
+    "PA"
+   ],
+   "pay": "$19.59–$29.46/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-09",
+   "url": "https://nursingjobs.now/jobs/upmc/casual-nursing-assistant-3-main?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Emergency Department Technician Per Diem",
    "employer": "Geisinger",
    "where": "Lewistown, PA",
@@ -39161,26 +38998,16 @@
    "url": "https://nursingjobs.now/jobs/bayada/cna-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Patient Care Assistant, ICU (Per Diem)",
-   "employer": "St. Luke's University Health Network",
-   "where": "Orwigsburg, PA",
+   "title": "Per Diem Med Tech/CMT",
+   "employer": "Benchmark Senior Living",
+   "where": "Middletown, RI",
    "states": [
-    "PA"
+    "RI"
    ],
-   "specialty": "PCT",
-   "posted_on": "2026-12-01",
-   "url": "https://nursingjobs.now/jobs/st-lukes-university-health-network/patient-care-assistant-icu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Patient Care Technician PRN",
-   "employer": "DaVita",
-   "where": "Erie, PA",
-   "states": [
-    "PA"
-   ],
-   "specialty": "PCT",
-   "posted_on": "2026-11-30",
-   "url": "https://nursingjobs.now/jobs/davita/patient-care-technician-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+   "pay": "$22–$24/hr",
+   "specialty": "Med aide",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-med-tech-cmt?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Transport Aide",
@@ -39194,15 +39021,15 @@
    "url": "https://nursingjobs.now/jobs/care-new-england/transport-aide?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Per Diem Med Tech/CMT",
-   "employer": "Benchmark Senior Living",
-   "where": "Middletown, RI",
+   "title": "Certified Nursing Assistant PRN As Needed Weekly Pay",
+   "employer": "Presbyterian Communities of South Carolina",
+   "where": "West Columbia, SC",
    "states": [
-    "RI"
+    "SC"
    ],
-   "specialty": "Med aide",
-   "posted_on": "2026-11-29",
-   "url": "https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-med-tech-cmt?utm_source=github&utm_medium=per-diem-jobs-list"
+   "specialty": "CNA",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/presbyterian-communities-of-south-carolina/certified-nursing-assistant-prn-as-needed-weekly-pay?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Clinical Nursing Student - St. Francis Downtown - PRN",
@@ -39293,6 +39120,30 @@
    "specialty": "CNA",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-22-40-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $22.70 per hour - Greenville, SC",
+   "employer": "Nursa",
+   "where": "Greenville, SC",
+   "states": [
+    "SC"
+   ],
+   "pay": "$22.70/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-22-70-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $23.00 per hour - Greenville, SC",
+   "employer": "Nursa",
+   "where": "Greenville, SC",
+   "states": [
+    "SC"
+   ],
+   "pay": "$23/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-23-00-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Patient Care Associate (PCA)-5 West (Duplicate)",
@@ -39397,30 +39248,6 @@
    "specialty": "CNA",
    "posted_on": "2026-12-27",
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-25-64-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $26.21 per hour - Simpsonville, SC",
-   "employer": "Nursa",
-   "where": "Simpsonville, SC",
-   "states": [
-    "SC"
-   ],
-   "pay": "$26.21/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-27",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-26-21-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $27.69 per hour - Simpsonville, SC",
-   "employer": "Nursa",
-   "where": "Simpsonville, SC",
-   "states": [
-    "SC"
-   ],
-   "pay": "$27.69/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-27",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-27-69-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Patient Care Technician (PCT) - Cardiothoracic And Vascular Intermediate Care - Roper Hospital",
@@ -39642,18 +39469,6 @@
    "url": "https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/patient-care-associate-neuro-trauma-prn-days?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Patient Care Technician (PCT) | Neuro | PRN",
-   "employer": "Avera Health",
-   "where": "Sioux Falls, SD",
-   "states": [
-    "SD"
-   ],
-   "pay": "$18.25–$23.75/hr",
-   "specialty": "PCT",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/avera-health/patient-care-technician-pct-neuro-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Patient Care Technician | Orthopedic Trauma | PRN",
    "employer": "Avera Health",
    "where": "Sioux Falls, SD",
@@ -39772,6 +39587,18 @@
    "specialty": "PCT",
    "posted_on": "2026-11-24",
    "url": "https://nursingjobs.now/jobs/avera-health/prn-patient-care-technician-pct-gregory-hosp-med-surg-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Nursing Assistant or Certified Nursing Assistant (CNA) | Long Term Care | PRN",
+   "employer": "Avera Health",
+   "where": "Parkston, SD",
+   "states": [
+    "SD"
+   ],
+   "pay": "$19.00–$26.25/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-11-23",
+   "url": "https://nursingjobs.now/jobs/avera-health/nursing-assistant-or-certified-nursing-assistant-cna-long-term-care-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "CNA/Nursing Assistant/Nurse Intern",
@@ -40218,17 +40045,6 @@
    "url": "https://nursingjobs.now/jobs/cookeville-regional-medical-center/patient-care-associate-intensive-care-unit?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Caregiver (CNA / PCA) - Day and Evening Shifts",
-   "employer": "Spring Oak Senior Living",
-   "where": "Kingsport, Tennessee",
-   "states": [
-    "TN"
-   ],
-   "specialty": "CNA",
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/spring-oak-senior-living/caregiver-cna-pca-day-and-evening-shifts?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Patient Care Technician - Radiology",
    "employer": "Baylor Scott & White Health",
    "where": "Brenham, TX",
@@ -40353,6 +40169,30 @@
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-rhb-skilled-nursing-behavioral-health-19-43-per?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $17.75 per hour - Greenville, TX",
+   "employer": "Nursa",
+   "where": "Greenville, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$17.75/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-17-75-per-hour-greenville-tx?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $19.70 per hour - Greenville, TX",
+   "employer": "Nursa",
+   "where": "Greenville, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$19.70/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-19-70-per-hour-greenville-tx?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $20.35 per hour - Wimberley, TX",
    "employer": "Nursa",
    "where": "Wimberley, TX",
@@ -40401,6 +40241,18 @@
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-23-20-per-hour-wimberley-tx?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $23.40 per hour - Wimberley, TX",
+   "employer": "Nursa",
+   "where": "Wimberley, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$23.40/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-23-40-per-hour-wimberley-tx?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "PRN ER TECH Mid-Shift",
    "employer": "Ally Medical Management",
    "where": "Cedar Park, TX",
@@ -40443,18 +40295,6 @@
    "specialty": "CNA",
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/dhr-health/cna-flex-prn-flex-nursing?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $23.40 per hour - Wimberley, TX",
-   "employer": "Nursa",
-   "where": "Wimberley, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$23.40/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-23-40-per-hour-wimberley-tx?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Certified Nursing Assistant (CNA) PRN",
@@ -40973,26 +40813,16 @@
    "url": "https://nursingjobs.now/jobs/hunt-regional-healthcare/er-tech-er-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Royse City EMC - ER Tech PRN",
-   "employer": "Hunt Regional Healthcare",
-   "where": "Greenville, TX",
+   "title": "Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $22.49 per hour - Salt Lake City, UT",
+   "employer": "Nursa",
+   "where": "Salt Lake City, UT",
    "states": [
-    "TX"
+    "UT"
    ],
-   "specialty": "ER tech",
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/hunt-regional-healthcare/royse-city-emc-er-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Certified Medication Aide (PRN)",
-   "employer": "HMG Healthcare",
-   "where": "Baytown, TX and 4 more",
-   "states": [
-    "TX"
-   ],
-   "specialty": "Med aide",
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/hmg-healthcare/certified-medication-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list"
+   "pay": "$22.49/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-22-49-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $22.88 per hour - Salt Lake City, UT",
@@ -41031,6 +40861,18 @@
    "url": "https://nursingjobs.now/jobs/intermountain-health/psych-patient-care-tech-cna-emergency-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem Certified Nursing Assistant CNA - Assisted Living $21.49 per hour - South Jordan, UT",
+   "employer": "Nursa",
+   "where": "South Jordan, UT",
+   "states": [
+    "UT"
+   ],
+   "pay": "$21.49/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-21-49-per-hour-south-jordan-ut?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $22.69 per hour - Salt Lake City, UT",
    "employer": "Nursa",
    "where": "Salt Lake City, UT",
@@ -41067,6 +40909,18 @@
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-24-88-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per Diem Certified Nursing Assistant CNA - Long Term Care, VENT $21.49 per hour - Riverton, UT",
+   "employer": "Nursa",
+   "where": "Riverton, UT",
+   "states": [
+    "UT"
+   ],
+   "pay": "$21.49/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-vent-21-49-per-hour-riverton-ut?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Per Diem Certified Nursing Assistant CNA - Long Term Care, VENT $22.09 per hour - Riverton, UT",
    "employer": "Nursa",
    "where": "Riverton, UT",
@@ -41089,42 +40943,6 @@
    "specialty": "CNA",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-vent-22-88-per-hour-riverton-ut?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $22.09 per hour - Salt Lake City, UT",
-   "employer": "Nursa",
-   "where": "Salt Lake City, UT",
-   "states": [
-    "UT"
-   ],
-   "pay": "$22.09/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-22-09-per-hour-salt-lake-city-ut?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing $22.48 per hour - Salt Lake City, UT",
-   "employer": "Nursa",
-   "where": "Salt Lake City, UT",
-   "states": [
-    "UT"
-   ],
-   "pay": "$22.48/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-22-48-per-hour-salt-lake-city-ut?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Assisted Living $19.90 per hour - Salt Lake City, UT",
-   "employer": "Nursa",
-   "where": "Salt Lake City, UT",
-   "states": [
-    "UT"
-   ],
-   "pay": "$19.90/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-assisted-living-19-90-per-hour?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Emergency Technician | Per Diem | Brattleboro Memorial Hospital",
@@ -41586,7 +41404,7 @@
    "states": [
     "VA"
    ],
-   "pay": "$24.75–$28.01/hr",
+   "pay": "$28.01/hr",
    "specialty": "Med aide",
    "posted_on": "2026-12-02",
    "url": "https://nursingjobs.now/jobs/birmingham-green/medication-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list"
@@ -41649,18 +41467,6 @@
    "specialty": "CNA",
    "posted_on": "2026-11-20",
    "url": "https://nursingjobs.now/jobs/spring-oak-senior-living/caregiver-cna-pca?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Caregiver - PCA/HHA/CNA",
-   "employer": "HomeCentris",
-   "where": "Fairfax, VA and 1 more",
-   "states": [
-    "VA"
-   ],
-   "pay": "$16–$20/hr",
-   "specialty": "PCT",
-   "posted_on": "2026-11-20",
-   "url": "https://nursingjobs.now/jobs/homecentris/caregiver-pca-hha-cna?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Registered Medication Aides (RMAs) & Certified Nursing Assistants (CNAs) Assisted Living | Flexi/PRN | All Shifts",
@@ -42057,6 +41863,18 @@
    "url": "https://nursingjobs.now/jobs/journey-nursing-services/cna-hca-caregiver-flexible-shifts?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Per diem CNA - Walla Walla, WA",
+   "employer": "ProCare USA",
+   "where": "Walla Walla, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$28.07/hr",
+   "specialty": "CNA",
+   "posted_on": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/procare-usa/per-diem-cna-walla-walla-wa?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Certified Nursing Assistant (CNA)",
    "employer": "B'zoe Care",
    "where": "Seattle, WA and 1 more",
@@ -42390,6 +42208,18 @@
    "url": "https://nursingjobs.now/jobs/wvu-medicine/prn-registered-long-term-care-cna?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
+   "title": "Certified Nursing Assistant - Appleton, WI",
+   "employer": "Favorite Healthcare Staffing",
+   "where": "Appleton, WI",
+   "states": [
+    "WI"
+   ],
+   "pay": "$24/hr",
+   "specialty": "CNA",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/favorite-staffing/certified-nursing-assistant-appleton-wi?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
    "title": "Certified Nursing Assistant- Cardiac ICU",
    "employer": "Beloit Health System",
    "where": "Beloit, WI",
@@ -42400,18 +42230,6 @@
    "specialty": "CNA",
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/beloit-health-system/certified-nursing-assistant-cardiac-icu?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Nursing Assistant Inpatient - Med/Surg - PRN",
-   "employer": "Sanford Health",
-   "where": "Weston, WI",
-   "states": [
-    "WI"
-   ],
-   "pay": "$18.00–$24.00/hr",
-   "specialty": "CNA",
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/sanford-health/nursing-assistant-inpatient-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Certified Medication Aide PRN",
@@ -42480,17 +42298,6 @@
    "pay": "$17.34/hr",
    "posted_on": "2026-12-03",
    "url": "https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-surg-peds-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Urgent Care Technician (CNA) - Casual Float Position",
-   "employer": "Children's Wisconsin",
-   "where": "Woodlake, WI",
-   "states": [
-    "WI"
-   ],
-   "specialty": "CNA",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/childrens-wisconsin/urgent-care-technician-cna-casual-float-position?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Certified Nursing Assistant - Medical Imaging - PRN",
@@ -43166,18 +42973,6 @@
    "url": "https://nursingjobs.now/jobs/altamed-health-services/nurse-practitioner-woman-s-health-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Per Diem Nurse Practitioner - Stroke Team - Santa Monica",
-   "employer": "UCLA Health",
-   "where": "Santa Monica, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$98.95/hr",
-   "specialty": "NP",
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/ucla-health/per-diem-nurse-practitioner-stroke-team-santa-monica?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Psychiatric Nurse Practitioner",
    "employer": "VitalCore Health Strategies",
    "where": "Colorado Springs, CO and 1 more",
@@ -43188,6 +42983,18 @@
    "specialty": "PMHNP",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/vitalcore-health-strategies/psychiatric-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "PRN - Advanced Practice Provider-Wound and Hyperbaric Medicine",
+   "employer": "Intermountain Health",
+   "where": "Grand Junction, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$60.63–$77.48/hr",
+   "specialty": "APP",
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/intermountain-health/prn-advanced-practice-provider-wound-and-hyperbaric-medicine?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Hospice Nurse Practitioner or Physician Associate | PRN",
@@ -43225,6 +43032,19 @@
    "specialty": "APP",
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/boulder-community-hospital/advanced-practice-provider-behavioral-health-services?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "PRN Advanced Practice Provider Neonatology",
+   "employer": "Intermountain Health",
+   "where": "Grand Junction, CO and 1 more",
+   "states": [
+    "CO",
+    "UT"
+   ],
+   "pay": "$68.42–$87.42/hr",
+   "specialty": "APP",
+   "posted_on": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/intermountain-health/prn-advanced-practice-provider-neonatology?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "PRN Nurse Practitioner",
@@ -43929,17 +43749,6 @@
    "specialty": "NP",
    "posted_on": "2026-11-20",
    "url": "https://nursingjobs.now/jobs/grady-health-system/nurse-practitioner-pool-stress-lab-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner Pool - Mobile Integrated Health (MIH)",
-   "employer": "Grady Health System",
-   "where": "Atlanta, GA",
-   "states": [
-    "GA"
-   ],
-   "specialty": "NP",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/grady-health-system/nurse-practitioner-pool-mobile-integrated-health-mih?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Advanced Practice Provider - Nurse Practitioner or Physician Assistant",
@@ -44696,17 +44505,6 @@
    "url": "https://nursingjobs.now/jobs/ochsner-health/nurse-practitioner-physician-assistant-palliative-medicine-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Nurse Practitioner - Urgent Care - PRN",
-   "employer": "Ochsner Health",
-   "where": "Gonzales, LA",
-   "states": [
-    "LA"
-   ],
-   "specialty": "NP",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/ochsner-health/nurse-practitioner-urgent-care-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "NP- Occupational Health",
    "employer": "Northern Light Health",
    "where": "Bangor, ME and 3 more",
@@ -45122,18 +44920,6 @@
    "url": "https://nursingjobs.now/jobs/boston-childrens-hospital/per-diem-psychiatric-nurse-practitioner-waltham?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Certified Registered Nurse Anesthetist, Per Diem MGH",
-   "employer": "Mass General Brigham",
-   "where": "Boston, MA",
-   "states": [
-    "MA"
-   ],
-   "pay": "$200.00/hr",
-   "specialty": "CRNA",
-   "posted_on": "2026-11-23",
-   "url": "https://nursingjobs.now/jobs/mass-general-brigham/certified-registered-nurse-anesthetist-per-diem-mgh?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Neonatal Nurse Practitioner (NNP)-PRN",
    "employer": "Munson Healthcare",
    "where": "Traverse City, Michigan",
@@ -45212,18 +44998,6 @@
    "url": "https://nursingjobs.now/jobs/beacon-health-system/nurse-practitioner-or-physician-assistant?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "In-Home Nurse Practitioner or Physician Assistant Per Diem - Lansing",
-   "employer": "CVS Health",
-   "where": "MI",
-   "states": [
-    "MI"
-   ],
-   "pay": "$41.85–$90.13/hr",
-   "specialty": "APP",
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-lansing?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "On-Demand Video Visits - Virtual - NP/PA Per Diem",
    "employer": "University of Michigan Health-Sparrow",
    "where": "Lansing, MI",
@@ -45267,6 +45041,18 @@
    "specialty": "APP",
    "posted_on": "2026-11-24",
    "url": "https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-kalamazoo?utm_source=github&utm_medium=per-diem-jobs-list"
+  },
+  {
+   "title": "In-Home Nurse Practitioner or Physician Assistant Per Diem - Lansing",
+   "employer": "CVS Health",
+   "where": "MI",
+   "states": [
+    "MI"
+   ],
+   "pay": "$41.85–$90.13/hr",
+   "specialty": "APP",
+   "posted_on": "2026-11-24",
+   "url": "https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-lansing?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Certified Nurse Midwife Laborist – Casual- St. Cloud, MN",
@@ -45613,28 +45399,6 @@
    "url": "https://nursingjobs.now/jobs/baptist-memorial-health-care/prn-nurse-practitioner-wound-center?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Nurse Practitioner - PRN - Tupelo - Neonatology",
-   "employer": "University of Mississippi Medical Center",
-   "where": "Tupelo, MS",
-   "states": [
-    "MS"
-   ],
-   "specialty": "NNP",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/university-of-mississippi-medical-center/nurse-practitioner-prn-tupelo-neonatology?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "PRN Primary Care Nurse Practitioner",
-   "employer": "Valor Healthcare",
-   "where": "Columbus, MS",
-   "states": [
-    "MS"
-   ],
-   "specialty": "NP",
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/valor-healthcare/prn-primary-care-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "PRN Nurse Anesthetist - Mercy Hospital Perry, Perryville, MO",
    "employer": "Mercy",
    "where": "Perryville, MO",
@@ -45724,18 +45488,6 @@
    "specialty": "APP",
    "posted_on": "2026-12-03",
    "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/hospitalist-advanced-practice-provider-prn-at-wright-memorial-and-hedrick-medical-centers?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Advanced Practice Provider - Emergency Medicine (PRN)",
-   "employer": "BJC HealthCare",
-   "where": "St. Louis, MO",
-   "states": [
-    "MO"
-   ],
-   "pay": "$50.66–$76.44/hr",
-   "specialty": "APP",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/bjc-healthcare/advanced-practice-provider-emergency-medicine-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Advanced Practice Provider Urology PRN",
@@ -46107,18 +45859,6 @@
    "specialty": "NP",
    "posted_on": "2026-12-26",
    "url": "https://nursingjobs.now/jobs/stony-brook-southampton-hospital/nurse-practitioner-pre-anesthesia-testing-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner - Occupational Health WHS - Westchester Behavioral Health, Hudson Valley Hospital and Westchester Hospital - Per Diem - Day Shift",
-   "employer": "NewYork-Presbyterian",
-   "where": "Bronxville, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$102.7389/hr",
-   "specialty": "PMHNP",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/newyork-presbyterian/nurse-practitioner-occupational-health-whs-westchester-behavioral-health-hudson-valley?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Per Diem - NP or PA Senior Community Care - Bronx",
@@ -46801,17 +46541,6 @@
    "url": "https://nursingjobs.now/jobs/cleveland-clinic/advanced-practice-provider-peds-acute-care-np-pa-peds-pcicu-iii-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "Advanced Practice Provider (NP/PA) (PRN/PT/FT)",
-   "employer": "Hometown Urgent Care",
-   "where": "Barberton, Ohio",
-   "states": [
-    "OH"
-   ],
-   "specialty": "APP",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/hometown-urgent-care/advanced-practice-provider-np-pa-prn-pt-ft?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "(PRN) Physician Assistant or Nurse Practitioner - Emergency Medicine - Oklahoma City",
    "employer": "Mercy",
    "where": "Oklahoma City, OK",
@@ -46855,17 +46584,6 @@
    "specialty": "NP",
    "posted_on": "2026-12-02",
    "url": "https://nursingjobs.now/jobs/ardent-health/prn-hepato-pancreato-biliary-surgery-colorectal-nurse-practitioner-in-tulsa-ok?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "Hospice Nurse Practitioner- PRN",
-   "employer": "Compassus",
-   "where": "Cushing, OK",
-   "states": [
-    "OK"
-   ],
-   "specialty": "NP",
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/compassus/hospice-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "In-Home Nurse Practitioner or Physician Assistant Per Diem - Eugene",
@@ -47137,18 +46855,6 @@
    "specialty": "APP",
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/jefferson-health/per-diem-advanced-practice-clinician-pa-or-fnp-emergency-medicine?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "In-Home Nurse Practitioner or Physician Assistant Per Diem - Williamsport",
-   "employer": "CVS Health",
-   "where": "PA",
-   "states": [
-    "PA"
-   ],
-   "pay": "$41.85–$90.13/hr",
-   "specialty": "APP",
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-williamsport?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Cardiology - Advanced Practice Clinician - Per Diem",
@@ -47709,54 +47415,6 @@
    "url": "https://nursingjobs.now/jobs/vanderbilt-university-medical-center/prn-advanced-practice-provider-vpec-and-high-risk-surgical-encounter-clinic?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "CRNA - Baptist Memorial Hospital of Memphis - Per Diem",
-   "employer": "North American Partners in Anesthesia",
-   "where": "Memphis, TN",
-   "states": [
-    "TN"
-   ],
-   "pay": "$135/hr",
-   "specialty": "CRNA",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/napa-anesthesia/crna-baptist-memorial-hospital-of-memphis-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "CRNA - Baptist Memorial Hospital of Memphis - Weekend Per Diem",
-   "employer": "North American Partners in Anesthesia",
-   "where": "Memphis, TN",
-   "states": [
-    "TN"
-   ],
-   "pay": "$200/hr",
-   "specialty": "CRNA",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/napa-anesthesia/crna-baptist-memorial-hospital-of-memphis-weekend-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "CRNA- North Knoxville Medical Center - Per Diem",
-   "employer": "North American Partners in Anesthesia",
-   "where": "Powell, TN",
-   "states": [
-    "TN"
-   ],
-   "pay": "$175/hr",
-   "specialty": "CRNA",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/napa-anesthesia/crna-north-knoxville-medical-center-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "CRNA - Turkey Creek Medical Center - Per Diem",
-   "employer": "North American Partners in Anesthesia",
-   "where": "Knoxville, TN",
-   "states": [
-    "TN"
-   ],
-   "pay": "$175/hr",
-   "specialty": "CRNA",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/napa-anesthesia/crna-turkey-creek-medical-center-per-diem?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "Advanced Practice Provider- Correctional Health- PRN",
    "employer": "Parkland Health",
    "where": "TX",
@@ -48036,28 +47694,6 @@
    "url": "https://nursingjobs.now/jobs/baylor-scott-and-white-health/crna-prn-temple-memorial?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
-   "title": "UTHET - Cardiothoracic Surgery - Physician Assistant (or Nurse Practitioner) PRN",
-   "employer": "Ardent Health",
-   "where": "Tyler, TX",
-   "states": [
-    "TX"
-   ],
-   "specialty": "APP",
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/ardent-health/uthet-cardiothoracic-surgery-physician-assistant-or-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "UTHET - Cardiothoracic Surgery - Nurse Practitioner (or Physician Assistant) PRN",
-   "employer": "Ardent Health",
-   "where": "Tyler, TX",
-   "states": [
-    "TX"
-   ],
-   "specialty": "APP",
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/ardent-health/uthet-cardiothoracic-surgery-nurse-practitioner-or-physician-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
    "title": "PRN Radiology NP/PA",
    "employer": "RAYUS Radiology",
    "where": "Taylorsville, UT",
@@ -48067,18 +47703,6 @@
    "specialty": "APP",
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/rayus-radiology/prn-radiology-np-pa?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "In-Home Nurse Practitioner or Physician Assistant Per Diem - Price",
-   "employer": "CVS Health",
-   "where": "UT",
-   "states": [
-    "UT"
-   ],
-   "pay": "$37.66–$81.11/hr",
-   "specialty": "APP",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-price?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "Family Medicine APP - PRN",
@@ -48091,18 +47715,6 @@
    "specialty": "APP",
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/intermountain-health/family-medicine-app-prn?utm_source=github&utm_medium=per-diem-jobs-list"
-  },
-  {
-   "title": "PRN Advanced Practice Provider Neonatology",
-   "employer": "Intermountain Health",
-   "where": "United States and 1 more",
-   "states": [
-    "UT"
-   ],
-   "pay": "$68.42–$87.42/hr",
-   "specialty": "APP",
-   "posted_on": "2026-12-14",
-   "url": "https://nursingjobs.now/jobs/intermountain-health/prn-advanced-practice-provider-neonatology?utm_source=github&utm_medium=per-diem-jobs-list"
   },
   {
    "title": "In-Home Nurse Practitioner or Physician Assistant Per Diem - Kanab",

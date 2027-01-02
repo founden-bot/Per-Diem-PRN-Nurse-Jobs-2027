@@ -1,21 +1,21 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Louisiana (2027)"
-description: "163 open per diem and PRN jobs in Louisiana, at FMOL Health, Ochsner Health, LCMC Health and others, with the pay each posting states. Updated every day."
+description: "161 open per diem and PRN jobs in Louisiana, at FMOL Health, Ochsner Health, LCMC Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Louisiana (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Louisiana by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=LA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [New Orleans](../cities/new-orleans-la.md) (14), [Covington](../cities/covington-la.md) (10), [Lafayette](../cities/lafayette-la.md) (9), [Baton Rouge](../cities/baton-rouge-la.md) (8), [Alexandria](../cities/alexandria-la.md) (6), [Shreveport](../cities/shreveport-la.md) (5)
+By city: [New Orleans](../cities/new-orleans-la.md) (14), [Lafayette](../cities/lafayette-la.md) (9), [Baton Rouge](../cities/baton-rouge-la.md) (8), [Covington](../cities/covington-la.md) (8), [Alexandria](../cities/alexandria-la.md) (6), [Metairie](../cities/metairie-la.md) (5), [Shreveport](../cities/shreveport-la.md) (5)
 
 ## RNs and LPNs
 
-**140 open in Louisiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $41.88 and $68.00, with $42.62 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/louisiana?utm_source=github&utm_medium=per-diem-jobs-list).
+**141 open in Louisiana. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $42.19 and $68.00, with $46.75 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/louisiana?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -76,11 +76,13 @@ By city: [New Orleans](../cities/new-orleans-la.md) (14), [Covington](../cities/
 | UnitedHealth Group | [Registered Nurse - PRN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, LA and 4 more | $30.83-$54.41/hr | Dec 16 |
 | CHRISTUS Health | [Student Clinical - Nursing Internship - Lake Charles, LA](https://nursingjobs.now/jobs/christus-health/student-clinical-nursing-internship-lake-charles-la?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Charles, LA |  | Dec 15 |
 | VitalCaring | [Licensed Practical Nurse, LPN - Home Health PRN](https://nursingjobs.now/jobs/vitalcaring/licensed-practical-nurse-lpn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, LA and 7 more |  | Dec 15 |
+| TLC Nursing Associates | [Per Diem PCU Registered Nurse - Metairie, LA](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-pcu-registered-nurse-metairie-la?utm_source=github&utm_medium=per-diem-jobs-list) | Metairie, LA | $68/hr | Dec 15 |
 | Ochsner Health | [RN - Emergency Medicine - St. Mary Campus - PRN - Night Shift](https://nursingjobs.now/jobs/ochsner-health/rn-emergency-medicine-st-mary-campus-prn-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Morgan City, LA |  | Dec 15 |
 | Ochsner Health | [RN- Infusion Clinic- BRACC Cancer Center- PRN](https://nursingjobs.now/jobs/ochsner-health/rn-infusion-clinic-bracc-cancer-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, LA |  | Dec 15 |
 | CHRISTUS Health | [Registered Nurse - Emergency Care Center - Coushatta, LA](https://nursingjobs.now/jobs/christus-health/registered-nurse-emergency-care-center-coushatta-la?utm_source=github&utm_medium=per-diem-jobs-list) | Coushatta, LA |  | Dec 14 |
 | Minden Medical Center | [Licensed Practical Nurse](https://nursingjobs.now/jobs/minden-medical-center/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Minden, LA and 1 more |  | Dec 14 |
 | CHRISTUS Health | [Registered Nurse - IMC Psychiatric Adult - Alexandria, LA](https://nursingjobs.now/jobs/christus-health/registered-nurse-imc-psychiatric-adult-alexandria-la?utm_source=github&utm_medium=per-diem-jobs-list) | Alexandria, LA |  | Dec 11 |
+| TLC Nursing Associates | [Per Diem Med Surg Registered Nurse - New Orleans, LA](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-med-surg-registered-nurse-new-orleans-la?utm_source=github&utm_medium=per-diem-jobs-list) | New Orleans, LA | $68/hr | Dec 11 |
 | FMOL Health | [Registered Nurse PRN - Imaging](https://nursingjobs.now/jobs/fmol-health/registered-nurse-prn-imaging?utm_source=github&utm_medium=per-diem-jobs-list) | Monroe, LA |  | Dec 10 |
 | St. Tammany Health System | [RN Staff Per Diem-Home Health](https://nursingjobs.now/jobs/st-tammany-health-system/rn-staff-per-diem-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Madisonville, LA |  | Dec 10 |
 | Universal Health Services | [LPN/LVN](https://nursingjobs.now/jobs/universal-health-services/lpn-lvn?utm_source=github&utm_medium=per-diem-jobs-list) | Shreveport, LA and 8 more |  | Dec 9 |
@@ -97,12 +99,10 @@ By city: [New Orleans](../cities/new-orleans-la.md) (14), [Covington](../cities/
 | FMOL Health | [Registered Nurse PRN- Assumption ER](https://nursingjobs.now/jobs/fmol-health/registered-nurse-prn-assumption-er?utm_source=github&utm_medium=per-diem-jobs-list) | Napoleonville, LA |  | Dec 2 |
 | Ochsner LSU Health System of North Louisiana | [RN - In House Agency - PACU - Kings Hwy (PRN)](https://nursingjobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/rn-in-house-agency-pacu-kings-hwy-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Shreveport, Louisiana |  | Dec 2 |
 | St. Tammany Health System | [LPN Per Diem - Emergency Care Services (Night Shift)](https://nursingjobs.now/jobs/st-tammany-health-system/lpn-per-diem-emergency-care-services-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, LA |  | Dec 2 |
-| St. Tammany Health System | [RN Staff Per Diem - Emergency Services (Day Shift)](https://nursingjobs.now/jobs/st-tammany-health-system/rn-staff-per-diem-emergency-services-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, LA |  | Dec 2 |
-| St. Tammany Health System | [RN Staff Per Diem - New Family Center](https://nursingjobs.now/jobs/st-tammany-health-system/rn-staff-per-diem-new-family-center?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, LA |  | Dec 2 |
 
 ## Nursing assistants and technicians
 
-**14 open in Louisiana. Updated Jan 1, 2027.** The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/louisiana?utm_source=github&utm_medium=per-diem-jobs-list).
+**12 open in Louisiana. Updated Jan 2, 2027.** The 12 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/louisiana?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -110,7 +110,6 @@ By city: [New Orleans](../cities/new-orleans-la.md) (14), [Covington](../cities/
 | FMOL Health | [Nursing Assistant PRN Premium](https://nursingjobs.now/jobs/fmol-health/nursing-assistant-prn-premium?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, LA and 1 more |  | Dec 29 |
 | St. Tammany Health System | [LPN Unit Assistant Per Diem - Orthopedic Surgery Medicine](https://nursingjobs.now/jobs/st-tammany-health-system/lpn-unit-assistant-per-diem-orthopedic-surgery-medicine?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, LA |  | Dec 29 |
 | LCMC Health | [Dialysis Tech PRN](https://nursingjobs.now/jobs/lcmc-health/dialysis-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) | New Orleans, LA |  | Dec 23 |
-| LCMC Health | [Patient Care Technician Certified Acute Medicine PRN Days](https://nursingjobs.now/jobs/lcmc-health/patient-care-technician-certified-acute-medicine-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | New Orleans, LA |  | Dec 22 |
 | FMOL Health | [Nursing Assistant - CSR PRN Premium](https://nursingjobs.now/jobs/fmol-health/nursing-assistant-csr-prn-premium?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, LA |  | Dec 17 |
 | FMOL Health | [Certified Nursing Assistant PRN Medicine Unit - Our Lady of the Angels](https://nursingjobs.now/jobs/fmol-health/certified-nursing-assistant-prn-medicine-unit-our-lady-of-the-angels?utm_source=github&utm_medium=per-diem-jobs-list) | Bogalusa, LA |  | Dec 15 |
 | CHRISTUS Health | [Certified Nursing Assistant - Acute MedSurgical A - Coushatta, LA](https://nursingjobs.now/jobs/christus-health/certified-nursing-assistant-acute-medsurgical-a-coushatta-la?utm_source=github&utm_medium=per-diem-jobs-list) | Coushatta, LA |  | Dec 14 |
@@ -119,11 +118,10 @@ By city: [New Orleans](../cities/new-orleans-la.md) (14), [Covington](../cities/
 | Onyx Care (Ringgold, LA) | [Certified Nursing Assistant (PRN)](https://nursingjobs.now/jobs/onyx-care-ringgold-la/certified-nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Ringgold, LA |  | Dec 10 |
 | CHRISTUS Health | [Nurse Extern I - Nursing Internship - Shreveport, LA](https://nursingjobs.now/jobs/christus-health/nurse-extern-i-nursing-internship-shreveport-la?utm_source=github&utm_medium=per-diem-jobs-list) | Shreveport, LA |  | Dec 7 |
 | Ochsner Health | [Certified Nursing Assistant (CNA) - Float Pool - PRN - Nights](https://nursingjobs.now/jobs/ochsner-health/certified-nursing-assistant-cna-float-pool-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Baton Rouge, LA |  | Nov 24 |
-| Ochsner LSU Health System of North Louisiana | [CNA / PCA - Cardiac Unit - Kings Hwy - PRN](https://nursingjobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/cna-pca-cardiac-unit-kings-hwy-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Shreveport, Louisiana |  | Nov 18 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**9 open in Louisiana. Updated Jan 1, 2027.** The 9 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/louisiana?utm_source=github&utm_medium=per-diem-jobs-list).
+**8 open in Louisiana. Updated Jan 2, 2027.** The 8 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/louisiana?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -135,5 +133,4 @@ By city: [New Orleans](../cities/new-orleans-la.md) (14), [Covington](../cities/
 | Humana | [Nurse Practitioner (PRN)](https://nursingjobs.now/jobs/humana/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Shreveport, LA and 1 more | $149,800-$206,100/yr | Dec 7 |
 | Enhabit Home Health & Hospice | [Nurse Practitioner (NP) - Hospice - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/nurse-practitioner-np-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Vidalia, LA and 10 more |  | Dec 4 |
 | Ochsner Health | [Nurse Practitioner - Physician Assistant - Palliative Medicine - PRN](https://nursingjobs.now/jobs/ochsner-health/nurse-practitioner-physician-assistant-palliative-medicine-prn?utm_source=github&utm_medium=per-diem-jobs-list) | New Orleans, LA |  | Dec 1 |
-| Ochsner Health | [Nurse Practitioner - Urgent Care - PRN](https://nursingjobs.now/jobs/ochsner-health/nurse-practitioner-urgent-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gonzales, LA |  | Nov 18 |
 

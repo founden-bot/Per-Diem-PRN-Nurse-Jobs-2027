@@ -5,9 +5,9 @@ description: "10 open per diem and PRN jobs in Columbus, Ohio, with the pay each
 
 # Per Diem and PRN Nurse Jobs in Columbus, OH (2027)
 
-**10 open per diem and PRN jobs in Columbus, OH, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Ohio, with filters](https://nursingjobs.now/prn-jobs/ohio?utm_source=github&utm_medium=per-diem-jobs-list).
+**10 open per diem and PRN jobs in Columbus, OH, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Ohio, with filters](https://nursingjobs.now/prn-jobs/ohio?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Ohio](../states/ohio.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=OH&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 

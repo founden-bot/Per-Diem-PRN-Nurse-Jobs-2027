@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Mississippi (2027)"
-description: "111 open per diem and PRN jobs in Mississippi, at Baptist Memorial Health Care, University of Mississippi Medical Center, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
+description: "108 open per diem and PRN jobs in Mississippi, at Baptist Memorial Health Care, University of Mississippi Medical Center, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Mississippi (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Mississippi by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MS&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ By city: [Jackson](../cities/jackson-ms.md) (22), [Meridian](../cities/meridian-
 
 ## RNs and LPNs
 
-**87 open in Mississippi. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $35.00 and $41.25, with $40.00 in the middle. The 77 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/mississippi?utm_source=github&utm_medium=per-diem-jobs-list).
+**88 open in Mississippi. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $35.00 and $41.25, with $40.00 in the middle. The 78 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/mississippi?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -23,7 +23,8 @@ By city: [Jackson](../cities/jackson-ms.md) (22), [Meridian](../cities/meridian-
 | Baptist Memorial Health Care | [RN-PRN II- Med/Surg- 6T](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg-6t?utm_source=github&utm_medium=per-diem-jobs-list) | Southaven, MS |  | Dec 14 |
 | Baptist Memorial Health Care | [RN-PRN II 3PT Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-3pt-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Columbus, MS |  | Dec 1 |
 | Baptist Memorial Health Care | [RN-PRN I OB/Med Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-i-ob-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | New Albany, MS |  | Nov 25 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Flowood, MS and 44 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Hattiesburg, MS and 29 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Flowood, MS and 43 more |  | Jan 1 |
 | CHS (Community Health Systems) | [RN ICU PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-icu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson, MS and 4 more |  | Dec 31 |
 | Forrest General Hospital | [RN](https://nursingjobs.now/jobs/forrest-general-hospital/rn?utm_source=github&utm_medium=per-diem-jobs-list) | Hattiesburg, MS and 6 more |  | Dec 31 |
 | Memorial Health System (Gulfport) | [Multi Skilled Technician - Inpatient Nursing - Days - PRN](https://nursingjobs.now/jobs/memorial-health-system-gulfport/multi-skilled-technician-inpatient-nursing-days-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wiggins, MS |  | Dec 30 |
@@ -99,7 +100,7 @@ By city: [Jackson](../cities/jackson-ms.md) (22), [Meridian](../cities/meridian-
 
 ## Nursing assistants and technicians
 
-**17 open in Mississippi. Updated Jan 1, 2027.** The 17 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/mississippi?utm_source=github&utm_medium=per-diem-jobs-list).
+**15 open in Mississippi. Updated Jan 2, 2027.** The 15 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/mississippi?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -118,12 +119,10 @@ By city: [Jackson](../cities/jackson-ms.md) (22), [Meridian](../cities/meridian-
 | Ochsner Health | [CNA - Orthopedic & Medsurg - PRN](https://nursingjobs.now/jobs/ochsner-health/cna-orthopedic-medsurg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Meridian, MS |  | Nov 30 |
 | South Central Regional Medical Center | [Nurse Tech II - Med Surg](https://nursingjobs.now/jobs/south-central-regional-medical-center/nurse-tech-ii-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Laurel, MS |  | Nov 20 |
 | VitalCaring | [Certified Nursing Assistant (CNA) - Home Health - PRN](https://nursingjobs.now/jobs/vitalcaring/certified-nursing-assistant-cna-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gautier, Mississippi |  | Nov 18 |
-| Baptist Memorial Health Care | [Assistant-Patient Care-PRN-MedSurg/CCU](https://nursingjobs.now/jobs/baptist-memorial-health-care/assistant-patient-care-prn-medsurg-ccu?utm_source=github&utm_medium=per-diem-jobs-list) | Booneville, MS |  | Nov 18 |
-| Forrest General Hospital | [Patient Transporter](https://nursingjobs.now/jobs/forrest-general-hospital/patient-transporter?utm_source=github&utm_medium=per-diem-jobs-list) | Hattiesburg, MS |  | Nov 18 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**7 open in Mississippi. Updated Jan 1, 2027.** The 7 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/mississippi?utm_source=github&utm_medium=per-diem-jobs-list).
+**5 open in Mississippi. Updated Jan 2, 2027.** The 5 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/mississippi?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -132,6 +131,4 @@ By city: [Jackson](../cities/jackson-ms.md) (22), [Meridian](../cities/meridian-
 | Marathon Health | [Nurse Practitioner PRN](https://nursingjobs.now/jobs/marathon-health/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Ridgeland, MS and 8 more | $55-$76/hr | Dec 10 |
 | Baptist Memorial Health Care | [PRN-Nurse Practitioner Wound Center](https://nursingjobs.now/jobs/baptist-memorial-health-care/prn-nurse-practitioner-wound-center?utm_source=github&utm_medium=per-diem-jobs-list) | New Albany, MS |  | Dec 9 |
 | Enhabit Home Health & Hospice | [Nurse Practitioner (NP) - Hospice - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/nurse-practitioner-np-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Oxford, MS and 10 more |  | Dec 4 |
-| University of Mississippi Medical Center | [Nurse Practitioner - PRN - Tupelo - Neonatology](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/nurse-practitioner-prn-tupelo-neonatology?utm_source=github&utm_medium=per-diem-jobs-list) | Tupelo, MS |  | Nov 18 |
-| Valor Healthcare | [PRN Primary Care Nurse Practitioner](https://nursingjobs.now/jobs/valor-healthcare/prn-primary-care-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Columbus, MS |  | Nov 17 |
 

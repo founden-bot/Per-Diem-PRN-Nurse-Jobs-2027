@@ -1,22 +1,23 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Bangor, ME (2027)"
-description: "13 open per diem and PRN jobs in Bangor, Maine, with the pay each posting states. Updated every day."
+description: "14 open per diem and PRN jobs in Bangor, Maine, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Bangor, ME (2027)
 
-**13 open per diem and PRN jobs in Bangor, ME, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Maine, with filters](https://nursingjobs.now/prn-jobs/maine?utm_source=github&utm_medium=per-diem-jobs-list).
+**14 open per diem and PRN jobs in Bangor, ME, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Maine, with filters](https://nursingjobs.now/prn-jobs/maine?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Maine](../states/maine.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=ME&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $23.00 per hour - Bangor, ME](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-23-00-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $23/hr | Dec 30 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $24.84 per hour - Bangor, ME](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-24-84-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $24.84/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $25.99 per hour - Bangor, ME](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-25-99-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $25.99/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $26.22 per hour - Bangor, ME](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-26-22-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $26.22/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $26.39 per hour - Bangor, ME](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-26-39-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $26.39/hr | Dec 30 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living, Memory Care $26.45 per hour - Bangor, ME](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-memory-care-26-45-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | $26.45/hr | Dec 30 |
 | Northern Light Health | [Registered Nurse I - PICC Program](https://nursingjobs.now/jobs/northern-light-health/registered-nurse-i-picc-program?utm_source=github&utm_medium=per-diem-jobs-list) | $29.68-$45.55/hr | Dec 28 |
 | Northern Light Health | [NP- Occupational Health](https://nursingjobs.now/jobs/northern-light-health/np-occupational-health?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 24 |
 | Northern Light Health | [Care Manager- RN](https://nursingjobs.now/jobs/northern-light-health/care-manager-rn?utm_source=github&utm_medium=per-diem-jobs-list) | $35.92-$55.13/hr | Dec 23 |

@@ -1,13 +1,13 @@
 ---
 title: "Per Diem (PRN) Cath Lab Nurse Jobs (2027)"
-description: "30 open jobs whose title says Cath lab nurse, with the place and the pay each posting states. Updated every day."
+description: "31 open jobs whose title says Cath lab nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Cath Lab Nurse Jobs (2027)
 
-**30 open jobs whose title names this work, in 25 states. Updated Jan 1, 2027.**
+**31 open jobs whose title names this work, in 25 states. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Cath lab nurse pay, state by state](https://nursingjobs.now/salaries/cath-lab-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -22,6 +22,7 @@ description: "30 open jobs whose title says Cath lab nurse, with the place and t
 | LifePoint Health | [Registered Nurse (RN) Stress/Interventional Radiology](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-stress-interventional-radiology?utm_source=github&utm_medium=per-diem-jobs-list) | Gallatin, TN |  | Dec 31 |
 | Concentric Healthcare Solutions | [Per Diem - Registered Nurse (RN) - Cath Lab / Interventional Radiology (IR) (Days) Mattoon, IL](https://nursingjobs.now/jobs/concentric-healthcare-solutions/per-diem-registered-nurse-rn-cath-lab-interventional-radiology-ir-days-mattoon-il?utm_source=github&utm_medium=per-diem-jobs-list) | Mattoon, IL |  | Dec 30 |
 | Cookeville Regional Medical Center | [Registered Nurse- Cath Lab](https://nursingjobs.now/jobs/cookeville-regional-medical-center/registered-nurse-cath-lab?utm_source=github&utm_medium=per-diem-jobs-list) | Cookeville, TN |  | Dec 30 |
+| ECU Health | [Registered Nurse (RN) - Cardiac Catheterization Lab (PRN)](https://nursingjobs.now/jobs/ecu-health/registered-nurse-rn-cardiac-catheterization-lab-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, NC |  | Dec 30 |
 | University of Maryland Medical System | [Clinical Nurse II (RN), Interventional Radiology - UMMS Staffing Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-rn-interventional-radiology-umms-staffing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD |  | Dec 30 |
 | Mass General Brigham | [Interventional Radiology/Nephrology Nurse - Per Diem- Faulkner](https://nursingjobs.now/jobs/mass-general-brigham/interventional-radiology-nephrology-nurse-per-diem-faulkner?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA and 1 more | $41.36-$100.00/hr | Dec 29 |
 | Northeast Georgia Health System | [Registered Nurse RN - Cardiac Cath Prep and Recovery - PRN](https://nursingjobs.now/jobs/northeast-georgia-health-system/registered-nurse-rn-cardiac-cath-prep-and-recovery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gainesville, GA and 1 more |  | Dec 29 |

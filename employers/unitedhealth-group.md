@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at UnitedHealth Group, with the pay eac
 
 # UnitedHealth Group: per diem and PRN jobs (2027)
 
-**61 open per diem and PRN jobs at UnitedHealth Group, from its own job site. Updated Jan 1, 2027.** [UnitedHealth Group on NursingJobs.Now](https://nursingjobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**62 open per diem and PRN jobs at UnitedHealth Group, from its own job site. Updated Jan 2, 2027.** [UnitedHealth Group on NursingJobs.Now](https://nursingjobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -26,6 +26,7 @@ description: "Open per diem and PRN jobs at UnitedHealth Group, with the pay eac
 | [Nurse Practitioner Hospice PRN](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bloomfield Township, NJ and 2 more | $46-$76.27/hr | Dec 30 |
 | [Nurse Practitioner PRN](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Beaufort, SC and 2 more | $41.16-$69/hr | Dec 30 |
 | [RN Home Health Moultrie GA PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-home-health-moultrie-ga-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Moultrie, GA | $30.83-$46.25/hr | Dec 30 |
+| [Afterhours RN Hospice - Round Rock, TX - PRN](https://nursingjobs.now/jobs/unitedhealth-group/afterhours-rn-hospice-round-rock-tx-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Round Rock, TX | $41.35-$62.03/hr | Dec 29 |
 | [PRN RN](https://nursingjobs.now/jobs/unitedhealth-group/prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Bunkie, LA | $32.65-$48.97/hr | Dec 29 |
 | [RN Hospice Registered Nurse PRN - New London](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-registered-nurse-prn-new-london?utm_source=github&utm_medium=per-diem-jobs-list) | East Hartford, CT | $45.00-$50.00/hr | Dec 29 |
 | [Registered Nurse (MNA) Family Medicine Atrius Health Plymouth (Per Diem)](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-mna-family-medicine-atrius-health-plymouth-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Plymouth, MA | $29.00-$52.00/hr | Dec 29 |

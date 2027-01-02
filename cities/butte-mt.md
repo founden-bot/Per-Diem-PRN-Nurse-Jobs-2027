@@ -5,9 +5,9 @@ description: "8 open per diem and PRN jobs in Butte, Montana, with the pay each 
 
 # Per Diem and PRN Nurse Jobs in Butte, MT (2027)
 
-**8 open per diem and PRN jobs in Butte, MT, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Montana, with filters](https://nursingjobs.now/prn-jobs/montana?utm_source=github&utm_medium=per-diem-jobs-list).
+**8 open per diem and PRN jobs in Butte, MT, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Montana, with filters](https://nursingjobs.now/prn-jobs/montana?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Montana](../states/montana.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MT&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 

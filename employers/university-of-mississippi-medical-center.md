@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at University of Mississippi Medical Ce
 
 # University of Mississippi Medical Center: per diem and PRN jobs (2027)
 
-**12 open per diem and PRN jobs at University of Mississippi Medical Center, from its own job site. Updated Jan 1, 2027.** [University of Mississippi Medical Center on NursingJobs.Now](https://nursingjobs.now/employers/university-of-mississippi-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**11 open per diem and PRN jobs at University of Mississippi Medical Center, from its own job site. Updated Jan 2, 2027.** [University of Mississippi Medical Center on NursingJobs.Now](https://nursingjobs.now/employers/university-of-mississippi-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -24,4 +24,3 @@ description: "Open per diem and PRN jobs at University of Mississippi Medical Ce
 | [RN-PRN Tiered - Children's of Mississippi - Adolescent Behavioral Health Unit](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/rn-prn-tiered-children-s-of-mississippi-adolescent-behavioral-health-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson, MS |  | Dec 10 |
 | [RN-PRN Tiered - Children's of Mississippi - Pediatric Intensive Care Unit](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/rn-prn-tiered-children-s-of-mississippi-pediatric-intensive-care-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson, MS |  | Dec 10 |
 | [Registered Nurse - Adult Hospital - Bone Marrow Transplant - PRN](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/registered-nurse-adult-hospital-bone-marrow-transplant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson, MS |  | Dec 4 |
-| [Nurse Practitioner - PRN - Tupelo - Neonatology](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/nurse-practitioner-prn-tupelo-neonatology?utm_source=github&utm_medium=per-diem-jobs-list) | Tupelo, MS |  | Nov 18 |

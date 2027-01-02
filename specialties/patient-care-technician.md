@@ -1,18 +1,19 @@
 ---
 title: "Per Diem (PRN) Patient Care Technician (PCT) Jobs (2027)"
-description: "301 open jobs whose title says patient care technician (PCT), with the place and the pay each posting states. Updated every day."
+description: "294 open jobs whose title says patient care technician (PCT), with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Patient Care Technician (PCT) Jobs (2027)
 
-**301 open jobs whose title names this work, in 40 states and Washington, DC. Updated Jan 1, 2027.**
+**294 open jobs whose title names this work, in 40 states and Washington, DC. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Patient care technician (PCT) pay, state by state](https://nursingjobs.now/salaries/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| CHS (Community Health Systems) | [Patient Care Tech - Med/Surg - PRN](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-tech-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN |  | Jan 1 |
 | Rady Children's Health | [Patient Care Assistant II (PCA) - Neonatal Intensive Care (NICU) (Per Diem)](https://nursingjobs.now/jobs/rady-childrens-health/patient-care-assistant-ii-pca-neonatal-intensive-care-nicu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | San Diego, CA | $23.00-$36.50/hr | Jan 1 |
 | AdventHealth | [Patient Care Tech (PCT) Med/Surg-Oncology, Nights (PRN)](https://nursingjobs.now/jobs/adventhealth/patient-care-tech-pct-med-surg-oncology-nights-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Burleson, TX | $16.53-$26.45/hr | Dec 31 |
 | Adventist Health | [Patient Care Technician, Variable Shift, Per Diem](https://nursingjobs.now/jobs/adventist-health/patient-care-technician-variable-shift-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Willits, CA | $25-$29.56/hr | Dec 31 |
@@ -62,7 +63,6 @@ description: "301 open jobs whose title says patient care technician (PCT), with
 | Wellstar Health System | [Float Care Partner WMCG - PRN - Day](https://nursingjobs.now/jobs/wellstar-health-system/float-care-partner-wmcg-prn-day?utm_source=github&utm_medium=per-diem-jobs-list) | Augusta, GA |  | Dec 30 |
 | Allegheny Health Network | [Patient Care Technician I - 3R - Behavior Health - Casual - SVH - Erie, PA](https://nursingjobs.now/jobs/allegheny-health-network/patient-care-technician-i-3r-behavior-health-casual-svh-erie-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Erie, PA |  | Dec 29 |
 | Atlantic Health | [Patient Care Technician, Per Diem Varied Shift, Emergency Department, Hackettstown Medical Center](https://nursingjobs.now/jobs/atlantic-health/patient-care-technician-per-diem-varied-shift-emergency-department-hackettstown-medical?utm_source=github&utm_medium=per-diem-jobs-list) | Hackettstown, NJ | $22.07/hr | Dec 29 |
-| Avera Health | [Patient Care Technician (PCT) / Neuro / PRN](https://nursingjobs.now/jobs/avera-health/patient-care-technician-pct-neuro-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $18.25-$23.75/hr | Dec 29 |
 | Baptist Memorial Health Care | [Assistant-Patient Care PRN II](https://nursingjobs.now/jobs/baptist-memorial-health-care/assistant-patient-care-prn-ii?utm_source=github&utm_medium=per-diem-jobs-list) | Jonesboro, AR and 3 more |  | Dec 29 |
 | Broward Health | [Patient Care Associate](https://nursingjobs.now/jobs/broward-health/patient-care-associate?utm_source=github&utm_medium=per-diem-jobs-list) | Coral Springs, FL and 2 more |  | Dec 29 |
 | CHS (Community Health Systems) | [Patient Care Technician Telemetry / PRN / Days](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-telemetry-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Tucson, AZ |  | Dec 29 |
@@ -76,7 +76,6 @@ description: "301 open jobs whose title says patient care technician (PCT), with
 | Stony Brook Eastern Long Island Hospital | [Patient Care Technician/Nursing Assistant - Psychiatry Per Diem Days](https://nursingjobs.now/jobs/stony-brook-eastern-long-island-hospital/patient-care-technician-nursing-assistant-psychiatry-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Greenport, NY | $26.62-$29.64/hr | Dec 29 |
 | UMass Memorial Health | [Patient Care Tech II-Inpatient, Maternity Center, Per Diem](https://nursingjobs.now/jobs/umass-memorial-health/patient-care-tech-ii-inpatient-maternity-center-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Worcester, MA | $15.00-$26.53/hr | Dec 29 |
 | UPMC | [Patient Care Technician](https://nursingjobs.now/jobs/upmc/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Pittsburgh, PA and 1 more | $19.99-$31.94/hr | Dec 29 |
-| UPMC | [Patient Care Technician Resource Pool, UPMC Community Osteopathic](https://nursingjobs.now/jobs/upmc/patient-care-technician-resource-pool-upmc-community-osteopathic?utm_source=github&utm_medium=per-diem-jobs-list) | Harrisburg, PA | $20.38-$30.61/hr | Dec 29 |
 | Upson Regional Medical Center | [Nurse Tech](https://nursingjobs.now/jobs/upson-regional-medical-center/nurse-tech?utm_source=github&utm_medium=per-diem-jobs-list) | Thomaston, GA |  | Dec 29 |
 | VCU Health | [Patient Care Tech - Acute Care - PRN - Nights](https://nursingjobs.now/jobs/vcu-health/patient-care-tech-acute-care-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | South Hill, VA | $17.25-$24.12/hr | Dec 29 |
 | Avera Health | [Patient Care Technician (PCT) / Short Stay 3 Medical / PRN](https://nursingjobs.now/jobs/avera-health/patient-care-technician-pct-short-stay-3-medical-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $18.25-$23.75/hr | Dec 28 |
@@ -101,7 +100,6 @@ description: "301 open jobs whose title says patient care technician (PCT), with
 | Memorial Healthcare | [Patient Care Tech II](https://nursingjobs.now/jobs/memorial-healthcare/patient-care-tech-ii?utm_source=github&utm_medium=per-diem-jobs-list) | Owosso, MI |  | Dec 24 |
 | Pleasant View Retirement Community | [PRN PCA](https://nursingjobs.now/jobs/pleasant-view-retirement-community/prn-pca?utm_source=github&utm_medium=per-diem-jobs-list) | Manheim, PA |  | Dec 24 |
 | Texas Children's | [Patient Care Assistant - PW NICU 3 (Per Diem Days)](https://nursingjobs.now/jobs/texas-childrens/patient-care-assistant-pw-nicu-3-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Houston, TX |  | Dec 24 |
-| UPMC | [Patient Care Technician, Casual - med/surg E4 (Hanover)](https://nursingjobs.now/jobs/upmc/patient-care-technician-casual-med-surg-e4-hanover?utm_source=github&utm_medium=per-diem-jobs-list) | Hanover, PA | $20.38-$30.61/hr | Dec 24 |
 | Vanderbilt University Medical Center | [Care Partner - Pediatric Hematology, Oncology, and Stem Cell Transplant (PRN Nights)](https://nursingjobs.now/jobs/vanderbilt-university-medical-center/care-partner-pediatric-hematology-oncology-and-stem-cell-transplant-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Nashville, TN |  | Dec 24 |
 | Allegheny Health Network | [Patient Care Technician I - Float Pool - Canonsburg Hospital - Casual - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/patient-care-technician-i-float-pool-canonsburg-hospital-casual-canonsburg-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Canonsburg, PA |  | Dec 23 |
 | Beacon Health System | [Patient Care Tech III KAL](https://nursingjobs.now/jobs/beacon-health-system/patient-care-tech-iii-kal?utm_source=github&utm_medium=per-diem-jobs-list) | Kalamazoo, MI |  | Dec 23 |
@@ -121,7 +119,6 @@ description: "301 open jobs whose title says patient care technician (PCT), with
 | CHS (Community Health Systems) | [PRN PM Patient Care Technician Surgical Unit](https://nursingjobs.now/jobs/chs-community-health-systems/prn-pm-patient-care-technician-surgical-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Longview, TX |  | Dec 22 |
 | Endeavor Health | [PCT - Central Resource Team - Per Diem](https://nursingjobs.now/jobs/endeavor-health/pct-central-resource-team-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Naperville, IL | $19.71-$28.58/hr | Dec 22 |
 | Hartford HealthCare | [Patient Care Technician (PCT, CNA, EMT) ED Plainfield](https://nursingjobs.now/jobs/hartford-healthcare/patient-care-technician-pct-cna-emt-ed-plainfield?utm_source=github&utm_medium=per-diem-jobs-list) | United States and 1 more |  | Dec 22 |
-| LCMC Health | [Patient Care Technician Certified Acute Medicine PRN Days](https://nursingjobs.now/jobs/lcmc-health/patient-care-technician-certified-acute-medicine-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | New Orleans, LA |  | Dec 22 |
 | Northwestern Medicine | [Patient Care Tech-Transplant Hepatology 14E Casual Nights](https://nursingjobs.now/jobs/northwestern-medicine/patient-care-tech-transplant-hepatology-14e-casual-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL |  | Dec 22 |
 | Spartanburg Regional Healthcare System | [Patient Care Associate (PCA)- PRN 3 Montgomery](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/patient-care-associate-pca-prn-3-montgomery?utm_source=github&utm_medium=per-diem-jobs-list) | Spartanburg, SC |  | Dec 22 |
 | St. Joseph's Health | [Per Diem Patient Care Associate - Medical/ Surgical Geriatric Department](https://nursingjobs.now/jobs/st-josephs-health/per-diem-patient-care-associate-medical-surgical-geriatric-department?utm_source=github&utm_medium=per-diem-jobs-list) | Paterson, NJ |  | Dec 22 |
@@ -163,3 +160,6 @@ description: "301 open jobs whose title says patient care technician (PCT), with
 | UPMC | [Patient Care Technician - Senior Emergency Department](https://nursingjobs.now/jobs/upmc/patient-care-technician-senior-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Monroeville, PA | $20.19-$29.65/hr | Dec 18 |
 | Allegheny Health Network | [Patient Care Technician II /Float - Rotational - Casual - Wexford Hospital - Wexford, PA](https://nursingjobs.now/jobs/allegheny-health-network/patient-care-technician-ii-float-rotational-casual-wexford-hospital-wexford-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Wexford, PA |  | Dec 17 |
 | Asbury Communities | [PCA- PRN](https://nursingjobs.now/jobs/asbury-communities/pca-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Erie, Pennsylvania |  | Dec 17 |
+| Avera Health | [Patient Care Technician (PCT) / Same Day Surgery / PRN](https://nursingjobs.now/jobs/avera-health/patient-care-technician-pct-same-day-surgery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mitchell, SD | $18.25-$23.75/hr | Dec 17 |
+| Bozeman Health | [Patient Care Tech- Wellness Way Sleep Clinic (Casual Call, Day Shift)](https://nursingjobs.now/jobs/bozeman-health/patient-care-tech-wellness-way-sleep-clinic-casual-call-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bozeman, MT |  | Dec 17 |
+| Brookdale Senior Living | [FT & PRN Care Partner](https://nursingjobs.now/jobs/brookdale-senior-living/ft-prn-care-partner?utm_source=github&utm_medium=per-diem-jobs-list) | Lakeway, TX |  | Dec 17 |

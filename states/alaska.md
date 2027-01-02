@@ -7,7 +7,7 @@ description: "20 open per diem and PRN jobs in Alaska, at Providence, Alaska Nat
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Alaska by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=AK&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,14 +15,14 @@ By city: [Anchorage](../cities/anchorage-ak.md) (10)
 
 ## RNs and LPNs
 
-**15 open in Alaska. Updated Jan 1, 2027.** The 15 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alaska?utm_source=github&utm_medium=per-diem-jobs-list).
+**15 open in Alaska. Updated Jan 2, 2027.** The 15 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alaska?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Providence | [RN - Long Term Care Per Diem - Kodiak](https://nursingjobs.now/jobs/providence/rn-long-term-care-per-diem-kodiak?utm_source=github&utm_medium=per-diem-jobs-list) | Kodiak, AK | $47.36-$71.04/hr | Dec 2 |
 | Providence | [LPN - Long Term Care Per Diem - Seward](https://nursingjobs.now/jobs/providence/lpn-long-term-care-per-diem-seward?utm_source=github&utm_medium=per-diem-jobs-list) | Seward, AK | $32.58-$49.84/hr | Nov 18 |
-| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Bethel, AK and 35 more |  | Jan 1 |
-| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Anchorage, AK and 24 more |  | Jan 1 |
+| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Bethel, AK and 38 more |  | Jan 2 |
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Anchorage, AK and 26 more |  | Jan 2 |
 | CHS (Community Health Systems) | [RN Forensic PRN](https://nursingjobs.now/jobs/chs-community-health-systems/rn-forensic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Palmer, AK |  | Dec 30 |
 | Acadia Healthcare | [LPN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Anchorage, AK and 21 more |  | Dec 30 |
 | Alaska Native Tribal Health Consortium | [Registered Nurse - Labor & Delivery - PRN](https://nursingjobs.now/jobs/alaska-native-tribal-health-consortium/registered-nurse-labor-delivery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Anchorage, AK |  | Dec 22 |
@@ -37,7 +37,7 @@ By city: [Anchorage](../cities/anchorage-ak.md) (10)
 
 ## Nursing assistants and technicians
 
-**4 open in Alaska. Updated Jan 1, 2027.** The 4 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alaska?utm_source=github&utm_medium=per-diem-jobs-list).
+**4 open in Alaska. Updated Jan 2, 2027.** The 4 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alaska?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -48,7 +48,7 @@ By city: [Anchorage](../cities/anchorage-ak.md) (10)
 
 ## Nurse practitioners, PAs and CRNAs
 
-**1 open in Alaska. Updated Jan 1, 2027.** The 1 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alaska?utm_source=github&utm_medium=per-diem-jobs-list).
+**1 open in Alaska. Updated Jan 2, 2027.** The 1 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alaska?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

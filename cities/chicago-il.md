@@ -1,18 +1,19 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Chicago, IL (2027)"
-description: "24 open per diem and PRN jobs in Chicago, Illinois, with the pay each posting states. Updated every day."
+description: "25 open per diem and PRN jobs in Chicago, Illinois, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Chicago, IL (2027)
 
-**24 open per diem and PRN jobs in Chicago, IL, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Illinois, with filters](https://nursingjobs.now/prn-jobs/illinois?utm_source=github&utm_medium=per-diem-jobs-list).
+**25 open per diem and PRN jobs in Chicago, IL, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Illinois, with filters](https://nursingjobs.now/prn-jobs/illinois?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Illinois](../states/illinois.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=IL&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Favorite Healthcare Staffing | [Registered Nurse - Chicago, IL](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-chicago-il?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 1 |
 | Felician Sisters of North America | [Certified Nurse Aide (CNA), Nurse Aide, per diem - unscheduled / daylight](https://nursingjobs.now/jobs/felician-sisters-of-north-america/certified-nurse-aide-cna-nurse-aide-per-diem-unscheduled-daylight?utm_source=github&utm_medium=per-diem-jobs-list) | $16.94-$24.87/hr | Dec 30 |
 | Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | Shriners Children's | [Registered Nurse (RN) - Inpatient Services](https://nursingjobs.now/jobs/shriners-childrens/registered-nurse-rn-inpatient-services?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |

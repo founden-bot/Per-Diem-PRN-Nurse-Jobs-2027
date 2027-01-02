@@ -5,14 +5,15 @@ description: "28 open jobs whose title says Sitter, with the place and the pay e
 
 # Per Diem (PRN) Sitter Jobs (2027)
 
-**28 open jobs whose title names this work, in 15 states. Updated Jan 1, 2027.**
+**28 open jobs whose title names this work, in 16 states. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Sitter pay, state by state](https://nursingjobs.now/salaries/patient-sitter?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Carson Tahoe Health | [Patient Care Sitter](https://nursingjobs.now/jobs/carson-tahoe-health/patient-care-sitter?utm_source=github&utm_medium=per-diem-jobs-list) | Carson City, NV |  | Dec 31 |
 | Cookeville Regional Medical Center | [Sitter- Nursing Administration](https://nursingjobs.now/jobs/cookeville-regional-medical-center/sitter-nursing-administration?utm_source=github&utm_medium=per-diem-jobs-list) | Cookeville, TN |  | Dec 31 |
 | Deaconess Health System | [IL Patient Sitter - PRN](https://nursingjobs.now/jobs/deaconess-health-system/il-patient-sitter-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Anna, IL and 1 more | $18.00-$27.00/hr | Dec 31 |
 | VCU Health | [Patient Safety Associate - Supplemental Staffing/Float Pool - PRN](https://nursingjobs.now/jobs/vcu-health/patient-safety-associate-supplemental-staffing-float-pool-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Richmond, VA | $16.00-$23.53/hr | Dec 31 |
@@ -40,4 +41,3 @@ description: "28 open jobs whose title says Sitter, with the place and the pay e
 | Advocate Health | [Patient Safety Attendant - Atrium Health Union PRN](https://nursingjobs.now/jobs/advocate-health/patient-safety-attendant-atrium-health-union-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Monroe, NC | $18.85-$28.30/hr | Nov 23 |
 | Signature HealthCARE | [Virtual Sitter / CNA - PRN - Days](https://nursingjobs.now/jobs/signature-healthcare-snf/virtual-sitter-cna-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Nov 18 |
 | Signature HealthCARE | [Virtual Sitter / CNA - PRN - Nights](https://nursingjobs.now/jobs/signature-healthcare-snf/virtual-sitter-cna-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Nov 18 |
-| Synergy HomeCare (Tulsa, OK) | [PRN-Tulsa - Children's Sitter/Companion](https://nursingjobs.now/jobs/synergy-homecare-tulsa-ok/prn-tulsa-children-s-sitter-companion?utm_source=github&utm_medium=per-diem-jobs-list) | Tulsa, OK | $15/hr | Nov 18 |

@@ -1,29 +1,30 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Virginia (2027)"
-description: "226 open per diem and PRN jobs in Virginia, at LifePoint Health, Mary Washington Healthcare, Bon Secours and others, with the pay each posting states. Updated every day."
+description: "225 open per diem and PRN jobs in Virginia, at LifePoint Health, Mary Washington Healthcare, Bon Secours and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Virginia (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Virginia by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=VA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Richmond](../cities/richmond-va.md) (15), [Fredericksburg](../cities/fredericksburg-va.md) (10), [Danville](../cities/danville-va.md) (8), [Fairfax](../cities/fairfax-va.md) (6), [Lynchburg](../cities/lynchburg-va.md) (5)
+By city: [Richmond](../cities/richmond-va.md) (15), [Fredericksburg](../cities/fredericksburg-va.md) (9), [Danville](../cities/danville-va.md) (8), [Fairfax](../cities/fairfax-va.md) (5), [Lynchburg](../cities/lynchburg-va.md) (5), [Norfolk](../cities/norfolk-va.md) (5)
 
 ## RNs and LPNs
 
-**160 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $43.39 and $49.50, with $47.19 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/virginia?utm_source=github&utm_medium=per-diem-jobs-list).
+**160 open in Virginia. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $43.16 and $49.50, with $47.16 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/virginia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Ballad Health | [Registered Nurse](https://nursingjobs.now/jobs/ballad-health/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Norton, VA and 13 more |  | Dec 31 |
 | UnitedHealth Group | [Registered Nurse Per Diem Hospice](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-per-diem-hospice?utm_source=github&utm_medium=per-diem-jobs-list) | Chesapeake, VA | $75,620-$113,430/yr | Dec 31 |
-| Health Advocates Network | [RN - Corrections](https://nursingjobs.now/jobs/health-advocates-network/rn-corrections?utm_source=github&utm_medium=per-diem-jobs-list) | Burkeville, VA and 29 more |  | Jan 1 |
-| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Martinsville, VA and 61 more |  | Jan 1 |
-| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Dulles, VA and 24 more |  | Jan 1 |
+| Health Advocates Network | [RN - Corrections](https://nursingjobs.now/jobs/health-advocates-network/rn-corrections?utm_source=github&utm_medium=per-diem-jobs-list) | Farmville, VA and 31 more |  | Jan 2 |
+| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Martinsville, VA and 71 more |  | Jan 2 |
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Dulles, VA and 26 more |  | Jan 2 |
+| Favorite Healthcare Staffing | [Licensed Practical Nurse - Norfolk, VA](https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-norfolk-va?utm_source=github&utm_medium=per-diem-jobs-list) | Norfolk, VA | $35/hr | Jan 1 |
 | LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Martinsville, VA and 28 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) - Medical/Surgical (PRN)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Danville, VA and 6 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Richlands, VA and 37 more |  | Dec 31 |
@@ -57,6 +58,7 @@ By city: [Richmond](../cities/richmond-va.md) (15), [Fredericksburg](../cities/f
 | VitalCore Health Strategies | [Registered Nurse (RN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Alexandria, VA and 40 more |  | Dec 23 |
 | Centra Health | [Clinical Registered Nurse II-SCH Med/Surg-PRN-7a-7p](https://nursingjobs.now/jobs/centra-health/clinical-registered-nurse-ii-sch-med-surg-prn-7a-7p?utm_source=github&utm_medium=per-diem-jobs-list) | Farmville, VA | $32.92-$51.02/hr | Dec 23 |
 | Centra Health | [Clinical Registered Nurse II-Specialty A-Lynchburg Hospice-PRN/8a-8p Every other Weekend](https://nursingjobs.now/jobs/centra-health/clinical-registered-nurse-ii-specialty-a-lynchburg-hospice-prn-8a-8p-every-other-weekend?utm_source=github&utm_medium=per-diem-jobs-list) | Lynchburg, VA | $34.89-$54.08/hr | Dec 23 |
+| TLC Nursing Associates | [Per Diem Tele Registered Nurse - Arlington, VA](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-tele-registered-nurse-arlington-va?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington, VA | $69/hr | Dec 23 |
 | Ballad Health | [LPN/CMA/RMA-Physician Practice](https://nursingjobs.now/jobs/ballad-health/lpn-cma-rma-physician-practice?utm_source=github&utm_medium=per-diem-jobs-list) | Abingdon, VA and 7 more |  | Dec 23 |
 | Marquis Health Consulting Services | [Registered Nurse (RN)](https://nursingjobs.now/jobs/marquis-health-consulting-services/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Richmond, VA and 28 more | $33-$55/hr | Dec 23 |
 | Inova | [Registered Nurse (RN) PCICU-PRN](https://nursingjobs.now/jobs/inova/registered-nurse-rn-pcicu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Falls Church, VA | $39-$68.51/hr | Dec 22 |
@@ -97,12 +99,10 @@ By city: [Richmond](../cities/richmond-va.md) (15), [Fredericksburg](../cities/f
 | Compassus | [Registered Nurse Home Health - PRN](https://nursingjobs.now/jobs/compassus/registered-nurse-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Richmond, VA and 3 more |  | Dec 14 |
 | Birmingham Green | [LPN](https://nursingjobs.now/jobs/birmingham-green/lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Manassas, VA | $32.80-$36.55/hr | Dec 14 |
 | Inova | [Registered Nurse (RN) NICU PRN](https://nursingjobs.now/jobs/inova/registered-nurse-rn-nicu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fairfax, VA and 1 more | $39-$68.51/hr | Dec 14 |
-| Mary Free Bed Rehabilitation Hospital | [Registered Nurse (RN), PRN/Resource - Valley Health/Mary Free Bed](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/registered-nurse-rn-prn-resource-valley-health-mary-free-bed?utm_source=github&utm_medium=per-diem-jobs-list) | Winchester, VA | $46.00/hr | Dec 14 |
-| Mary Washington Healthcare | [Registered Nurse (RN)-Behavioral Health (Psychiatric)-PRN Days](https://nursingjobs.now/jobs/mary-washington-healthcare/registered-nurse-rn-behavioral-health-psychiatric-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Fredericksburg, VA | $49.00/hr | Dec 14 |
 
 ## Nursing assistants and technicians
 
-**50 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.83 and $21.88, with $20.71 in the middle. The 50 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/virginia?utm_source=github&utm_medium=per-diem-jobs-list).
+**49 open in Virginia. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.00 and $22.00, with $20.71 in the middle. The 49 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/virginia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -113,7 +113,6 @@ By city: [Richmond](../cities/richmond-va.md) (15), [Fredericksburg](../cities/f
 | VCU Health | [Patient Safety Associate - Supplemental Staffing/Float Pool - PRN](https://nursingjobs.now/jobs/vcu-health/patient-safety-associate-supplemental-staffing-float-pool-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Richmond, VA | $16.00-$23.53/hr | Dec 31 |
 | Bon Secours | [Patient Care Technician (PCT) - Med Surg - Southside Regional Medical Center - PRN](https://nursingjobs.now/jobs/bon-secours/patient-care-technician-pct-med-surg-southside-regional-medical-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Petersburg, VA | $16.76-$24.65/hr | Dec 30 |
 | Mary Washington Healthcare | [Patient Transport Dispatcher - PRN - Day/Evening](https://nursingjobs.now/jobs/mary-washington-healthcare/patient-transport-dispatcher-prn-day-evening?utm_source=github&utm_medium=per-diem-jobs-list) | Fredericksburg, VA | $18.07-$23.49/hr | Dec 30 |
-| Saber Health Group | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/saber-health-group/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Hillsville, VA and 193 more |  | Dec 30 |
 | VCU Health | [Patient Care Tech - Clinical Decision Unit - PRN](https://nursingjobs.now/jobs/vcu-health/patient-care-tech-clinical-decision-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Richmond, VA | $17.25-$24.12/hr | Dec 30 |
 | Innovative Renal Care | [Certified Clinical Hemodialysis Technician](https://nursingjobs.now/jobs/innovative-renal-care/certified-clinical-hemodialysis-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Henrico County, VA and 4 more | $19-$30/hr | Dec 29 |
 | Allegro Senior Living | [Medication Aide – Full-Time, Part-Time & PRN](https://nursingjobs.now/jobs/allegro-senior-living/medication-aide-full-time-part-time-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Charlottesville, VA and 3 more | $19-$22/hr | Dec 29 |
@@ -123,6 +122,7 @@ By city: [Richmond](../cities/richmond-va.md) (15), [Fredericksburg](../cities/f
 | LifePoint Health | [Certified Nurse Aide CNA (PRN)](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Danville, VA and 4 more |  | Dec 28 |
 | Bon Secours | [Patient Care Technician (PCT) - Acute Care Unit - Southern VA Medical Center - PRN](https://nursingjobs.now/jobs/bon-secours/patient-care-technician-pct-acute-care-unit-southern-va-medical-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Emporia, VA | $16.76-$24.65/hr | Dec 28 |
 | Centra Health | [Nursing Aide Certified (LGH B21 Ortho, WEO PRN, 7p-7a Every Other Weekend)](https://nursingjobs.now/jobs/centra-health/nursing-aide-certified-lgh-b21-ortho-weo-prn-7p-7a-every-other-weekend?utm_source=github&utm_medium=per-diem-jobs-list) | Lynchburg, VA | $17.86-$26.79/hr | Dec 23 |
+| Saber Health Group | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/saber-health-group/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Norfolk, VA and 193 more |  | Dec 23 |
 | Marquis Health Consulting Services | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/marquis-health-consulting-services/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Colonial Beach, VA and 28 more | $16-$28.50/hr | Dec 23 |
 | Saber Health Group | [PRN Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/saber-health-group/prn-certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Hillsville, VA | $19-$21/hr | Dec 23 |
 | Ballad Health | [Transporter](https://nursingjobs.now/jobs/ballad-health/transporter?utm_source=github&utm_medium=per-diem-jobs-list) | Abingdon, VA and 4 more |  | Dec 22 |
@@ -146,20 +146,19 @@ By city: [Richmond](../cities/richmond-va.md) (15), [Fredericksburg](../cities/f
 | VCU Health | [Virtual Safety Attendant - Virtual Nursing Program - PRN](https://nursingjobs.now/jobs/vcu-health/virtual-safety-attendant-virtual-nursing-program-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Richmond, VA | $16.00-$23.53/hr | Dec 3 |
 | Cogir Management, USA | [Care Partner-AL and MC PRN](https://nursingjobs.now/jobs/cogir-management-usa/care-partner-al-and-mc-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fairfax, VA | $20-$23/hr | Dec 2 |
 | Cogir Management, USA | [Medication Technician-AL and MC PRN](https://nursingjobs.now/jobs/cogir-management-usa/medication-technician-al-and-mc-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fairfax, VA | $20-$25/hr | Dec 2 |
-| Birmingham Green | [Medication Aide/CNA](https://nursingjobs.now/jobs/birmingham-green/medication-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Manassas, VA | $24.75-$28.01/hr | Dec 2 |
+| Birmingham Green | [Medication Aide/CNA](https://nursingjobs.now/jobs/birmingham-green/medication-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Manassas, VA | $28.01/hr | Dec 2 |
 | Bon Secours | [Patient Care Technician (PCT) - Acute Rehab Unit - Maryview Medical Center - PRN](https://nursingjobs.now/jobs/bon-secours/patient-care-technician-pct-acute-rehab-unit-maryview-medical-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Portsmouth, VA | $16.76-$24.65/hr | Dec 2 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Home Health $20.00 per hour - Lorton, VA](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-home-health-20-00-per-hour-lorton-va?utm_source=github&utm_medium=per-diem-jobs-list) | Lorton, VA | $20/hr | Dec 2 |
 | LifePoint Health | [Patient Transporter - PRN](https://nursingjobs.now/jobs/lifepoint-health/patient-transporter-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wytheville, VA |  | Nov 27 |
 | Pathwell Health | [Home Health Certified Nursing Aide CNA](https://nursingjobs.now/jobs/pathwell-health/home-health-certified-nursing-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Reston, VA and 2 more | $16.35-$21.35/hr | Nov 24 |
 | National Lutheran Communities & Services | [Certified Medication Aide, CMA (As Needed)](https://nursingjobs.now/jobs/national-lutheran-communities-and-services/certified-medication-aide-cma-as-needed?utm_source=github&utm_medium=per-diem-jobs-list) | Staunton, VA | $21.00-$25.75/hr | Nov 20 |
 | Spring Oak Senior Living | [Caregiver (CNA/PCA)](https://nursingjobs.now/jobs/spring-oak-senior-living/caregiver-cna-pca?utm_source=github&utm_medium=per-diem-jobs-list) | Christiansburg, Virginia | $16-$18/hr | Nov 20 |
-| HomeCentris | [Caregiver - PCA/HHA/CNA](https://nursingjobs.now/jobs/homecentris/caregiver-pca-hha-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Fairfax, VA and 1 more | $16-$20/hr | Nov 20 |
 | Lucy Corr | [Registered Medication Aides (RMAs) & Certified Nursing Assistants (CNAs) Assisted Living / Flexi/PRN / All Shifts](https://nursingjobs.now/jobs/lucy-corr/registered-medication-aides-rmas-certified-nursing-assistants-cnas-assisted-living-flexi?utm_source=github&utm_medium=per-diem-jobs-list) | Chesterfield, VA | $22/hr | Nov 19 |
 | UVA Health | [Patient Care Tech-Cancer Center-PRN](https://nursingjobs.now/jobs/uva-health/patient-care-tech-cancer-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Culpeper, VA | $21.03/hr | Nov 19 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**16 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $64.50 and $72.50, with $66.00 in the middle. The 16 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/virginia?utm_source=github&utm_medium=per-diem-jobs-list).
+**16 open in Virginia. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $64.50 and $72.50, with $66.00 in the middle. The 16 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/virginia?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

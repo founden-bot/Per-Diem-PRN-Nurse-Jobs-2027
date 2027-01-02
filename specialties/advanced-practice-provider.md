@@ -1,13 +1,13 @@
 ---
 title: "Per Diem (PRN) Advanced Practice Provider (APP) Jobs (2027)"
-description: "277 open jobs whose title says advanced practice provider (APP), with the place and the pay each posting states. Updated every day."
+description: "272 open jobs whose title says advanced practice provider (APP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Advanced Practice Provider (APP) Jobs (2027)
 
-**277 open jobs whose title names this work, in 45 states and Washington, DC. Updated Jan 1, 2027.**
+**272 open jobs whose title names this work, in 45 states and Washington, DC. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Advanced practice provider (APP) pay, state by state](https://nursingjobs.now/salaries/advanced-practice-provider?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -27,6 +27,7 @@ description: "277 open jobs whose title says advanced practice provider (APP), w
 | UAB Medicine | [Nurse Practitioner or Physician Assistant - Emergency Department](https://nursingjobs.now/jobs/uab-medicine/nurse-practitioner-or-physician-assistant-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL |  | Dec 30 |
 | VitalCore Health Strategies | [PA / NP / APRN](https://nursingjobs.now/jobs/vitalcore-health-strategies/pa-np-aprn?utm_source=github&utm_medium=per-diem-jobs-list) | Lansing, KS and 2 more |  | Dec 30 |
 | CVS Health | [In-Home Health - Nurse Practitioner or Physician Assistant (Per Diem)- Springfield MA](https://nursingjobs.now/jobs/cvs-health/in-home-health-nurse-practitioner-or-physician-assistant-per-diem-springfield-ma?utm_source=github&utm_medium=per-diem-jobs-list) | MA | $46.03-$99.14/hr | Dec 29 |
+| Intermountain Health | [PRN - Advanced Practice Provider-Wound and Hyperbaric Medicine](https://nursingjobs.now/jobs/intermountain-health/prn-advanced-practice-provider-wound-and-hyperbaric-medicine?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Junction, CO | $60.63-$77.48/hr | Dec 29 |
 | Montage Health | [Advanced Practice Provider – Inpatient Diabetes Services (Per diem) - Monterey, CA](https://nursingjobs.now/jobs/montage-health/advanced-practice-provider-inpatient-diabetes-services-per-diem-monterey-ca?utm_source=github&utm_medium=per-diem-jobs-list) | Monterey, CA | $100.73-$134.72/hr | Dec 29 |
 | UPMC | [Casual PA or CRNP, Post Cardiac Arrest Services](https://nursingjobs.now/jobs/upmc/casual-pa-or-crnp-post-cardiac-arrest-services?utm_source=github&utm_medium=per-diem-jobs-list) | Pittsburgh, PA | $54.61-$84.08/hr | Dec 29 |
 | Virtua Health | [Per Diem - Neurocritical Care Nurse Practitioner/Physician Assistant - Camden, NJ](https://nursingjobs.now/jobs/virtua-health/per-diem-neurocritical-care-nurse-practitioner-physician-assistant-camden-nj?utm_source=github&utm_medium=per-diem-jobs-list) | Camden, NJ |  | Dec 29 |
@@ -81,7 +82,6 @@ description: "277 open jobs whose title says advanced practice provider (APP), w
 | Beth Israel Lahey Health | [APP (NP/PA) Inpatient Cardiology (per-diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/app-np-pa-inpatient-cardiology-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, MA | $64.00-$103.37/hr | Dec 17 |
 | Beth Israel Lahey Health | [Addictions APP (NP/PA) Per Diem Burlington](https://nursingjobs.now/jobs/beth-israel-lahey-health/addictions-app-np-pa-per-diem-burlington?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, MA | $56.25-$105.00/hr | Dec 17 |
 | Beth Israel Lahey Health | [Psychiatric APP (NP/PA) – Center for Healthy Aging / Geriatrics Per Diem](https://nursingjobs.now/jobs/beth-israel-lahey-health/psychiatric-app-np-pa-center-for-healthy-aging-geriatrics-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Danvers, MA | $54.70-$74.40/hr | Dec 17 |
-| CVS Health | [In-Home Nurse Practitioner or Physician Assistant Per Diem - Price](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-price?utm_source=github&utm_medium=per-diem-jobs-list) | UT | $37.66-$81.11/hr | Dec 17 |
 | CVS Health | [In-Home Nurse Practitioner or Physician Assistant Per Diem - State College](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-state-college?utm_source=github&utm_medium=per-diem-jobs-list) | PA | $41.85-$90.13/hr | Dec 17 |
 | Citizens Memorial | [Nurse Practitioner or Physician Assistant / PRN / Bolivar](https://nursingjobs.now/jobs/citizens-memorial/nurse-practitioner-or-physician-assistant-prn-bolivar?utm_source=github&utm_medium=per-diem-jobs-list) | Bolivar, MO |  | Dec 17 |
 | Cleveland Clinic | [Advanced Practice Provider (NP/PA): Cardiothoracic Surgery/Vascular III Per Diem](https://nursingjobs.now/jobs/cleveland-clinic/advanced-practice-provider-np-pa-cardiothoracic-surgery-vascular-iii-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Stuart, FL |  | Dec 17 |
@@ -148,7 +148,7 @@ description: "277 open jobs whose title says advanced practice provider (APP), w
 | Cleveland Clinic | [Advanced Practice Provider (Pediatric Acute Care NP/PA) - Peds ED PRN](https://nursingjobs.now/jobs/cleveland-clinic/advanced-practice-provider-pediatric-acute-care-np-pa-peds-ed-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mayfield Heights, OH |  | Dec 14 |
 | Hartford HealthCare | [Oncology APRN or PA - Nurse Practitioner or Physician Assistant](https://nursingjobs.now/jobs/hartford-healthcare/oncology-aprn-or-pa-nurse-practitioner-or-physician-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Norwich, CT |  | Dec 14 |
 | Intermountain Health | [Family Medicine APP - PRN](https://nursingjobs.now/jobs/intermountain-health/family-medicine-app-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Provo, UT and 2 more | $62.01-$79.24/hr | Dec 14 |
-| Intermountain Health | [PRN Advanced Practice Provider Neonatology](https://nursingjobs.now/jobs/intermountain-health/prn-advanced-practice-provider-neonatology?utm_source=github&utm_medium=per-diem-jobs-list) | United States and 1 more | $68.42-$87.42/hr | Dec 14 |
+| Intermountain Health | [PRN Advanced Practice Provider Neonatology](https://nursingjobs.now/jobs/intermountain-health/prn-advanced-practice-provider-neonatology?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Junction, CO and 1 more | $68.42-$87.42/hr | Dec 14 |
 | Novant Health | [Interventional/Invasive Cardiology Hybrid Position APP - PRN](https://nursingjobs.now/jobs/novant-health/interventional-invasive-cardiology-hybrid-position-app-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Winston-Salem, NC |  | Dec 14 |
 | TwelveStone Health Partners | [Nurse Practitioner / Physician Assistant – Infusion Float (PRN)](https://nursingjobs.now/jobs/twelvestone-health-partners/nurse-practitioner-physician-assistant-infusion-float-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Louisville, KY |  | Dec 14 |
 | UnitedHealth Group | [Per Diem NP or PA, Senior Community Care - Yakima WA](https://nursingjobs.now/jobs/unitedhealth-group/per-diem-np-or-pa-senior-community-care-yakima-wa?utm_source=github&utm_medium=per-diem-jobs-list) | Yakima, WA | $53-$79/hr | Dec 14 |
@@ -160,6 +160,6 @@ description: "277 open jobs whose title says advanced practice provider (APP), w
 | Endeavor Health | [Advanced Practice Provider - Immediate Care - Per Diem](https://nursingjobs.now/jobs/endeavor-health/advanced-practice-provider-immediate-care-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Evanston, IL and 1 more | $65.00-$75.00/hr | Dec 12 |
 | American Family Care | [Provider PA/NP AFC Chino Full Time/Per Diem/Part Time](https://nursingjobs.now/jobs/american-family-care/provider-pa-np-afc-chino-full-time-per-diem-part-time?utm_source=github&utm_medium=per-diem-jobs-list) | Chino, CA | $65-$82/hr | Dec 11 |
 | CVS Health | [In-Home Health - Nurse Practitioner or Physician Assistant (Per Diem) - Penobscot ME](https://nursingjobs.now/jobs/cvs-health/in-home-health-nurse-practitioner-or-physician-assistant-per-diem-penobscot-me?utm_source=github&utm_medium=per-diem-jobs-list) | ME | $37.66-$81.11/hr | Dec 11 |
-| CVS Health | [In-Home Nurse Practitioner or Physician Assistant Per Diem - Lansing](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-lansing?utm_source=github&utm_medium=per-diem-jobs-list) | MI | $41.85-$90.13/hr | Dec 11 |
 | Holyoke Medical Center | [APP Per Diem - Emergency Department](https://nursingjobs.now/jobs/holyoke-medical-center/app-per-diem-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Holyoke, MA |  | Dec 11 |
 | Jefferson Health | [Per Diem- Advanced Practice Clinician- (PA or FNP) - Emergency Medicine](https://nursingjobs.now/jobs/jefferson-health/per-diem-advanced-practice-clinician-pa-or-fnp-emergency-medicine?utm_source=github&utm_medium=per-diem-jobs-list) | Philadelphia, PA |  | Dec 11 |
+| Mary Washington Healthcare | [NP or PA - PRN - Urgent Care - King George, VA](https://nursingjobs.now/jobs/mary-washington-healthcare/np-or-pa-prn-urgent-care-king-george-va?utm_source=github&utm_medium=per-diem-jobs-list) | King George, VA | $58.61-$73.26/hr | Dec 11 |

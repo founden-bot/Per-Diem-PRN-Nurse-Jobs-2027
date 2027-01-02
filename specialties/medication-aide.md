@@ -1,18 +1,19 @@
 ---
 title: "Per Diem (PRN) Med Aide Jobs (2027)"
-description: "69 open jobs whose title says Med aide, with the place and the pay each posting states. Updated every day."
+description: "67 open jobs whose title says Med aide, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Med Aide Jobs (2027)
 
-**69 open jobs whose title names this work, in 23 states. Updated Jan 1, 2027.**
+**67 open jobs whose title names this work, in 23 states. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Med aide pay, state by state](https://nursingjobs.now/salaries/medication-aide?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Benchmark Senior Living | [Per Diem Med Tech/CMT](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-med-tech-cmt?utm_source=github&utm_medium=per-diem-jobs-list) | Middletown, RI | $22-$24/hr | Jan 1 |
 | Copperfield Healthcare and Rehabilitation | [Certified Medication Aide - CMA - PRN](https://nursingjobs.now/jobs/copperfield-healthcare-and-rehabilitation/certified-medication-aide-cma-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Houston, TX |  | Dec 31 |
 | Nursa | [Per Diem QMAP - Assisted Living $19.50 per hour - Lakewood Molholm/Two Creeks, CO](https://nursingjobs.now/jobs/nursa/per-diem-qmap-assisted-living-19-50-per-hour-lakewood-molholm-two-creeks-co?utm_source=github&utm_medium=per-diem-jobs-list) | Lakewood Molholm/Two Creeks, CO | $19.50/hr | Dec 31 |
 | Nursa | [Per Diem QMAP - Skilled Nursing $22.42 per hour - Fort Collins, CO](https://nursingjobs.now/jobs/nursa/per-diem-qmap-skilled-nursing-22-42-per-hour-fort-collins-co?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Collins, CO | $22.42/hr | Dec 31 |
@@ -60,20 +61,18 @@ description: "69 open jobs whose title says Med aide, with the place and the pay
 | Harmony Senior Services | [Medication Tech (Med Tech) / PRN/As Needed / 7 a.m. - 3 p.m.](https://nursingjobs.now/jobs/harmony-senior-services/medication-tech-med-tech-prn-as-needed-7-a-m-3-p-m?utm_source=github&utm_medium=per-diem-jobs-list) | Roanoke, Virginia | $19.60-$22.85/hr | Dec 11 |
 | Quality Correctional Care | [PRN MTP (CNA/QMA/EMT/MA)](https://nursingjobs.now/jobs/quality-correctional-care/prn-mtp-cna-qma-emt-ma?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN | $22-$26/hr | Dec 11 |
 | Fletcher Rehabilitation and Healthcare Center | [CMA Med Aide PRN 7pm - 11pm](https://nursingjobs.now/jobs/fletcher-rehabilitation-and-healthcare-center/cma-med-aide-prn-7pm-11pm?utm_source=github&utm_medium=per-diem-jobs-list) | Fletcher, NC |  | Dec 10 |
-| HMG Healthcare | [Certified Medication Aide (PRN)](https://nursingjobs.now/jobs/hmg-healthcare/certified-medication-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Baytown, TX and 4 more |  | Dec 10 |
 | Waterford Communities Assisted Living and Memory Care | [Medication Aide (CMA), PRN, All Shifts WW](https://nursingjobs.now/jobs/waterford-communities-assisted-living-and-memory-care/medication-aide-cma-prn-all-shifts-ww?utm_source=github&utm_medium=per-diem-jobs-list) | Lincoln, NE |  | Dec 10 |
 | Brookdale Senior Living | [Certified Medication Technician (Per Diem 7-3 and 11-7)](https://nursingjobs.now/jobs/brookdale-senior-living/certified-medication-technician-per-diem-7-3-and-11-7?utm_source=github&utm_medium=per-diem-jobs-list) | Florham Park, NJ |  | Dec 8 |
 | Brookdale Senior Living | [Medication Technician FT/PT/PRN/Weekends](https://nursingjobs.now/jobs/brookdale-senior-living/medication-technician-ft-pt-prn-weekends?utm_source=github&utm_medium=per-diem-jobs-list) | Goldsboro, NC |  | Dec 8 |
 | Citizens Memorial | [Registered Medication Technician](https://nursingjobs.now/jobs/citizens-memorial/registered-medication-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Bolivar, MO and 1 more |  | Dec 7 |
 | Wendell Foster | [Certified Medication Aide - PRN](https://nursingjobs.now/jobs/wendell-foster/certified-medication-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Owensboro, KY |  | Dec 7 |
-| Birmingham Green | [Medication Aide/CNA](https://nursingjobs.now/jobs/birmingham-green/medication-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Manassas, VA | $24.75-$28.01/hr | Dec 2 |
+| Birmingham Green | [Medication Aide/CNA](https://nursingjobs.now/jobs/birmingham-green/medication-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Manassas, VA | $28.01/hr | Dec 2 |
 | Cogir Management, USA | [Medication Technician-AL and MC PRN](https://nursingjobs.now/jobs/cogir-management-usa/medication-technician-al-and-mc-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fairfax, VA | $20-$25/hr | Dec 2 |
 | Sanford Health | [Lead Medication Assistant, Certified, Long Term Care, PRN, Days](https://nursingjobs.now/jobs/sanford-health/lead-medication-assistant-certified-long-term-care-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Collins, CO | $22.75-$33.00/hr | Dec 2 |
 | Cedarhurst | [PRN Qualified Medication Aide (QMA)](https://nursingjobs.now/jobs/cedarhurst/prn-qualified-medication-aide-qma?utm_source=github&utm_medium=per-diem-jobs-list) | Warsaw, IN | $20-$24/hr | Dec 1 |
 | Brookdale Senior Living | [Medication Technician PRN](https://nursingjobs.now/jobs/brookdale-senior-living/medication-technician-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sun City West, AZ and 1 more |  | Nov 30 |
 | Mt Tabor Health & Rehabilitation | [Certified Medication Aide (CMA)](https://nursingjobs.now/jobs/mt-tabor-health-and-rehabilitation/certified-medication-aide-cma?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR | $24-$29.26/hr | Nov 30 |
 | Silverado | [PRN Medication Technician (AM)](https://nursingjobs.now/jobs/silverado/prn-medication-technician-am?utm_source=github&utm_medium=per-diem-jobs-list) | Lee's Summit, Missouri | $24-$27/hr | Nov 30 |
-| Benchmark Senior Living | [Per Diem Med Tech/CMT](https://nursingjobs.now/jobs/benchmark-senior-living/per-diem-med-tech-cmt?utm_source=github&utm_medium=per-diem-jobs-list) | Middletown, RI |  | Nov 29 |
 | Silver Memories Health Care | [Qualified Medication Aide (QMA)](https://nursingjobs.now/jobs/silver-memories-health-care/qualified-medication-aide-qma?utm_source=github&utm_medium=per-diem-jobs-list) | Versailles, IN |  | Nov 28 |
 | Avera Health | [Medication Aide / AESS Temp Staffing / PRN](https://nursingjobs.now/jobs/avera-health/medication-aide-aess-temp-staffing-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Creighton, NE and 3 more | $21.00-$27.75/hr | Nov 23 |
 | Sanford Health | [CMA - Certified Medication Assistant - PRN Evenings](https://nursingjobs.now/jobs/sanford-health/cma-certified-medication-assistant-prn-evenings?utm_source=github&utm_medium=per-diem-jobs-list) | Albion, NE | $18.50-$28.00/hr | Nov 23 |
@@ -81,4 +80,3 @@ description: "69 open jobs whose title says Med aide, with the place and the pay
 | National Lutheran Communities & Services | [Certified Medication Aide, CMA (As Needed)](https://nursingjobs.now/jobs/national-lutheran-communities-and-services/certified-medication-aide-cma-as-needed?utm_source=github&utm_medium=per-diem-jobs-list) | Staunton, VA | $21.00-$25.75/hr | Nov 20 |
 | Integral Senior Living | [PRN Medication Technician - Burley, ID](https://nursingjobs.now/jobs/integral-senior-living/prn-medication-technician-burley-id?utm_source=github&utm_medium=per-diem-jobs-list) | Burley, ID | $16-$18/hr | Nov 19 |
 | Lucy Corr | [Registered Medication Aides (RMAs) & Certified Nursing Assistants (CNAs) Assisted Living / Flexi/PRN / All Shifts](https://nursingjobs.now/jobs/lucy-corr/registered-medication-aides-rmas-certified-nursing-assistants-cnas-assisted-living-flexi?utm_source=github&utm_medium=per-diem-jobs-list) | Chesterfield, VA | $22/hr | Nov 19 |
-| Integral Senior Living | [2-10 qmap PRN - Pueblo, CO](https://nursingjobs.now/jobs/integral-senior-living/2-10-qmap-prn-pueblo-co?utm_source=github&utm_medium=per-diem-jobs-list) | Pueblo, CO | $18.28-$20.58/hr | Nov 17 |

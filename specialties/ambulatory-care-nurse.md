@@ -1,13 +1,13 @@
 ---
 title: "Per Diem (PRN) Clinic RN Jobs (2027)"
-description: "62 open jobs whose title says Clinic RN, with the place and the pay each posting states. Updated every day."
+description: "60 open jobs whose title says Clinic RN, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Clinic RN Jobs (2027)
 
-**62 open jobs whose title names this work, in 31 states. Updated Jan 1, 2027.**
+**60 open jobs whose title names this work, in 31 states. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Clinic RN pay, state by state](https://nursingjobs.now/salaries/ambulatory-care-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -15,6 +15,7 @@ description: "62 open jobs whose title says Clinic RN, with the place and the pa
 |---|---|---|---|---|
 | Mercy | [Registered Nurse (RN) - Pain Management & Spine Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 22 |
 | Mercy | [Registered Nurse -Washington Pain Therapy Clinic- PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-washington-pain-therapy-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, MO |  | Dec 15 |
+| Mount Sinai Health System | [Per Diem Clinical Nurse-Greenwich Village Clinic Nursing-Mount Sinai Hospital-Days](https://nursingjobs.now/jobs/mount-sinai-health-system/per-diem-clinical-nurse-greenwich-village-clinic-nursing-mount-sinai-hospital-days?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY | $85.94/hr | Jan 1 |
 | Adventist Health | [RN - Outpatient Surgery (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-outpatient-surgery-per-diem-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Bakersfield, CA | $49.60-$73.64/hr | Dec 31 |
 | Morris Hospital | [Clinic Registered Nurse](https://nursingjobs.now/jobs/morris-hospital/clinic-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Morris, IL and 1 more | $30.86-$46.29/hr | Dec 31 |
 | NYU Langone Health | [Ambulatory Care Nurse (Per Diem), Brooklyn Heights, Multispeciality](https://nursingjobs.now/jobs/nyu-langone-health/ambulatory-care-nurse-per-diem-brooklyn-heights-multispeciality?utm_source=github&utm_medium=per-diem-jobs-list) | Brooklyn, NY | $70/hr | Dec 31 |
@@ -67,11 +68,8 @@ description: "62 open jobs whose title says Clinic RN, with the place and the pa
 | Covenant Health (New England) | [Outpatient RN](https://nursingjobs.now/jobs/covenant-health-new-england/outpatient-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Lewiston, ME |  | Dec 2 |
 | HealthPartners | [Registered Nurse, Pain Clinic (casual position)](https://nursingjobs.now/jobs/healthpartners/registered-nurse-pain-clinic-casual-position?utm_source=github&utm_medium=per-diem-jobs-list) | Bloomington, MN and 1 more | $46-$71.82/hr | Dec 1 |
 | Northfield Hospital & Clinics | [Registered Nurse (RN) - Women's Health Clinic - Casual](https://nursingjobs.now/jobs/northfield-hospital-and-clinics/registered-nurse-rn-women-s-health-clinic-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Northfield, MN | $41.06-$57.96/hr | Dec 1 |
-| Providence | [Clinic RN - PER DIEM Heart and Vascular Swedish Edmonds](https://nursingjobs.now/jobs/providence/clinic-rn-per-diem-heart-and-vascular-swedish-edmonds?utm_source=github&utm_medium=per-diem-jobs-list) | Edmonds, WA | $43.82-$68.03/hr | Nov 26 |
 | Sanford Health | [Registered Nurse - RN - Urogynecology Clinic - PRN](https://nursingjobs.now/jobs/sanford-health/registered-nurse-rn-urogynecology-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $29.50-$44.50/hr | Nov 25 |
 | Avera Health | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Clinic / PRN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | O'Neill, NE |  | Nov 24 |
 | Avera Health | [Registered Nurse (RN) / Spencer Clinic / PRN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-spencer-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Spencer, IA | $29.50-$44.25/hr | Nov 24 |
 | Beartooth Billings Clinic | [RN Clinic](https://nursingjobs.now/jobs/beartooth-billings-clinic/rn-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | Red Lodge, MT | $29.73-$35.67/hr | Nov 24 |
-| Kaiser Permanente | [Advanced Urgent Care RN (Per Diem Bellevue)](https://nursingjobs.now/jobs/kaiser-permanente/advanced-urgent-care-rn-per-diem-bellevue?utm_source=github&utm_medium=per-diem-jobs-list) | Bellevue, WA | $53.54-$97.80/hr | Nov 24 |
 | Stormont Vail Health | [Ambulatory Registered Nurse (Remote - Flint Hills) - RHC - PRN](https://nursingjobs.now/jobs/stormont-vail-health/ambulatory-registered-nurse-remote-flint-hills-rhc-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Manhattan, KS and 1 more |  | Nov 24 |
-| Bryan Health | [Staff RN - Outpatient Surgery](https://nursingjobs.now/jobs/bryan-health/staff-rn-outpatient-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | Lincoln, NE |  | Nov 18 |

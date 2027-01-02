@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Reno, NV (2027)"
-description: "15 open per diem and PRN jobs in Reno, Nevada, with the pay each posting states. Updated every day."
+description: "14 open per diem and PRN jobs in Reno, Nevada, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Reno, NV (2027)
 
-**15 open per diem and PRN jobs in Reno, NV, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Nevada, with filters](https://nursingjobs.now/prn-jobs/nevada?utm_source=github&utm_medium=per-diem-jobs-list).
+**14 open per diem and PRN jobs in Reno, NV, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Nevada, with filters](https://nursingjobs.now/prn-jobs/nevada?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Nevada](../states/nevada.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=NV&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -27,4 +27,3 @@ description: "15 open per diem and PRN jobs in Reno, Nevada, with the pay each p
 | Universal Health Services | [SENIOR ER TECH, Per Diem](https://nursingjobs.now/jobs/universal-health-services/senior-er-tech-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $21.15-$30.14/hr | Dec 11 |
 | Renown Health | [Home Health RN](https://nursingjobs.now/jobs/renown-health/home-health-rn?utm_source=github&utm_medium=per-diem-jobs-list) | $35.54-$51.76/hr | Dec 7 |
 | Renown Health | [Registered Nurse-Rehabilitation](https://nursingjobs.now/jobs/renown-health/registered-nurse-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | $37.19-$55.61/hr | Nov 30 |
-| Universal Health Services | [CNA, Float Pool, Per Diem](https://nursingjobs.now/jobs/universal-health-services/cna-float-pool-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $18.13-$27.20/hr | Nov 17 |

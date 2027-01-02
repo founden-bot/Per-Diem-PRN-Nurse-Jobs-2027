@@ -1,13 +1,13 @@
 ---
 title: "Per Diem (PRN) PACU Nurse Jobs (2027)"
-description: "56 open jobs whose title says PACU nurse, with the place and the pay each posting states. Updated every day."
+description: "57 open jobs whose title says PACU nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) PACU Nurse Jobs (2027)
 
-**56 open jobs whose title names this work, in 38 states. Updated Jan 1, 2027.**
+**57 open jobs whose title names this work, in 37 states. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [PACU nurse pay, state by state](https://nursingjobs.now/salaries/pacu-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -15,8 +15,9 @@ description: "56 open jobs whose title says PACU nurse, with the place and the p
 |---|---|---|---|---|
 | Mercy | [RN - Pre-OP/Post-OP - PRN - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-pre-op-post-op-prn-mercy-jefferson?utm_source=github&utm_medium=per-diem-jobs-list) | Festus, MO |  | Dec 28 |
 | Methodist Health System (Dallas) | [Registered Nurse - PACU - PRN Tier 2](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-pacu-prn-tier-2?utm_source=github&utm_medium=per-diem-jobs-list) | Dallas, Texas |  | Dec 28 |
-| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Gadsden, AL and 24 more |  | Jan 1 |
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Anchorage, AK and 26 more |  | Jan 2 |
 | TLC Nursing Associates | [Per Diem PACU Registered Nurse - New Orleans, LA](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-pacu-registered-nurse-new-orleans-la?utm_source=github&utm_medium=per-diem-jobs-list) | New Orleans, LA | $68/hr | Jan 1 |
+| Avita Health System | [RN - OP/PACU](https://nursingjobs.now/jobs/avita-health-system/rn-op-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Bucyrus, OH and 1 more |  | Dec 31 |
 | Endeavor Health | [Registered Nurse - PACU - Per Diem - Days](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-pacu-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Naperville, IL | $37.25-$57.74/hr | Dec 31 |
 | University of Arkansas for Medical Sciences | [RN PRN - One Day Surgery](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-prn-one-day-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | Little Rock, AR |  | Dec 31 |
 | WSi Healthcare Personnel | [PACU RNs Needed – Flexible PRN Shifts Available - Colorado Spgs, CO](https://nursingjobs.now/jobs/wsi-healthcare-personnel/pacu-rns-needed-flexible-prn-shifts-available-colorado-spgs-co?utm_source=github&utm_medium=per-diem-jobs-list) | Colorado Springs, CO | $48/hr | Dec 31 |

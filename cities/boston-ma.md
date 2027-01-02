@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Boston, MA (2027)"
-description: "31 open per diem and PRN jobs in Boston, Massachusetts, with the pay each posting states. Updated every day."
+description: "30 open per diem and PRN jobs in Boston, Massachusetts, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Boston, MA (2027)
 
-**31 open per diem and PRN jobs in Boston, MA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Massachusetts, with filters](https://nursingjobs.now/prn-jobs/massachusetts?utm_source=github&utm_medium=per-diem-jobs-list).
+**30 open per diem and PRN jobs in Boston, MA, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Massachusetts, with filters](https://nursingjobs.now/prn-jobs/massachusetts?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Massachusetts](../states/massachusetts.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -43,4 +43,3 @@ description: "31 open per diem and PRN jobs in Boston, Massachusetts, with the p
 | Chelsea Jewish Lifecare (Boston, MA) | [Resident Care Assistant (HHA/CNA)](https://nursingjobs.now/jobs/chelsea-jewish-lifecare-boston-ma/resident-care-assistant-hha-cna?utm_source=github&utm_medium=per-diem-jobs-list) | $18-$20/hr | Dec 3 |
 | Boston Children's Hospital | [Psych NP, Psych Consult Service for Emergency Medicine (Per Diem)](https://nursingjobs.now/jobs/boston-childrens-hospital/psych-np-psych-consult-service-for-emergency-medicine-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $60-$96.28/hr | Dec 2 |
 | Mass General Brigham | [Neonatal Nurse Practitioner NNP PNP Per Diem BWH](https://nursingjobs.now/jobs/mass-general-brigham/neonatal-nurse-practitioner-nnp-pnp-per-diem-bwh?utm_source=github&utm_medium=per-diem-jobs-list) | $50.70-$134.78/hr | Dec 2 |
-| Mass General Brigham | [Certified Registered Nurse Anesthetist, Per Diem MGH](https://nursingjobs.now/jobs/mass-general-brigham/certified-registered-nurse-anesthetist-per-diem-mgh?utm_source=github&utm_medium=per-diem-jobs-list) | $200.00/hr | Nov 23 |

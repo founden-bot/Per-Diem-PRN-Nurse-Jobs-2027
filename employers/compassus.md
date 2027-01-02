@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Compassus, with the pay each posting
 
 # Compassus: per diem and PRN jobs (2027)
 
-**14 open per diem and PRN jobs at Compassus, from its own job site. Updated Jan 1, 2027.** [Compassus on NursingJobs.Now](https://nursingjobs.now/employers/compassus?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**13 open per diem and PRN jobs at Compassus, from its own job site. Updated Jan 2, 2027.** [Compassus on NursingJobs.Now](https://nursingjobs.now/employers/compassus?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -26,4 +26,3 @@ description: "Open per diem and PRN jobs at Compassus, with the pay each posting
 | [Hospice Registered Nurse - PRN RN](https://nursingjobs.now/jobs/compassus/hospice-registered-nurse-prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Ankeny, IA and 3 more |  | Dec 10 |
 | [CNA, Hospice Aide - PRN](https://nursingjobs.now/jobs/compassus/cna-hospice-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Macon, MO and 2 more |  | Dec 2 |
 | [PRN RN - Home Health](https://nursingjobs.now/jobs/compassus/prn-rn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Portland, OR | $53.27-$74.30/hr | Nov 24 |
-| [Hospice Nurse Practitioner- PRN](https://nursingjobs.now/jobs/compassus/hospice-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Cushing, OK |  | Nov 17 |

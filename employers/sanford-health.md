@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Sanford Health, with the pay each po
 
 # Sanford Health: per diem and PRN jobs (2027)
 
-**61 open per diem and PRN jobs at Sanford Health, from its own job site. Updated Jan 1, 2027.** [Sanford Health on NursingJobs.Now](https://nursingjobs.now/employers/sanford-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**59 open per diem and PRN jobs at Sanford Health, from its own job site. Updated Jan 2, 2027.** [Sanford Health on NursingJobs.Now](https://nursingjobs.now/employers/sanford-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -37,7 +37,6 @@ description: "Open per diem and PRN jobs at Sanford Health, with the pay each po
 | [LPN - Licensed Practical Nurse - PRN - LTC](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-prn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Vermillion, SD | $24.75-$36.00/hr | Dec 21 |
 | [Patient Care Technician - Webster Medical Center - PRN](https://nursingjobs.now/jobs/sanford-health/patient-care-technician-webster-medical-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Webster, SD | $18.00-$24.00/hr | Dec 21 |
 | [RN - Registered Nurse - PRN - LTC](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-prn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Vermillion, SD | $33.00-$48.00/hr | Dec 21 |
-| [Nursing Assistant Inpatient - Med/Surg - PRN](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-inpatient-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Weston, WI | $18.00-$24.00/hr | Dec 18 |
 | [RN / Registered Nurse - PRN](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Prescott Valley, AZ and 9 more |  | Dec 18 |
 | [Resident Medication Aide - Dakota Gardens - PRN](https://nursingjobs.now/jobs/sanford-health/resident-medication-aide-dakota-gardens-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Vermillion, SD | $16.50-$25.50/hr | Dec 18 |
 | [CMA / Certified Medication Assistant - PRN](https://nursingjobs.now/jobs/sanford-health/cma-certified-medication-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Syracuse, NE and 1 more | $19-$28/hr | Dec 17 |
@@ -71,6 +70,5 @@ description: "Open per diem and PRN jobs at Sanford Health, with the pay each po
 | [Registered Nurse - RN - Urogynecology Clinic - PRN](https://nursingjobs.now/jobs/sanford-health/registered-nurse-rn-urogynecology-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $29.50-$44.50/hr | Nov 25 |
 | [Nursing Assistant - Canby Medical Center - PRN](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-canby-medical-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Canby, MN | $18.00-$24.00/hr | Nov 24 |
 | [CMA - Certified Medication Assistant - PRN Evenings](https://nursingjobs.now/jobs/sanford-health/cma-certified-medication-assistant-prn-evenings?utm_source=github&utm_medium=per-diem-jobs-list) | Albion, NE | $18.50-$28.00/hr | Nov 23 |
-| [LPN - Licensed Practical Nurse - PRN Nights](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Wamego, KS | $24.00-$36.00/hr | Nov 20 |
 | [LPN or Medical Assistant - Canton Clinic - PRN](https://nursingjobs.now/jobs/sanford-health/lpn-or-medical-assistant-canton-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Canton, SD | $19.00-$29.50/hr | Nov 20 |
 | [RN - PRN - Luther Manor](https://nursingjobs.now/jobs/sanford-health/rn-prn-luther-manor?utm_source=github&utm_medium=per-diem-jobs-list) | Sioux Falls, SD | $34.00-$48.00/hr | Nov 19 |

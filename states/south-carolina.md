@@ -1,26 +1,27 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in South Carolina (2027)"
-description: "267 open per diem and PRN jobs in South Carolina, at MUSC Health, Nursa, Spartanburg Regional Healthcare System and others, with the pay each posting states. Updated every day."
+description: "264 open per diem and PRN jobs in South Carolina, at MUSC Health, Nursa, Spartanburg Regional Healthcare System and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in South Carolina (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in South Carolina by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=SC&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Greenville](../cities/greenville-sc.md) (20), [Spartanburg](../cities/spartanburg-sc.md) (15), [Columbia](../cities/columbia-sc.md) (12), [Greer](../cities/greer-sc.md) (11), [Florence](../cities/florence-sc.md) (7), [Simpsonville](../cities/simpsonville-sc.md) (5)
+By city: [Greenville](../cities/greenville-sc.md) (22), [Spartanburg](../cities/spartanburg-sc.md) (15), [Columbia](../cities/columbia-sc.md) (13), [Greer](../cities/greer-sc.md) (11), [Florence](../cities/florence-sc.md) (7)
 
 ## RNs and LPNs
 
-**190 open in South Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $34.36 and $44.56, with $39.36 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/south-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
+**184 open in South Carolina. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $34.36 and $44.56, with $39.36 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/south-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Health Advocates Network | [RN - Corrections](https://nursingjobs.now/jobs/health-advocates-network/rn-corrections?utm_source=github&utm_medium=per-diem-jobs-list) | Turbeville, SC and 29 more |  | Jan 1 |
-| Presbyterian Communities of South Carolina | [Licensed Practical Nurse - PRN - 6pm to 6am](https://nursingjobs.now/jobs/presbyterian-communities-of-south-carolina/licensed-practical-nurse-prn-6pm-to-6am?utm_source=github&utm_medium=per-diem-jobs-list) | Summerville, SC |  | Dec 31 |
+| Health Advocates Network | [RN - Corrections](https://nursingjobs.now/jobs/health-advocates-network/rn-corrections?utm_source=github&utm_medium=per-diem-jobs-list) | Turbeville, SC and 31 more |  | Jan 2 |
+| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, SC and 71 more |  | Jan 2 |
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Hardeeville, SC and 26 more |  | Jan 2 |
 | Conway Medical Center | [Registered Nurse - Critical Care](https://nursingjobs.now/jobs/conway-medical-center/registered-nurse-critical-care?utm_source=github&utm_medium=per-diem-jobs-list) | Conway, SC |  | Dec 31 |
 | MUSC Health | [Licensed Practical Nurse PRN](https://nursingjobs.now/jobs/musc-health/licensed-practical-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | SC |  | Dec 31 |
 | MUSC Health | [Licensed Practical Nurse PRN - Horry County Det Ctr](https://nursingjobs.now/jobs/musc-health/licensed-practical-nurse-prn-horry-county-det-ctr?utm_source=github&utm_medium=per-diem-jobs-list) | SC |  | Dec 31 |
@@ -28,7 +29,7 @@ By city: [Greenville](../cities/greenville-sc.md) (20), [Spartanburg](../cities/
 | PACS Group | [RN- PRN](https://nursingjobs.now/jobs/pacs-group/rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Easley, SC and 10 more |  | Dec 31 |
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Hilton Head Island, SC and 137 more |  | Dec 30 |
 | Innovative Renal Care | [Registered Nurse](https://nursingjobs.now/jobs/innovative-renal-care/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Sumter, SC and 36 more |  | Dec 30 |
-| Concentric Healthcare Solutions | [Medical-Surgical Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/medical-surgical-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, SC and 3 more |  | Dec 30 |
+| Concentric Healthcare Solutions | [Medical-Surgical Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/medical-surgical-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, SC and 4 more |  | Dec 30 |
 | Spartanburg Regional Healthcare System | [Registered Nurse (RN)- PRN Tier 2](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-prn-tier-2?utm_source=github&utm_medium=per-diem-jobs-list) | Spartanburg, SC |  | Dec 30 |
 | Spartanburg Regional Healthcare System | [Registered Nurse (RN)- PRN Tier 2- Hospice House](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-prn-tier-2-hospice-house?utm_source=github&utm_medium=per-diem-jobs-list) | Spartanburg, SC |  | Dec 30 |
 | MUSC Health | [Registered Nurse II- Medsurg - NE PRN](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-medsurg-ne-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, SC |  | Dec 30 |
@@ -98,14 +99,14 @@ By city: [Greenville](../cities/greenville-sc.md) (20), [Spartanburg](../cities/
 | Roper St. Francis Healthcare | [Registered Nurse (RN) - Cardiac Progressive Care Unit (PCU) - Berkeley Hospital - PRN](https://nursingjobs.now/jobs/roper-st-francis-healthcare/registered-nurse-rn-cardiac-progressive-care-unit-pcu-berkeley-hospital-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Summerville, SC |  | Dec 15 |
 | Interim HealthCare - North Charleston, SC | [PRN Hospice RN On-Call](https://nursingjobs.now/jobs/interim-healthcare-north-charleston-sc/prn-hospice-rn-on-call?utm_source=github&utm_medium=per-diem-jobs-list) | Walterboro, SC | $45/hr | Dec 14 |
 | Compassus | [Registered Nurse Home Health - PRN](https://nursingjobs.now/jobs/compassus/registered-nurse-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Simpsonville, SC and 3 more |  | Dec 14 |
-| Interim HealthCare - North Charleston, SC | [PRN Hospice RN Case Manager](https://nursingjobs.now/jobs/interim-healthcare-north-charleston-sc/prn-hospice-rn-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Walterboro, SC | $45/hr | Dec 14 |
 
 ## Nursing assistants and technicians
 
-**65 open in South Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.86 and $25.05, with $22.24 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/south-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
+**68 open in South Carolina. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.20 and $24.46, with $22.40 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/south-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Presbyterian Communities of South Carolina | [Certified Nursing Assistant PRN As Needed Weekly Pay](https://nursingjobs.now/jobs/presbyterian-communities-of-south-carolina/certified-nursing-assistant-prn-as-needed-weekly-pay?utm_source=github&utm_medium=per-diem-jobs-list) | West Columbia, SC |  | Jan 1 |
 | Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Lexington, SC and 33 more |  | Dec 31 |
 | Bon Secours | [Clinical Nursing Student - St. Francis Downtown - PRN](https://nursingjobs.now/jobs/bon-secours/clinical-nursing-student-st-francis-downtown-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, SC |  | Dec 31 |
 | MUSC Health | [Patient Transporter-PRN- Days-Kershaw](https://nursingjobs.now/jobs/musc-health/patient-transporter-prn-days-kershaw?utm_source=github&utm_medium=per-diem-jobs-list) | Camden, SC |  | Dec 31 |
@@ -115,8 +116,9 @@ By city: [Greenville](../cities/greenville-sc.md) (20), [Spartanburg](../cities/
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $21.20 per hour - Greer, SC](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-21-20-per-hour-greer?utm_source=github&utm_medium=per-diem-jobs-list) | Greer, SC | $21.20/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $22.24 per hour - Greenville, SC](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-22-24-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, SC | $22.24/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $22.40 per hour - Greenville, SC](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-22-40-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, SC | $22.40/hr | Dec 30 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $22.70 per hour - Greenville, SC](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-22-70-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, SC | $22.70/hr | Dec 30 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $23.00 per hour - Greenville, SC](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-23-00-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, SC | $23/hr | Dec 30 |
 | PruittHealth | [Certified Nursing Assistant](https://nursingjobs.now/jobs/pruitthealth/certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, SC and 64 more |  | Dec 30 |
-| Saber Health Group | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/saber-health-group/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, SC and 193 more |  | Dec 30 |
 | Spartanburg Regional Healthcare System | [Patient Care Associate (PCA)-5 West (Duplicate)](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/patient-care-associate-pca-5-west-duplicate?utm_source=github&utm_medium=per-diem-jobs-list) | Spartanburg, SC |  | Dec 29 |
 | McLeod Health | [Emergency Department Tech, PRN, Clarendon](https://nursingjobs.now/jobs/mcleod-health/emergency-department-tech-prn-clarendon?utm_source=github&utm_medium=per-diem-jobs-list) | Manning, SC |  | Dec 29 |
 | MUSC Health | [Certified Nurse Assistant (CNA) MUSC Mullins Nursing Center PRN](https://nursingjobs.now/jobs/musc-health/certified-nurse-assistant-cna-musc-mullins-nursing-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mullins, SC |  | Dec 29 |
@@ -124,13 +126,12 @@ By city: [Greenville](../cities/greenville-sc.md) (20), [Spartanburg](../cities/
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $24.46 per hour - Simpsonville, SC](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-24-46-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Simpsonville, SC | $24.46/hr | Dec 29 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $25.64 per hour - Greer, SC](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-25-64-per-hour-greer?utm_source=github&utm_medium=per-diem-jobs-list) | Greer, SC | $25.64/hr | Dec 29 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $27.25 per hour - Greenville, SC](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-27-25-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, SC | $27.25/hr | Dec 29 |
-| PACS Group | [CNA PRN](https://nursingjobs.now/jobs/pacs-group/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Easley, SC and 17 more |  | Dec 29 |
+| PACS Group | [CNA PRN](https://nursingjobs.now/jobs/pacs-group/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Easley, SC and 16 more |  | Dec 29 |
 | Spartanburg Regional Healthcare System | [Dispatcher-Central Patient Transport](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/dispatcher-central-patient-transport?utm_source=github&utm_medium=per-diem-jobs-list) | Spartanburg, SC |  | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $25.64 per hour - Simpsonville, SC](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-25-64-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Simpsonville, SC | $25.64/hr | Dec 27 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $26.21 per hour - Simpsonville, SC](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-26-21-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Simpsonville, SC | $26.21/hr | Dec 27 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Acute Care $27.69 per hour - Simpsonville, SC](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-acute-care-27-69-per-hour?utm_source=github&utm_medium=per-diem-jobs-list) | Simpsonville, SC | $27.69/hr | Dec 27 |
 | Roper St. Francis Healthcare | [Patient Care Technician (PCT) - Cardiothoracic And Vascular Intermediate Care - Roper Hospital](https://nursingjobs.now/jobs/roper-st-francis-healthcare/patient-care-technician-pct-cardiothoracic-and-vascular-intermediate-care-roper-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Charleston, SC |  | Dec 27 |
 | McLeod Health | [Nurse Extern - Intermediate Intensive Care Unit (INCU) - PRN](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-intermediate-intensive-care-unit-incu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, SC |  | Dec 23 |
+| Saber Health Group | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/saber-health-group/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, SC and 193 more |  | Dec 23 |
 | MUSC Health | [Emergency Room Tech MUSC Florence Emergency and Urgent Care - PRN](https://nursingjobs.now/jobs/musc-health/emergency-room-tech-musc-florence-emergency-and-urgent-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | SC |  | Dec 23 |
 | MUSC Health | [Emergency Room Tech MUSC Florence Freestanding Emergency Room - PRN](https://nursingjobs.now/jobs/musc-health/emergency-room-tech-musc-florence-freestanding-emergency-room-prn?utm_source=github&utm_medium=per-diem-jobs-list) | SC |  | Dec 23 |
 | MUSC Health | [Nurse Assistant MUSC Florence Medical Unit - PRN](https://nursingjobs.now/jobs/musc-health/nurse-assistant-musc-florence-medical-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, SC |  | Dec 23 |
@@ -153,7 +154,7 @@ By city: [Greenville](../cities/greenville-sc.md) (20), [Spartanburg](../cities/
 
 ## Nurse practitioners, PAs and CRNAs
 
-**12 open in South Carolina. Updated Jan 1, 2027.** The 12 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/south-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
+**12 open in South Carolina. Updated Jan 2, 2027.** The 12 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/south-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

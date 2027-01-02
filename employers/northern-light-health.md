@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Northern Light Health, with the pay 
 
 # Northern Light Health: per diem and PRN jobs (2027)
 
-**17 open per diem and PRN jobs at Northern Light Health, from its own job site. Updated Jan 1, 2027.** [Northern Light Health on NursingJobs.Now](https://nursingjobs.now/employers/northern-light-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**17 open per diem and PRN jobs at Northern Light Health, from its own job site. Updated Jan 2, 2027.** [Northern Light Health on NursingJobs.Now](https://nursingjobs.now/employers/northern-light-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 

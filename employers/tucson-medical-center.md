@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Tucson Medical Center, with the pay 
 
 # Tucson Medical Center: per diem and PRN jobs (2027)
 
-**10 open per diem and PRN jobs at Tucson Medical Center, from its own job site. Updated Jan 1, 2027.** [Tucson Medical Center on NursingJobs.Now](https://nursingjobs.now/employers/tucson-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**10 open per diem and PRN jobs at Tucson Medical Center, from its own job site. Updated Jan 2, 2027.** [Tucson Medical Center on NursingJobs.Now](https://nursingjobs.now/employers/tucson-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 

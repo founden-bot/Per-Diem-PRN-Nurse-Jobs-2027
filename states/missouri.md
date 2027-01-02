@@ -7,15 +7,15 @@ description: "214 open per diem and PRN jobs in Missouri, at Mercy, Nursa, MU He
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Missouri by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MO&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/independence-mo.md) (12), [Springfield](../cities/springfield-mo.md) (11), [Kansas City](../cities/kansas-city-mo.md) (10), [Columbia](../cities/columbia-mo.md) (6), [Bolivar](../cities/bolivar-mo.md) (5)
+By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/independence-mo.md) (13), [Springfield](../cities/springfield-mo.md) (11), [Kansas City](../cities/kansas-city-mo.md) (10), [Columbia](../cities/columbia-mo.md) (6), [Bolivar](../cities/bolivar-mo.md) (5)
 
 ## RNs and LPNs
 
-**159 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $36.40 and $44.17, with $40.14 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
+**159 open in Missouri. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $36.40 and $44.17, with $40.14 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -34,8 +34,9 @@ By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/in
 | Mercy | [Registered Nurse (PRN)](https://nursingjobs.now/jobs/mercy/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Joplin, MO |  | Nov 24 |
 | Mercy | [RN - Cardiac Rehab - PRN - Days](https://nursingjobs.now/jobs/mercy/rn-cardiac-rehab-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Washington, MO |  | Nov 23 |
 | Mercy | [Registered Nurse - PRN ER Aurora](https://nursingjobs.now/jobs/mercy/registered-nurse-prn-er-aurora?utm_source=github&utm_medium=per-diem-jobs-list) | Aurora, MO |  | Nov 20 |
-| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 34 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 44 more |  | Jan 1 |
+| Health Advocates Network | [RN - Dialysis](https://nursingjobs.now/jobs/health-advocates-network/rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 7 more |  | Jan 2 |
+| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 29 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 43 more |  | Jan 1 |
 | MU Health Care | [RN, Utilization Management Analyst - PRN](https://nursingjobs.now/jobs/mu-health-care/rn-utilization-management-analyst-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Columbia, MO | $36.11/hr | Dec 31 |
 | Luminary Hospice | [PRN Registered Nurse Case Manager](https://nursingjobs.now/jobs/luminary-hospice/prn-registered-nurse-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO and 9 more |  | Dec 31 |
 | Favorite Healthcare Staffing | [Licensed Practical Nurse - Lees Summit, MO](https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-lees-summit-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Lee's Summit, MO | $25-$27/hr | Dec 31 |
@@ -98,11 +99,10 @@ By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/in
 | Medcor | [LPN or Paramedic (PRN)](https://nursingjobs.now/jobs/medcor/lpn-or-paramedic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, MO |  | Dec 17 |
 | Mia Aesthetics Services | [Registered Nurse - PRN](https://nursingjobs.now/jobs/mia-aesthetics-services/registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 2 more |  | Dec 17 |
 | Citizens Memorial | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/citizens-memorial/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Stockton, MO and 2 more |  | Dec 17 |
-| Crown Care Center | [PRN LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/crown-care-center/prn-lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Harrisonville, MO |  | Dec 17 |
 
 ## Nursing assistants and technicians
 
-**41 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.80 and $21.43, with $20.76 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
+**42 open in Missouri. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $18.94 and $22.03, with $20.88 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -111,10 +111,11 @@ By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/in
 | Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 33 more |  | Dec 31 |
 | LifePoint Health | [Nurse Technician](https://nursingjobs.now/jobs/lifepoint-health/nurse-technician?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 11 more |  | Dec 30 |
 | StoneBridge Senior Living | [Certified Medication Technician-PRN](https://nursingjobs.now/jobs/stonebridge-senior-living/certified-medication-technician-prn?utm_source=github&utm_medium=per-diem-jobs-list) | De Soto, MO |  | Dec 30 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $24.62 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-24-62-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Independence, MO | $24.62/hr | Dec 30 |
 | StoneBridge Senior Living | [Certified Medication Technician- PT/PRN](https://nursingjobs.now/jobs/stonebridge-senior-living/certified-medication-technician-pt-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jefferson City, MO |  | Dec 29 |
 | Citizens Memorial | [Transporter](https://nursingjobs.now/jobs/citizens-memorial/transporter?utm_source=github&utm_medium=per-diem-jobs-list) | Bolivar, MO |  | Dec 29 |
 | Saint Francis Healthcare System | [Nurse Assistant - Float Pool, PRN](https://nursingjobs.now/jobs/saint-francis-healthcare-system/nurse-assistant-float-pool-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Cape Girardeau, MO |  | Dec 29 |
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=per-diem-jobs-list) | Humansville, MO and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=per-diem-jobs-list) | Humansville, MO and 18 more |  | Dec 28 |
 | Mercy | [Nurse Technician - CVPCU, PRN](https://nursingjobs.now/jobs/mercy/nurse-technician-cvpcu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO |  | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $21.60 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-21-60-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Independence, MO | $21.60/hr | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $23.33 per hour - Independence, MO](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-23-33-per-hour-independence-mo?utm_source=github&utm_medium=per-diem-jobs-list) | Independence, MO | $23.33/hr | Dec 28 |
@@ -150,7 +151,7 @@ By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/in
 
 ## Nurse practitioners, PAs and CRNAs
 
-**14 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $62.51 and $64.22, with $63.84 in the middle. The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
+**13 open in Missouri. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $61.76 and $64.32, with $64.13 in the middle. The 13 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -167,5 +168,4 @@ By city: [St. Louis](../cities/st-louis-mo.md) (25), [Independence](../cities/in
 | Marathon Health | [PRN Nurse Practitioner](https://nursingjobs.now/jobs/marathon-health/prn-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 31 more | $52-$77/hr | Dec 11 |
 | VITAS Healthcare | [Nurse Practitioner (PRN)](https://nursingjobs.now/jobs/vitas-healthcare/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO and 1 more |  | Dec 4 |
 | Saint Luke's Health System | [Hospitalist Advanced Practice Provider PRN at Wright Memorial and Hedrick Medical Centers](https://nursingjobs.now/jobs/saint-lukes-health-system/hospitalist-advanced-practice-provider-prn-at-wright-memorial-and-hedrick-medical-centers?utm_source=github&utm_medium=per-diem-jobs-list) | Trenton, MO |  | Dec 3 |
-| BJC HealthCare | [Advanced Practice Provider - Emergency Medicine (PRN)](https://nursingjobs.now/jobs/bjc-healthcare/advanced-practice-provider-emergency-medicine-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Louis, MO | $50.66-$76.44/hr | Nov 18 |
 

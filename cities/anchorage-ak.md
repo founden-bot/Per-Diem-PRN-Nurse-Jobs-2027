@@ -5,15 +5,15 @@ description: "10 open per diem and PRN jobs in Anchorage, Alaska, with the pay e
 
 # Per Diem and PRN Nurse Jobs in Anchorage, AK (2027)
 
-**10 open per diem and PRN jobs in Anchorage, AK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Alaska, with filters](https://nursingjobs.now/prn-jobs/alaska?utm_source=github&utm_medium=per-diem-jobs-list).
+**10 open per diem and PRN jobs in Anchorage, AK, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Alaska, with filters](https://nursingjobs.now/prn-jobs/alaska?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Alaska](../states/alaska.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=AK&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 1 |
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 2 |
 | Acadia Healthcare | [LPN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | Alaska Native Tribal Health Consortium | [Registered Nurse - Labor & Delivery - PRN](https://nursingjobs.now/jobs/alaska-native-tribal-health-consortium/registered-nurse-labor-delivery-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 22 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $38.40 per hour - Anchorage, AK](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-38-40-per-hour-anchorage-ak?utm_source=github&utm_medium=per-diem-jobs-list) | $38.40/hr | Dec 22 |

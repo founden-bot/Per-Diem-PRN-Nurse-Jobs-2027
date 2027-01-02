@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at University of Maryland Medical Syste
 
 # University of Maryland Medical System: per diem and PRN jobs (2027)
 
-**18 open per diem and PRN jobs at University of Maryland Medical System, from its own job site. Updated Jan 1, 2027.** [University of Maryland Medical System on NursingJobs.Now](https://nursingjobs.now/employers/university-of-maryland-medical-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**19 open per diem and PRN jobs at University of Maryland Medical System, from its own job site. Updated Jan 2, 2027.** [University of Maryland Medical System on NursingJobs.Now](https://nursingjobs.now/employers/university-of-maryland-medical-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Local Travel RN, UMMS Staffing Center (PRN and Long-Term Assignments)](https://nursingjobs.now/jobs/university-of-maryland-medical-system/local-travel-rn-umms-staffing-center-prn-and-long-term-assignments?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD | $55/hr | Dec 1 |
 | [Clinical Nurse (RN), Cardiac Surgery ICU - UMMS Staffing Center - Short Term Assignment](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-rn-cardiac-surgery-icu-umms-staffing-center-short-term-assignment?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD |  | Dec 30 |
 | [Clinical Nurse (RN), ICU - UMMS Staffing Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-rn-icu-umms-staffing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Baltimore, MD |  | Dec 30 |
 | [Clinical Nurse II (RN), ED - UMMS Staffing Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-rn-ed-umms-staffing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Glen Burnie, MD and 1 more |  | Dec 30 |

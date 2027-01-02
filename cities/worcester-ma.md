@@ -5,9 +5,9 @@ description: "12 open per diem and PRN jobs in Worcester, Massachusetts, with th
 
 # Per Diem and PRN Nurse Jobs in Worcester, MA (2027)
 
-**12 open per diem and PRN jobs in Worcester, MA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Massachusetts, with filters](https://nursingjobs.now/prn-jobs/massachusetts?utm_source=github&utm_medium=per-diem-jobs-list).
+**12 open per diem and PRN jobs in Worcester, MA, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Massachusetts, with filters](https://nursingjobs.now/prn-jobs/massachusetts?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Massachusetts](../states/massachusetts.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 

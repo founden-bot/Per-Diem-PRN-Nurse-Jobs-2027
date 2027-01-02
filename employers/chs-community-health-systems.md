@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at CHS (Community Health Systems), with
 
 # CHS (Community Health Systems): per diem and PRN jobs (2027)
 
-**55 open per diem and PRN jobs at CHS (Community Health Systems), from its own job site. Updated Jan 1, 2027.** [CHS (Community Health Systems) on NursingJobs.Now](https://nursingjobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**56 open per diem and PRN jobs at CHS (Community Health Systems), from its own job site. Updated Jan 2, 2027.** [CHS (Community Health Systems) on NursingJobs.Now](https://nursingjobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Patient Care Tech - Med/Surg - PRN](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-tech-med-surg-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN |  | Jan 1 |
 | [Patient Care Technician - Med/Surg - PRN Nights](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-med-surg-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Wayne, IN |  | Dec 31 |
 | [Patient Care Technician MedSurg Days PRN](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-medsurg-days-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM |  | Dec 31 |
 | [Patient Care Technician Ortho PRN](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-ortho-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gadsden, AL |  | Dec 31 |

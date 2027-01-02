@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at St. Elizabeth Healthcare, with the p
 
 # St. Elizabeth Healthcare: per diem and PRN jobs (2027)
 
-**6 open per diem and PRN jobs at St. Elizabeth Healthcare, from its own job site. Updated Jan 1, 2027.** [St. Elizabeth Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/st-elizabeth-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**6 open per diem and PRN jobs at St. Elizabeth Healthcare, from its own job site. Updated Jan 2, 2027.** [St. Elizabeth Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/st-elizabeth-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 

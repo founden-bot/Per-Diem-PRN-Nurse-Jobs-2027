@@ -5,9 +5,9 @@ description: "35 open jobs whose title says Nurse supervisor, with the place and
 
 # Per Diem (PRN) Nurse Supervisor Jobs (2027)
 
-**35 open jobs whose title names this work, in 21 states and Washington, DC. Updated Jan 1, 2027.**
+**35 open jobs whose title names this work, in 21 states and Washington, DC. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Nurse supervisor pay, state by state](https://nursingjobs.now/salaries/nurse-supervisor?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -20,6 +20,7 @@ description: "35 open jobs whose title says Nurse supervisor, with the place and
 | Civita Care Center at West River | [RN Supervisor: Per Diem](https://nursingjobs.now/jobs/civita-care-center-at-west-river/rn-supervisor-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Milford, CT | $50-$55/hr | Dec 29 |
 | Mass General Brigham | [Per Diem RN Supervisor](https://nursingjobs.now/jobs/mass-general-brigham/per-diem-rn-supervisor?utm_source=github&utm_medium=per-diem-jobs-list) | Cambridge, MA | $56.94-$82.81/hr | Dec 29 |
 | Beth Israel Lahey Health | [Clinical Supervisor RN - Per Diem](https://nursingjobs.now/jobs/beth-israel-lahey-health/clinical-supervisor-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Winchester, MA | $38.19-$95.63/hr | Dec 28 |
+| Complete Care at Clark | [Weekend RN Supervisor](https://nursingjobs.now/jobs/complete-care-at-clark/weekend-rn-supervisor?utm_source=github&utm_medium=per-diem-jobs-list) | Clark Township, NJ | $47-$50/hr | Dec 27 |
 | SYNERGY HomeCare (Charlotte, NC) | [PRN RN Service Supervisor](https://nursingjobs.now/jobs/synergy-homecare-charlotte-nc/prn-rn-service-supervisor?utm_source=github&utm_medium=per-diem-jobs-list) | Charlotte, NC | $38-$43/hr | Dec 27 |
 | The Grand Rehabilitation and Nursing at Mohawk Valley | [RN Supervisor](https://nursingjobs.now/jobs/the-grand-rehabilitation-and-nursing-at-mohawk-valley/rn-supervisor?utm_source=github&utm_medium=per-diem-jobs-list) | Ilion, NY | $48-$53/hr | Dec 27 |
 | Wachusett Healthcare | [RN Supervisor PT or Per Diem New Increased Pay Rates](https://nursingjobs.now/jobs/wachusett-healthcare/rn-supervisor-pt-or-per-diem-new-increased-pay-rates?utm_source=github&utm_medium=per-diem-jobs-list) | Plainfield, CT |  | Dec 27 |
@@ -32,7 +33,6 @@ description: "35 open jobs whose title says Nurse supervisor, with the place and
 | Brown University Health | [Per Diem Nursing Supervisor - Newport, RI](https://nursingjobs.now/jobs/brown-university-health/per-diem-nursing-supervisor-newport-ri?utm_source=github&utm_medium=per-diem-jobs-list) | Newport, RI | $43.43-$86.87/hr | Dec 18 |
 | Ballad Health | [RN - Nursing House Supervisor](https://nursingjobs.now/jobs/ballad-health/rn-nursing-house-supervisor?utm_source=github&utm_medium=per-diem-jobs-list) | Lebanon, VA and 2 more |  | Dec 17 |
 | Marshall Health Network | [Patient Care Supervisor-Registered Nurse PRN](https://nursingjobs.now/jobs/marshall-health-network/patient-care-supervisor-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Point Pleasant, WV |  | Dec 17 |
-| TaraVista Behavioral Health | [Nursing Supervisor, Per diem](https://nursingjobs.now/jobs/taravista-behavioral-health/nursing-supervisor-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Devens, MA | $50.43-$62.68/hr | Dec 17 |
 | Beacon Health System | [House Supervisor RN, ALG Nsg Admin, PRN Evenings](https://nursingjobs.now/jobs/beacon-health-system/house-supervisor-rn-alg-nsg-admin-prn-evenings?utm_source=github&utm_medium=per-diem-jobs-list) | Allegan, MI |  | Dec 16 |
 | CHS (Community Health Systems) | [Registered Nurse House Supervisor PRN Nights](https://nursingjobs.now/jobs/chs-community-health-systems/registered-nurse-house-supervisor-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Flowood, MS |  | Dec 15 |
 | Adventist Health | [RN, House Supervisor (AHCG) Per Diem, Variable](https://nursingjobs.now/jobs/adventist-health/rn-house-supervisor-ahcg-per-diem-variable?utm_source=github&utm_medium=per-diem-jobs-list) | The Dalles, OR | $55.77-$83.59/hr | Dec 14 |

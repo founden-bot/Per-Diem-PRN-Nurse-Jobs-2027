@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at HMG Healthcare, with the pay each po
 
 # HMG Healthcare: per diem and PRN jobs (2027)
 
-**6 open per diem and PRN jobs at HMG Healthcare, from its own job site. Updated Jan 1, 2027.** [HMG Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/hmg-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**5 open per diem and PRN jobs at HMG Healthcare, from its own job site. Updated Jan 2, 2027.** [HMG Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/hmg-healthcare?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -18,4 +18,3 @@ description: "Open per diem and PRN jobs at HMG Healthcare, with the pay each po
 | [CNA/Certified Nurse Aide (PRN)](https://nursingjobs.now/jobs/hmg-healthcare/cna-certified-nurse-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rockport, TX |  | Dec 16 |
 | [Certified Medication Aide (CMA) (PRN)](https://nursingjobs.now/jobs/hmg-healthcare/certified-medication-aide-cma-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Rockport, TX and 1 more |  | Dec 16 |
 | [CNA/Certified Nursing Assistant (PRN)](https://nursingjobs.now/jobs/hmg-healthcare/cna-certified-nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Worth, TX |  | Dec 14 |
-| [Certified Medication Aide (PRN)](https://nursingjobs.now/jobs/hmg-healthcare/certified-medication-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Baytown, TX and 4 more |  | Dec 10 |

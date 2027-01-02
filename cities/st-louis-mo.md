@@ -5,9 +5,9 @@ description: "25 open per diem and PRN jobs in St. Louis, Missouri, with the pay
 
 # Per Diem and PRN Nurse Jobs in St. Louis, MO (2027)
 
-**25 open per diem and PRN jobs in St. Louis, MO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
+**25 open per diem and PRN jobs in St. Louis, MO, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/prn-jobs/missouri?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Missouri](../states/missouri.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MO&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -18,6 +18,7 @@ description: "25 open per diem and PRN jobs in St. Louis, Missouri, with the pay
 | Mercy | [Registered Nurse (RN) - Wound Care Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-wound-care-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 16 |
 | Mercy | [LPN, Ortho, PRN](https://nursingjobs.now/jobs/mercy/lpn-ortho-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 2 |
 | Mercy | [RN- Cardiac Tele- PRN](https://nursingjobs.now/jobs/mercy/rn-cardiac-tele-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 1 |
+| Health Advocates Network | [RN - Dialysis](https://nursingjobs.now/jobs/health-advocates-network/rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 2 |
 | Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 1 |
 | Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 1 |
 | Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 31 |
@@ -37,4 +38,3 @@ description: "25 open per diem and PRN jobs in St. Louis, Missouri, with the pay
 | AccentCare | [Certified Nursing Assistant / CNA, Hospice (PRN)](https://nursingjobs.now/jobs/accentcare/certified-nursing-assistant-cna-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $19.00-$23.00/hr | Dec 9 |
 | VITAS Healthcare | [Nurse Practitioner (PRN)](https://nursingjobs.now/jobs/vitas-healthcare/nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 4 |
 | Mercy | [Patient Care Technician-PCT. PRN/Nights](https://nursingjobs.now/jobs/mercy/patient-care-technician-pct-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 3 |
-| BJC HealthCare | [Advanced Practice Provider - Emergency Medicine (PRN)](https://nursingjobs.now/jobs/bjc-healthcare/advanced-practice-provider-emergency-medicine-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $50.66-$76.44/hr | Nov 18 |

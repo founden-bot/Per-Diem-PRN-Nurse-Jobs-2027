@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at GoHealth Urgent Care, with the pay e
 
 # GoHealth Urgent Care: per diem and PRN jobs (2027)
 
-**5 open per diem and PRN jobs at GoHealth Urgent Care, from its own job site. Updated Jan 1, 2027.** [GoHealth Urgent Care on NursingJobs.Now](https://nursingjobs.now/employers/gohealth-urgent-care?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**5 open per diem and PRN jobs at GoHealth Urgent Care, from its own job site. Updated Jan 2, 2027.** [GoHealth Urgent Care on NursingJobs.Now](https://nursingjobs.now/employers/gohealth-urgent-care?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 

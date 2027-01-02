@@ -1,28 +1,27 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Alabama (2027)"
-description: "97 open per diem and PRN jobs in Alabama, at Baptist Health Montgomery, UAB Medicine, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
+description: "93 open per diem and PRN jobs in Alabama, at Baptist Health Montgomery, UAB Medicine, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Alabama (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Alabama by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=AL&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Birmingham](../cities/birmingham-al.md) (23), [Montgomery](../cities/montgomery-al.md) (15), [Florence](../cities/florence-al.md) (10)
+By city: [Birmingham](../cities/birmingham-al.md) (23), [Montgomery](../cities/montgomery-al.md) (14), [Florence](../cities/florence-al.md) (10)
 
 ## RNs and LPNs
 
-**77 open in Alabama. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $34.14 and $40.67, with $38.27 in the middle. The 71 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alabama?utm_source=github&utm_medium=per-diem-jobs-list).
+**73 open in Alabama. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $32.07 and $38.85, with $38.27 in the middle. The 69 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alabama?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, AL and 35 more |  | Jan 1 |
-| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Gadsden, AL and 24 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Dothan, AL and 34 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, AL and 44 more |  | Jan 1 |
+| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, AL and 38 more |  | Jan 2 |
+| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Dothan, AL and 29 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, AL and 43 more |  | Jan 1 |
 | LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, AL and 28 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Muscle Shoals, AL and 37 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) - Dialysis](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, AL and 2 more |  | Dec 31 |
@@ -89,11 +88,10 @@ By city: [Birmingham](../cities/birmingham-al.md) (23), [Montgomery](../cities/m
 | UAB Medicine | [RN - Registered Nurse - Clinical Research Unit - Flexi/PRN (885)](https://nursingjobs.now/jobs/uab-medicine/rn-registered-nurse-clinical-research-unit-flexi-prn-885?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL | $29.44-$47.10/hr | Dec 2 |
 | Alabama Oncology | [PRN Registered Nurse - Alabama Oncology - St. Vincent's Birmingham Clinic](https://nursingjobs.now/jobs/alabama-oncology/prn-registered-nurse-alabama-oncology-st-vincent-s-birmingham-clinic?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL |  | Nov 19 |
 | Alabama Oncology | [PRN Registered Nurse - multiple locations](https://nursingjobs.now/jobs/alabama-oncology/prn-registered-nurse-multiple-locations?utm_source=github&utm_medium=per-diem-jobs-list) | Birmingham, AL |  | Nov 19 |
-| Baptist Health Montgomery | [LDR PRN RN 7a](https://nursingjobs.now/jobs/baptist-health-montgomery/ldr-prn-rn-7a?utm_source=github&utm_medium=per-diem-jobs-list) | Montgomery, AL |  | Nov 18 |
 
 ## Nursing assistants and technicians
 
-**16 open in Alabama. Updated Jan 1, 2027.** The 16 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alabama?utm_source=github&utm_medium=per-diem-jobs-list).
+**16 open in Alabama. Updated Jan 2, 2027.** The 16 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alabama?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -116,7 +114,7 @@ By city: [Birmingham](../cities/birmingham-al.md) (23), [Montgomery](../cities/m
 
 ## Nurse practitioners, PAs and CRNAs
 
-**4 open in Alabama. Updated Jan 1, 2027.** The 4 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alabama?utm_source=github&utm_medium=per-diem-jobs-list).
+**4 open in Alabama. Updated Jan 2, 2027.** The 4 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/alabama?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

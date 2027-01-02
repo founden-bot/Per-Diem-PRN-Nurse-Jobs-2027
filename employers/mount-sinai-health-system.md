@@ -5,14 +5,15 @@ description: "Open per diem and PRN jobs at Mount Sinai Health System, with the 
 
 # Mount Sinai Health System: per diem and PRN jobs (2027)
 
-**7 open per diem and PRN jobs at Mount Sinai Health System, from its own job site. Updated Jan 1, 2027.** [Mount Sinai Health System on NursingJobs.Now](https://nursingjobs.now/employers/mount-sinai-health-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**8 open per diem and PRN jobs at Mount Sinai Health System, from its own job site. Updated Jan 2, 2027.** [Mount Sinai Health System on NursingJobs.Now](https://nursingjobs.now/employers/mount-sinai-health-system?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Per Diem Clinical Nurse-Greenwich Village Clinic Nursing-Mount Sinai Hospital-Days](https://nursingjobs.now/jobs/mount-sinai-health-system/per-diem-clinical-nurse-greenwich-village-clinic-nursing-mount-sinai-hospital-days?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY | $85.94/hr | Jan 1 |
 | [Nurse Practitioner - Medical Oncology - Mount Sinia Chelsea - Per Diem Days](https://nursingjobs.now/jobs/mount-sinai-health-system/nurse-practitioner-medical-oncology-mount-sinia-chelsea-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY | $75.00/hr | Dec 31 |
 | [Clinical Nurse-Wound Care-WOCN-Mount Sinai Hospital-Per Diem/Days](https://nursingjobs.now/jobs/mount-sinai-health-system/clinical-nurse-wound-care-wocn-mount-sinai-hospital-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY |  | Dec 28 |
 | [Clinical Coordinator RN - Oncology Office Practice - Mount Sinai Hospital - Per Diem Days](https://nursingjobs.now/jobs/mount-sinai-health-system/clinical-coordinator-rn-oncology-office-practice-mount-sinai-hospital-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY | $85.94/hr | Dec 26 |

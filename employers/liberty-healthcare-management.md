@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Liberty Healthcare Management, with 
 
 # Liberty Healthcare Management: per diem and PRN jobs (2027)
 
-**17 open per diem and PRN jobs at Liberty Healthcare Management, from its own job site. Updated Jan 1, 2027.** [Liberty Healthcare Management on NursingJobs.Now](https://nursingjobs.now/employers/liberty-healthcare-management?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**16 open per diem and PRN jobs at Liberty Healthcare Management, from its own job site. Updated Jan 2, 2027.** [Liberty Healthcare Management on NursingJobs.Now](https://nursingjobs.now/employers/liberty-healthcare-management?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -29,4 +29,3 @@ description: "Open per diem and PRN jobs at Liberty Healthcare Management, with 
 | [Certified Nursing Assistant - Liberty Commons of Halifax County](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-liberty-commons-of-halifax-county?utm_source=github&utm_medium=per-diem-jobs-list) | Weldon, NC |  | Dec 10 |
 | [Home Health Aide - CNA](https://nursingjobs.now/jobs/liberty-healthcare-management/home-health-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Matthews, NC and 1 more |  | Dec 4 |
 | [Certified Nursing Assistant - Shoreland Healthcare Center](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-shoreland-healthcare-center?utm_source=github&utm_medium=per-diem-jobs-list) | Whiteville, NC |  | Nov 24 |
-| [Certified Nursing Assistant - Woodlands Nursing and Rehabilitation Center](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-woodlands-nursing-and-rehabilitation-center?utm_source=github&utm_medium=per-diem-jobs-list) | Fayetteville, NC |  | Nov 18 |

@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Intermountain Health, with the pay e
 
 # Intermountain Health: per diem and PRN jobs (2027)
 
-**31 open per diem and PRN jobs at Intermountain Health, from its own job site. Updated Jan 1, 2027.** [Intermountain Health on NursingJobs.Now](https://nursingjobs.now/employers/intermountain-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**32 open per diem and PRN jobs at Intermountain Health, from its own job site. Updated Jan 2, 2027.** [Intermountain Health on NursingJobs.Now](https://nursingjobs.now/employers/intermountain-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -15,9 +15,10 @@ description: "Open per diem and PRN jobs at Intermountain Health, with the pay e
 |---|---|---|---|
 | [Patient Care Tech CNA Float Pool PRN](https://nursingjobs.now/jobs/intermountain-health/patient-care-tech-cna-float-pool-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Billings, MT | $18.40-$23.92/hr | Dec 30 |
 | [Psych Patient Care Tech (CNA) - Emergency PRN](https://nursingjobs.now/jobs/intermountain-health/psych-patient-care-tech-cna-emergency-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Spanish Fork, UT | $18.40-$23.92/hr | Dec 30 |
-| [RN Care Manager PRN](https://nursingjobs.now/jobs/intermountain-health/rn-care-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, CO and 4 more | $36.92-$62.17/hr | Dec 30 |
+| [RN Care Manager PRN](https://nursingjobs.now/jobs/intermountain-health/rn-care-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, CO and 2 more | $36.92-$62.17/hr | Dec 30 |
 | [Registered Nurse Endoscopy PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-endoscopy-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Billings, MT and 1 more | $35.22-$57.29/hr | Dec 30 |
 | [Registered Nurse Intensive Care Unit PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-intensive-care-unit-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Park City, UT | $37.45-$57.29/hr | Dec 30 |
+| [PRN - Advanced Practice Provider-Wound and Hyperbaric Medicine](https://nursingjobs.now/jobs/intermountain-health/prn-advanced-practice-provider-wound-and-hyperbaric-medicine?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Junction, CO | $60.63-$77.48/hr | Dec 29 |
 | [Registered Nurse Labor and Delivery PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-labor-and-delivery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wheat Ridge, CO and 2 more | $37.45-$57.29/hr | Dec 28 |
 | [Registered Nurse NICU PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-nicu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Brighton, CO and 1 more | $37.45-$57.29/hr | Dec 28 |
 | [Registered Nurse Operating Room PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-operating-room-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lafayette, CO and 2 more | $35.22-$57.29/hr | Dec 28 |
@@ -33,7 +34,7 @@ description: "Open per diem and PRN jobs at Intermountain Health, with the pay e
 | [Emergency Tech EMT PRN](https://nursingjobs.now/jobs/intermountain-health/emergency-tech-emt-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Billings, MT | $19.50-$26.48/hr | Dec 15 |
 | [Registered Nurse Home Health PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Denver, CO | $37.45-$57.29/hr | Dec 15 |
 | [Family Medicine APP - PRN](https://nursingjobs.now/jobs/intermountain-health/family-medicine-app-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Provo, UT and 2 more | $62.01-$79.24/hr | Dec 14 |
-| [PRN Advanced Practice Provider Neonatology](https://nursingjobs.now/jobs/intermountain-health/prn-advanced-practice-provider-neonatology?utm_source=github&utm_medium=per-diem-jobs-list) | United States and 1 more | $68.42-$87.42/hr | Dec 14 |
+| [PRN Advanced Practice Provider Neonatology](https://nursingjobs.now/jobs/intermountain-health/prn-advanced-practice-provider-neonatology?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Junction, CO and 1 more | $68.42-$87.42/hr | Dec 14 |
 | [Registered Nurse Heart and Vascular Clinic PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-heart-and-vascular-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Brighton, CO | $35.22-$53.29/hr | Dec 14 |
 | [Registered Nurse Same Day Surgery Post Anesthesia PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-same-day-surgery-post-anesthesia-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Park City, UT | $35.22-$53.29/hr | Dec 14 |
 | [Advanced Practice Provider Vascular Surgery PRN](https://nursingjobs.now/jobs/intermountain-health/advanced-practice-provider-vascular-surgery-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Grand Junction, CO | $70.72-$90.37/hr | Dec 10 |

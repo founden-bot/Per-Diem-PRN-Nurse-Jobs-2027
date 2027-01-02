@@ -1,13 +1,13 @@
 ---
 title: "Per Diem (PRN) ER Nurse Jobs (2027)"
-description: "160 open jobs whose title says ER nurse, with the place and the pay each posting states. Updated every day."
+description: "155 open jobs whose title says ER nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) ER Nurse Jobs (2027)
 
-**160 open jobs whose title names this work, in 44 states and Washington, DC. Updated Jan 1, 2027.**
+**155 open jobs whose title names this work, in 44 states and Washington, DC. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [ER nurse pay, state by state](https://nursingjobs.now/salaries/er-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -27,6 +27,7 @@ description: "160 open jobs whose title says ER nurse, with the place and the pa
 | Mercy | [Registered Nurse - PRN ER Aurora](https://nursingjobs.now/jobs/mercy/registered-nurse-prn-er-aurora?utm_source=github&utm_medium=per-diem-jobs-list) | Aurora, MO |  | Nov 20 |
 | Atlantic Health | [Registered Nurse Per Diem Varying Hours ED Atlantic Health Overlook Medical Center](https://nursingjobs.now/jobs/atlantic-health/registered-nurse-per-diem-varying-hours-ed-atlantic-health-overlook-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Summit, NJ | $55.62/hr | Dec 31 |
 | Broward Health | [Registered Nurse Emergency Room](https://nursingjobs.now/jobs/broward-health/registered-nurse-emergency-room?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Lauderdale, FL and 2 more |  | Dec 31 |
+| ECU Health | [Registered Nurse (RN) - Emergency Department (PRN)](https://nursingjobs.now/jobs/ecu-health/registered-nurse-rn-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Roanoke Rapids, NC |  | Dec 31 |
 | Freeman Health System | [RN / Freeman Fort Scott Emergency Department / PRN](https://nursingjobs.now/jobs/freeman-health-system/rn-freeman-fort-scott-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Freeman Fort Scott, MO |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Florence, AL and 28 more |  | Dec 31 |
 | AdventHealth | [ED RN Contract Assignment - 36 hrs./wk. - $63/hr. - Days](https://nursingjobs.now/jobs/adventhealth/ed-rn-contract-assignment-36-hrs-wk-63-hr-days?utm_source=github&utm_medium=per-diem-jobs-list) | Tavares, FL |  | Dec 30 |
@@ -39,7 +40,7 @@ description: "160 open jobs whose title says ER nurse, with the place and the pa
 | CHRISTUS Health | [Registered Nurse - Emergency Care Center - Bossier City, LA](https://nursingjobs.now/jobs/christus-health/registered-nurse-emergency-care-center-bossier-city-la?utm_source=github&utm_medium=per-diem-jobs-list) | Bossier City, LA |  | Dec 30 |
 | CHRISTUS Health | [Registered Nurse - Emergency Care Center - San Antonio, TX](https://nursingjobs.now/jobs/christus-health/registered-nurse-emergency-care-center-san-antonio-tx?utm_source=github&utm_medium=per-diem-jobs-list) | San Antonio, TX |  | Dec 30 |
 | Catholic Health (Buffalo) | [Registered Nurse Emergency Department MSMH](https://nursingjobs.now/jobs/catholic-health-buffalo/registered-nurse-emergency-department-msmh?utm_source=github&utm_medium=per-diem-jobs-list) | Lewiston, NY |  | Dec 30 |
-| Concentric Healthcare Solutions | [Emergency Room Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/emergency-room-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Burbank, CA |  | Dec 30 |
+| Concentric Healthcare Solutions | [Emergency Room Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/emergency-room-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Burbank, CA and 1 more |  | Dec 30 |
 | Houston Methodist | [System Float Pool - Emergency Room RN - Multiple Openings - Houston, TX](https://nursingjobs.now/jobs/houston-methodist/system-float-pool-emergency-room-rn-multiple-openings-houston-tx?utm_source=github&utm_medium=per-diem-jobs-list) | Houston, TX |  | Dec 30 |
 | MultiCare Health System | [Per Diem Registered Nurse (RN) - Emergency Department - Capital Medical Center](https://nursingjobs.now/jobs/multicare-health-system/per-diem-registered-nurse-rn-emergency-department-capital-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Olympia, Washington | $48.09-$93.38/hr | Dec 30 |
 | Nutex Health | [ED Registered Nurse (PRN)](https://nursingjobs.now/jobs/nutex-health/ed-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | United States and 1 more |  | Dec 30 |
@@ -75,7 +76,6 @@ description: "160 open jobs whose title says ER nurse, with the place and the pa
 | Spartanburg Regional Healthcare System | [Registered Nurse (RN)-PRN Tier 2- Emergency Department- Pelham Medical Center](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-prn-tier-2-emergency-department-pelham-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Greer, SC |  | Dec 28 |
 | Spartanburg Regional Healthcare System | [Registered Nurse PRN Tier 1- (RN)Emergency Department- Pelham Medical Center](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-prn-tier-1-rn-emergency-department-pelham-medical-center?utm_source=github&utm_medium=per-diem-jobs-list) | Greer, SC |  | Dec 28 |
 | TLC Nursing Associates | [Per Diem ER Registered Nurse - Chaska, MN](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-er-registered-nurse-chaska-mn?utm_source=github&utm_medium=per-diem-jobs-list) | Chaska, MN | $93/hr | Dec 28 |
-| University Hospitals | [RN PRN Emergency Services](https://nursingjobs.now/jobs/university-hospitals/rn-prn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Westlake, OH and 1 more |  | Dec 28 |
 | Jefferson Health | [Registered Nurse (RN) Emergency Dept. Flex Per Diem - Hellertown](https://nursingjobs.now/jobs/jefferson-health/registered-nurse-rn-emergency-dept-flex-per-diem-hellertown?utm_source=github&utm_medium=per-diem-jobs-list) | Hellertown, PA |  | Dec 27 |
 | Jefferson Health | [Registered Nurse RN Emergency Dept. Flex Per Diem Nights - Gilbertsville](https://nursingjobs.now/jobs/jefferson-health/registered-nurse-rn-emergency-dept-flex-per-diem-nights-gilbertsville?utm_source=github&utm_medium=per-diem-jobs-list) | Gilbertsville, PA |  | Dec 27 |
 | Rochester Regional Health | [Registered Nurse - Per Diem - Emergency Department - Potsdam, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-per-diem-emergency-department-potsdam-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Potsdam, NY |  | Dec 27 |
@@ -96,8 +96,6 @@ description: "160 open jobs whose title says ER nurse, with the place and the pa
 | Mass General Brigham | [Emergency Nurse Per Diem Faulkner](https://nursingjobs.now/jobs/mass-general-brigham/emergency-nurse-per-diem-faulkner?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $41.36-$100.00/hr | Dec 23 |
 | Northwestern Medicine | [Registered Nurse-Emergency Department Casual Rotating Shifts](https://nursingjobs.now/jobs/northwestern-medicine/registered-nurse-emergency-department-casual-rotating-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Woodstock, IL |  | Dec 23 |
 | TLC Nursing Associates | [Per Diem ER Registered Nurse - New Orleans, LA](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-er-registered-nurse-new-orleans-la?utm_source=github&utm_medium=per-diem-jobs-list) | New Orleans, LA | $68/hr | Dec 23 |
-| Trinity Health | [RN - Per diem- Albany Memorial Hospital Emergency Department](https://nursingjobs.now/jobs/trinity-health/rn-per-diem-albany-memorial-hospital-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Albany, NY | $36.50-$49.95/hr | Dec 23 |
-| Virtua Health | [Reg Nurse - Per Diem - Level 1 - Pediatric Emergency Dept](https://nursingjobs.now/jobs/virtua-health/reg-nurse-per-diem-level-1-pediatric-emergency-dept?utm_source=github&utm_medium=per-diem-jobs-list) | Voorhees Township, NJ |  | Dec 23 |
 | Baptist Health (Kentucky) | [PRN Registered Nurse Freestanding Emergency Department](https://nursingjobs.now/jobs/baptist-health-kentucky/prn-registered-nurse-freestanding-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Radcliff, KY |  | Dec 22 |
 | Baptist Memorial Health Care | [RN-PRN II - ED - Crittenden](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-ed-crittenden?utm_source=github&utm_medium=per-diem-jobs-list) | West Memphis, AR |  | Dec 22 |
 | Cookeville Regional Medical Center | [Registered Nurse- Emergency Department](https://nursingjobs.now/jobs/cookeville-regional-medical-center/registered-nurse-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Cookeville, TN |  | Dec 22 |
@@ -159,7 +157,9 @@ description: "160 open jobs whose title says ER nurse, with the place and the pa
 | St. Tammany Health System | [RN Staff Per Diem - Emergency Care Services (Night Shift)](https://nursingjobs.now/jobs/st-tammany-health-system/rn-staff-per-diem-emergency-care-services-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, LA |  | Dec 7 |
 | Baxter Health | [Registered Nurse (RN) Staff - Emergency Department](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Home, AR |  | Dec 3 |
 | FMOL Health | [Registered Nurse PRN- Assumption ER](https://nursingjobs.now/jobs/fmol-health/registered-nurse-prn-assumption-er?utm_source=github&utm_medium=per-diem-jobs-list) | Napoleonville, LA |  | Dec 2 |
-| St. Tammany Health System | [RN Staff Per Diem - Emergency Services (Day Shift)](https://nursingjobs.now/jobs/st-tammany-health-system/rn-staff-per-diem-emergency-services-day-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Covington, LA |  | Dec 2 |
 | Three Crosses Regional Hospital | [Registered Nurse ED (PRN Mids)](https://nursingjobs.now/jobs/three-crosses-regional-hospital/registered-nurse-ed-prn-mids?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM |  | Dec 2 |
 | Ochsner Health | [RN - Emergency Department - PRN](https://nursingjobs.now/jobs/ochsner-health/rn-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Quitman, MS |  | Dec 1 |
 | Ochsner Health | [RN - Emergency Department - Nights - PRN](https://nursingjobs.now/jobs/ochsner-health/rn-emergency-department-nights-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Morton, MS |  | Nov 30 |
+| ThedaCare | [ED RN - Casual Hours](https://nursingjobs.now/jobs/thedacare/ed-rn-casual-hours?utm_source=github&utm_medium=per-diem-jobs-list) | Appleton, WI |  | Nov 29 |
+| Intermountain Health | [Registered Nurse Emergency Department PRN](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Billings, MT | $38.37-$57.29/hr | Nov 27 |
+| AdventHealth | [Registered Nurse Emergency Department -PRN - Shawnee Mission](https://nursingjobs.now/jobs/adventhealth/registered-nurse-emergency-department-prn-shawnee-mission?utm_source=github&utm_medium=per-diem-jobs-list) | Shawnee Mission, KS | $32.83-$61.05/hr | Nov 25 |

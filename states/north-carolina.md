@@ -7,7 +7,7 @@ description: "265 open per diem and PRN jobs in North Carolina, at LifePoint Hea
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in North Carolina by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=NC&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ By city: [Charlotte](../cities/charlotte-nc.md) (14), [Greensboro](../cities/gre
 
 ## RNs and LPNs
 
-**193 open in North Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.00 and $47.75, with $44.38 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
+**191 open in North Carolina. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $40.00 and $47.75, with $44.38 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -28,27 +28,29 @@ By city: [Charlotte](../cities/charlotte-nc.md) (14), [Greensboro](../cities/gre
 | Cone Health | [RN LTC Per Diem Annie Penn Nursing Center](https://nursingjobs.now/jobs/cone-health/rn-ltc-per-diem-annie-penn-nursing-center?utm_source=github&utm_medium=per-diem-jobs-list) | Reidsville, NC |  | Dec 16 |
 | Cone Health | [RN Heart Failure Cardiac PCU Per Diem Nights](https://nursingjobs.now/jobs/cone-health/rn-heart-failure-cardiac-pcu-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 1 |
 | LifePoint Health | [Registered Nurse, Medical-Surgical (2nd Medical)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-medical-surgical-2nd-medical?utm_source=github&utm_medium=per-diem-jobs-list) | Rutherfordton, NC |  | Nov 19 |
-| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Roanoke Rapids, NC and 35 more |  | Jan 1 |
-| Health Advocates Network | [RN - Corrections](https://nursingjobs.now/jobs/health-advocates-network/rn-corrections?utm_source=github&utm_medium=per-diem-jobs-list) | Snow Hill, NC and 29 more |  | Jan 1 |
-| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Wilson, NC and 24 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, NC and 34 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | High Point, NC and 44 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Shelby, NC and 19 more |  | Jan 1 |
-| Iredell Memorial Hospital | [Registered Nurse (RN) / OR Circulator / Surgery Center on Bluefield Road / PRN](https://nursingjobs.now/jobs/iredell-memorial-hospital/registered-nurse-rn-or-circulator-surgery-center-on-bluefield-road-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mooresville, NC |  | Dec 31 |
+| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Chapel Hill, NC and 38 more |  | Jan 2 |
+| Health Advocates Network | [RN - Corrections](https://nursingjobs.now/jobs/health-advocates-network/rn-corrections?utm_source=github&utm_medium=per-diem-jobs-list) | Blanch, NC and 31 more |  | Jan 2 |
+| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Wilmington, NC and 71 more |  | Jan 2 |
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Wilson, NC and 26 more |  | Jan 2 |
+| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, NC and 29 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Shelby, NC and 16 more |  | Jan 1 |
+| Favorite Healthcare Staffing | [Licensed Practical Nurse - Ayden, NC](https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-ayden-nc?utm_source=github&utm_medium=per-diem-jobs-list) | Ayden, NC | $36.75/hr | Jan 1 |
+| Favorite Healthcare Staffing | [Licensed Practical Nurse - Goldsboro, NC](https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-goldsboro-nc?utm_source=github&utm_medium=per-diem-jobs-list) | Goldsboro, NC |  | Jan 1 |
 | Iredell Memorial Hospital | [Registered Nurse (RN) / PreOp/PACU / Surgery Center on Bluefield Road / PRN](https://nursingjobs.now/jobs/iredell-memorial-hospital/registered-nurse-rn-preop-pacu-surgery-center-on-bluefield-road-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mooresville, NC |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Louisburg, NC and 28 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN), ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Wilson, NC and 33 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) Surgery](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-surgery?utm_source=github&utm_medium=per-diem-jobs-list) | Sylva, NC and 8 more |  | Dec 31 |
 | Angels of Care Pediatric Home Health | [Private Duty Registered Nurse (PRN) / Private Duty Licensed Vocational Nurse (LVN) – Pediatric Home Health](https://nursingjobs.now/jobs/angels-of-care-pediatric-home-health/private-duty-registered-nurse-prn-private-duty-licensed-vocational-nurse-lvn-pediatric?utm_source=github&utm_medium=per-diem-jobs-list) | Charlotte, NC and 15 more |  | Dec 31 |
-| Favorite Healthcare Staffing | [Licensed Practical Nurse - Goldsboro, NC](https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-goldsboro-nc?utm_source=github&utm_medium=per-diem-jobs-list) | Goldsboro, NC |  | Dec 31 |
+| ECU Health | [Registered Nurse (RN) - Emergency Department (PRN)](https://nursingjobs.now/jobs/ecu-health/registered-nurse-rn-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Roanoke Rapids, NC |  | Dec 31 |
 | Favorite Healthcare Staffing | [Registered Nurse - Goldsboro, NC](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-goldsboro-nc?utm_source=github&utm_medium=per-diem-jobs-list) | Goldsboro, NC | $50-$51/hr | Dec 31 |
 | Favorite Healthcare Staffing | [Registered Nurse - Thomasville, NC](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-thomasville-nc?utm_source=github&utm_medium=per-diem-jobs-list) | Thomasville, NC | $50-$51/hr | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) House Supervisor PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-house-supervisor-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wilson, NC and 5 more |  | Dec 30 |
-| Concentric Healthcare Solutions | [Medical/Surgical/Telemetry Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/medical-surgical-telemetry-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC and 3 more |  | Dec 30 |
+| Concentric Healthcare Solutions | [Medical/Surgical/Telemetry Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/medical-surgical-telemetry-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC and 7 more |  | Dec 30 |
 | VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Charlotte, NC and 33 more |  | Dec 30 |
 | Acadia Healthcare | [LPN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Pinehurst, NC and 21 more |  | Dec 30 |
 | Cone Health | [Urgent Care Greensboro PRN RN](https://nursingjobs.now/jobs/cone-health/urgent-care-greensboro-prn-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) | Apex, NC and 43 more |  | Dec 30 |
+| ECU Health | [Registered Nurse (RN) - Cardiac Catheterization Lab (PRN)](https://nursingjobs.now/jobs/ecu-health/registered-nurse-rn-cardiac-catheterization-lab-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, NC |  | Dec 30 |
 | Favorite Healthcare Staffing | [Licensed Practical Nurse - Charlotte, NC](https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-charlotte-nc?utm_source=github&utm_medium=per-diem-jobs-list) | Charlotte, NC | $37-$38/hr | Dec 30 |
 | Humana | [Home Health Registered Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Hickory, NC and 34 more | $69,500-$116,800/yr | Dec 30 |
 | Liberty Healthcare Management | [Licensed Practical Nurse - The Oaks](https://nursingjobs.now/jobs/liberty-healthcare-management/licensed-practical-nurse-the-oaks?utm_source=github&utm_medium=per-diem-jobs-list) | Winston-Salem, NC |  | Dec 30 |
@@ -97,21 +99,22 @@ By city: [Charlotte](../cities/charlotte-nc.md) (14), [Greensboro](../cities/gre
 | Advocate Health | [Registered Nurse (RN) - Endoscopy PRN](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-endoscopy-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Charlotte, NC | $38.20-$57.30/hr | Dec 18 |
 | Eden Rehabilitation and Healthcare | [LPN Licensed Practical Nurse PRN](https://nursingjobs.now/jobs/eden-rehabilitation-and-healthcare/lpn-licensed-practical-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Eden, NC | $26-$33/hr | Dec 18 |
 | Eden Rehabilitation and Healthcare | [RN Registered Nurse Part time and PRN](https://nursingjobs.now/jobs/eden-rehabilitation-and-healthcare/rn-registered-nurse-part-time-and-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Eden, NC | $32-$40/hr | Dec 18 |
-| PruittHealth | [RN Registered Nurse Home Health- Per Diem](https://nursingjobs.now/jobs/pruitthealth/rn-registered-nurse-home-health-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Leland, NC |  | Dec 18 |
-| Saber Health Group | [PRN Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/saber-health-group/prn-licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Sanford, NC and 3 more |  | Dec 18 |
 
 ## Nursing assistants and technicians
 
-**51 open in North Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $15.00 and $21.75, with $19.00 in the middle. The 51 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
+**53 open in North Carolina. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $16.50 and $21.90, with $20.06 in the middle. The 53 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Concentric Healthcare Solutions | [CNA - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/cna-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Roxboro, NC and 9 more |  | Jan 1 |
 | Cone Health | [Nursing Technician](https://nursingjobs.now/jobs/cone-health/nursing-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, NC and 3 more |  | Dec 31 |
 | Cape Fear Valley Health | [Certified Nursing Assistant - 3 North Medical Telemetry, Per Diem, Nights](https://nursingjobs.now/jobs/cape-fear-valley-health/certified-nursing-assistant-3-north-medical-telemetry-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Fayetteville, NC |  | Dec 31 |
+| ECU Health | [Nursing Assistant (NA) - Medical Surgical (PRN)](https://nursingjobs.now/jobs/ecu-health/nursing-assistant-na-medical-surgical-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Edenton, NC | $18.00-$21.97/hr | Dec 31 |
 | Favorite Healthcare Staffing | [Certified Nursing Assistant - Jackson, NC](https://nursingjobs.now/jobs/favorite-staffing/certified-nursing-assistant-jackson-nc?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson, NC | $21-$22.50/hr | Dec 31 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $20.14 per hour - Durham Croasdaile Farm Master, NC](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-20-14-per-hour-durham-croasdaile?utm_source=github&utm_medium=per-diem-jobs-list) | Durham Croasdaile Farm Master, NC | $20.14/hr | Dec 31 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $21.75 per hour - Durham Croasdaile Farm Master, NC](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-21-75-per-hour-durham-croasdaile?utm_source=github&utm_medium=per-diem-jobs-list) | Durham Croasdaile Farm Master, NC | $21.75/hr | Dec 31 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $22.36 per hour - Durham Croasdaile Farm Master, NC](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-22-36-per-hour-durham-croasdaile?utm_source=github&utm_medium=per-diem-jobs-list) | Durham Croasdaile Farm Master, NC | $22.36/hr | Dec 31 |
 | PruittHealth | [Certified Nursing Assistant](https://nursingjobs.now/jobs/pruitthealth/certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Farmville, NC and 64 more |  | Dec 30 |
-| Saber Health Group | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/saber-health-group/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Ash, NC and 193 more |  | Dec 30 |
 | LifePoint Health | [Nurse Extern](https://nursingjobs.now/jobs/lifepoint-health/nurse-extern?utm_source=github&utm_medium=per-diem-jobs-list) | Rutherfordton, NC and 2 more |  | Dec 29 |
 | Cone Health | [Operative Clinical Technician-Operating Room](https://nursingjobs.now/jobs/cone-health/operative-clinical-technician-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Greensboro, NC |  | Dec 29 |
 | Cone Health | [Observer Non Nursing Sitter](https://nursingjobs.now/jobs/cone-health/observer-non-nursing-sitter?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, NC |  | Dec 29 |
@@ -121,8 +124,8 @@ By city: [Charlotte](../cities/charlotte-nc.md) (14), [Greensboro](../cities/gre
 | Liberty Healthcare Management | [Certified Nursing Assistant - Southport Health and Rehabilitation Center](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-southport-health-and-rehabilitation-center?utm_source=github&utm_medium=per-diem-jobs-list) | Southport, NC |  | Dec 28 |
 | SYNERGY HomeCare (Raleigh, NC) | [Childcare Sitter (PRN)](https://nursingjobs.now/jobs/synergy-homecare-raleigh-nc/childcare-sitter-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Raleigh, NC | $15/hr | Dec 27 |
 | LifePoint Health | [Patient Sitter - PRN](https://nursingjobs.now/jobs/lifepoint-health/patient-sitter-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Clyde, NC |  | Dec 23 |
+| Saber Health Group | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/saber-health-group/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Ash, NC and 193 more |  | Dec 23 |
 | Liberty Healthcare Management | [Certified Nursing Assistant - The Oaks](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-the-oaks?utm_source=github&utm_medium=per-diem-jobs-list) | Winston-Salem, NC |  | Dec 23 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $20.14 per hour - Durham Croasdaile Farm Master, NC](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-20-14-per-hour-durham-croasdaile?utm_source=github&utm_medium=per-diem-jobs-list) | Durham Croasdaile Farm Master, NC | $20.14/hr | Dec 23 |
 | PruittHealth | [PRN CNA Home Health](https://nursingjobs.now/jobs/pruitthealth/prn-cna-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Charlotte, NC |  | Dec 23 |
 | Liberty Healthcare Management | [Certified Nursing Assistant - Liberty Commons of Alamance County](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-liberty-commons-of-alamance-county?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, NC |  | Dec 22 |
 | Duke Health | [Clinical Tech Assistant-PRN](https://nursingjobs.now/jobs/duke-health/clinical-tech-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Durham, NC |  | Dec 21 |
@@ -156,11 +159,10 @@ By city: [Charlotte](../cities/charlotte-nc.md) (14), [Greensboro](../cities/gre
 | UNC Health Blue Ridge | [Certified Nursing Assistant I PRN - Ridge](https://nursingjobs.now/jobs/unc-health-blue-ridge/certified-nursing-assistant-i-prn-ridge?utm_source=github&utm_medium=per-diem-jobs-list) | Morganton, NC | $8.75-$13.13/hr | Nov 24 |
 | Advocate Health | [Patient Safety Attendant - Atrium Health Union PRN](https://nursingjobs.now/jobs/advocate-health/patient-safety-attendant-atrium-health-union-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Monroe, NC | $18.85-$28.30/hr | Nov 23 |
 | Duke Health | [Clinical Technician II - Pathology Record Control - PRN, As Needed](https://nursingjobs.now/jobs/duke-health/clinical-technician-ii-pathology-record-control-prn-as-needed?utm_source=github&utm_medium=per-diem-jobs-list) | Durham, NC |  | Nov 19 |
-| Liberty Healthcare Management | [Certified Nursing Assistant - Woodlands Nursing and Rehabilitation Center](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-woodlands-nursing-and-rehabilitation-center?utm_source=github&utm_medium=per-diem-jobs-list) | Fayetteville, NC |  | Nov 18 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**21 open in North Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $59.50 and $79.01, with $66.27 in the middle. The 21 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
+**21 open in North Carolina. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $59.50 and $79.01, with $66.27 in the middle. The 21 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/north-carolina?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

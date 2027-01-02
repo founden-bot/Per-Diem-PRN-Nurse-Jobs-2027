@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Memphis, TN (2027)"
-description: "10 open per diem and PRN jobs in Memphis, Tennessee, with the pay each posting states. Updated every day."
+description: "8 open per diem and PRN jobs in Memphis, Tennessee, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Memphis, TN (2027)
 
-**10 open per diem and PRN jobs in Memphis, TN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Tennessee, with filters](https://nursingjobs.now/prn-jobs/tennessee?utm_source=github&utm_medium=per-diem-jobs-list).
+**8 open per diem and PRN jobs in Memphis, TN, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Tennessee, with filters](https://nursingjobs.now/prn-jobs/tennessee?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Tennessee](../states/tennessee.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=TN&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -21,5 +21,3 @@ description: "10 open per diem and PRN jobs in Memphis, Tennessee, with the pay 
 | Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / Recovery Room / University / PRN Days](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-recovery-room-university-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 18 |
 | Metro Infectious Disease Consultants | [Infusion Nurse Practitioner (PRN)](https://nursingjobs.now/jobs/metro-infectious-disease-consultants/infusion-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $80/hr | Dec 18 |
 | Baptist Memorial Health Care | [Assistant-Patient Care - PRN Surgical Oncology Days](https://nursingjobs.now/jobs/baptist-memorial-health-care/assistant-patient-care-prn-surgical-oncology-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 10 |
-| North American Partners in Anesthesia | [CRNA - Baptist Memorial Hospital of Memphis - Per Diem](https://nursingjobs.now/jobs/napa-anesthesia/crna-baptist-memorial-hospital-of-memphis-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $135/hr | Nov 18 |
-| North American Partners in Anesthesia | [CRNA - Baptist Memorial Hospital of Memphis - Weekend Per Diem](https://nursingjobs.now/jobs/napa-anesthesia/crna-baptist-memorial-hospital-of-memphis-weekend-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $200/hr | Nov 18 |

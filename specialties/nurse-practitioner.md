@@ -1,13 +1,13 @@
 ---
 title: "Per Diem (PRN) Nurse Practitioner (NP) Jobs (2027)"
-description: "135 open jobs whose title says nurse practitioner (NP), with the place and the pay each posting states. Updated every day."
+description: "130 open jobs whose title says nurse practitioner (NP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Nurse Practitioner (NP) Jobs (2027)
 
-**135 open jobs whose title names this work, in 44 states and Washington, DC. Updated Jan 1, 2027.**
+**130 open jobs whose title names this work, in 44 states and Washington, DC. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Nurse practitioner (NP) pay, state by state](https://nursingjobs.now/salaries/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -142,9 +142,4 @@ description: "135 open jobs whose title says nurse practitioner (NP), with the p
 | Elara Caring | [Hospice Nurse Practitioner PRN](https://nursingjobs.now/jobs/elara-caring/hospice-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Paris, TX |  | Nov 19 |
 | Memorial Healthcare System (South Florida) | [APRN - Inpatient - Adult Kidney Transplant - Per Diem - MRH](https://nursingjobs.now/jobs/memorial-healthcare-system/aprn-inpatient-adult-kidney-transplant-per-diem-mrh?utm_source=github&utm_medium=per-diem-jobs-list) | Hollywood, FL |  | Nov 19 |
 | Acadia Healthcare | [Nurse Practitioner - Substance Use Disorders](https://nursingjobs.now/jobs/acadia-healthcare/nurse-practitioner-substance-use-disorders?utm_source=github&utm_medium=per-diem-jobs-list) | Williamsburg, PA |  | Nov 18 |
-| Grady Health System | [Nurse Practitioner Pool - Mobile Integrated Health (MIH)](https://nursingjobs.now/jobs/grady-health-system/nurse-practitioner-pool-mobile-integrated-health-mih?utm_source=github&utm_medium=per-diem-jobs-list) | Atlanta, GA |  | Nov 18 |
 | McLeod Health | [McLeod Loris Nursery Nurse Practitioner- PRN](https://nursingjobs.now/jobs/mcleod-health/mcleod-loris-nursery-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Loris, SC |  | Nov 18 |
-| Ochsner Health | [Nurse Practitioner - Urgent Care - PRN](https://nursingjobs.now/jobs/ochsner-health/nurse-practitioner-urgent-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gonzales, LA |  | Nov 18 |
-| Compassus | [Hospice Nurse Practitioner- PRN](https://nursingjobs.now/jobs/compassus/hospice-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Cushing, OK |  | Nov 17 |
-| UCLA Health | [Per Diem Nurse Practitioner - Stroke Team - Santa Monica](https://nursingjobs.now/jobs/ucla-health/per-diem-nurse-practitioner-stroke-team-santa-monica?utm_source=github&utm_medium=per-diem-jobs-list) | Santa Monica, CA | $98.95/hr | Nov 17 |
-| Valor Healthcare | [PRN Primary Care Nurse Practitioner](https://nursingjobs.now/jobs/valor-healthcare/prn-primary-care-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Columbus, MS |  | Nov 17 |

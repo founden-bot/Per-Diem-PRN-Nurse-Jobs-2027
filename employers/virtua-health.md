@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Virtua Health, with the pay each pos
 
 # Virtua Health: per diem and PRN jobs (2027)
 
-**20 open per diem and PRN jobs at Virtua Health, from its own job site. Updated Jan 1, 2027.** [Virtua Health on NursingJobs.Now](https://nursingjobs.now/employers/virtua-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**18 open per diem and PRN jobs at Virtua Health, from its own job site. Updated Jan 2, 2027.** [Virtua Health on NursingJobs.Now](https://nursingjobs.now/employers/virtua-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -25,8 +25,6 @@ description: "Open per diem and PRN jobs at Virtua Health, with the pay each pos
 | [Birth Assistant RN, Per Diem, Voorhees](https://nursingjobs.now/jobs/virtua-health/birth-assistant-rn-per-diem-voorhees?utm_source=github&utm_medium=per-diem-jobs-list) | Voorhees Township, NJ |  | Dec 23 |
 | [PCU - Registered Nurse (RN) - Per Diem](https://nursingjobs.now/jobs/virtua-health/pcu-registered-nurse-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Mount Holly Township, NJ |  | Dec 23 |
 | [Patient Transporter Per Diem / VOLOL Camden](https://nursingjobs.now/jobs/virtua-health/patient-transporter-per-diem-volol-camden?utm_source=github&utm_medium=per-diem-jobs-list) | Camden, NJ |  | Dec 23 |
-| [Reg Nurse - Per Diem - Level 1 - Pediatric Emergency Dept](https://nursingjobs.now/jobs/virtua-health/reg-nurse-per-diem-level-1-pediatric-emergency-dept?utm_source=github&utm_medium=per-diem-jobs-list) | Voorhees Township, NJ |  | Dec 23 |
-| [Registered Nurse Lactation Consultant - Per Diem](https://nursingjobs.now/jobs/virtua-health/registered-nurse-lactation-consultant-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Mount Holly Township, NJ |  | Dec 23 |
 | [Patient Care Technician, Per Diem Nights, Weekend only, Virtua Our Lady of Lourdes](https://nursingjobs.now/jobs/virtua-health/patient-care-technician-per-diem-nights-weekend-only-virtua-our-lady-of-lourdes?utm_source=github&utm_medium=per-diem-jobs-list) | Camden, NJ |  | Dec 22 |
 | [Patient Care Technician](https://nursingjobs.now/jobs/virtua-health/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Mount Holly Township, NJ |  | Dec 21 |
 | [Patient Care Technician - Emergency Dept, Per Diem Nights, Mt. Holly](https://nursingjobs.now/jobs/virtua-health/patient-care-technician-emergency-dept-per-diem-nights-mt-holly?utm_source=github&utm_medium=per-diem-jobs-list) | Mount Holly Township, NJ |  | Dec 17 |

@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Miami, FL (2027)"
-description: "19 open per diem and PRN jobs in Miami, Florida, with the pay each posting states. Updated every day."
+description: "18 open per diem and PRN jobs in Miami, Florida, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Miami, FL (2027)
 
-**19 open per diem and PRN jobs in Miami, FL, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Florida, with filters](https://nursingjobs.now/prn-jobs/florida?utm_source=github&utm_medium=per-diem-jobs-list).
+**18 open per diem and PRN jobs in Miami, FL, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Florida, with filters](https://nursingjobs.now/prn-jobs/florida?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Florida](../states/florida.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=FL&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -26,7 +26,6 @@ description: "19 open per diem and PRN jobs in Miami, Florida, with the pay each
 | University of Miami | [Certified Nursing Assistant, Medical / Surgical, Per Diem (PD)](https://nursingjobs.now/jobs/university-of-miami/certified-nursing-assistant-medical-surgical-per-diem-pd?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 17 |
 | Family Pillars Homecare | [Now Hiring HHA/CNA in Miami (Brickell & Upper East Side): Flexible & Weekend Shifts, $16–$18/hr, Start ASAP](https://nursingjobs.now/jobs/family-pillars-homecare/now-hiring-hha-cna-in-miami-brickell-upper-east-side-flexible-weekend-shifts-16-18-hr?utm_source=github&utm_medium=per-diem-jobs-list) | $16-$18/hr | Dec 15 |
 | Family Pillars Homecare | [Now Hiring HHA/CNA in North Miami & Miami Gardens: Flexible & Weekend Shifts, $16–$18/hr, Start ASAP](https://nursingjobs.now/jobs/family-pillars-homecare/now-hiring-hha-cna-in-north-miami-miami-gardens-flexible-weekend-shifts-16-18-hr-start?utm_source=github&utm_medium=per-diem-jobs-list) | $16-$18/hr | Dec 15 |
-| University of Miami | [Certified Nursing Assistant, Cardiovascular Intensive Care Unit (CVICU), Per Diem (PD)](https://nursingjobs.now/jobs/university-of-miami/certified-nursing-assistant-cardiovascular-intensive-care-unit-cvicu-per-diem-pd?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 11 |
 | Baptist Health South Florida | [Pool Advanced Practice Provider, Thoracic Surgery, Per Diem, 08A-4:30P](https://nursingjobs.now/jobs/baptist-health-south-florida/pool-advanced-practice-provider-thoracic-surgery-per-diem-08a-4-30p?utm_source=github&utm_medium=per-diem-jobs-list) | $72.00/hr | Dec 10 |
 | Jackson Health System | [Experienced APRN Inpatient, Mother-Baby Unit, Holtz Women's Hospital, Per Diem, Days](https://nursingjobs.now/jobs/jackson-health-system/experienced-aprn-inpatient-mother-baby-unit-holtz-women-s-hospital-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 8 |
 | Jackson Health System | [Nurse Anesthetist, CRNA, Anesthesia Unit, Per Diem, Flexible Shifts, Jackson South M.C.](https://nursingjobs.now/jobs/jackson-health-system/nurse-anesthetist-crna-anesthesia-unit-per-diem-flexible-shifts-jackson-south-m-c?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 7 |

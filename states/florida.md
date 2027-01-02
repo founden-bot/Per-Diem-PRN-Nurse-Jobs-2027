@@ -1,26 +1,27 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Florida (2027)"
-description: "769 open per diem and PRN jobs in Florida, at VNA of Florida, Baptist Health South Florida, AdventHealth and others, with the pay each posting states. Updated every day."
+description: "760 open per diem and PRN jobs in Florida, at VNA of Florida, Baptist Health South Florida, AdventHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Florida (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Florida by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=FL&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Miami](../cities/miami-fl.md) (19), [Jacksonville](../cities/jacksonville-fl.md) (14), [Orlando](../cities/orlando-fl.md) (11), [Fort Lauderdale](../cities/fort-lauderdale-fl.md) (9), [Boca Raton](../cities/boca-raton-fl.md) (8), [Naples](../cities/naples-fl.md) (6), [St. Petersburg](../cities/st-petersburg-fl.md) (5)
+By city: [Miami](../cities/miami-fl.md) (18), [Jacksonville](../cities/jacksonville-fl.md) (14), [Orlando](../cities/orlando-fl.md) (11), [Boca Raton](../cities/boca-raton-fl.md) (8), [Fort Lauderdale](../cities/fort-lauderdale-fl.md) (8), [Naples](../cities/naples-fl.md) (6), [St. Petersburg](../cities/st-petersburg-fl.md) (5)
 
 ## RNs and LPNs
 
-**597 open in Florida. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $41.98 and $59.50, with $47.00 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/florida?utm_source=github&utm_medium=per-diem-jobs-list).
+**593 open in Florida. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $41.33 and $59.50, with $47.00 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/florida?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Health Advocates Network | [RN - Dialysis](https://nursingjobs.now/jobs/health-advocates-network/rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) | Gainesville, FL and 7 more |  | Jan 2 |
+| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Tampa, FL and 71 more |  | Jan 2 |
 | Health Advocates Network | [LPN - Hospice](https://nursingjobs.now/jobs/health-advocates-network/lpn-hospice?utm_source=github&utm_medium=per-diem-jobs-list) | Boynton Beach, FL and 2 more |  | Jan 1 |
-| Health Advocates Network | [RN - Dialysis](https://nursingjobs.now/jobs/health-advocates-network/rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) | Gainesville, FL and 6 more |  | Jan 1 |
 | Fort Myers - The Roads Home Health | [Home Health LPN](https://nursingjobs.now/jobs/fort-myers-the-roads-home-health/home-health-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Naples, FL |  | Dec 31 |
 | The Roads Home Health Care | [Home Health LPN](https://nursingjobs.now/jobs/the-roads-home-health-care/home-health-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Naples, FL and 3 more |  | Dec 31 |
 | Baptist Health South Florida | [Pool Registered Nurse - PACU, BH Surgery Center @ Plantation, Per Diem, 08A-4:30P](https://nursingjobs.now/jobs/baptist-health-south-florida/pool-registered-nurse-pacu-bh-surgery-center-plantation-per-diem-08a-4-30p?utm_source=github&utm_medium=per-diem-jobs-list) | Plantation, FL | $47.00/hr | Dec 31 |
@@ -98,11 +99,10 @@ By city: [Miami](../cities/miami-fl.md) (19), [Jacksonville](../cities/jacksonvi
 | VNA of Florida | [RN Home Health Care Visits Citra to North Marion County](https://nursingjobs.now/jobs/vna-of-florida/rn-home-health-care-visits-citra-to-north-marion-county?utm_source=github&utm_medium=per-diem-jobs-list) | Ocala, FL |  | Dec 28 |
 | VNA of Florida | [RN Home Health Visits / Lake County / Multiple Hires](https://nursingjobs.now/jobs/vna-of-florida/rn-home-health-visits-lake-county-multiple-hires?utm_source=github&utm_medium=per-diem-jobs-list) | Leesburg, FL |  | Dec 28 |
 | VNA of Florida | [RN Needed-Trach/Vent Home Care Case (Palm City) PRN Overnight Shifts](https://nursingjobs.now/jobs/vna-of-florida/rn-needed-trach-vent-home-care-case-palm-city-prn-overnight-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Palm City, FL | $45/hr | Dec 28 |
-| Trilogy Home Healthcare Tampa Office | [Licensed Practical Nurse](https://nursingjobs.now/jobs/trilogy-home-healthcare-tampa-office/licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Tampa, FL |  | Dec 27 |
 
 ## Nursing assistants and technicians
 
-**143 open in Florida. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.00 and $19.50, with $17.00 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/florida?utm_source=github&utm_medium=per-diem-jobs-list).
+**138 open in Florida. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $16.00 and $19.50, with $17.00 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/florida?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -117,11 +117,12 @@ By city: [Miami](../cities/miami-fl.md) (19), [Jacksonville](../cities/jacksonvi
 | VNA of Florida | [CNA/HHA - Homosassa Daily Shifts 4pm-8pm](https://nursingjobs.now/jobs/vna-of-florida/cna-hha-homosassa-daily-shifts-4pm-8pm?utm_source=github&utm_medium=per-diem-jobs-list) | Homosassa, FL | $17/hr | Dec 30 |
 | Concierge Care VA Agency | [CNA or Certified HHA's: PRN AND FLEXIBLE SCHEDULES! W-2](https://nursingjobs.now/jobs/concierge-care-va-agency/cna-or-certified-hha-s-prn-and-flexible-schedules-w-2?utm_source=github&utm_medium=per-diem-jobs-list) | Fleming Island, FL | $18-$22/hr | Dec 29 |
 | Innovative Renal Care | [Certified Clinical Hemodialysis Technician](https://nursingjobs.now/jobs/innovative-renal-care/certified-clinical-hemodialysis-technician?utm_source=github&utm_medium=per-diem-jobs-list) | St. Petersburg, FL and 4 more | $19-$30/hr | Dec 29 |
+| Acute Home Healthcare | [Home Health Aide HHA/CNA](https://nursingjobs.now/jobs/acute-home-healthcare/home-health-aide-hha-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Orange County, FL and 1 more |  | Dec 29 |
 | SYNERGY HomeCare (DeLand, FL) | [In Home Caregiver (HHA or CNA)](https://nursingjobs.now/jobs/synergy-homecare-deland-fl/in-home-caregiver-hha-or-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Helen, FL and 1 more | $17-$22/hr | Dec 29 |
 | Broward Health | [Patient Care Associate](https://nursingjobs.now/jobs/broward-health/patient-care-associate?utm_source=github&utm_medium=per-diem-jobs-list) | Coral Springs, FL and 2 more |  | Dec 29 |
 | VNA of Florida | [Certified Nursing Assistant or Home Health Aide Multiple Hires Needed for Immediate Shifts](https://nursingjobs.now/jobs/vna-of-florida/certified-nursing-assistant-or-home-health-aide-multiple-hires-needed-for-immediate-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Crystal River, FL and 3 more | $17/hr | Dec 29 |
 | LifePoint Health | [Certified Nurse Aide CNA (PRN)](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jacksonville, FL and 4 more |  | Dec 28 |
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=per-diem-jobs-list) | Palm Beach Gardens, FL and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=per-diem-jobs-list) | Palm Beach Gardens, FL and 18 more |  | Dec 28 |
 | Baptist Health South Florida | [Pool Transporter, Center for Hematology and Oncology Boca Raton, Per Diem, 9A-5:30P](https://nursingjobs.now/jobs/baptist-health-south-florida/pool-transporter-center-for-hematology-and-oncology-boca-raton-per-diem-9a-5-30p?utm_source=github&utm_medium=per-diem-jobs-list) | Boca Raton, FL | $16.50/hr | Dec 28 |
 | AdventHealth | [Patient Transporter PRN](https://nursingjobs.now/jobs/adventhealth/patient-transporter-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Winter Park, FL | $15.15-$22.73/hr | Dec 28 |
 | Baptist Health (Jacksonville) | [Certified Nursing Assistant, Med/Surg, Full-Time Days, Baptist Beaches](https://nursingjobs.now/jobs/baptist-health-jacksonville/certified-nursing-assistant-med-surg-full-time-days-baptist-beaches?utm_source=github&utm_medium=per-diem-jobs-list) | Jacksonville Beach, FL |  | Dec 28 |
@@ -159,6 +160,7 @@ By city: [Miami](../cities/miami-fl.md) (19), [Jacksonville](../cities/jacksonvi
 | Catholic Health Services | [Certified Nursing Assistant- Perdiem](https://nursingjobs.now/jobs/catholic-health-services/certified-nursing-assistant-perdiem?utm_source=github&utm_medium=per-diem-jobs-list) | Lauderdale Lakes, FL |  | Dec 17 |
 | Catholic Health Services | [Certified Nursing Assistant- PRN](https://nursingjobs.now/jobs/catholic-health-services/certified-nursing-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lauderdale Lakes, FL and 1 more |  | Dec 17 |
 | Blountstown Center for Rehabilitation and Healing | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/blountstown-center-for-rehabilitation-and-healing/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Blountstown, FL | $16.50-$23/hr | Dec 17 |
+| Actify Home Care | [HHA CNA Home Health (West Central Broward County)](https://nursingjobs.now/jobs/actify-home-care/hha-cna-home-health-west-central-broward-county?utm_source=github&utm_medium=per-diem-jobs-list) | Sunrise, FL | $16/hr | Dec 17 |
 | Empath Health | [CNA Field PRN - Port Charlotte](https://nursingjobs.now/jobs/empath-health/cna-field-prn-port-charlotte?utm_source=github&utm_medium=per-diem-jobs-list) | Port Charlotte, FL and 1 more |  | Dec 17 |
 | University of Miami | [Certified Nursing Assistant, Medical / Surgical, Per Diem (PD)](https://nursingjobs.now/jobs/university-of-miami/certified-nursing-assistant-medical-surgical-per-diem-pd?utm_source=github&utm_medium=per-diem-jobs-list) | Miami, FL |  | Dec 17 |
 | Family Pillars Homecare | [WEEKENDS SAT & SUN HHA/CNA NEEDED-Boca Raton, 33321](https://nursingjobs.now/jobs/family-pillars-homecare/weekends-sat-sun-hha-cna-needed-boca-raton-33321?utm_source=github&utm_medium=per-diem-jobs-list) | Boca Raton, FL | $16/hr | Dec 16 |
@@ -184,12 +186,10 @@ By city: [Miami](../cities/miami-fl.md) (19), [Jacksonville](../cities/jacksonvi
 | UF Health | [Patient Care Associate / Cardiovascular Intensive Care Unit / Variable / PRN](https://nursingjobs.now/jobs/uf-health/patient-care-associate-cardiovascular-intensive-care-unit-variable-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jacksonville, FL |  | Dec 11 |
 | Baptist Health South Florida | [Pool ED Tech, Emergency Department, Bethesda East, Per Diem, 7P-7:30A](https://nursingjobs.now/jobs/baptist-health-south-florida/pool-ed-tech-emergency-department-bethesda-east-per-diem-7p-7-30a?utm_source=github&utm_medium=per-diem-jobs-list) | Boynton Beach, FL | $24.00/hr | Dec 11 |
 | AdventHealth | [HHA / CNA](https://nursingjobs.now/jobs/adventhealth/hha-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Leesburg, FL | $16.02-$25.63/hr | Dec 11 |
-| University of Miami | [Certified Nursing Assistant, Cardiovascular Intensive Care Unit (CVICU), Per Diem (PD)](https://nursingjobs.now/jobs/university-of-miami/certified-nursing-assistant-cardiovascular-intensive-care-unit-cvicu-per-diem-pd?utm_source=github&utm_medium=per-diem-jobs-list) | Miami, FL |  | Dec 11 |
-| Complete Home Care | [CNA/HHA - Private Duty - PRN- Fort Lauderdale and Broward County](https://nursingjobs.now/jobs/complete-home-care/cna-hha-private-duty-prn-fort-lauderdale-and-broward-county?utm_source=github&utm_medium=per-diem-jobs-list) | Fort Lauderdale, FL |  | Dec 10 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**29 open in Florida. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $72.00 and $80.04, with $72.50 in the middle. The 29 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/florida?utm_source=github&utm_medium=per-diem-jobs-list).
+**29 open in Florida. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $72.00 and $80.04, with $72.50 in the middle. The 29 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/florida?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

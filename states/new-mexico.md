@@ -1,27 +1,27 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in New Mexico (2027)"
-description: "72 open per diem and PRN jobs in New Mexico, at Presbyterian Healthcare Services, CorrHealth, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "71 open per diem and PRN jobs in New Mexico, at Presbyterian Healthcare Services, CorrHealth, LifePoint Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in New Mexico (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in New Mexico by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=NM&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Las Cruces](../cities/las-cruces-nm.md) (21), [Albuquerque](../cities/albuquerque-nm.md) (12), [Roswell](../cities/roswell-nm.md) (5)
+By city: [Las Cruces](../cities/las-cruces-nm.md) (20), [Albuquerque](../cities/albuquerque-nm.md) (11), [Roswell](../cities/roswell-nm.md) (5)
 
 ## RNs and LPNs
 
-**62 open in New Mexico. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $32.50 and $45.50, with $45.50 in the middle. The 60 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-mexico?utm_source=github&utm_medium=per-diem-jobs-list).
+**61 open in New Mexico. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $32.50 and $45.50, with $45.50 in the middle. The 59 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-mexico?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Albuquerque, NM and 35 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Santa Fe, NM and 44 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM and 19 more |  | Jan 1 |
+| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Clovis, NM and 38 more |  | Jan 2 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Santa Fe, NM and 43 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM and 16 more |  | Jan 1 |
 | LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=per-diem-jobs-list) | Los Alamos, NM and 28 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Los Alamos, NM and 37 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN), ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM and 33 more |  | Dec 31 |
@@ -78,11 +78,10 @@ By city: [Las Cruces](../cities/las-cruces-nm.md) (21), [Albuquerque](../cities/
 | Three Crosses Regional Hospital | [Registered Nurse, ED - (PRN Days)](https://nursingjobs.now/jobs/three-crosses-regional-hospital/registered-nurse-ed-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM |  | Nov 20 |
 | Three Crosses Regional Hospital | [Registered Nurse, ICU - (PRN Nights)](https://nursingjobs.now/jobs/three-crosses-regional-hospital/registered-nurse-icu-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM |  | Nov 19 |
 | Three Crosses Regional Hospital | [Registered Nurse, Med Surg/Tele - (PRN Nights)](https://nursingjobs.now/jobs/three-crosses-regional-hospital/registered-nurse-med-surg-tele-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM |  | Nov 19 |
-| Three Crosses Regional Hospital | [House Supervisor - PRN Days/Nights](https://nursingjobs.now/jobs/three-crosses-regional-hospital/house-supervisor-prn-days-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Las Cruces, NM |  | Nov 17 |
 
 ## Nursing assistants and technicians
 
-**5 open in New Mexico. Updated Jan 1, 2027.** The 5 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-mexico?utm_source=github&utm_medium=per-diem-jobs-list).
+**5 open in New Mexico. Updated Jan 2, 2027.** The 5 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-mexico?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -94,7 +93,7 @@ By city: [Las Cruces](../cities/las-cruces-nm.md) (21), [Albuquerque](../cities/
 
 ## Nurse practitioners, PAs and CRNAs
 
-**5 open in New Mexico. Updated Jan 1, 2027.** The 5 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-mexico?utm_source=github&utm_medium=per-diem-jobs-list).
+**5 open in New Mexico. Updated Jan 2, 2027.** The 5 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-mexico?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Baptist Memorial Health Care, with t
 
 # Baptist Memorial Health Care: per diem and PRN jobs (2027)
 
-**24 open per diem and PRN jobs at Baptist Memorial Health Care, from its own job site. Updated Jan 1, 2027.** [Baptist Memorial Health Care on NursingJobs.Now](https://nursingjobs.now/employers/baptist-memorial-health-care?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**23 open per diem and PRN jobs at Baptist Memorial Health Care, from its own job site. Updated Jan 2, 2027.** [Baptist Memorial Health Care on NursingJobs.Now](https://nursingjobs.now/employers/baptist-memorial-health-care?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -36,4 +36,3 @@ description: "Open per diem and PRN jobs at Baptist Memorial Health Care, with t
 | [RN-PRN](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jackson, MS |  | Dec 9 |
 | [RN-PRN-Geriatric Behavioral Health Unit](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-geriatric-behavioral-health-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Booneville, MS |  | Dec 7 |
 | [Technician-Patient Care PRN II](https://nursingjobs.now/jobs/baptist-memorial-health-care/technician-patient-care-prn-ii?utm_source=github&utm_medium=per-diem-jobs-list) | Jonesboro, AR |  | Dec 4 |
-| [Assistant-Patient Care-PRN-MedSurg/CCU](https://nursingjobs.now/jobs/baptist-memorial-health-care/assistant-patient-care-prn-medsurg-ccu?utm_source=github&utm_medium=per-diem-jobs-list) | Booneville, MS |  | Nov 18 |

@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at PIH Health, with the pay each postin
 
 # PIH Health: per diem and PRN jobs (2027)
 
-**12 open per diem and PRN jobs at PIH Health, from its own job site. Updated Jan 1, 2027.** [PIH Health on NursingJobs.Now](https://nursingjobs.now/employers/pih-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**11 open per diem and PRN jobs at PIH Health, from its own job site. Updated Jan 2, 2027.** [PIH Health on NursingJobs.Now](https://nursingjobs.now/employers/pih-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -23,5 +23,4 @@ description: "Open per diem and PRN jobs at PIH Health, with the pay each postin
 | [Licensed Vocational Nurse (LVN), Wound Care Center, Per diem, Days](https://nursingjobs.now/jobs/pih-health/licensed-vocational-nurse-lvn-wound-care-center-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Whittier, CA |  | Dec 23 |
 | [Registered Nurse (RN) - Acute Dialysis - Per diem - 9:00 AM - 9:30 PM](https://nursingjobs.now/jobs/pih-health/registered-nurse-rn-acute-dialysis-per-diem-9-00-am-9-30-pm?utm_source=github&utm_medium=per-diem-jobs-list) | Downey, CA |  | Dec 23 |
 | [Registered Nurse (RN), ICU/CCU, Per diem - 7:00 PM - 7:30 AM](https://nursingjobs.now/jobs/pih-health/registered-nurse-rn-icu-ccu-per-diem-7-00-pm-7-30-am?utm_source=github&utm_medium=per-diem-jobs-list) | Downey, CA |  | Dec 23 |
-| [Registered Nurse (RN), Radiation Oncology, Per diem, 8:30am-5pm](https://nursingjobs.now/jobs/pih-health/registered-nurse-rn-radiation-oncology-per-diem-8-30am-5pm?utm_source=github&utm_medium=per-diem-jobs-list) | Whittier, CA |  | Dec 23 |
 | [Student Nurse, Float Pool, Nursing Administration, Per Diem, Days](https://nursingjobs.now/jobs/pih-health/student-nurse-float-pool-nursing-administration-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Downey, CA |  | Dec 23 |

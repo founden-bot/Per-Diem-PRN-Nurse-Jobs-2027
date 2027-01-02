@@ -5,9 +5,9 @@ description: "16 open jobs whose title says nurse midwife (CNM), with the place 
 
 # Per Diem (PRN) Nurse Midwife (CNM) Jobs (2027)
 
-**16 open jobs whose title names this work, in 12 states. Updated Jan 1, 2027.**
+**16 open jobs whose title names this work, in 12 states. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Nurse midwife (CNM) pay, state by state](https://nursingjobs.now/salaries/nurse-midwife?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 

@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Elara Caring, with the pay each post
 
 # Elara Caring: per diem and PRN jobs (2027)
 
-**23 open per diem and PRN jobs at Elara Caring, from its own job site. Updated Jan 1, 2027.** [Elara Caring on NursingJobs.Now](https://nursingjobs.now/employers/elara-caring?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**22 open per diem and PRN jobs at Elara Caring, from its own job site. Updated Jan 2, 2027.** [Elara Caring on NursingJobs.Now](https://nursingjobs.now/employers/elara-caring?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -35,4 +35,3 @@ description: "Open per diem and PRN jobs at Elara Caring, with the pay each post
 | [Certified Nurses Aide Visits PRN](https://nursingjobs.now/jobs/elara-caring/certified-nurses-aide-visits-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Hartford, CT | $19.00-$20.00/hr | Nov 23 |
 | [Hospice Nurse Practitioner PRN](https://nursingjobs.now/jobs/elara-caring/hospice-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Paris, TX |  | Nov 19 |
 | [Licensed Practical Nurse Psych Visits PRN](https://nursingjobs.now/jobs/elara-caring/licensed-practical-nurse-psych-visits-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mansfield, CT | $30.26-$45.00/hr | Nov 19 |
-| [Licensed Practical Nurse - PRN](https://nursingjobs.now/jobs/elara-caring/licensed-practical-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lawton, OK |  | Nov 18 |

@@ -1,25 +1,27 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Minnesota (2027)"
-description: "111 open per diem and PRN jobs in Minnesota, at Sanford Health, Essentia Health, HealthPartners and others, with the pay each posting states. Updated every day."
+description: "108 open per diem and PRN jobs in Minnesota, at Sanford Health, Essentia Health, HealthPartners and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Minnesota (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Minnesota by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MN&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Minneapolis](../cities/minneapolis-mn.md) (14), [St. Paul](../cities/st-paul-mn.md) (7), [Detroit Lakes](../cities/detroit-lakes-mn.md) (5)
+By city: [Minneapolis](../cities/minneapolis-mn.md) (12), [St. Paul](../cities/st-paul-mn.md) (7)
 
 ## RNs and LPNs
 
-**61 open in Minnesota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $37.00 and $52.77, with $42.63 in the middle. The 58 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/minnesota?utm_source=github&utm_medium=per-diem-jobs-list).
+**58 open in Minnesota. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $37.00 and $53.04, with $42.63 in the middle. The 55 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/minnesota?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Sanford Health | [LPN - Licensed Practical Nurse - PRN - Woodland](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-prn-woodland?utm_source=github&utm_medium=per-diem-jobs-list) | Brainerd, MN | $29.00-$36.00/hr | Dec 16 |
+| Village Caregiving | [PRN Registered Nurse](https://nursingjobs.now/jobs/village-caregiving/prn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | St. Paul, MN and 8 more | $60/hr | Jan 1 |
+| Essentia Health | [Registered Nurse (RN) - Med - Surg - Casual - Detroit Lakes, MN](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-med-surg-casual-detroit-lakes-mn?utm_source=github&utm_medium=per-diem-jobs-list) | Detroit Lakes, MN |  | Dec 31 |
 | Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Pequot Lakes, MN and 63 more | $34.95-$84.15/hr | Dec 31 |
 | Interim HealthCare of the Twin Cities | [Licensed Practical Nurse (LPN) - Casual](https://nursingjobs.now/jobs/interim-healthcare-of-the-twin-cities/licensed-practical-nurse-lpn-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Roseville, MN | $30.42-$36.98/hr | Dec 30 |
 | Cura Health | [PRN Registered Nurse (RN)- Cura of Sauk Centre](https://nursingjobs.now/jobs/cura-health/prn-registered-nurse-rn-cura-of-sauk-centre?utm_source=github&utm_medium=per-diem-jobs-list) | Sauk Centre, Minnesota | $37/hr | Dec 30 |
@@ -51,12 +53,9 @@ By city: [Minneapolis](../cities/minneapolis-mn.md) (14), [St. Paul](../cities/s
 | Sanford Health | [RN - Family Medicine Clinic - PRN](https://nursingjobs.now/jobs/sanford-health/rn-family-medicine-clinic-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Detroit Lakes, MN | $29.50-$44.50/hr | Dec 11 |
 | Sanford Health | [RN - Gen Med/ICU/ED - Worthington Medical Center - PRN](https://nursingjobs.now/jobs/sanford-health/rn-gen-med-icu-ed-worthington-medical-center-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Worthington, MN | $39.24-$57.87/hr | Dec 11 |
 | Option Care Health | [Infusion RN - Per Diem - Kissimmee](https://nursingjobs.now/jobs/option-care-health/infusion-rn-per-diem-kissimmee?utm_source=github&utm_medium=per-diem-jobs-list) | Sauk Rapids, MN and 1 more | $36.89-$61.49/hr | Dec 10 |
-| Village Caregiving | [PRN Registered Nurse](https://nursingjobs.now/jobs/village-caregiving/prn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | St. Paul, MN and 7 more | $60/hr | Dec 9 |
-| Essentia Health | [Registered Nurse (RN)- Endoscopy - PRN - Detroit Lakes, MN](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-endoscopy-prn-detroit-lakes-mn?utm_source=github&utm_medium=per-diem-jobs-list) | Detroit Lakes, MN |  | Dec 9 |
 | Essentia Health | [Registered Nurse - (RN) - PACU PRN - Detroit Lakes, MN](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-pacu-prn-detroit-lakes-mn?utm_source=github&utm_medium=per-diem-jobs-list) | Detroit Lakes, MN |  | Dec 9 |
 | Avera Health | [Registered Nurse (RN)- Hospital- PRN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-hospital-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Hendricks, MN | $36/hr | Dec 8 |
 | HealthPartners | [Licensed Practical Nurse, Cardiology Clinic Per Diem](https://nursingjobs.now/jobs/healthpartners/licensed-practical-nurse-cardiology-clinic-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | St. Paul, MN and 1 more | $28/hr | Dec 7 |
-| Essentia Health | [Registered Nurse (RN) - Med/Surg - Casual - Detroit Lakes, MN](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-med-surg-casual-detroit-lakes-mn?utm_source=github&utm_medium=per-diem-jobs-list) | Detroit Lakes, MN |  | Dec 7 |
 | Sanford Health | [RN - Registered Nurse - PRN - Bethany](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-prn-bethany?utm_source=github&utm_medium=per-diem-jobs-list) | Brainerd, MN | $39.00-$48.00/hr | Dec 7 |
 | Fairview Health Services | [RN - Breast Imaging Nurse - Casual](https://nursingjobs.now/jobs/fairview-health-services/rn-breast-imaging-nurse-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Woodbury, MN | $45.44-$64.15/hr | Dec 4 |
 | SCA Health | [Registered Nurse PreOp PACU II, Per Diem - Woodbury Surgery Center](https://nursingjobs.now/jobs/sca-health/registered-nurse-preop-pacu-ii-per-diem-woodbury-surgery-center?utm_source=github&utm_medium=per-diem-jobs-list) | Woodbury, MN | $42.00/hr | Dec 3 |
@@ -75,12 +74,10 @@ By city: [Minneapolis](../cities/minneapolis-mn.md) (14), [St. Paul](../cities/s
 | RestorixHealth | [Wound Care Nurse - RN or LPN - Floater - PRN](https://nursingjobs.now/jobs/restorixhealth/wound-care-nurse-rn-or-lpn-floater-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Pipestone, MN |  | Nov 24 |
 | Team Select Home Care | [Licensed Practical Nurse (LPN) – Pediatric & Adult Home Health / Private Duty Nursing](https://nursingjobs.now/jobs/team-select-home-care/licensed-practical-nurse-lpn-pediatric-adult-home-health-private-duty-nursing?utm_source=github&utm_medium=per-diem-jobs-list) | Minneapolis, MN and 36 more | $20-$45/hr | Nov 19 |
 | Team Select Home Care | [Registered Nurse (RN) – Pediatric & Adult Home Health / Private Duty Nursing](https://nursingjobs.now/jobs/team-select-home-care/registered-nurse-rn-pediatric-adult-home-health-private-duty-nursing?utm_source=github&utm_medium=per-diem-jobs-list) | Minneapolis, MN and 47 more |  | Nov 19 |
-| Homewatch Caregivers of St Cloud Minneapolis St Paul | [PRN RN/LPN](https://nursingjobs.now/jobs/homewatch-caregivers-of-st-cloud-minneapolis-st-paul/prn-rn-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Minneapolis, MN | $39/hr | Nov 18 |
-| Nexus Family Healing | [PRN Registered Nurse](https://nursingjobs.now/jobs/nexus-family-healing/prn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Minneapolis, MN and 1 more | $40-$52/hr | Nov 17 |
 
 ## Nursing assistants and technicians
 
-**22 open in Minnesota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.63 and $24.06, with $21.75 in the middle. The 20 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/minnesota?utm_source=github&utm_medium=per-diem-jobs-list).
+**22 open in Minnesota. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.63 and $24.06, with $21.75 in the middle. The 20 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/minnesota?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -89,6 +86,7 @@ By city: [Minneapolis](../cities/minneapolis-mn.md) (14), [St. Paul](../cities/s
 | Sanford Health | [CNA - Neilson Place - PRN](https://nursingjobs.now/jobs/sanford-health/cna-neilson-place-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bemidji, MN |  | Dec 31 |
 | Sanford Health | [RAMA - Resident Assistant, Medication Aide - PRN](https://nursingjobs.now/jobs/sanford-health/rama-resident-assistant-medication-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Pine River, MN | $18.00-$25.50/hr | Dec 31 |
 | Sanford Health | [Resident Assistant, Medication Aide, PRN](https://nursingjobs.now/jobs/sanford-health/resident-assistant-medication-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Albert Lea, MN and 1 more | $16-$25.50/hr | Dec 30 |
+| Homewatch Caregivers of St Cloud Minneapolis St Paul | [Caregiver/CNA](https://nursingjobs.now/jobs/homewatch-caregivers-of-st-cloud-minneapolis-st-paul/caregiver-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Waite Park, MN and 1 more |  | Dec 29 |
 | The Waters | [Caregiver or CNA Part Time and Casual Days](https://nursingjobs.now/jobs/the-waters/caregiver-or-cna-part-time-and-casual-days?utm_source=github&utm_medium=per-diem-jobs-list) | St. Paul, MN | $19.50-$21.50/hr | Dec 29 |
 | Welia Health | [Certified Nursing Assistant](https://nursingjobs.now/jobs/welia-health/certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Mora, MN |  | Dec 29 |
 | Sanford Health | [PCT - Family Medicine - PRN](https://nursingjobs.now/jobs/sanford-health/pct-family-medicine-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Walker, MN and 1 more | $17.85-$24.29/hr | Dec 23 |
@@ -99,7 +97,6 @@ By city: [Minneapolis](../cities/minneapolis-mn.md) (14), [St. Paul](../cities/s
 | Sanford Health | [Nursing Assistant, Certified - PRN - Various shifts](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-certified-prn-various-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Mountain Lake, MN | $24.11-$29.50/hr | Dec 14 |
 | Sanford Health | [CNA - PRN - Long Term Care](https://nursingjobs.now/jobs/sanford-health/cna-prn-long-term-care?utm_source=github&utm_medium=per-diem-jobs-list) | International Falls, MN | $19.09-$25.50/hr | Dec 11 |
 | CommonSpirit Health | [CNA PRN](https://nursingjobs.now/jobs/commonspirit-health/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Little Falls, MN | $17.52-$22.33/hr | Dec 10 |
-| Homewatch Caregivers of St Cloud Minneapolis St Paul | [Caregiver/CNA](https://nursingjobs.now/jobs/homewatch-caregivers-of-st-cloud-minneapolis-st-paul/caregiver-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Edina, MN and 1 more |  | Dec 8 |
 | SCA Health | [Nurse Assistant Certified, Per Diem - Allina Health Surgery Center](https://nursingjobs.now/jobs/sca-health/nurse-assistant-certified-per-diem-allina-health-surgery-center?utm_source=github&utm_medium=per-diem-jobs-list) | Vadnais Heights, MN | $22.00/hr | Dec 3 |
 | Sanford Health | [Patient Care Tech - Wheaton Acute Care - PRN](https://nursingjobs.now/jobs/sanford-health/patient-care-tech-wheaton-acute-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wheaton, MN | $17.00-$24.00/hr | Nov 25 |
 | Avera Health | [Transporter / PRN](https://nursingjobs.now/jobs/avera-health/transporter-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Granite Falls, MN | $17.75-$21.75/hr | Nov 24 |
@@ -107,7 +104,7 @@ By city: [Minneapolis](../cities/minneapolis-mn.md) (14), [St. Paul](../cities/s
 
 ## Nurse practitioners, PAs and CRNAs
 
-**28 open in Minnesota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $71.77 and $101.25, with $83.35 in the middle. The 28 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/minnesota?utm_source=github&utm_medium=per-diem-jobs-list).
+**28 open in Minnesota. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $71.77 and $101.25, with $83.35 in the middle. The 28 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/minnesota?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

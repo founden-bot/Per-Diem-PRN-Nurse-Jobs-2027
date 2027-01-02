@@ -5,9 +5,9 @@ description: "67 open jobs whose title says Hospice nurse, with the place and th
 
 # Per Diem (PRN) Hospice Nurse Jobs (2027)
 
-**67 open jobs whose title names this work, in 38 states. Updated Jan 1, 2027.**
+**67 open jobs whose title names this work, in 38 states. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Hospice nurse pay, state by state](https://nursingjobs.now/salaries/hospice-nurse?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -27,12 +27,14 @@ description: "67 open jobs whose title says Hospice nurse, with the place and th
 | Empath Health | [Hospice RN Case Manager - PRN](https://nursingjobs.now/jobs/empath-health/hospice-rn-case-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | West Palm Beach, FL and 1 more |  | Dec 30 |
 | Spartanburg Regional Healthcare System | [Registered Nurse (RN)- PRN Tier 2- Hospice House](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-prn-tier-2-hospice-house?utm_source=github&utm_medium=per-diem-jobs-list) | Spartanburg, SC |  | Dec 30 |
 | Liberty Healthcare Management | [Hospice Registered Nurse](https://nursingjobs.now/jobs/liberty-healthcare-management/hospice-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Siler City, NC and 12 more |  | Dec 29 |
+| UnitedHealth Group | [Afterhours RN Hospice - Round Rock, TX - PRN](https://nursingjobs.now/jobs/unitedhealth-group/afterhours-rn-hospice-round-rock-tx-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Round Rock, TX | $41.35-$62.03/hr | Dec 29 |
 | UnitedHealth Group | [RN Hospice Registered Nurse PRN - New London](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-registered-nurse-prn-new-london?utm_source=github&utm_medium=per-diem-jobs-list) | East Hartford, CT | $45.00-$50.00/hr | Dec 29 |
 | Bloom Healthcare | [Hospice Registered Nurse / PRN Role / (North Region)](https://nursingjobs.now/jobs/bloom-healthcare/hospice-registered-nurse-prn-role-north-region?utm_source=github&utm_medium=per-diem-jobs-list) | Longmont, CO | $55-$60/hr | Dec 28 |
 | Bloom Healthcare | [Hospice Registered Nurse / PRN Role / (South/Central Region)](https://nursingjobs.now/jobs/bloom-healthcare/hospice-registered-nurse-prn-role-south-central-region?utm_source=github&utm_medium=per-diem-jobs-list) | Highlands Ranch, CO | $55-$60/hr | Dec 28 |
 | Compassus | [Hospice Registered Nurse Case Manager PRN](https://nursingjobs.now/jobs/compassus/hospice-registered-nurse-case-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Troy, AL and 5 more |  | Dec 28 |
 | Compassus | [Registered Nurse (RN) - Hospice - Branson, MO - PRN](https://nursingjobs.now/jobs/compassus/registered-nurse-rn-hospice-branson-mo-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Branson, MO |  | Dec 28 |
 | Affinity Hospice Management | [Hospice Registered Nurse](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Fulton County, GA and 2 more |  | Dec 26 |
+| Affinity Hospice Management | [Hospice Registered Nurse per diem](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | South Portland, ME |  | Dec 26 |
 | AdventHealth | [Registered Nurse RN PRN Hospice](https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-prn-hospice?utm_source=github&utm_medium=per-diem-jobs-list) | Greenwood Village, CO | $34.60-$59.83/hr | Dec 23 |
 | Centra Health | [Clinical Registered Nurse II-Specialty A-Lynchburg Hospice-PRN/8a-8p Every other Weekend](https://nursingjobs.now/jobs/centra-health/clinical-registered-nurse-ii-specialty-a-lynchburg-hospice-prn-8a-8p-every-other-weekend?utm_source=github&utm_medium=per-diem-jobs-list) | Lynchburg, VA | $34.89-$54.08/hr | Dec 23 |
 | Compassus | [Registered Nurse Case Manager - Hospice RN - PRN](https://nursingjobs.now/jobs/compassus/registered-nurse-case-manager-hospice-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Macon, MO |  | Dec 23 |
@@ -65,7 +67,6 @@ description: "67 open jobs whose title says Hospice nurse, with the place and th
 | CommonSpirit Health | [RN Hospice](https://nursingjobs.now/jobs/commonspirit-health/rn-hospice?utm_source=github&utm_medium=per-diem-jobs-list) | Durango, CO and 3 more | $35.01-$59/hr | Dec 15 |
 | UnitedHealth Group | [PRN Registered Nurse - Hospice](https://nursingjobs.now/jobs/unitedhealth-group/prn-registered-nurse-hospice?utm_source=github&utm_medium=per-diem-jobs-list) | Baker City, OR and 1 more | $35.45-$62.05/hr | Dec 15 |
 | INTEGRIS Health | [RN - Hospice PRN Nights](https://nursingjobs.now/jobs/integris-health/rn-hospice-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK |  | Dec 14 |
-| Interim HealthCare - North Charleston, SC | [PRN Hospice RN Case Manager](https://nursingjobs.now/jobs/interim-healthcare-north-charleston-sc/prn-hospice-rn-case-manager?utm_source=github&utm_medium=per-diem-jobs-list) | Walterboro, SC | $45/hr | Dec 14 |
 | Interim HealthCare - North Charleston, SC | [PRN Hospice RN On-Call](https://nursingjobs.now/jobs/interim-healthcare-north-charleston-sc/prn-hospice-rn-on-call?utm_source=github&utm_medium=per-diem-jobs-list) | Walterboro, SC | $45/hr | Dec 14 |
 | Affinity Hospice Management | [Hospice Registered Nurse On Call per diem](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-registered-nurse-on-call-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Bangor, ME |  | Dec 13 |
 | Compassus | [Hospice On-call Registered Nurse - PRN](https://nursingjobs.now/jobs/compassus/hospice-on-call-registered-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Tulsa, OK | $59,924-$91,208/yr | Dec 11 |
@@ -79,4 +80,3 @@ description: "67 open jobs whose title says Hospice nurse, with the place and th
 | University of Michigan Health-Sparrow | [RN - Home Hospice / UM Health-Sparrow](https://nursingjobs.now/jobs/university-of-michigan-health-sparrow/rn-home-hospice-um-health-sparrow?utm_source=github&utm_medium=per-diem-jobs-list) | Lansing, MI |  | Dec 3 |
 | WhidbeyHealth | [RN Hospice Care](https://nursingjobs.now/jobs/whidbeyhealth/rn-hospice-care?utm_source=github&utm_medium=per-diem-jobs-list) | Coupeville, WA | $41.80-$75.24/hr | Dec 2 |
 | AccentCare | [Registered Nurse / RN Hospice (PRN)](https://nursingjobs.now/jobs/accentcare/registered-nurse-rn-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | St. Paul, MN | $40-$45/hr | Nov 27 |
-| Ennoble Care | [Hospice Per Diem RN (Wichita, KS)](https://nursingjobs.now/jobs/ennoble-care/hospice-per-diem-rn-wichita-ks?utm_source=github&utm_medium=per-diem-jobs-list) | Wichita, KS |  | Nov 23 |

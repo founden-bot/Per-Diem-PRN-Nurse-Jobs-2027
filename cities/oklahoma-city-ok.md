@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Oklahoma City, OK (2027)"
-description: "29 open per diem and PRN jobs in Oklahoma City, Oklahoma, with the pay each posting states. Updated every day."
+description: "30 open per diem and PRN jobs in Oklahoma City, Oklahoma, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Oklahoma City, OK (2027)
 
-**29 open per diem and PRN jobs in Oklahoma City, OK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Oklahoma, with filters](https://nursingjobs.now/prn-jobs/oklahoma?utm_source=github&utm_medium=per-diem-jobs-list).
+**30 open per diem and PRN jobs in Oklahoma City, OK, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Oklahoma, with filters](https://nursingjobs.now/prn-jobs/oklahoma?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Oklahoma](../states/oklahoma.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=OK&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -16,7 +16,8 @@ description: "29 open per diem and PRN jobs in Oklahoma City, Oklahoma, with the
 | Mercy | [(PRN) Physician Assistant or Nurse Practitioner - Emergency Medicine - Oklahoma City](https://nursingjobs.now/jobs/mercy/prn-physician-assistant-or-nurse-practitioner-emergency-medicine-oklahoma-city?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 4 |
 | Mercy | [Registered Nurse - Labor & Birth / Nights, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-labor-birth-nights-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 4 |
 | Mercy | [Registered Nurse - OB Emergency Department / PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-ob-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 4 |
-| Health Advocates Network | [RN - Dialysis](https://nursingjobs.now/jobs/health-advocates-network/rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 1 |
+| Health Advocates Network | [RN - Dialysis](https://nursingjobs.now/jobs/health-advocates-network/rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 2 |
+| Favorite Healthcare Staffing | [Registered Nurse - Oklahoma City, OK](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-oklahoma-city-ok?utm_source=github&utm_medium=per-diem-jobs-list) | $49/hr | Jan 1 |
 | Cross Country Healthcare | [Per Diem Registered Nurse - Medical Surgical - Oklahoma City, OK](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-registered-nurse-medical-surgical-oklahoma-city-ok?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 31 |
 | Elara Caring | [PRN RN Home Health](https://nursingjobs.now/jobs/elara-caring/prn-rn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 31 |
 | Favorite Healthcare Staffing | [Certified Nursing Assistant - Oklahoma City, OK](https://nursingjobs.now/jobs/favorite-staffing/certified-nursing-assistant-oklahoma-city-ok?utm_source=github&utm_medium=per-diem-jobs-list) | $22.50/hr | Dec 31 |

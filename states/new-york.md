@@ -1,28 +1,32 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in New York (2027)"
-description: "362 open per diem and PRN jobs in New York, at Stony Brook Southampton Hospital, Rochester Regional Health, Guthrie and others, with the pay each posting states. Updated every day."
+description: "357 open per diem and PRN jobs in New York, at Stony Brook Southampton Hospital, Rochester Regional Health, Guthrie and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in New York (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in New York by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=NY&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [New York](../cities/new-york-ny.md) (19), [Southampton](../cities/southampton-ny.md) (15), [Saratoga Springs](../cities/saratoga-springs-ny.md) (8), [Albany](../cities/albany-ny.md) (7), [Rochester](../cities/rochester-ny.md) (7), [Binghamton](../cities/binghamton-ny.md) (5), [Bronx](../cities/bronx-ny.md) (5), [Buffalo](../cities/buffalo-ny.md) (5)
+By city: [New York](../cities/new-york-ny.md) (19), [Southampton](../cities/southampton-ny.md) (15), [Rochester](../cities/rochester-ny.md) (8), [Saratoga Springs](../cities/saratoga-springs-ny.md) (7), [Albany](../cities/albany-ny.md) (6), [Binghamton](../cities/binghamton-ny.md) (5), [Bronx](../cities/bronx-ny.md) (5)
 
 ## RNs and LPNs
 
-**286 open in New York. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $42.84 and $68.52, with $51.74 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-york?utm_source=github&utm_medium=per-diem-jobs-list).
+**283 open in New York. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $42.84 and $69.18, with $51.78 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-york?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Saratoga Springs, NY and 35 more |  | Jan 1 |
-| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Buffalo, NY and 61 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Albany, NY and 34 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Albany, NY and 44 more |  | Jan 1 |
+| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Geneva, NY and 38 more |  | Jan 2 |
+| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY and 71 more |  | Jan 2 |
+| Centers Health Care | [Licensed Practical Nurse (LPN) Per Diem - NY](https://nursingjobs.now/jobs/centers-health-care/licensed-practical-nurse-lpn-per-diem-ny?utm_source=github&utm_medium=per-diem-jobs-list) | NY |  | Jan 1 |
+| Mount Sinai Health System | [Per Diem Clinical Nurse-Greenwich Village Clinic Nursing-Mount Sinai Hospital-Days](https://nursingjobs.now/jobs/mount-sinai-health-system/per-diem-clinical-nurse-greenwich-village-clinic-nursing-mount-sinai-hospital-days?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY | $85.94/hr | Jan 1 |
+| Northwell Health | [Registered Nurse (RN), Labor & Delivery Per-Diem - FlexStaff](https://nursingjobs.now/jobs/northwell-health/registered-nurse-rn-labor-delivery-per-diem-flexstaff?utm_source=github&utm_medium=per-diem-jobs-list) | Lake Success, NY | $85-$95/hr | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Albany, NY and 29 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Albany, NY and 43 more |  | Jan 1 |
+| Favorite Healthcare Staffing | [Licensed Practical Nurse - Goshen, NY](https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-goshen-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Goshen, NY | $38/hr | Jan 1 |
 | NYU Langone Health | [Per Diem LPN - NYU Langone Dialysis Center - Mineola, Days](https://nursingjobs.now/jobs/nyu-langone-health/per-diem-lpn-nyu-langone-dialysis-center-mineola-days?utm_source=github&utm_medium=per-diem-jobs-list) | Mineola, NY | $40/hr | Dec 31 |
 | NYU Langone Health | [Ambulatory Care Nurse (Per Diem), Brooklyn Heights, Multispeciality](https://nursingjobs.now/jobs/nyu-langone-health/ambulatory-care-nurse-per-diem-brooklyn-heights-multispeciality?utm_source=github&utm_medium=per-diem-jobs-list) | Brooklyn, NY | $70/hr | Dec 31 |
 | Everleap Fertility | [Per Diem Registered Nurse](https://nursingjobs.now/jobs/everleap-fertility/per-diem-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Albany, NY and 2 more | $45/hr | Dec 31 |
@@ -95,14 +99,10 @@ By city: [New York](../cities/new-york-ny.md) (19), [Southampton](../cities/sout
 | NYU Langone Health | [Registered Nurse Per Diem Radiology (CC or Radiology Exp Req) LOH](https://nursingjobs.now/jobs/nyu-langone-health/registered-nurse-per-diem-radiology-cc-or-radiology-exp-req-loh?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY | $65/hr | Dec 23 |
 | Mount Sinai Health System | [Clinical Coordinator RN - BMT Office Practice - Mount Sinai Hospital - Per Diem Days](https://nursingjobs.now/jobs/mount-sinai-health-system/clinical-coordinator-rn-bmt-office-practice-mount-sinai-hospital-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY | $85.94/hr | Dec 23 |
 | Catholic Health (Buffalo) | [Registered Nurse Emergency Dept/IP LMH](https://nursingjobs.now/jobs/catholic-health-buffalo/registered-nurse-emergency-dept-ip-lmh?utm_source=github&utm_medium=per-diem-jobs-list) | Lockport, NY |  | Dec 23 |
-| Cross Country Healthcare | [Per Diem Licensed Practical Nurse - Long Term Care - Williamsville, NY](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-licensed-practical-nurse-long-term-care-williamsville-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Williamsville, NY |  | Dec 23 |
-| Proactive MD | [Registered Nurse (RN), (PRN)](https://nursingjobs.now/jobs/proactive-md/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY and 1 more |  | Dec 23 |
-| Trinity Health | [RN - Per diem- Albany Memorial Hospital Emergency Department](https://nursingjobs.now/jobs/trinity-health/rn-per-diem-albany-memorial-hospital-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Albany, NY | $36.50-$49.95/hr | Dec 23 |
-| Guthrie | [RN Registered Nurse - ICU - Per Diem](https://nursingjobs.now/jobs/guthrie/rn-registered-nurse-icu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Cortland, NY and 1 more | $40.00-$54.12/hr | Dec 22 |
 
 ## Nursing assistants and technicians
 
-**54 open in New York. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.21 and $22.44, with $21.00 in the middle. The 54 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-york?utm_source=github&utm_medium=per-diem-jobs-list).
+**53 open in New York. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $20.20 and $22.27, with $21.00 in the middle. The 53 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-york?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -155,7 +155,6 @@ By city: [New York](../cities/new-york-ny.md) (19), [Southampton](../cities/sout
 | Claxton-Hepburn Medical Center | [CAH - Nursing Assistant](https://nursingjobs.now/jobs/claxton-hepburn-medical-center/cah-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Carthage, NY |  | Dec 4 |
 | Rochester Regional Health | [Certified Nursing Assistant (CNA), Clifton Springs Nursing Home (Per Diem, Varied) - Clifton Springs, NY](https://nursingjobs.now/jobs/rochester-regional-health/certified-nursing-assistant-cna-clifton-springs-nursing-home-per-diem-varied-clifton?utm_source=github&utm_medium=per-diem-jobs-list) | Clifton Springs, NY | $21.12-$21.70/hr | Dec 3 |
 | Rochester Regional Health | [Certified Nursing Assistant (CNA), Long Term Care (Per Diem, Varied) - Clifton Springs, NY](https://nursingjobs.now/jobs/rochester-regional-health/certified-nursing-assistant-cna-long-term-care-per-diem-varied-clifton-springs-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Clifton Springs, NY | $20-$22/hr | Dec 3 |
-| Innovative Renal Care | [Patient Care Technician II](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician-ii?utm_source=github&utm_medium=per-diem-jobs-list) | Massena, NY and 3 more | $19.99-$31.69/hr | Dec 2 |
 | Bassett Healthcare Network | [Certified Nursing Assistant I, Per Diem, Fox Nursing Home](https://nursingjobs.now/jobs/bassett-healthcare-network/certified-nursing-assistant-i-per-diem-fox-nursing-home?utm_source=github&utm_medium=per-diem-jobs-list) | Oneonta, NY | $19.12/hr | Dec 2 |
 | Rochester Regional Health | [Patient Care Tech - RN Nursing Student - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/patient-care-tech-rn-nursing-student-rochester-ny?utm_source=github&utm_medium=per-diem-jobs-list) | Rochester, NY | $20.00/hr | Dec 2 |
 | Bassett Healthcare Network | [Emergency Service Tech, Per Diem, Cobleskill Regional Hospital](https://nursingjobs.now/jobs/bassett-healthcare-network/emergency-service-tech-per-diem-cobleskill-regional-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Cobleskill, NY | $17.67/hr | Nov 24 |
@@ -163,7 +162,7 @@ By city: [New York](../cities/new-york-ny.md) (19), [Southampton](../cities/sout
 
 ## Nurse practitioners, PAs and CRNAs
 
-**22 open in New York. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $75.63 and $99.15, with $92.75 in the middle. The 22 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-york?utm_source=github&utm_medium=per-diem-jobs-list).
+**21 open in New York. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $75.00 and $98.00, with $92.50 in the middle. The 21 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/new-york?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -172,7 +171,6 @@ By city: [New York](../cities/new-york-ny.md) (19), [Southampton](../cities/sout
 | Stony Brook Southampton Hospital | [Nurse Practitioner - Cardiology (Per Diem)](https://nursingjobs.now/jobs/stony-brook-southampton-hospital/nurse-practitioner-cardiology-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Southampton, NY |  | Dec 26 |
 | Stony Brook Southampton Hospital | [Nurse Practitioner - Pre-Anesthesia Testing Per Diem](https://nursingjobs.now/jobs/stony-brook-southampton-hospital/nurse-practitioner-pre-anesthesia-testing-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Southampton, NY |  | Dec 26 |
 | Medcor | [Family Nurse Practitioner or Physician Assistant - (PRN)](https://nursingjobs.now/jobs/medcor/family-nurse-practitioner-or-physician-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY and 4 more | $64-$83.05/hr | Dec 24 |
-| NewYork-Presbyterian | [Nurse Practitioner - Occupational Health WHS - Westchester Behavioral Health, Hudson Valley Hospital and Westchester Hospital - Per Diem - Day Shift](https://nursingjobs.now/jobs/newyork-presbyterian/nurse-practitioner-occupational-health-whs-westchester-behavioral-health-hudson-valley?utm_source=github&utm_medium=per-diem-jobs-list) | Bronxville, NY | $102.7389/hr | Dec 23 |
 | UnitedHealth Group | [Per Diem - NP or PA Senior Community Care - Bronx](https://nursingjobs.now/jobs/unitedhealth-group/per-diem-np-or-pa-senior-community-care-bronx?utm_source=github&utm_medium=per-diem-jobs-list) | Bronx, NY | $60.00-$84.00/hr | Dec 21 |
 | Mount Sinai Health System | [Nurse Practitioner - Medical Oncology - Mount Sinai Chelsea - Per Diem Days ( Flex Weekdays 8am – 530pm)](https://nursingjobs.now/jobs/mount-sinai-health-system/nurse-practitioner-medical-oncology-mount-sinai-chelsea-per-diem-days-flex-weekdays-8am?utm_source=github&utm_medium=per-diem-jobs-list) | New York, NY | $75.00/hr | Dec 18 |
 | PM Pediatric Care | [Per Diem Pediatric Urgent Care Advanced Practice Provider](https://nursingjobs.now/jobs/pm-pediatric-care/per-diem-pediatric-urgent-care-advanced-practice-provider?utm_source=github&utm_medium=per-diem-jobs-list) | Yonkers, NY and 13 more | $65-$100/hr | Dec 18 |

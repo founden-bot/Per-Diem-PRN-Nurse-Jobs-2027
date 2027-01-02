@@ -1,13 +1,13 @@
 ---
 title: "Per Diem (PRN) Neonatal Nurse Practitioner (NNP) Jobs (2027)"
-description: "16 open jobs whose title says neonatal nurse practitioner (NNP), with the place and the pay each posting states. Updated every day."
+description: "15 open jobs whose title says neonatal nurse practitioner (NNP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Per Diem (PRN) Neonatal Nurse Practitioner (NNP) Jobs (2027)
 
-**16 open jobs whose title names this work, in 13 states. Updated Jan 1, 2027.**
+**15 open jobs whose title names this work, in 12 states. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [Neonatal nurse practitioner (NNP) pay, state by state](https://nursingjobs.now/salaries/neonatal-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -28,4 +28,3 @@ description: "16 open jobs whose title says neonatal nurse practitioner (NNP), w
 | Mass General Brigham | [Neonatal Nurse Practitioner NNP PNP Per Diem BWH](https://nursingjobs.now/jobs/mass-general-brigham/neonatal-nurse-practitioner-nnp-pnp-per-diem-bwh?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $50.70-$134.78/hr | Dec 2 |
 | Fairview Health Services | [Casual Neonatal Nurse Practitioner - St John's Hospital - Maplewood, MN](https://nursingjobs.now/jobs/fairview-health-services/casual-neonatal-nurse-practitioner-st-john-s-hospital-maplewood-mn?utm_source=github&utm_medium=per-diem-jobs-list) | Maplewood, MN | $105/hr | Nov 24 |
 | Baylor Scott & White Health | [Neonatal Nurse Practitioner NICU PRN](https://nursingjobs.now/jobs/baylor-scott-and-white-health/neonatal-nurse-practitioner-nicu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | College Station, TX |  | Nov 23 |
-| University of Mississippi Medical Center | [Nurse Practitioner - PRN - Tupelo - Neonatology](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/nurse-practitioner-prn-tupelo-neonatology?utm_source=github&utm_medium=per-diem-jobs-list) | Tupelo, MS |  | Nov 18 |

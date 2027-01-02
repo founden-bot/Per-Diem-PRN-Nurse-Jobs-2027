@@ -1,29 +1,31 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Illinois (2027)"
-description: "246 open per diem and PRN jobs in Illinois, at Endeavor Health, Deaconess Health System, Northwestern Medicine and others, with the pay each posting states. Updated every day."
+description: "244 open per diem and PRN jobs in Illinois, at Endeavor Health, Deaconess Health System, Northwestern Medicine and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Illinois (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Illinois by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=IL&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Chicago](../cities/chicago-il.md) (24), [Evanston](../cities/evanston-il.md) (6), [Quincy](../cities/quincy-il.md) (6), [Arlington Heights](../cities/arlington-heights-il.md) (5), [Rockford](../cities/rockford-il.md) (5)
+By city: [Chicago](../cities/chicago-il.md) (25), [Evanston](../cities/evanston-il.md) (7), [Quincy](../cities/quincy-il.md) (6), [Rockford](../cities/rockford-il.md) (5)
 
 ## RNs and LPNs
 
-**172 open in Illinois. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.00 and $47.75, with $45.51 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/illinois?utm_source=github&utm_medium=per-diem-jobs-list).
+**170 open in Illinois. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $40.00 and $47.99, with $45.51 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/illinois?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Endeavor Health | [RN - HOA - Per Diem Night shift](https://nursingjobs.now/jobs/endeavor-health/rn-hoa-per-diem-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Glenview, IL | $45.21-$70.08/hr | Dec 31 |
 | Endeavor Health | [Registered Nurse House Operations Administrator - Per Diem - Day and Night Shifts](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-house-operations-administrator-per-diem-day-and-night-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Highland Park, IL | $45.21-$70.08/hr | Dec 30 |
 | Hospital Sisters Health System | [Registered Nurse (RN) OR, PRN](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-or-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, IL | $34.00-$51.00/hr | Dec 4 |
-| Endeavor Health | [Registered Nurse - Per Diem Level 1 - 5EN Medical Surgical Unit- Nights](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-per-diem-level-1-5en-medical-surgical-unit-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington Heights, IL | $37.25-$57.74/hr | Nov 18 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | New Lenox, IL and 19 more |  | Jan 1 |
+| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Maryville, IL and 71 more |  | Jan 2 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | New Lenox, IL and 16 more |  | Jan 1 |
+| Favorite Healthcare Staffing | [Registered Nurse - Chicago, IL](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-chicago-il?utm_source=github&utm_medium=per-diem-jobs-list) | Chicago, IL |  | Jan 1 |
+| Favorite Healthcare Staffing | [Registered Nurse - Evanston, IL](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-evanston-il?utm_source=github&utm_medium=per-diem-jobs-list) | Evanston, IL |  | Jan 1 |
 | PurposeCare | [Home Health Registered Nurse](https://nursingjobs.now/jobs/purposecare/home-health-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Aurora, IL and 3 more |  | Dec 31 |
 | AdventHealth | [Registered Nurse Medical Surgical](https://nursingjobs.now/jobs/adventhealth/registered-nurse-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Hinsdale, IL and 5 more | $33.61-$62.53/hr | Dec 31 |
 | AdventHealth | [Registered Nurse Operating Room](https://nursingjobs.now/jobs/adventhealth/registered-nurse-operating-room?utm_source=github&utm_medium=per-diem-jobs-list) | Bolingbrook, IL and 4 more | $33.08-$65.82/hr | Dec 31 |
@@ -97,12 +99,10 @@ By city: [Chicago](../cities/chicago-il.md) (24), [Evanston](../cities/evanston-
 | Advocate Health | [Registered Nurse (RN) Radiology RN Outpatient Pavilion PRN Registry](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-radiology-rn-outpatient-pavilion-prn-registry?utm_source=github&utm_medium=per-diem-jobs-list) | Oak Lawn, IL | $38.20-$57.30/hr | Dec 17 |
 | Endeavor Health | [Registered Nurse - Resource Team - Northwest Community Hospital, Per Diem- Level 2](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-resource-team-northwest-community-hospital-per-diem-level-2?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington Heights, IL | $37.25-$57.74/hr | Dec 17 |
 | Endeavor Health | [RN - Intermediate Care Unit - Per Diem - Days](https://nursingjobs.now/jobs/endeavor-health/rn-intermediate-care-unit-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | Arlington Heights, IL | $37.25-$57.74/hr | Dec 17 |
-| Jacksonville Skilled Nursing and Rehab | [Nurse PRN](https://nursingjobs.now/jobs/jacksonville-skilled-nursing-and-rehab/nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Jacksonville, IL | $32-$47/hr | Dec 17 |
-| Northwestern Medicine | [Registered Nurse Float Intermediate CDH Resource Team Per Diem Nights](https://nursingjobs.now/jobs/northwestern-medicine/registered-nurse-float-intermediate-cdh-resource-team-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Winfield, IL |  | Dec 17 |
 
 ## Nursing assistants and technicians
 
-**49 open in Illinois. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.08 and $23.74, with $22.50 in the middle. The 49 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/illinois?utm_source=github&utm_medium=per-diem-jobs-list).
+**49 open in Illinois. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.08 and $23.74, with $22.50 in the middle. The 49 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/illinois?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -158,7 +158,7 @@ By city: [Chicago](../cities/chicago-il.md) (24), [Evanston](../cities/evanston-
 
 ## Nurse practitioners, PAs and CRNAs
 
-**25 open in Illinois. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $73.50 and $85.00, with $75.00 in the middle. The 25 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/illinois?utm_source=github&utm_medium=per-diem-jobs-list).
+**25 open in Illinois. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $73.50 and $85.00, with $75.00 in the middle. The 25 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/illinois?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

@@ -1,26 +1,29 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Massachusetts (2027)"
-description: "324 open per diem and PRN jobs in Massachusetts, at Beth Israel Lahey Health, UMass Memorial Health, Mass General Brigham and others, with the pay each posting states. Updated every day."
+description: "321 open per diem and PRN jobs in Massachusetts, at Beth Israel Lahey Health, UMass Memorial Health, Mass General Brigham and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Massachusetts (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Massachusetts by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=MA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Boston](../cities/boston-ma.md) (31), [Worcester](../cities/worcester-ma.md) (12), [Attleboro](../cities/attleboro-ma.md) (5), [Cambridge](../cities/cambridge-ma.md) (5), [Lawrence](../cities/lawrence-ma.md) (5)
+By city: [Boston](../cities/boston-ma.md) (30), [Worcester](../cities/worcester-ma.md) (12), [Burlington](../cities/burlington-ma.md) (5), [Cambridge](../cities/cambridge-ma.md) (5), [Lawrence](../cities/lawrence-ma.md) (5)
 
 ## RNs and LPNs
 
-**234 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $51.50 and $63.07, with $56.65 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/massachusetts?utm_source=github&utm_medium=per-diem-jobs-list).
+**232 open in Massachusetts. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $51.50 and $63.07, with $56.61 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/massachusetts?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, MA and 34 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA and 19 more |  | Jan 1 |
+| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, MA and 71 more |  | Jan 2 |
+| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Burlington, MA and 29 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg / Telemetry](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg-telemetry?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA and 16 more |  | Jan 1 |
+| Favorite Healthcare Staffing | [Registered Nurse - Haverhill, MA](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-haverhill-ma?utm_source=github&utm_medium=per-diem-jobs-list) | Haverhill, MA |  | Jan 1 |
+| Favorite Healthcare Staffing | [Registered Nurse - weston, MA](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-weston-ma?utm_source=github&utm_medium=per-diem-jobs-list) | Weston, MA | $66-$76/hr | Jan 1 |
 | Everleap Fertility | [Per Diem Registered Nurse](https://nursingjobs.now/jobs/everleap-fertility/per-diem-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Waltham, MA and 2 more | $45/hr | Dec 31 |
 | RestorixHealth | [Wound Care Nurse - LPN-LVN - PRN](https://nursingjobs.now/jobs/restorixhealth/wound-care-nurse-lpn-lvn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Worcester, MA and 6 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN)Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Holyoke, MA and 35 more |  | Dec 31 |
@@ -96,17 +99,16 @@ By city: [Boston](../cities/boston-ma.md) (31), [Worcester](../cities/worcester-
 | Boston Medical Center | [Registered Nurse, NICU, Per Diem](https://nursingjobs.now/jobs/boston-medical-center/registered-nurse-nicu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $38.05-$75.33/hr | Dec 18 |
 | Cambridge Health Alliance | [RN](https://nursingjobs.now/jobs/cambridge-health-alliance/rn?utm_source=github&utm_medium=per-diem-jobs-list) | Cambridge, MA |  | Dec 18 |
 | MerrimackHealth | [Registered Nurse Care Coordinator](https://nursingjobs.now/jobs/merrimackhealth/registered-nurse-care-coordinator?utm_source=github&utm_medium=per-diem-jobs-list) | Lawrence, MA and 1 more | $37.50-$85.51/hr | Dec 18 |
-| TaraVista Behavioral Health | [Licensed Practical Nurse (LPN), Per Diem](https://nursingjobs.now/jobs/taravista-behavioral-health/licensed-practical-nurse-lpn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Devens, MA | $32.95-$44.99/hr | Dec 17 |
-| TaraVista Behavioral Health | [Nursing Supervisor, Per diem](https://nursingjobs.now/jobs/taravista-behavioral-health/nursing-supervisor-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Devens, MA | $50.43-$62.68/hr | Dec 17 |
-| TaraVista Behavioral Health | [Registered Nurse (RN), Per Diem](https://nursingjobs.now/jobs/taravista-behavioral-health/registered-nurse-rn-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Devens, MA |  | Dec 17 |
 
 ## Nursing assistants and technicians
 
-**65 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.33 and $24.05, with $22.87 in the middle. The 53 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/massachusetts?utm_source=github&utm_medium=per-diem-jobs-list).
+**65 open in Massachusetts. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.32 and $24.05, with $22.91 in the middle. The 53 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/massachusetts?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Wingate Living | [CNA](https://nursingjobs.now/jobs/wingate-living/cna?utm_source=github&utm_medium=per-diem-jobs-list) | Haverhill, MA and 4 more |  | Jan 2 |
 | Concentric Healthcare Solutions | [CNA - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/cna-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Pittsfield, MA and 9 more |  | Jan 1 |
+| Favorite Healthcare Staffing | [Certified Nursing Assistant - Milford, MA](https://nursingjobs.now/jobs/favorite-staffing/certified-nursing-assistant-milford-ma?utm_source=github&utm_medium=per-diem-jobs-list) | Milford, MA | $22-$24/hr | Jan 1 |
 | Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Fitchburg, MA and 141 more |  | Dec 31 |
 | Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Springfield, MA and 33 more |  | Dec 31 |
 | Beth Israel Lahey Health | [ED TECH - Per diem evening shifts](https://nursingjobs.now/jobs/beth-israel-lahey-health/ed-tech-per-diem-evening-shifts?utm_source=github&utm_medium=per-diem-jobs-list) | Newburyport, MA | $19.50-$26.24/hr | Dec 31 |
@@ -119,7 +121,7 @@ By city: [Boston](../cities/boston-ma.md) (31), [Worcester](../cities/worcester-
 | Professional Care Match | [Certified nursing assistants home health aides Veterans Encouraged to Apply](https://nursingjobs.now/jobs/professional-care-match/certified-nursing-assistants-home-health-aides-veterans-encouraged-to-apply?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $16.15-$30/hr | Dec 29 |
 | Tufts Medicine | [Observational Sitter - PD](https://nursingjobs.now/jobs/tufts-medicine/observational-sitter-pd?utm_source=github&utm_medium=per-diem-jobs-list) | Melrose, MA | $17.00-$18.78/hr | Dec 29 |
 | UMass Memorial Health | [Patient Care Tech II-Inpatient, Maternity Center, Per Diem](https://nursingjobs.now/jobs/umass-memorial-health/patient-care-tech-ii-inpatient-maternity-center-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Worcester, MA | $15.00-$26.53/hr | Dec 29 |
-| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=per-diem-jobs-list) | Auburn, MA and 19 more |  | Dec 28 |
+| Life Care Centers of America | [Nurse Aide in Training - Non-Certified](https://nursingjobs.now/jobs/life-care-centers-of-america/nurse-aide-in-training-non-certified?utm_source=github&utm_medium=per-diem-jobs-list) | Auburn, MA and 18 more |  | Dec 28 |
 | Beth Israel Lahey Health | [Nursing Assistant - Per Diem](https://nursingjobs.now/jobs/beth-israel-lahey-health/nursing-assistant-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Milton, MA | $19.50-$26.24/hr | Dec 28 |
 | Beth Israel Lahey Health | [Patient Care Technician - BIDMC Neurosciences (Per Diem)](https://nursingjobs.now/jobs/beth-israel-lahey-health/patient-care-technician-bidmc-neurosciences-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $20.50-$27.59/hr | Dec 28 |
 | Beth Israel Lahey Health | [Patient Care Technician Per Diem](https://nursingjobs.now/jobs/beth-israel-lahey-health/patient-care-technician-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $20.50-$27.59/hr | Dec 28 |
@@ -139,7 +141,6 @@ By city: [Boston](../cities/boston-ma.md) (31), [Worcester](../cities/worcester-
 | MerrimackHealth | [Nursing Assistant - Medical/ Surgical](https://nursingjobs.now/jobs/merrimackhealth/nursing-assistant-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Lawrence, MA | $17.05-$25.57/hr | Dec 18 |
 | RegalCare at Greenfield | [Early bird CNA's Needed](https://nursingjobs.now/jobs/regalcare-at-greenfield/early-bird-cna-s-needed?utm_source=github&utm_medium=per-diem-jobs-list) | Greenfield, MA | $19-$25/hr | Dec 17 |
 | Professional Care Match | [Certified Nursing Assistant](https://nursingjobs.now/jobs/professional-care-match/certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Harwich, MA and 2 more | $17-$24/hr | Dec 17 |
-| Wingate Living | [CNA](https://nursingjobs.now/jobs/wingate-living/cna?utm_source=github&utm_medium=per-diem-jobs-list) | Brewster, MA and 3 more | $18.50-$25/hr | Dec 17 |
 | CareOne | [Certified Medication Aide](https://nursingjobs.now/jobs/careone/certified-medication-aide?utm_source=github&utm_medium=per-diem-jobs-list) | Peabody, MA and 7 more | $20-$30/hr | Dec 17 |
 | CareOne | [Certified Nursing Assistant](https://nursingjobs.now/jobs/careone/certified-nursing-assistant?utm_source=github&utm_medium=per-diem-jobs-list) | Millbury, MA and 36 more | $15-$30/hr | Dec 17 |
 | Northbridge Communities | [CNA / HHA - Full and Part Time and Per Diem](https://nursingjobs.now/jobs/northbridge-communities/cna-hha-full-and-part-time-and-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Needham, MA |  | Dec 17 |
@@ -158,11 +159,10 @@ By city: [Boston](../cities/boston-ma.md) (31), [Worcester](../cities/worcester-
 | Emerson Hospital | [Patient Care Technician (PCT) - Emergency Department](https://nursingjobs.now/jobs/emerson-hospital/patient-care-technician-pct-emergency-department?utm_source=github&utm_medium=per-diem-jobs-list) | Concord, MA | $19-$25/hr | Dec 1 |
 | UMass Memorial Health | [PCT- Med Surg Perdiem](https://nursingjobs.now/jobs/umass-memorial-health/pct-med-surg-perdiem?utm_source=github&utm_medium=per-diem-jobs-list) | Southbridge, MA | $15.00-$23.96/hr | Nov 30 |
 | Notre Dame Health Care | [Hospice Aide/CNA - Per diem](https://nursingjobs.now/jobs/notre-dame-health-care/hospice-aide-cna-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Worcester, MA | $20.50-$26.52/hr | Nov 23 |
-| Life Care Centers of America | [Certified Nursing Assistant (CNA) CNA FT/PT/PRN](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna-cna-ft-pt-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Attleboro, MA | $19.25-$27/hr | Nov 17 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**25 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $76.75 and $91.57, with $83.00 in the middle. The 25 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/massachusetts?utm_source=github&utm_medium=per-diem-jobs-list).
+**24 open in Massachusetts. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $75.37 and $91.48, with $82.50 in the middle. The 24 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/massachusetts?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -190,5 +190,4 @@ By city: [Boston](../cities/boston-ma.md) (31), [Worcester](../cities/worcester-
 | Mass General Brigham | [Neonatal Nurse Practitioner NNP PNP Per Diem BWH](https://nursingjobs.now/jobs/mass-general-brigham/neonatal-nurse-practitioner-nnp-pnp-per-diem-bwh?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $50.70-$134.78/hr | Dec 2 |
 | UMass Memorial Health | [Per Diem Nurse Practitioner/Physician Assistant – Inpatient Urology, Worcester, MA](https://nursingjobs.now/jobs/umass-memorial-health/per-diem-nurse-practitioner-physician-assistant-inpatient-urology-worcester-ma?utm_source=github&utm_medium=per-diem-jobs-list) | Worcester, MA | $58.66-$125.00/hr | Nov 27 |
 | Boston Children's Hospital | [Per Diem Psychiatric Nurse Practitioner, Waltham](https://nursingjobs.now/jobs/boston-childrens-hospital/per-diem-psychiatric-nurse-practitioner-waltham?utm_source=github&utm_medium=per-diem-jobs-list) | Waltham, MA | $60-$96.28/hr | Nov 24 |
-| Mass General Brigham | [Certified Registered Nurse Anesthetist, Per Diem MGH](https://nursingjobs.now/jobs/mass-general-brigham/certified-registered-nurse-anesthetist-per-diem-mgh?utm_source=github&utm_medium=per-diem-jobs-list) | Boston, MA | $200.00/hr | Nov 23 |
 

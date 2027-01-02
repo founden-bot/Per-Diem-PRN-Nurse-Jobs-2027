@@ -7,7 +7,7 @@ description: "29 open per diem and PRN jobs in Delaware, at Bayhealth, Nemours C
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Delaware by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=DE&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ By city: [Dover](../cities/dover-de.md) (9), [Newark](../cities/newark-de.md) (5
 
 ## RNs and LPNs
 
-**20 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.50 and $54.00, with $49.00 in the middle. The 20 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/delaware?utm_source=github&utm_medium=per-diem-jobs-list).
+**20 open in Delaware. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $40.50 and $54.00, with $49.00 in the middle. The 20 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/delaware?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ By city: [Dover](../cities/dover-de.md) (9), [Newark](../cities/newark-de.md) (5
 
 ## Nursing assistants and technicians
 
-**6 open in Delaware. Updated Jan 1, 2027.** The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/delaware?utm_source=github&utm_medium=per-diem-jobs-list).
+**6 open in Delaware. Updated Jan 2, 2027.** The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/delaware?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@ By city: [Dover](../cities/dover-de.md) (9), [Newark](../cities/newark-de.md) (5
 
 ## Nurse practitioners, PAs and CRNAs
 
-**3 open in Delaware. Updated Jan 1, 2027.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/delaware?utm_source=github&utm_medium=per-diem-jobs-list).
+**3 open in Delaware. Updated Jan 2, 2027.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/delaware?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

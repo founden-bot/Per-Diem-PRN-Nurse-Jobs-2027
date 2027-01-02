@@ -5,14 +5,15 @@ description: "8 open per diem and PRN jobs in Omaha, Nebraska, with the pay each
 
 # Per Diem and PRN Nurse Jobs in Omaha, NE (2027)
 
-**8 open per diem and PRN jobs in Omaha, NE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Nebraska, with filters](https://nursingjobs.now/prn-jobs/nebraska?utm_source=github&utm_medium=per-diem-jobs-list).
+**8 open per diem and PRN jobs in Omaha, NE, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Nebraska, with filters](https://nursingjobs.now/prn-jobs/nebraska?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Nebraska](../states/nebraska.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=NE&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 2 |
 | Cross Country Healthcare | [Per Diem Certified Nurse Assistant - Long Term Care - Omaha, NE](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-certified-nurse-assistant-long-term-care-omaha-ne?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 31 |
 | Metro Infectious Disease Consultants | [Infusion Nurse Practitioner (PRN)](https://nursingjobs.now/jobs/metro-infectious-disease-consultants/infusion-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $80/hr | Dec 18 |
 | CommonSpirit Health | [RN Home Health](https://nursingjobs.now/jobs/commonspirit-health/rn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | $35.01-$74.67/hr | Dec 15 |
@@ -20,4 +21,3 @@ description: "8 open per diem and PRN jobs in Omaha, Nebraska, with the pay each
 | UnitedHealth Group | [PRN Weekend LPN - Hospice (Omaha, NE)](https://nursingjobs.now/jobs/unitedhealth-group/prn-weekend-lpn-hospice-omaha-ne?utm_source=github&utm_medium=per-diem-jobs-list) | $20-$36/hr | Dec 9 |
 | AccentCare | [Registered Nurse/ RN, Home Health PRN](https://nursingjobs.now/jobs/accentcare/registered-nurse-rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $80,000-$120,065/yr | Nov 23 |
 | Children's Nebraska | [RN Behavioral Health / BH Crisis Assessment - Casual](https://nursingjobs.now/jobs/childrens-nebraska/rn-behavioral-health-bh-crisis-assessment-casual?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 21 |
-| Nebraska Methodist Health System | [Registered Nurse - Imaging CT Scan - PRN Casual](https://nursingjobs.now/jobs/nebraska-methodist-health-system/registered-nurse-imaging-ct-scan-prn-casual?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 18 |

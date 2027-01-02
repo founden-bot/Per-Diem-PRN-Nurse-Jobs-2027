@@ -5,9 +5,9 @@ description: "Open per diem and PRN jobs at Ochsner Health, with the pay each po
 
 # Ochsner Health: per diem and PRN jobs (2027)
 
-**23 open per diem and PRN jobs at Ochsner Health, from its own job site. Updated Jan 1, 2027.** [Ochsner Health on NursingJobs.Now](https://nursingjobs.now/employers/ochsner-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
+**22 open per diem and PRN jobs at Ochsner Health, from its own job site. Updated Jan 2, 2027.** [Ochsner Health on NursingJobs.Now](https://nursingjobs.now/employers/ochsner-health?utm_source=github&utm_medium=per-diem-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All per diem and PRN jobs](../README.md)
 
@@ -35,4 +35,3 @@ description: "Open per diem and PRN jobs at Ochsner Health, with the pay each po
 | [RN - Heart Station - PRN](https://nursingjobs.now/jobs/ochsner-health/rn-heart-station-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Meridian, MS |  | Nov 30 |
 | [RN - Telemetry - PRN - Nights](https://nursingjobs.now/jobs/ochsner-health/rn-telemetry-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Meridian, MS |  | Nov 30 |
 | [Certified Nursing Assistant (CNA) - Float Pool - PRN - Nights](https://nursingjobs.now/jobs/ochsner-health/certified-nursing-assistant-cna-float-pool-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Baton Rouge, LA |  | Nov 24 |
-| [Nurse Practitioner - Urgent Care - PRN](https://nursingjobs.now/jobs/ochsner-health/nurse-practitioner-urgent-care-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Gonzales, LA |  | Nov 18 |

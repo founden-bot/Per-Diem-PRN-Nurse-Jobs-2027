@@ -1,19 +1,18 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Portland, OR (2027)"
-description: "26 open per diem and PRN jobs in Portland, Oregon, with the pay each posting states. Updated every day."
+description: "25 open per diem and PRN jobs in Portland, Oregon, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Portland, OR (2027)
 
-**26 open per diem and PRN jobs in Portland, OR, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Oregon, with filters](https://nursingjobs.now/prn-jobs/oregon?utm_source=github&utm_medium=per-diem-jobs-list).
+**25 open per diem and PRN jobs in Portland, OR, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Oregon, with filters](https://nursingjobs.now/prn-jobs/oregon?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Oregon](../states/oregon.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=OR&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 1 |
 | Community Bridges | [LPN (POOL / PRN)](https://nursingjobs.now/jobs/community-bridges/lpn-pool-prn?utm_source=github&utm_medium=per-diem-jobs-list) | $40.80/hr | Dec 30 |
 | Concentric Healthcare Solutions | [Telemetry Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/telemetry-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | Kaiser Permanente | [RN Case Manager, Oncology (Per Diem, Days)](https://nursingjobs.now/jobs/kaiser-permanente/rn-case-manager-oncology-per-diem-days?utm_source=github&utm_medium=per-diem-jobs-list) | $56.74-$84.16/hr | Dec 30 |

@@ -1,18 +1,19 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Tacoma, WA (2027)"
-description: "6 open per diem and PRN jobs in Tacoma, Washington, with the pay each posting states. Updated every day."
+description: "7 open per diem and PRN jobs in Tacoma, Washington, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Tacoma, WA (2027)
 
-**6 open per diem and PRN jobs in Tacoma, WA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Washington, with filters](https://nursingjobs.now/prn-jobs/washington?utm_source=github&utm_medium=per-diem-jobs-list).
+**7 open per diem and PRN jobs in Tacoma, WA, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Washington, with filters](https://nursingjobs.now/prn-jobs/washington?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Washington](../states/washington.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=WA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Favorite Healthcare Staffing | [Registered Nurse - Tacoma, WA](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-tacoma-wa?utm_source=github&utm_medium=per-diem-jobs-list) | $58-$60/hr | Jan 1 |
 | LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 30 |
 | LifePoint Health | [Certified Nurse Aide CNA (PRN)](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 28 |
 | LifePoint Health | [Certified Nurse Aide CNA](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 20 |

@@ -1,29 +1,31 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Kansas (2027)"
-description: "121 open per diem and PRN jobs in Kansas, at The University of Kansas Health System, AdventHealth, Sanford Health and others, with the pay each posting states. Updated every day."
+description: "124 open per diem and PRN jobs in Kansas, at The University of Kansas Health System, AdventHealth, Sanford Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Kansas (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Kansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=KS&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Overland Park](../cities/overland-park-ks.md) (11), [Great Bend](../cities/great-bend-ks.md) (10), [Kansas City](../cities/kansas-city-ks.md) (10), [Topeka](../cities/topeka-ks.md) (9), [Hutchinson](../cities/hutchinson-ks.md) (8), [McPherson](../cities/mcpherson-ks.md) (5), [Olathe](../cities/olathe-ks.md) (5), [Wichita](../cities/wichita-ks.md) (5)
+By city: [Overland Park](../cities/overland-park-ks.md) (13), [Great Bend](../cities/great-bend-ks.md) (10), [Kansas City](../cities/kansas-city-ks.md) (10), [Topeka](../cities/topeka-ks.md) (9), [Hutchinson](../cities/hutchinson-ks.md) (8), [McPherson](../cities/mcpherson-ks.md) (5), [Olathe](../cities/olathe-ks.md) (5)
 
 ## RNs and LPNs
 
-**86 open in Kansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $32.75 and $56.25, with $46.94 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/kansas?utm_source=github&utm_medium=per-diem-jobs-list).
+**89 open in Kansas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $33.75 and $52.63, with $46.94 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/kansas?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Wichita, KS and 44 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Wichita, KS and 43 more |  | Jan 1 |
+| Favorite Healthcare Staffing | [Licensed Practical Nurse - Tonganoxie, KS](https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-tonganoxie-ks?utm_source=github&utm_medium=per-diem-jobs-list) | Tonganoxie, KS | $41-$45/hr | Jan 1 |
+| Favorite Healthcare Staffing | [Registered Nurse - Lawrence, KS](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-lawrence-ks?utm_source=github&utm_medium=per-diem-jobs-list) | Lawrence, KS | $57-$60/hr | Jan 1 |
+| Favorite Healthcare Staffing | [Registered Nurse - Leavenworth, KS](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-leavenworth-ks?utm_source=github&utm_medium=per-diem-jobs-list) | Leavenworth, KS | $50-$53/hr | Jan 1 |
 | RestorixHealth | [Wound Care Nurse - RN - PRN](https://nursingjobs.now/jobs/restorixhealth/wound-care-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Sabetha, KS and 8 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN)Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=per-diem-jobs-list) | Olathe, KS and 35 more |  | Dec 31 |
 | Favorite Healthcare Staffing | [Licensed Practical Nurse - Abilene, KS](https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-abilene-ks?utm_source=github&utm_medium=per-diem-jobs-list) | Abilene, KS | $34/hr | Dec 31 |
-| Favorite Healthcare Staffing | [Registered Nurse - Lawrence, KS](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-lawrence-ks?utm_source=github&utm_medium=per-diem-jobs-list) | Lawrence, KS | $57/hr | Dec 31 |
 | PACS Group | [RN- PRN](https://nursingjobs.now/jobs/pacs-group/rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wichita, KS and 10 more |  | Dec 31 |
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS and 142 more |  | Dec 30 |
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS and 137 more |  | Dec 30 |
@@ -31,6 +33,8 @@ By city: [Overland Park](../cities/overland-park-ks.md) (11), [Great Bend](../ci
 | VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=per-diem-jobs-list) | Topeka, KS and 33 more |  | Dec 30 |
 | VitalCore Health Strategies | [Registered Nurse](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Olathe, KS and 24 more |  | Dec 30 |
 | AdventHealth | [StaffFlex 13 weeks contract RN ICU Nights $70/hr. 36hrs per week](https://nursingjobs.now/jobs/adventhealth/staffflex-13-weeks-contract-rn-icu-nights-70-hr-36hrs-per-week?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS |  | Dec 30 |
+| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $35.75 per hour - Overland Park, KS](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-35-75-per-hour-overland-park-ks?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS | $35.75/hr | Dec 30 |
+| Nursa | [Per Diem Registered Nurse RN - Skilled Nursing $48.32 per hour - Overland Park, KS](https://nursingjobs.now/jobs/nursa/per-diem-registered-nurse-rn-skilled-nursing-48-32-per-hour-overland-park-ks?utm_source=github&utm_medium=per-diem-jobs-list) | Overland Park, KS | $48.32/hr | Dec 30 |
 | Presbyterian Manors of Mid-America | [Registered Nurse (RN) - PRN](https://nursingjobs.now/jobs/presbyterian-manors-of-mid-america/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Clay Center, KS | $33.00/hr | Dec 29 |
 | Presbyterian Manors of Mid-America | [Licensed Practical Nurse (LPN) - PRN](https://nursingjobs.now/jobs/presbyterian-manors-of-mid-america/licensed-practical-nurse-lpn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Clay Center, KS | $28.00/hr | Dec 29 |
 | The University of Kansas Health System | [PRN Registered Nurse ED](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-ed?utm_source=github&utm_medium=per-diem-jobs-list) | Kansas City, KS |  | Dec 29 |
@@ -95,14 +99,10 @@ By city: [Overland Park](../cities/overland-park-ks.md) (11), [Great Bend](../ci
 | Enhabit Home Health & Hospice | [RN - Home Health - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/rn-home-health-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Wichita, KS and 13 more |  | Nov 25 |
 | AdventHealth | [Registered Nurse RN Care Manager PRN](https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-care-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Shawnee Mission, KS | $34.04-$63.31/hr | Nov 24 |
 | Stormont Vail Health | [Ambulatory Registered Nurse (Remote - Flint Hills) - RHC - PRN](https://nursingjobs.now/jobs/stormont-vail-health/ambulatory-registered-nurse-remote-flint-hills-rhc-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Manhattan, KS and 1 more |  | Nov 24 |
-| Ennoble Care | [Hospice Per Diem RN (Wichita, KS)](https://nursingjobs.now/jobs/ennoble-care/hospice-per-diem-rn-wichita-ks?utm_source=github&utm_medium=per-diem-jobs-list) | Wichita, KS |  | Nov 23 |
-| LMH Health | [RN - Emergency Department - PRN](https://nursingjobs.now/jobs/lmh-health/rn-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lawrence, KS |  | Nov 23 |
-| Sanford Health | [LPN - Licensed Practical Nurse - PRN Nights](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Wamego, KS | $24.00-$36.00/hr | Nov 20 |
-| Saint Luke's Health System | [Registered Nurse- Emergency Department, PRN](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Iola, KS |  | Nov 18 |
 
 ## Nursing assistants and technicians
 
-**24 open in Kansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.25 and $23.25, with $21.25 in the middle. The 24 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/kansas?utm_source=github&utm_medium=per-diem-jobs-list).
+**24 open in Kansas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $21.25 and $23.25, with $21.25 in the middle. The 24 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/kansas?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -133,7 +133,7 @@ By city: [Overland Park](../cities/overland-park-ks.md) (11), [Great Bend](../ci
 
 ## Nurse practitioners, PAs and CRNAs
 
-**11 open in Kansas. Updated Jan 1, 2027.** The 11 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/kansas?utm_source=github&utm_medium=per-diem-jobs-list).
+**11 open in Kansas. Updated Jan 2, 2027.** The 11 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/kansas?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

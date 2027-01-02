@@ -7,15 +7,15 @@ description: "99 open per diem and PRN jobs in Oklahoma, at Nursa, Mercy, Univer
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Oklahoma by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=OK&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (29), [Tulsa](../cities/tulsa-ok.md) (16), [Enid](../cities/enid-ok.md) (7)
+By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (30), [Tulsa](../cities/tulsa-ok.md) (16), [Enid](../cities/enid-ok.md) (7)
 
 ## RNs and LPNs
 
-**67 open in Oklahoma. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $32.87 and $42.62, with $39.05 in the middle. The 67 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/oklahoma?utm_source=github&utm_medium=per-diem-jobs-list).
+**68 open in Oklahoma. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $33.69 and $42.93, with $39.05 in the middle. The 68 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/oklahoma?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -23,7 +23,9 @@ By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (29), [Tulsa](../cities/
 | UnitedHealth Group | [RN Hospice PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Tulsa, OK | $75,620-$113,430/yr | Dec 23 |
 | Mercy | [Registered Nurse - Labor & Birth / Nights, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-labor-birth-nights-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK |  | Dec 4 |
 | Mercy | [Registered Nurse - OB Emergency Department / PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-ob-emergency-department-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK |  | Dec 4 |
-| Health Advocates Network | [RN - Dialysis](https://nursingjobs.now/jobs/health-advocates-network/rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK and 6 more |  | Jan 1 |
+| Health Advocates Network | [RN - Dialysis](https://nursingjobs.now/jobs/health-advocates-network/rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK and 7 more |  | Jan 2 |
+| Favorite Healthcare Staffing | [Licensed Practical Nurse - pawhuska, OK](https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-pawhuska-ok?utm_source=github&utm_medium=per-diem-jobs-list) | Pawhuska, OK | $34.50/hr | Jan 1 |
+| Favorite Healthcare Staffing | [Registered Nurse - Oklahoma City, OK](https://nursingjobs.now/jobs/favorite-staffing/registered-nurse-oklahoma-city-ok?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK | $49/hr | Jan 1 |
 | Cross Country Healthcare | [Per Diem Registered Nurse - Medical Surgical - Oklahoma City, OK](https://nursingjobs.now/jobs/cross-country-healthcare/per-diem-registered-nurse-medical-surgical-oklahoma-city-ok?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK |  | Dec 31 |
 | Elara Caring | [PRN RN Home Health](https://nursingjobs.now/jobs/elara-caring/prn-rn-home-health?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK and 7 more |  | Dec 31 |
 | Healogics | [Registered Nurse- RN- PRN](https://nursingjobs.now/jobs/healogics/registered-nurse-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Woodward, OK and 3 more | $33.58-$52.90/hr | Dec 31 |
@@ -85,14 +87,14 @@ By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (29), [Tulsa](../cities/
 | Universal Health Services | [Registered Nurse (RN) PRN- Night Shift](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-prn-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Elk City, OK |  | Nov 24 |
 | INTEGRIS Health | [RN - PACU - PRN Woodward Hospital](https://nursingjobs.now/jobs/integris-health/rn-pacu-prn-woodward-hospital?utm_source=github&utm_medium=per-diem-jobs-list) | Woodward, OK |  | Nov 19 |
 | Stillwater Medical | [Registered Nurse, Hospital Float](https://nursingjobs.now/jobs/stillwater-medical/registered-nurse-hospital-float?utm_source=github&utm_medium=per-diem-jobs-list) | Stillwater, OK |  | Nov 19 |
-| Elara Caring | [Licensed Practical Nurse - PRN](https://nursingjobs.now/jobs/elara-caring/licensed-practical-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Lawton, OK |  | Nov 18 |
 
 ## Nursing assistants and technicians
 
-**25 open in Oklahoma. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.51 and $18.04, with $17.54 in the middle. The 24 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/oklahoma?utm_source=github&utm_medium=per-diem-jobs-list).
+**25 open in Oklahoma. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $17.25 and $18.11, with $17.80 in the middle. The 24 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/oklahoma?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Covenant Living | [CNA Per-Diem](https://nursingjobs.now/jobs/covenant-living/cna-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Tulsa, OK and 1 more | $15.51-$25/hr | Dec 31 |
 | Favorite Healthcare Staffing | [Certified Nursing Assistant - Oklahoma City, OK](https://nursingjobs.now/jobs/favorite-staffing/certified-nursing-assistant-oklahoma-city-ok?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK | $22.50/hr | Dec 31 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $17.80 per hour - Holdenville, OK](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-17-80-per-hour-holdenville-ok?utm_source=github&utm_medium=per-diem-jobs-list) | Holdenville, OK | $17.80/hr | Dec 31 |
 | LifePoint Health | [Nurse Technician](https://nursingjobs.now/jobs/lifepoint-health/nurse-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK and 11 more |  | Dec 30 |
@@ -116,11 +118,10 @@ By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (29), [Tulsa](../cities/
 | Nutex Health | [Inpatient/Emergency Department Tech (PRN)](https://nursingjobs.now/jobs/nutex-health/inpatient-emergency-department-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Edmond, OK |  | Dec 7 |
 | Purcell Municipal Hospital | [Nurse Aide/CNA - PRN Night](https://nursingjobs.now/jobs/purcell-municipal-hospital/nurse-aide-cna-prn-night?utm_source=github&utm_medium=per-diem-jobs-list) | Purcell, OK |  | Dec 2 |
 | SYNERGY HomeCare (Oklahoma City, OK) | [PRN Sitter](https://nursingjobs.now/jobs/synergy-homecare-oklahoma-city-ok/prn-sitter?utm_source=github&utm_medium=per-diem-jobs-list) | Oklahoma City, OK | $14-$15/hr | Dec 2 |
-| Synergy HomeCare (Tulsa, OK) | [PRN-Tulsa - Children's Sitter/Companion](https://nursingjobs.now/jobs/synergy-homecare-tulsa-ok/prn-tulsa-children-s-sitter-companion?utm_source=github&utm_medium=per-diem-jobs-list) | Tulsa, OK | $15/hr | Nov 18 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**7 open in Oklahoma. Updated Jan 1, 2027.** The 7 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/oklahoma?utm_source=github&utm_medium=per-diem-jobs-list).
+**6 open in Oklahoma. Updated Jan 2, 2027.** The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/oklahoma?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -130,5 +131,4 @@ By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (29), [Tulsa](../cities/
 | SynergenX Health Holdings | [Family Nurse Practitioner or Physician Assistant PRN](https://nursingjobs.now/jobs/synergenx-health-holdings/family-nurse-practitioner-or-physician-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Edmond, OK and 1 more |  | Dec 21 |
 | Integrity Care Group | [PMHNP PRN- Nursing Home Setting](https://nursingjobs.now/jobs/integrity-care-group/pmhnp-prn-nursing-home-setting?utm_source=github&utm_medium=per-diem-jobs-list) | Oakley, OK and 3 more |  | Dec 4 |
 | Ardent Health | [PRN Hepato-Pancreato-Biliary Surgery / Colorectal Nurse Practitioner in Tulsa, OK](https://nursingjobs.now/jobs/ardent-health/prn-hepato-pancreato-biliary-surgery-colorectal-nurse-practitioner-in-tulsa-ok?utm_source=github&utm_medium=per-diem-jobs-list) | Tulsa, OK |  | Dec 2 |
-| Compassus | [Hospice Nurse Practitioner- PRN](https://nursingjobs.now/jobs/compassus/hospice-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Cushing, OK |  | Nov 17 |
 

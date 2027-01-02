@@ -1,27 +1,26 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Texas (2027)"
-description: "721 open per diem and PRN jobs in Texas, at Baylor Scott & White Health, Houston Methodist, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "704 open per diem and PRN jobs in Texas, at Baylor Scott & White Health, Nursa, Houston Methodist and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Texas (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Texas by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=TX&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Houston](../cities/houston-tx.md) (20), [Dallas](../cities/dallas-tx.md) (8), [Burleson](../cities/burleson-tx.md) (7), [Austin](../cities/austin-tx.md) (6), [Greenville](../cities/greenville-tx.md) (6), [Longview](../cities/longview-tx.md) (6), [Plano](../cities/plano-tx.md) (6), [San Antonio](../cities/san-antonio-tx.md) (6), [Conroe](../cities/conroe-tx.md) (5), [Fort Worth](../cities/fort-worth-tx.md) (5)
+By city: [Houston](../cities/houston-tx.md) (20), [Burleson](../cities/burleson-tx.md) (7), [Dallas](../cities/dallas-tx.md) (7), [Greenville](../cities/greenville-tx.md) (7), [San Antonio](../cities/san-antonio-tx.md) (7), [Longview](../cities/longview-tx.md) (6), [Austin](../cities/austin-tx.md) (5), [Conroe](../cities/conroe-tx.md) (5), [Fort Worth](../cities/fort-worth-tx.md) (5), [Plano](../cities/plano-tx.md) (5)
 
 ## RNs and LPNs
 
-**567 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.22 and $51.00, with $47.25 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/texas?utm_source=github&utm_medium=per-diem-jobs-list).
+**552 open in Texas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $40.42 and $51.35, with $47.00 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/texas?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Plano, TX and 137 more |  | Dec 30 |
 | Methodist Health System (Dallas) | [Registered Nurse - PACU - PRN Tier 2](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-pacu-prn-tier-2?utm_source=github&utm_medium=per-diem-jobs-list) | Dallas, Texas |  | Dec 28 |
-| Texas Children's | [Registered Nurse (RN), Inpatient - AUSTIN LDRP, Per Diem Nights](https://nursingjobs.now/jobs/texas-childrens/registered-nurse-rn-inpatient-austin-ldrp-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Austin, TX |  | Dec 24 |
 | Methodist Health System (Dallas) | [Registered Nurse - PRN Tier 1 - Mother Baby](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-prn-tier-1-mother-baby?utm_source=github&utm_medium=per-diem-jobs-list) | Dallas, Texas |  | Dec 24 |
 | Methodist Health System (Dallas) | [Registered Nurse - PRN Tier 1 - Nights - Labor & Delivery](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-prn-tier-1-nights-labor-delivery?utm_source=github&utm_medium=per-diem-jobs-list) | Celina, Texas |  | Dec 24 |
 | Methodist Health System (Dallas) | [Registered Nurse - Interventional Radiology - PRN](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-interventional-radiology-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Dallas, Texas |  | Dec 23 |
@@ -29,12 +28,11 @@ By city: [Houston](../cities/houston-tx.md) (20), [Dallas](../cities/dallas-tx.m
 | Methodist Health System (Dallas) | [Registered Nurse - PRN Tier 2 - Post Partum](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-prn-tier-2-post-partum?utm_source=github&utm_medium=per-diem-jobs-list) | Richardson, Texas |  | Dec 22 |
 | Methodist Health System (Dallas) | [Registered Nurse - MLEU Allen - PRN/Days](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-mleu-allen-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Allen, Texas |  | Dec 21 |
 | Methodist Health System (Dallas) | [Registered Nurse - Cardiology](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-cardiology?utm_source=github&utm_medium=per-diem-jobs-list) | Dallas, Texas |  | Dec 18 |
-| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Plano, TX and 35 more |  | Jan 1 |
-| Health Advocates Network | [RN - Dialysis](https://nursingjobs.now/jobs/health-advocates-network/rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) | Dallas, TX and 6 more |  | Jan 1 |
-| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | Dallas, TX and 61 more |  | Jan 1 |
-| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Webster, TX and 24 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Conroe, TX and 34 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Plano, TX and 44 more |  | Jan 1 |
+| Health Advocates Network | [RN - Dialysis](https://nursingjobs.now/jobs/health-advocates-network/rn-dialysis?utm_source=github&utm_medium=per-diem-jobs-list) | Dallas, TX and 7 more |  | Jan 2 |
+| Health Advocates Network | [RN - M/S Tele](https://nursingjobs.now/jobs/health-advocates-network/rn-m-s-tele?utm_source=github&utm_medium=per-diem-jobs-list) | San Antonio, TX and 71 more |  | Jan 2 |
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) | Webster, TX and 26 more |  | Jan 2 |
+| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Conroe, TX and 29 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Plano, TX and 43 more |  | Jan 1 |
 | VitalCaring | [Hospice Licensed Nurse (LPN/LVN) - PRN](https://nursingjobs.now/jobs/vitalcaring/hospice-licensed-nurse-lpn-lvn-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Longview, Texas |  | Jan 1 |
 | VitalCaring | [RN, Registered Nurse Hospice - PRN](https://nursingjobs.now/jobs/vitalcaring/rn-registered-nurse-hospice-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Longview, TX and 3 more |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Denton, TX and 3 more |  | Dec 31 |
@@ -99,10 +97,12 @@ By city: [Houston](../cities/houston-tx.md) (20), [Dallas](../cities/dallas-tx.m
 | DHR Health | [Registered Nurse - PRN - Nights - Emergency Room](https://nursingjobs.now/jobs/dhr-health/registered-nurse-prn-nights-emergency-room?utm_source=github&utm_medium=per-diem-jobs-list) | Edinburg, TX |  | Dec 29 |
 | PACS Group | [PRN MDS Coordinator-RN](https://nursingjobs.now/jobs/pacs-group/prn-mds-coordinator-rn?utm_source=github&utm_medium=per-diem-jobs-list) | Hurst, TX |  | Dec 29 |
 | ScionHealth | [ICU RN PRN Nights](https://nursingjobs.now/jobs/scionhealth/icu-rn-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Webster, TX |  | Dec 29 |
+| Texas Health Resources | [Registered Nurse, RN Care Transition Manager – PRN](https://nursingjobs.now/jobs/texas-health-resources/registered-nurse-rn-care-transition-manager-prn?utm_source=github&utm_medium=per-diem-jobs-list) | TX and 1 more |  | Dec 29 |
+| UnitedHealth Group | [Afterhours RN Hospice - Round Rock, TX - PRN](https://nursingjobs.now/jobs/unitedhealth-group/afterhours-rn-hospice-round-rock-tx-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Round Rock, TX | $41.35-$62.03/hr | Dec 29 |
 
 ## Nursing assistants and technicians
 
-**118 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.38 and $20.37, with $19.56 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/texas?utm_source=github&utm_medium=per-diem-jobs-list).
+**118 open in Texas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $17.75 and $20.35, with $19.68 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/texas?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -122,16 +122,18 @@ By city: [Houston](../cities/houston-tx.md) (20), [Dallas](../cities/dallas-tx.m
 | Avir at Post | [Certified Med Aide](https://nursingjobs.now/jobs/avir-at-post/certified-med-aide?utm_source=github&utm_medium=per-diem-jobs-list) | Post, TX |  | Dec 30 |
 | Avir at Post | [Certified Nurse Aide](https://nursingjobs.now/jobs/avir-at-post/certified-nurse-aide?utm_source=github&utm_medium=per-diem-jobs-list) | Post, TX |  | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - RHB, Skilled Nursing, Behavioral Health $19.43 per hour - Conroe, TX](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-rhb-skilled-nursing-behavioral-health-19-43-per?utm_source=github&utm_medium=per-diem-jobs-list) | Conroe, TX | $19.43/hr | Dec 30 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $17.75 per hour - Greenville, TX](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-17-75-per-hour-greenville-tx?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, TX | $17.75/hr | Dec 30 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $19.70 per hour - Greenville, TX](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-19-70-per-hour-greenville-tx?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, TX | $19.70/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $20.35 per hour - Wimberley, TX](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-20-35-per-hour-wimberley-tx?utm_source=github&utm_medium=per-diem-jobs-list) | Wimberley, TX | $20.35/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $20.41 per hour - Greenville, TX](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-20-41-per-hour-greenville-tx?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, TX | $20.41/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $21.98 per hour - Wimberley, TX](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-21-98-per-hour-wimberley-tx?utm_source=github&utm_medium=per-diem-jobs-list) | Wimberley, TX | $21.98/hr | Dec 30 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $23.20 per hour - Wimberley, TX](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-23-20-per-hour-wimberley-tx?utm_source=github&utm_medium=per-diem-jobs-list) | Wimberley, TX | $23.20/hr | Dec 30 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $23.40 per hour - Wimberley, TX](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-23-40-per-hour-wimberley-tx?utm_source=github&utm_medium=per-diem-jobs-list) | Wimberley, TX | $23.40/hr | Dec 30 |
 | Life Care Centers of America | [Certified Medication Aide (CMA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-medication-aide-cma?utm_source=github&utm_medium=per-diem-jobs-list) | Plano, TX and 7 more |  | Dec 29 |
 | Ally Medical Management | [PRN ER TECH Mid-Shift](https://nursingjobs.now/jobs/ally-medical-management/prn-er-tech-mid-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Cedar Park, TX |  | Dec 29 |
 | Nexion Health | [CNA - FT 6p-6a & PRN - Midwestern Healthcare Center](https://nursingjobs.now/jobs/nexion-health/cna-ft-6p-6a-prn-midwestern-healthcare-center?utm_source=github&utm_medium=per-diem-jobs-list) | Wichita Falls, TX |  | Dec 29 |
 | Right at Home Rhome Texas | [PRN Caregiver / CNA / Home Health Aide](https://nursingjobs.now/jobs/right-at-home-rhome-texas/prn-caregiver-cna-home-health-aide?utm_source=github&utm_medium=per-diem-jobs-list) | Parker County, TX and 1 more |  | Dec 29 |
 | DHR Health | [CNA Flex,-PRN- Flex Nursing](https://nursingjobs.now/jobs/dhr-health/cna-flex-prn-flex-nursing?utm_source=github&utm_medium=per-diem-jobs-list) | Edinburg, TX |  | Dec 29 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $23.40 per hour - Wimberley, TX](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-23-40-per-hour-wimberley-tx?utm_source=github&utm_medium=per-diem-jobs-list) | Wimberley, TX | $23.40/hr | Dec 29 |
 | Avir at Commons | [Certified Nursing Assistant (CNA) PRN](https://nursingjobs.now/jobs/avir-at-commons/certified-nursing-assistant-cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Athens, TX |  | Dec 28 |
 | Homecare Heroes of Texas | [Caregiver CNA](https://nursingjobs.now/jobs/homecare-heroes-of-texas/caregiver-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Denton, TX and 1 more | $16-$20/hr | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing $22.05 per hour - New Braunfels, TX](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-22-05-per-hour-new-braunfels-tx?utm_source=github&utm_medium=per-diem-jobs-list) | New Braunfels, TX | $22.05/hr | Dec 28 |
@@ -184,12 +186,10 @@ By city: [Houston](../cities/houston-tx.md) (20), [Dallas](../cities/dallas-tx.m
 | CareBuilders at Home - Prosper TX | [Per Diem Caregiver CNA](https://nursingjobs.now/jobs/carebuilders-at-home-prosper-tx/per-diem-caregiver-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Frisco, TX | $15-$18/hr | Dec 11 |
 | Universal Health Services | [Patient Care Tech - TMC Bonham (PRN Days)](https://nursingjobs.now/jobs/universal-health-services/patient-care-tech-tmc-bonham-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) | Bonham, TX |  | Dec 10 |
 | Hunt Regional Healthcare | [ER Tech- ER PRN](https://nursingjobs.now/jobs/hunt-regional-healthcare/er-tech-er-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, TX |  | Dec 10 |
-| Hunt Regional Healthcare | [Royse City EMC - ER Tech PRN](https://nursingjobs.now/jobs/hunt-regional-healthcare/royse-city-emc-er-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Greenville, TX |  | Dec 10 |
-| HMG Healthcare | [Certified Medication Aide (PRN)](https://nursingjobs.now/jobs/hmg-healthcare/certified-medication-aide-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Baytown, TX and 4 more |  | Dec 10 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**36 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $60.27 and $66.00, with $64.50 in the middle. The 36 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/texas?utm_source=github&utm_medium=per-diem-jobs-list).
+**34 open in Texas. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $60.27 and $66.00, with $64.50 in the middle. The 34 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/texas?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -227,6 +227,4 @@ By city: [Houston](../cities/houston-tx.md) (20), [Dallas](../cities/dallas-tx.m
 | Baylor Scott & White Health | [Neonatal Nurse Practitioner NICU PRN](https://nursingjobs.now/jobs/baylor-scott-and-white-health/neonatal-nurse-practitioner-nicu-prn?utm_source=github&utm_medium=per-diem-jobs-list) | College Station, TX |  | Nov 23 |
 | Elara Caring | [Hospice Nurse Practitioner PRN](https://nursingjobs.now/jobs/elara-caring/hospice-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Paris, TX |  | Nov 19 |
 | Baylor Scott & White Health | [CRNA PRN Temple Memorial](https://nursingjobs.now/jobs/baylor-scott-and-white-health/crna-prn-temple-memorial?utm_source=github&utm_medium=per-diem-jobs-list) | Temple, TX |  | Nov 18 |
-| Ardent Health | [UTHET - Cardiothoracic Surgery - Physician Assistant (or Nurse Practitioner) PRN](https://nursingjobs.now/jobs/ardent-health/uthet-cardiothoracic-surgery-physician-assistant-or-nurse-practitioner-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Tyler, TX |  | Nov 17 |
-| Ardent Health | [UTHET - Cardiothoracic Surgery - Nurse Practitioner (or Physician Assistant) PRN](https://nursingjobs.now/jobs/ardent-health/uthet-cardiothoracic-surgery-nurse-practitioner-or-physician-assistant-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Tyler, TX |  | Nov 17 |
 

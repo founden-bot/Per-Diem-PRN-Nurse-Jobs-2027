@@ -1,18 +1,19 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Chattanooga, TN (2027)"
-description: "22 open per diem and PRN jobs in Chattanooga, Tennessee, with the pay each posting states. Updated every day."
+description: "23 open per diem and PRN jobs in Chattanooga, Tennessee, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Chattanooga, TN (2027)
 
-**22 open per diem and PRN jobs in Chattanooga, TN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Tennessee, with filters](https://nursingjobs.now/prn-jobs/tennessee?utm_source=github&utm_medium=per-diem-jobs-list).
+**23 open per diem and PRN jobs in Chattanooga, TN, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Tennessee, with filters](https://nursingjobs.now/prn-jobs/tennessee?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Tennessee](../states/tennessee.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=TN&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Health Advocates Network | [RN - PACU](https://nursingjobs.now/jobs/health-advocates-network/rn-pacu?utm_source=github&utm_medium=per-diem-jobs-list) |  | Jan 2 |
 | Humana | [Home Health Registered Nurse-Per Diem](https://nursingjobs.now/jobs/humana/home-health-registered-nurse-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | $69,500-$116,800/yr | Dec 30 |
 | Erlanger Health | [Nurse Tech 1 Estar/Surgical Admit Unit \* Nursing Student in last year of Nursing School\* PRN](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-estar-surgical-admit-unit-nursing-student-in-last-year-of-nursing-school-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 24 |
 | Erlanger Health | [Clinical Call Center RN- PRN](https://nursingjobs.now/jobs/erlanger-health/clinical-call-center-rn-prn?utm_source=github&utm_medium=per-diem-jobs-list) |  | Dec 23 |

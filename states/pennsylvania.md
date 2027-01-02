@@ -1,21 +1,21 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Pennsylvania (2027)"
-description: "465 open per diem and PRN jobs in Pennsylvania, at Jefferson Health, Penn State Health, UPMC and others, with the pay each posting states. Updated every day."
+description: "468 open per diem and PRN jobs in Pennsylvania, at Jefferson Health, Penn State Health, UPMC and others, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Pennsylvania (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New per diem and PRN jobs in Pennsylvania by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=PA&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Philadelphia](../cities/philadelphia-pa.md) (27), [Pittsburgh](../cities/pittsburgh-pa.md) (12), [Langhorne](../cities/langhorne-pa.md) (10), [Enola](../cities/enola-pa.md) (6), [Erie](../cities/erie-pa.md) (6), [Johnstown](../cities/johnstown-pa.md) (6), [Bethlehem](../cities/bethlehem-pa.md) (5), [Camp Hill](../cities/camp-hill-pa.md) (5), [Lancaster](../cities/lancaster-pa.md) (5)
+By city: [Philadelphia](../cities/philadelphia-pa.md) (25), [Pittsburgh](../cities/pittsburgh-pa.md) (13), [Langhorne](../cities/langhorne-pa.md) (10), [Bethlehem](../cities/bethlehem-pa.md) (6), [Enola](../cities/enola-pa.md) (6), [Johnstown](../cities/johnstown-pa.md) (6), [Camp Hill](../cities/camp-hill-pa.md) (5), [Erie](../cities/erie-pa.md) (5), [Lancaster](../cities/lancaster-pa.md) (5)
 
 ## RNs and LPNs
 
-**289 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $36.31 and $46.41, with $41.69 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/pennsylvania?utm_source=github&utm_medium=per-diem-jobs-list).
+**291 open in Pennsylvania. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $36.11 and $46.82, with $41.60 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/pennsylvania?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -29,9 +29,9 @@ By city: [Philadelphia](../cities/philadelphia-pa.md) (27), [Pittsburgh](../citi
 | Residential Home Health and Hospice | [Hospice RN, Weekends PRN](https://nursingjobs.now/jobs/residential-home-health-and-hospice/hospice-rn-weekends-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Mechanicsburg, PA |  | Dec 24 |
 | Geisinger | [RN - Registered Nurse Per Diem - Advanced Acute Care Teaching Telemetry Unit](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-per-diem-advanced-acute-care-teaching-telemetry-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Wilkes-Barre, PA |  | Dec 16 |
 | Geisinger | [RN- Registered Nurse Per Diem- Progressive Care Unit](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-per-diem-progressive-care-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Wilkes-Barre, PA |  | Dec 10 |
-| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=per-diem-jobs-list) | Coraopolis, PA and 35 more |  | Jan 1 |
+| Village Caregiving | [PRN Registered Nurse](https://nursingjobs.now/jobs/village-caregiving/prn-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Brownsville, PA and 8 more | $60/hr | Jan 1 |
 | Concentric Healthcare Solutions | [Neonatal Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/neonatal-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Danville, PA and 1 more |  | Jan 1 |
-| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Scranton, PA and 44 more |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=per-diem-jobs-list) | Scranton, PA and 43 more |  | Jan 1 |
 | Merakey | [Psychiatric Licensed Practical Nurse - PRN](https://nursingjobs.now/jobs/merakey/psychiatric-licensed-practical-nurse-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Beaver Falls, PA and 1 more | $28.13-$29.73/hr | Jan 1 |
 | Merakey | [Registered Nurse](https://nursingjobs.now/jobs/merakey/registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Coraopolis, PA and 3 more |  | Jan 1 |
 | LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=per-diem-jobs-list) | Roaring Spring, PA and 37 more |  | Dec 31 |
@@ -42,6 +42,7 @@ By city: [Philadelphia](../cities/philadelphia-pa.md) (27), [Pittsburgh](../citi
 | Temple Health | [RN Pool Nurse, Bone Marrow Inpatient Per Diem](https://nursingjobs.now/jobs/temple-health/rn-pool-nurse-bone-marrow-inpatient-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Philadelphia, PA |  | Dec 31 |
 | Angels of Care Pediatric Home Health | [Private Duty Registered Nurse (PRN) / Private Duty Licensed Vocational Nurse (LVN) – Pediatric Home Health](https://nursingjobs.now/jobs/angels-of-care-pediatric-home-health/private-duty-registered-nurse-prn-private-duty-licensed-vocational-nurse-lvn-pediatric?utm_source=github&utm_medium=per-diem-jobs-list) | Pittsburgh, PA and 15 more |  | Dec 31 |
 | Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | Clymer, PA and 63 more | $34.95-$84.15/hr | Dec 31 |
+| Concentric Healthcare Solutions | [Medical/Surgical/Telemetry Registered Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/medical-surgical-telemetry-registered-nurse?utm_source=github&utm_medium=per-diem-jobs-list) | McConnellsburg, PA and 7 more |  | Dec 30 |
 | Concentric Healthcare Solutions | [Roxborough Hospital-ICU RN-12 hour days](https://nursingjobs.now/jobs/concentric-healthcare-solutions/roxborough-hospital-icu-rn-12-hour-days?utm_source=github&utm_medium=per-diem-jobs-list) | Philadelphia, PA |  | Dec 30 |
 | Concentric Healthcare Solutions | [Roxborough Hospital- ICU RN- 12-hour Night Shift](https://nursingjobs.now/jobs/concentric-healthcare-solutions/roxborough-hospital-icu-rn-12-hour-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Philadelphia, PA |  | Dec 30 |
 | Concentric Healthcare Solutions | [Roxborough- ICU RN- 12-Hour Night shift](https://nursingjobs.now/jobs/concentric-healthcare-solutions/roxborough-icu-rn-12-hour-night-shift?utm_source=github&utm_medium=per-diem-jobs-list) | Philadelphia, PA |  | Dec 30 |
@@ -98,14 +99,14 @@ By city: [Philadelphia](../cities/philadelphia-pa.md) (27), [Pittsburgh](../citi
 | Allegheny Health Network | [Registered Nurse, ED, Casual, AVH - Natrona Heights, PA](https://nursingjobs.now/jobs/allegheny-health-network/registered-nurse-ed-casual-avh-natrona-heights-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Natrona Heights, PA |  | Dec 21 |
 | UPMC | [Professional Staff Nurse, Casual - Rehab](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-casual-rehab?utm_source=github&utm_medium=per-diem-jobs-list) | Pittsburgh, PA | $41.69/hr | Dec 21 |
 | Option Care Health | [Clinical Care Transition Educator / Registered Nurse - Per Diem - Philadelphia](https://nursingjobs.now/jobs/option-care-health/clinical-care-transition-educator-registered-nurse-per-diem-philadelphia?utm_source=github&utm_medium=per-diem-jobs-list) | King of Prussia, PA | $38.84-$64.72/hr | Dec 20 |
-| Temple Health | [Registered Nurse, Per Diem, 3C Med Surg, Jeanes Campus](https://nursingjobs.now/jobs/temple-health/registered-nurse-per-diem-3c-med-surg-jeanes-campus?utm_source=github&utm_medium=per-diem-jobs-list) | Philadelphia, PA |  | Dec 20 |
 
 ## Nursing assistants and technicians
 
-**129 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.50 and $24.53, with $19.50 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/pennsylvania?utm_source=github&utm_medium=per-diem-jobs-list).
+**131 open in Pennsylvania. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $19.50 and $23.77, with $19.50 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/pennsylvania?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Favorite Healthcare Staffing | [Certified Nursing Assistant - Bethel Park, PA](https://nursingjobs.now/jobs/favorite-staffing/certified-nursing-assistant-bethel-park-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Bethel Park, PA | $20-$21/hr | Jan 1 |
 | Favorite Healthcare Staffing | [Certified Nursing Assistant - Wellsboro, PA](https://nursingjobs.now/jobs/favorite-staffing/certified-nursing-assistant-wellsboro-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Wellsboro, PA | $25.50/hr | Dec 31 |
 | LifePoint Health | [Nurse Technician](https://nursingjobs.now/jobs/lifepoint-health/nurse-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Langhorne, PA and 11 more |  | Dec 30 |
 | Asbury Communities | [CNA- PRN](https://nursingjobs.now/jobs/asbury-communities/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | York, Pennsylvania and 2 more |  | Dec 30 |
@@ -118,11 +119,9 @@ By city: [Philadelphia](../cities/philadelphia-pa.md) (27), [Pittsburgh](../citi
 | Penn State Health | [Nurse Externship - IP Nurs Med/Surg 2](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-ip-nurs-med-surg-2?utm_source=github&utm_medium=per-diem-jobs-list) | Enola, PA |  | Dec 30 |
 | Penn State Health | [Nurse Externship - IP Nurs - MICU 1](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-ip-nurs-micu-1?utm_source=github&utm_medium=per-diem-jobs-list) | Enola, PA |  | Dec 30 |
 | Penn State Health | [Nurse Externship - MEDICAL IMC 1](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-medical-imc-1?utm_source=github&utm_medium=per-diem-jobs-list) | Enola, PA |  | Dec 30 |
-| Saber Health Group | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/saber-health-group/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | West Grove, PA and 193 more |  | Dec 30 |
 | Allegheny Health Network | [Patient Care Technician I - 3R - Behavior Health - Casual - SVH - Erie, PA](https://nursingjobs.now/jobs/allegheny-health-network/patient-care-technician-i-3r-behavior-health-casual-svh-erie-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Erie, PA |  | Dec 29 |
-| UPMC | [Patient Care Technician Resource Pool, UPMC Community Osteopathic](https://nursingjobs.now/jobs/upmc/patient-care-technician-resource-pool-upmc-community-osteopathic?utm_source=github&utm_medium=per-diem-jobs-list) | Harrisburg, PA | $20.38-$30.61/hr | Dec 29 |
 | UPMC | [Patient Care Technician](https://nursingjobs.now/jobs/upmc/patient-care-technician?utm_source=github&utm_medium=per-diem-jobs-list) | Pittsburgh, PA and 1 more | $19.99-$31.94/hr | Dec 29 |
-| PACS Group | [CNA PRN](https://nursingjobs.now/jobs/pacs-group/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bedford, PA and 17 more |  | Dec 29 |
+| PACS Group | [CNA PRN](https://nursingjobs.now/jobs/pacs-group/cna-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Bedford, PA and 16 more |  | Dec 29 |
 | Penn State Health | [Nurse Externship - Adult ICU](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-adult-icu?utm_source=github&utm_medium=per-diem-jobs-list) | Camp Hill, PA |  | Dec 29 |
 | Penn State Health | [Nurse Externship - Adult Intensive Care Unit](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-adult-intensive-care-unit?utm_source=github&utm_medium=per-diem-jobs-list) | Camp Hill, PA |  | Dec 29 |
 | Main Line Health | [Weekend Virtual Patient Safety Associate - Radnor, PA](https://nursingjobs.now/jobs/main-line-health/weekend-virtual-patient-safety-associate-radnor-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Radnor Township, PA |  | Dec 28 |
@@ -132,14 +131,15 @@ By city: [Philadelphia](../cities/philadelphia-pa.md) (27), [Pittsburgh](../citi
 | Penn State Health | [Nurse Externship Neuro/Trauma - Med Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-neuro-trauma-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Camp Hill, PA |  | Dec 28 |
 | Penn State Health | [Nurse Externship Surgical Telemetry - Med/Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-surgical-telemetry-med-surg?utm_source=github&utm_medium=per-diem-jobs-list) | Camp Hill, PA |  | Dec 28 |
 | Jefferson Health | [Patient Transporter - Per Diem](https://nursingjobs.now/jobs/jefferson-health/patient-transporter-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Bethlehem, PA |  | Dec 27 |
+| Affinity Hospice Management | [Hospice CNA](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Allegheny County, PA and 9 more |  | Dec 26 |
+| Affinity Hospice Management | [Hospice CNA per diem](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-cna-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Bethlehem, PA |  | Dec 26 |
 | Clementine Home Care | [CNA or Caregiver in West Chester and Exton](https://nursingjobs.now/jobs/clementine-home-care/cna-or-caregiver-in-west-chester-and-exton?utm_source=github&utm_medium=per-diem-jobs-list) | West Chester, PA | $19-$20/hr | Dec 25 |
 | Pleasant View Retirement Community | [Medication Technician- PRN](https://nursingjobs.now/jobs/pleasant-view-retirement-community/medication-technician-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Manheim, PA |  | Dec 24 |
 | Pleasant View Retirement Community | [PRN PCA](https://nursingjobs.now/jobs/pleasant-view-retirement-community/prn-pca?utm_source=github&utm_medium=per-diem-jobs-list) | Manheim, PA |  | Dec 24 |
-| UPMC | [Patient Care Technician, Casual - med/surg E4 (Hanover)](https://nursingjobs.now/jobs/upmc/patient-care-technician-casual-med-surg-e4-hanover?utm_source=github&utm_medium=per-diem-jobs-list) | Hanover, PA | $20.38-$30.61/hr | Dec 24 |
 | Allegheny Health Network | [Patient Care Technician I, Float, Casual, AVH - Natrona Heights, PA](https://nursingjobs.now/jobs/allegheny-health-network/patient-care-technician-i-float-casual-avh-natrona-heights-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Natrona Heights, PA |  | Dec 24 |
-| Affinity Hospice Management | [Hospice CNA](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Philadelphia, PA and 9 more |  | Dec 24 |
 | UPMC | [Patient Care Technician - Casual](https://nursingjobs.now/jobs/upmc/patient-care-technician-casual?utm_source=github&utm_medium=per-diem-jobs-list) | Erie, PA | $19.99-$29.59/hr | Dec 23 |
 | Allegheny Health Network | [Patient Care Technician I - Float Pool - Canonsburg Hospital - Casual - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/patient-care-technician-i-float-pool-canonsburg-hospital-casual-canonsburg-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Canonsburg, PA |  | Dec 23 |
+| Saber Health Group | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/saber-health-group/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | West Grove, PA and 193 more |  | Dec 23 |
 | Marquis Health Consulting Services | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/marquis-health-consulting-services/certified-nursing-assistant-cna?utm_source=github&utm_medium=per-diem-jobs-list) | Philadelphia, PA and 28 more | $16-$28.50/hr | Dec 23 |
 | Asbury Communities | [Certified Med Tech- PRN](https://nursingjobs.now/jobs/asbury-communities/certified-med-tech-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Pen Argyl, Pennsylvania |  | Dec 22 |
 | Jefferson Health | [Patient Care Tech PRN Day Moss Magee Rehab DOYLESTOWN](https://nursingjobs.now/jobs/jefferson-health/patient-care-tech-prn-day-moss-magee-rehab-doylestown?utm_source=github&utm_medium=per-diem-jobs-list) | Bucks County, PA |  | Dec 21 |
@@ -158,7 +158,7 @@ By city: [Philadelphia](../cities/philadelphia-pa.md) (27), [Pittsburgh](../citi
 | Clementine Home Care | [Clementine Home Care Looking for CNAs for a case in Bryn Mawr PA](https://nursingjobs.now/jobs/clementine-home-care/clementine-home-care-looking-for-cnas-for-a-case-in-bryn-mawr-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Bryn Mawr, PA | $19-$20/hr | Dec 17 |
 | Clementine Home Care | [Clementine Home Care Looking for CNAs for a case in Malvern PA](https://nursingjobs.now/jobs/clementine-home-care/clementine-home-care-looking-for-cnas-for-a-case-in-malvern-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Malvern, PA | $19-$20/hr | Dec 17 |
 | Clementine Home Care | [Clementine Home Care Looking for CNAs for a Evening Shift case in Gladwyne PA](https://nursingjobs.now/jobs/clementine-home-care/clementine-home-care-looking-for-cnas-for-a-evening-shift-case-in-gladwyne-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Gladwyne, PA | $19-$20/hr | Dec 17 |
-| Clementine Home Care | [Clementine Home Care Looking for CNAs in Arcola PA](https://nursingjobs.now/jobs/clementine-home-care/clementine-home-care-looking-for-cnas-in-arcola-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Arcola, PA | $19-$20/hr | Dec 17 |
+| Clementine Home Care | [Clementine Home Care Looking for CNAs for a Morning Shift case in Gladwyne PA](https://nursingjobs.now/jobs/clementine-home-care/clementine-home-care-looking-for-cnas-for-a-morning-shift-case-in-gladwyne-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Gladwyne, PA | $19-$20/hr | Dec 17 |
 | Asbury Communities | [PCA- PRN](https://nursingjobs.now/jobs/asbury-communities/pca-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Erie, Pennsylvania |  | Dec 17 |
 | Geisinger | [Nursing Assistant Per Diem (Operating Rooms) - No CNA Cert Required](https://nursingjobs.now/jobs/geisinger/nursing-assistant-per-diem-operating-rooms-no-cna-cert-required?utm_source=github&utm_medium=per-diem-jobs-list) | Coal Township, PA |  | Dec 17 |
 | Guthrie | [Student Nurse Care Partner - 6SW - Per Diem](https://nursingjobs.now/jobs/guthrie/student-nurse-care-partner-6sw-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Sayre, PA |  | Dec 16 |
@@ -179,17 +179,17 @@ By city: [Philadelphia](../cities/philadelphia-pa.md) (27), [Pittsburgh](../citi
 | Allegheny Health Network | [Patient Care Technician II - Float Pool - Jefferson Hospital - Casual - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/patient-care-technician-ii-float-pool-jefferson-hospital-casual-jefferson-hills-pa?utm_source=github&utm_medium=per-diem-jobs-list) | Jefferson Hills, PA |  | Dec 10 |
 | UPMC | [Patient Care Technician, Casual Hours- Orthopedics](https://nursingjobs.now/jobs/upmc/patient-care-technician-casual-hours-orthopedics?utm_source=github&utm_medium=per-diem-jobs-list) | Pittsburgh, PA | $20.80-$31.94/hr | Dec 9 |
 | UPMC | [Patient Care Technician, Nursing Student - T14 Surgical Trauma/Oncology](https://nursingjobs.now/jobs/upmc/patient-care-technician-nursing-student-t14-surgical-trauma-oncology?utm_source=github&utm_medium=per-diem-jobs-list) | Altoona, PA | $19.99-$29.59/hr | Dec 9 |
+| UPMC | [Patient Care Technician - Senior, NS - 6 E Rehab](https://nursingjobs.now/jobs/upmc/patient-care-technician-senior-ns-6-e-rehab?utm_source=github&utm_medium=per-diem-jobs-list) | Monroeville, PA | $20.19-$29.65/hr | Dec 9 |
+| UPMC | [Casual Nursing Assistant - 3 Main](https://nursingjobs.now/jobs/upmc/casual-nursing-assistant-3-main?utm_source=github&utm_medium=per-diem-jobs-list) | Pittsburgh, PA | $19.59-$29.46/hr | Dec 9 |
 | Geisinger | [Emergency Department Technician Per Diem](https://nursingjobs.now/jobs/geisinger/emergency-department-technician-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Lewistown, PA |  | Dec 9 |
 | Guthrie | [Emergency Services Technician - Emergency Servs - Per Diem](https://nursingjobs.now/jobs/guthrie/emergency-services-technician-emergency-servs-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Troy, PA |  | Dec 8 |
 | Trinity Health | [Nurse Assistant - Float Team - Per Diem Nights](https://nursingjobs.now/jobs/trinity-health/nurse-assistant-float-team-per-diem-nights?utm_source=github&utm_medium=per-diem-jobs-list) | Langhorne, PA |  | Dec 8 |
 | Guthrie | [Transporter - Medical Transport - Per Diem](https://nursingjobs.now/jobs/guthrie/transporter-medical-transport-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Towanda, PA and 1 more |  | Dec 7 |
 | BAYADA Home Health Care | [CNA, Per-diem](https://nursingjobs.now/jobs/bayada/cna-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Horsham Township, PA |  | Dec 1 |
-| St. Luke's University Health Network | [Patient Care Assistant, ICU (Per Diem)](https://nursingjobs.now/jobs/st-lukes-university-health-network/patient-care-assistant-icu-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Orwigsburg, PA |  | Dec 1 |
-| DaVita | [Patient Care Technician PRN](https://nursingjobs.now/jobs/davita/patient-care-technician-prn?utm_source=github&utm_medium=per-diem-jobs-list) | Erie, PA |  | Nov 30 |
 
 ## Nurse practitioners, PAs and CRNAs
 
-**47 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $65.99 and $82.50, with $65.99 in the middle. The 47 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/pennsylvania?utm_source=github&utm_medium=per-diem-jobs-list).
+**46 open in Pennsylvania. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $65.74 and $105.63, with $67.67 in the middle. The 46 below are some of them: [all of them, with filters](https://nursingjobs.now/prn-jobs/pennsylvania?utm_source=github&utm_medium=per-diem-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -217,7 +217,6 @@ By city: [Philadelphia](../cities/philadelphia-pa.md) (27), [Pittsburgh](../citi
 | Universal Health Services | [Nurse Practitioner](https://nursingjobs.now/jobs/universal-health-services/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Shippensburg, PA and 11 more |  | Dec 11 |
 | Jefferson Health | [Per Diem- Advanced Practice Clinician- (PA or FNP) - Emergency Medicine](https://nursingjobs.now/jobs/jefferson-health/per-diem-advanced-practice-clinician-pa-or-fnp-emergency-medicine?utm_source=github&utm_medium=per-diem-jobs-list) | Philadelphia, PA |  | Dec 11 |
 | Marathon Health | [PRN Nurse Practitioner](https://nursingjobs.now/jobs/marathon-health/prn-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Aspers, PA and 31 more | $52-$77/hr | Dec 11 |
-| CVS Health | [In-Home Nurse Practitioner or Physician Assistant Per Diem - Williamsport](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-or-physician-assistant-per-diem-williamsport?utm_source=github&utm_medium=per-diem-jobs-list) | PA | $41.85-$90.13/hr | Dec 10 |
 | Jefferson Health | [Cardiology - Advanced Practice Clinician - Per Diem](https://nursingjobs.now/jobs/jefferson-health/cardiology-advanced-practice-clinician-per-diem?utm_source=github&utm_medium=per-diem-jobs-list) | Philadelphia, PA |  | Dec 10 |
 | Recovery Centers of America | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/recovery-centers-of-america/psychiatric-nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | Monroeville, PA and 1 more |  | Dec 9 |
 | GoHealth Urgent Care | [Nurse Practitioner](https://nursingjobs.now/jobs/gohealth-urgent-care/nurse-practitioner?utm_source=github&utm_medium=per-diem-jobs-list) | State College, PA and 31 more |  | Dec 9 |

@@ -1,13 +1,13 @@
 ---
 title: "Per Diem and PRN Nurse Jobs in Las Cruces, NM (2027)"
-description: "21 open per diem and PRN jobs in Las Cruces, New Mexico, with the pay each posting states. Updated every day."
+description: "20 open per diem and PRN jobs in Las Cruces, New Mexico, with the pay each posting states. Updated every day."
 ---
 
 # Per Diem and PRN Nurse Jobs in Las Cruces, NM (2027)
 
-**21 open per diem and PRN jobs in Las Cruces, NM, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in New Mexico, with filters](https://nursingjobs.now/prn-jobs/new-mexico?utm_source=github&utm_medium=per-diem-jobs-list).
+**20 open per diem and PRN jobs in Las Cruces, NM, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in New Mexico, with filters](https://nursingjobs.now/prn-jobs/new-mexico?utm_source=github&utm_medium=per-diem-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in New Mexico](../states/new-mexico.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=prn&state=NM&utm_source=github&utm_medium=per-diem-jobs-list) · [All per diem and PRN jobs](../README.md)
 
@@ -33,4 +33,3 @@ description: "21 open per diem and PRN jobs in Las Cruces, New Mexico, with the 
 | Three Crosses Regional Hospital | [Registered Nurse, ED - (PRN Days)](https://nursingjobs.now/jobs/three-crosses-regional-hospital/registered-nurse-ed-prn-days?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 20 |
 | Three Crosses Regional Hospital | [Registered Nurse, ICU - (PRN Nights)](https://nursingjobs.now/jobs/three-crosses-regional-hospital/registered-nurse-icu-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 19 |
 | Three Crosses Regional Hospital | [Registered Nurse, Med Surg/Tele - (PRN Nights)](https://nursingjobs.now/jobs/three-crosses-regional-hospital/registered-nurse-med-surg-tele-prn-nights?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 19 |
-| Three Crosses Regional Hospital | [House Supervisor - PRN Days/Nights](https://nursingjobs.now/jobs/three-crosses-regional-hospital/house-supervisor-prn-days-nights?utm_source=github&utm_medium=per-diem-jobs-list) |  | Nov 17 |
